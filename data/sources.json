@@ -76,7 +76,7 @@
   {
    "grade": 1,
    "id": "github-cursor-plugins-pstack",
-   "note": "pstack の原典。本人の個人アカウントではなく、Cursor 公式プラグインリポジトリ cursor/plugins の pstack ディレクトリで公開されている（MIT ライセンス）。本人執筆の README に、入口スキル /poteto-mode、プレイブック 23 種、スキル群、原則（principles）24 件、サブエージェント 2 種（poteto-agent、Comment Sicko）、benny automation pack の説明がある。2026-10-29 に README 全文を確認。README は更新され続けており、記述は確認時点の状態。oq-005 の根拠。",
+   "note": "pstack の原典。本人の個人アカウントではなく、Cursor 公式プラグインリポジトリ cursor/plugins の pstack ディレクトリで公開されている（MIT ライセンス）。本人執筆の README に、入口スキル /poteto-mode、プレイブック 23 種、スキル群、原則（principles）24 件、サブエージェント 2 種（poteto-agent、Comment Sicko）、benny automation pack の説明がある。2026-10-29 に README 全文を確認。README は更新され続けており、記述は確認時点の状態。oq-005 の根拠。加えて 2026-10-29 にガイド文書全10章＋索引（pstack/docs/guide/）を精読した。要点は timeline の 2026-09-01 の項目に記録。",
    "title": "cursor/plugins — pstack（Lauren Tan 著）",
    "type": "本人のGitHub（Cursor 公式プラグインリポジトリ内）",
    "url": "https://github.com/cursor/plugins/tree/main/pstack",
