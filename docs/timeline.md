@@ -27,4 +27,132 @@
 
 ## 記録
 
-<!-- 本調査でここへ追記する。 -->
+### 2017-03-15: hiring-without-whiteboards を GitHub で公開
+
+- 要約: ホワイトボード面接（CS のトリビア質問型の面接）を行わない企業のリストを公開し、実務に近い面接（実課題のペアプログラミング、持ち帰り課題など）を推す立場を明示した。以後コミュニティの PR で更新が続いており、2026-10-29 時点でスター 52,965、コミット 2,176。本人の個人リポジトリで最大のスター数。
+- 原文引用: "Whiteboards are not bad – CS trivia questions are."
+- 情報源: github-poteto-hiring-without-whiteboards
+- 出所の確かさ: 高（本人のリポジトリのメタデータと README 本人記述）
+- 内容の裏付け: 対象外（リポジトリ自体のメタデータと記述）
+- 主張の状態: 新規
+- メモ: 作成日時は 2017-03-15T05:09:01Z（JST でも同日）。
+
+### 2019-03-17: ブログを Medium から自前サイト（Gatsby）へ移行
+
+- 要約: ブログを Medium から、Gatsby で構築し Netlify へ配信する自前サイトへ移行したと報告した。ブログ自体は 2014-09 に始まり、最古の記事は 2014-09-25 の Ember.js 記事。
+- 原文引用: "I recently moved my blog from Medium to a self-managed blog built with Gatsby, then deployed on Netlify."
+- 情報源: blog-no-lol
+- 出所の確かさ: 高（本人のブログの記事一覧ページに掲載された本人の記事要旨）
+- 内容の裏付け: なし
+- 主張の状態: 新規
+- メモ: 記事本文ではなく一覧ページの抜粋で確認した。oq-003 の手がかり。
+
+### 2019-12-28: 自作プログラミング言語の開発を報告（Type Narrowing in TypeScript）
+
+- 要約: 2020 年の目標として、自作プログラミング言語（インタプリタとコンパイラを TypeScript で実装し、将来は wasm 化、パターンマッチやパイプ演算子 `|>` の導入を構想）に取り組んでいると書いた。字句解析器と構文解析器がほぼ完成し、作業を Twitch で配信していた。この過程で得た TypeScript の型絞り込み（type narrowing）の技法が記事の主題。
+- 原文引用: "One of my 2020 resolutions is to learn how to create my own programming language, along with an interpreter and compiler for it."
+- 情報源: blog-no-lol
+- 出所の確かさ: 高（本人のブログ記事本文）
+- 内容の裏付け: なし
+- 主張の状態: 新規
+- メモ: 記事の表示日は 2019-12-28、URL スラッグは 2019-12-27 で 1 日ずれる。GitHub の boba-js（おもちゃのプログラミング言語。後に Rust で再実装中と説明されている）および monkers とこの言語が同一かどうかは、本記事では明言されていない。
+
+### 2020-02-17: 「Does It Spark Joy?」Netflix のエンジニアリングマネージャーを辞任
+
+- 要約: Netflix で約4年（うちエンジニアリングマネージャー約2年）勤務した後、マネージャーを辞してソフトウェアエンジニアに戻ると発表した。マネージャー就任時からの約束として毎年「今の役割が夢の役割か」を再評価してきたこと、自分が「作る人（maker）」であることへの渇望が理由であると述べ、キャリアの指針として "do things that scare you"（怖いと思うことをする）を挙げた。移籍先は翌月に発表すると予告。
+- 原文引用: "This week, I'm resigning from Netflix to return to being a software engineer."
+- 情報源: blog-no-lol
+- 出所の確かさ: 高（本人のブログ記事本文）
+- 内容の裏付け: なし（在籍年数などは本人の自己申告で、独立した裏付けは未取得）
+- 主張の状態: 新規
+- メモ: 記事の表示日は 2020-02-17、URL スラッグは 2020-01-17 で月がずれる（サイト側の日付表記の不整合として記録する）。この記事が Changelog #386 の題材になった。
+
+### 2020-03-18: The Changelog #386 に出演（収録 2020-03-06）
+
+- 要約: ポッドキャスト The Changelog #386「Engineer to manager and back again」に出演。「Does It Spark Joy?」を題材に、マネージャー転身と IC 復帰の意思決定を語った。可逆な「タイプ2の決定」として意思決定を捉える枠組み、上司からの問い「究極の喜び（ultimate joy）は何か」＝「何を最適化しているのか（What are you optimizing for?）」、マネージャーにならなくてもキャリアは伸ばせるという主張、恐怖に直面する原則 "do things that scare you" を展開し、番組内で Facebook へフロントエンドエンジニアとして移籍することを自ら公表した。
+- 原文引用: "I will be joining Facebook as a front-end engineer."
+- 情報源: changelog-interview-386
+- 出所の確かさ: 高（Changelog 公式ページの全文書き起こしで本人の発言を確認）
+- 内容の裏付け: なし（経歴の語りは本人の自己申告）
+- 主張の状態: 再確認された（2020-02-17 のブログでの辞任表明とその理由を、本人が音声でも再述した）
+- メモ: oq-002 の一次アンカー（Netflix 約4年、マネージャー約2年、2020 年に Facebook へ移籍）。書き起こしは公式ページ（changelog.com/podcast/386）で確認した。
+
+### 2020-05-12: 「This Time Is Different」no.lol の最後の記事
+
+- 要約: 「ベストプラクティス」への盲従を戒めるエッセイ。流行や著名人の言葉を根拠に技術を選ぶ姿勢を批判し、ソフトウェアを建物ではなく「生き物」として捉え、完成ではなく継続的な改善の過程として見る考え方を述べた。2026-10-29 の確認時点で、no.lol の記事一覧（全33件）の最新はこの記事であり、これ以降の新規記事は確認できない。トップページの自己紹介文も Facebook 在籍時点の記述（"Software Engineer at Facebook"、前職 Netflix のマネージャー）のまま更新されていない。
+- 原文引用: "think of your software as a living thing."
+- 情報源: blog-no-lol
+- 出所の確かさ: 高（本人のブログ記事本文と記事一覧で確認）
+- 内容の裏付け: 対象外（ブログの現況確認そのもの）
+- 主張の状態: 新規
+- メモ: 表示日は 2020-05-12、URL スラッグは 2020-05-11。oq-003 のブログ現況部分はこれで解消し、解決済みへ移した。
+
+### 2026-02-22: noodle を公開（スキルベースのエージェント・オーケストレーション、Go）
+
+- 要約: GitHub に noodle を公開した。説明は「Orchestrate agents using skills」で、README の要約は "Skill-based agent orchestration. Built in Go."。2026-10-29 時点でスター 564、フォーク 55、コミット 1,412、最終更新 2026-03-19。
+- 原文引用: "Skill-based agent orchestration. Built in Go."
+- 情報源: github-poteto-noodle
+- 出所の確かさ: 高（本人のリポジトリのメタデータと README）
+- 内容の裏付け: 対象外（リポジトリ自体の記述）
+- 主張の状態: 新規
+- メモ: 作成日時は 2026-02-22T03:30:41Z（JST でも同日）。pstack との関係（後継か、別系統か、併用か）は README から読み取れず、oq-009 として追加した。
+
+### 2026-02-27: brainmaxxing を公開（Claude Code 向け永続メモリ）
+
+- 要約: Claude Code 向けの永続メモリの仕組みを公開した。Markdown の保管庫（Obsidian としても閲覧可能）をエージェントがセッション開始時に読み、学んだことを書き戻す。工学原則 16 件を初期内容として含み、スキルは 6 件（セッション後の reflect、過去会話を掘る ruminate、監査・剪定する meditate、計画の plan、原則に基づく review など）。2026-10-29 時点でスター 347、コミット 3。
+- 原文引用: "Stupid simple persistent memory for Claude Code."
+- 情報源: github-poteto-brainmaxxing
+- 出所の確かさ: 高（本人のリポジトリのメタデータと README）
+- 内容の裏付け: 対象外（リポジトリ自体の記述）
+- 主張の状態: 新規
+- メモ: 作成日時は 2026-02-27T06:34:07Z（JST でも同日）。本人の AI 環境構築（メモリと自己改善のループ）の一次資料。
+
+### 2026-04-15: how を公開（コードベース説明スキルの単独公開）
+
+- 要約: Cursor プラグインとして、サブシステムやフローの仕組みを「シニアエンジニアのオンボーディング水準」で説明する /how スキルを単独リポジトリで公開した。説明モードと、複数モデルの批評者を走らせる批評モードがあり、複雑な質問では探索サブエージェントを並列起動して統合エージェントがまとめる設計。2026-10-29 時点でスター 931、コミット 1。pstack にも同名スキルが収録されている。
+- 原文引用: "A Cursor plugin that adds the /how skill"
+- 情報源: github-poteto-how
+- 出所の確かさ: 高（本人のリポジトリのメタデータと README）
+- 内容の裏付け: 対象外（リポジトリ自体の記述）
+- 主張の状態: 新規
+- メモ: 作成日時は 2026-04-14T19:37:58Z で、JST では 2026-04-15 にあたるため見出し日付は JST 基準とした。
+
+### 2026-07-31: verification-skill-example を公開（検証スキルの公開実例）
+
+- 要約: プロジェクトローカルの検証スキルと、大規模デスクトップアプリの振る舞いレベルの機能マップの実例を公開した。架空の「Atlas / Harbor Labs」を題材に大幅にフィクション化したものである旨と、「実在の製品ではない」旨を本人が明記している。Wiki ではなくスキル＋機能マップの形式を採る理由として、エージェントは再読のたびにトークンを消費する点を挙げる。機能ファイルは約30件。2026-10-29 時点でスター 177、コミット 1。
+- 原文引用: "A wiki is great for humans. Agents pay for every token they reread."
+- 情報源: github-poteto-verification-skill-example
+- 出所の確かさ: 高（本人のリポジトリのメタデータと README）
+- 内容の裏付け: 対象外（リポジトリ自体の記述。実在製品の話ではないと本人が明記）
+- 主張の状態: 新規
+- メモ: 作成日時は 2026-07-30T20:07:47Z で、JST では 2026-07-31。pstack の検証スキル群（/create-verification-skill 等）に対応する公開実例とみられるが、対応関係は README では明言されていない。
+
+### 日付不明: pstack の公開状態（cursor/plugins、2026-10-29 確認）
+
+- 要約: エージェント向けスキル集 pstack は、本人の個人アカウントではなく Cursor 公式プラグインリポジトリ cursor/plugins の pstack ディレクトリで公開されている（MIT ライセンス）。入口は /poteto-mode で、プレイブック 23 種、スキル群、原則（principles）24 件、サブエージェント 2 種（poteto-agent、Comment Sicko）、自動化パック「benny」を含む。本人は README で、AI が粗いコード（slop）を量産するという見方に同意し、「速く行きたければ、まず深く行け」とする立場、コード行数の最大化ではなく「少なく、より高品質に書く」ことが目標だと明示した。検証の原則では、成果物そのもので確かめることを求めている。計画専用スキルを意図的に入れていない理由として、計画を信じていないことと「最良の仕様はコードである」ことを挙げている。公開日そのものはリポジトリのページから確認できなかったため日付不明とし、ここに記すのは 2026-10-29 確認時点の README の状態である。
+- 原文引用: "pstack is my answer. these are the same skills i use every day to ship high quality code at Cursor." / "if you want to go fast, go deep first." / "i don't believe in planning. the best spec is code."
+- 情報源: github-cursor-plugins-pstack
+- 出所の確かさ: 高（本人が執筆した README を原典リポジトリで直接確認）
+- 内容の裏付け: なし（「Cursor で毎日使っている」などの勤務実態は本人の自己申告。ただし成果物の存在と内容そのものはリポジトリで直接確認できる）
+- 主張の状態: 新規
+- メモ: oq-005（pstack の公開範囲）はこれで解決し、解決済みへ移した。README は更新され続けており、モデル名（既定のパネル等）の記述は確認時点のもの。
+
+### 日付不明: Matt Pocock との対談（YouTube）— 説明文のみ確認
+
+- 要約: Matt Pocock による対談動画「LIVE: Poteto (creator of pstack) on shipping 1,000's of PR's a month at SpaceX」の存在と、ページ説明文（対談の趣旨は「エージェントを使って並外れた量の高品質な仕事を出荷する方法」）を確認した。ページのテキスト取得では字幕・書き起こし・公開日に到達できず、対談内容そのものは未確認である。内容を推測で記録しない。
+- 原文引用: 引用なし（取得できたのは掲載チャンネル側の説明文のみで、本人の発言ではないため）
+- 情報源: yt-matt-pocock-live
+- 出所の確かさ: 中（動画の存在とタイトル・趣旨は確認できるが、本人の発言内容は未確認）
+- 内容の裏付け: なし
+- 主張の状態: 新規
+- メモ: oq-001（2,500 件と 2,000 件の内訳）の一次確認先として予定していたが、今回の手段では内容に到達できなかった。公開日と書き起こしの所在は oq-008 として追加した。
+
+### 日付不明: YouTube のセッション録画 2 件 — 存在のみ確認
+
+- 要約: 「SpaceX AI Engineer Lauren Tan Explains How to Build an AI Agent That Actually Makes Money」（yt-session-ojP3Mabj75E）と「Lauren Tan Reveals How to Build a 21+ Agent GrokBot Team」（yt-session-PcO998TSzIs）の存在と説明文を確認した。ただし両説明文とも第三者の宣伝文体で書かれており、前者は本人が「15+ の GrokBot エージェントチームを運用する」と紹介し、後者は「21+」と数も食い違う。本人の発言として扱える一次テキストはページから取得できず、字幕・本文も未確認であるため、内容は記録しない。
+- 原文引用: 引用なし（説明文は掲載チャンネル側のテキストであり、本人の言葉として引用しない）
+- 情報源: yt-session-ojP3Mabj75E、yt-session-PcO998TSzIs
+- 出所の確かさ: 低（動画の存在のみ。説明文は掲載チャンネルの記述）
+- 内容の裏付け: なし
+- 主張の状態: 新規
+- メモ: 説明文同士の数字の食い違い（15+ と 21+）は第三者の記述同士のものであり、本人の主張としては扱わない。oq-006（公式性）について、第三者再編集の疑いが強まる手がかりになった。
