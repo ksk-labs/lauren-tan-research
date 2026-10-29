@@ -227,6 +227,16 @@
 - 主張の状態: 新規
 - メモ: 投稿日は status ID から復元した 2026-09-01（JST）。Part 2 の status ID（2097732320606507506、2026-09-10 JST）も判明しているが、全文は未取得。2,000 件という表記は oq-001（数字の使い分け）の実例になる。
 
+### 2026-09-15: Grok Bot Galaxy（3日間のライブ配信）にスタジオ共同ホストとして参加
+
+- 要約: オンラインイベント Grok Bot Galaxy（2026-09-15〜17）に、Matt Palmer、Roshan Sadanani とともにスタジオホストとして参加した（Luma 公式イベントページに3名の名前が明記）。部門別セッションの合間にスタジオから進行を担い、自分の画面を共有しながら Dr. Eggbot に並行作業を spawn させる様子も書き起こしに残っている。なお「Grok Bot for Engineering」セッションの登壇者は彼女ではなく Lingxi であり、本イベントに「2,500件の PR」の講演は含まれていない（書き起こし集成に "2,500" の言及なし）。
+- 原文引用: "So yeah we showing Lauren's screen for right now"（スタジオ区間。書き起こし集成経由）
+- 情報源: galaxy-luma-event、galaxy-session-book、galaxy-replays
+- 出所の確かさ: 参加自体は高（イベント公式ページ）。発言の引用は中（第三者の書き起こし集成経由で、公式リプレイの音声との照合は未了）
+- 内容の裏付け: 参加については Luma 公式ページとセッションブック表紙の2系統で一致
+- 主張の状態: 新規
+- メモ: セッションブックは Yash Kavaiya による非公式の集成（表紙に "not an official xAI publication" と明記）。彼女の発言の原文確認は公式リプレイ（galaxy-replays）側で行う。
+
 ### 2026-09-27: Behind the Craft に出演（Grok Bot のボット群）
 
 - 要約: Peter Yang のポッドキャスト／動画番組 Behind the Craft に、Peng Zheng と共同で出演した。2人は SpaceXAI で Grok Bot のリードエンジニア／デザイナーと紹介され、自分たちが使う14のボットを紹介した。彼女の eng lead bot の名前は「Matcha」で、ボットを設計・監査する Dr. Eggbot、複数都市の旅行を予約するアシスタント bot、彼女が読む前に PR を land する eng bots 等が挙げられている（以上は公式ページの番組側要約による）。本人の発言の逐語引用は未確認。
