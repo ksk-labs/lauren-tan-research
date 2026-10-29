@@ -46,6 +46,48 @@
 - 手がかり: 2026-10-29 に両方の README を確認したが、相互への言及は読み取れなかった。本人の X 投稿や対談での説明を探す。
 - 状態: 未着手
 
+### oq-010: Ember Weekend と Elixir Fountain の出演回の特定
+
+- 問い: 本人のスピーカー紹介 Gist（gist-speaker-profile）の出演ポッドキャスト一覧に載る Ember Weekend と Elixir Fountain について、出演した回（回番号・公開日・公式ページ）はどれか。
+- 手がかり: Ember Weekend については、本人のブログ記事「Route Closure Actions in Ember.js」（2016-04-21、blog-no-lol）に「my podcast episode with Ember Weekend」との本人の言及がある。Elixir Fountain については、集約サイトのフィード記録に「Elixir Fountain Lauren Tan」（2016-10-03、31分55秒）という回が見えるが、番組公式ページでは未確認。両番組とも公式サイトが現存しない可能性が高い。
+- 状態: 未着手
+
+### oq-011: LinkedIn の本人アカウントと投稿の一次確認
+
+- 問い: LinkedIn に本人の公開アカウントと投稿があるか。あるとすれば、Meta 退職や React Compiler の仕事に関する本人の投稿（write-up）を一次情報として確認できるか。
+- 手がかり: ハンドル候補（laurenelizabethtan）は第三者の YouTube 動画の説明欄が出所で、一次確認は取れていない。第三者解説（redreamality-trust-first）は、2026-04-07 の LinkedIn 投稿で本人が Meta を約3週間前に辞めたと書いたと伝えるが、単独根拠にしない。oq-002（在籍期間）の手がかりにもなる。
+- 状態: 未着手
+
+### oq-012: Bluesky @poteto.bsky.social の本人確認
+
+- 問い: Bluesky の @poteto.bsky.social はローレン・タン本人のアカウントか。
+- 手がかり: アカウントの存在自体は確認した（プロフィールの bio は「let's all have a good time together!」、2024-10-21 のゲームに関する投稿が埋め込みデータで確認できる）。ただし、本人の他の公式アカウントからのリンク等、一次情報による裏付けは得られていない。プロフィールページの直接取得は 429 エラーで失敗した。
+- 状態: 未着手
+
+### oq-013: YouTube 本人チャンネルの有無
+
+- 問い: Lauren Tan 本人が運営する YouTube チャンネルは存在するか。
+- 手がかり: 2026-10-29 の追加収集で検索と既知の出演動画の周辺を調べたが、確認できた出演はすべて他者のチャンネル（Matt Pocock、Behind the Craft、React Conf 公式配信等）へのゲスト出演であり、本人運営のチャンネルは確認できなかった。「存在しない」とは断定しない。
+- 状態: 未解消（探索済み・未確認）
+
+### oq-014: Substack・Mastodon・Twitch の本人アカウントの有無
+
+- 問い: Substack、Mastodon、Twitch に本人の公開アカウントはあるか。
+- 手がかり: 2026-10-29 の追加収集では、Substack は彼女について書いた第三者の記事のみが見つかり、本人の Substack は確認できなかった。Mastodon の本人アカウントも確認できなかった。Twitch は、本人のブログ（2019-12-28）に自作言語の開発を配信していたとの記述があるが、チャンネル自体は未確認。
+- 状態: 未解消（探索済み・未確認）
+
+### oq-015: QCon SF 2018 講演の InfoQ 録画の検証
+
+- 問い: QCon San Francisco 2018 の講演「Learning to Love Type Systems」の録画は InfoQ に公開されているか。その URL は何か。
+- 手がかり: 第三者解説（grokipedia-lauren-tan）は、InfoQ が 2019-01-26 に47分の動画を公開したと伝えるが、infoq.com 本体では未検証。講演の存在自体は QCon 公式アーカイブ（qconsf-2018-type-systems）で確認済み。
+- 状態: 未着手
+
+### oq-016: Gist 内の講演動画リンク（bit.ly/talks-by-lauren-tan）の遷移先
+
+- 問い: 本人のスピーカー紹介 Gist にある Videos リンク（http://bit.ly/talks-by-lauren-tan）はどこへ遷移するか。本人がまとめた講演動画の一覧（プレイリスト等）であれば、その所在と収録内容を確認する。
+- 手がかり: 2026-10-29 に遷移先の取得を試みたが、この環境では bit.ly ドメインへの取得がポリシーでブロックされ、確認できなかった。
+- 状態: 未解消（手段の制約）
+
 ## 解決済み
 
 ### oq-003: 本人のブログ・執筆の現況（ブログ部分）
