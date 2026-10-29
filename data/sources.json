@@ -369,6 +369,96 @@
    "url": "https://barnabyrobson.org/on-pstack/",
    "note": "cursor/plugins の特定 commit にピンを打って pstack の構成を一覧化し、本人の X 投稿を日付つきで列挙した第三者記事。主張の単独根拠にはしないが、本人の投稿群の存在と日付の当たりを付けるポインタとして有用。",
    "verified_on": "2026-10-29"
+  },
+  {
+   "id": "x-loops-essay-user-copy",
+   "grade": 1,
+   "type": "本人の X 長文記事（ユーザー提供の写し）",
+   "title": "Loops You Can Trust",
+   "url": "https://x.com/poteto/status/2069824386283319343",
+   "note": "2026-10-29 にユーザーが Google Drive フォルダ経由で本文（ウェブページ保存、17.8 KB）とスクリーンショット10枚を提供した。スクリーンショットの表示日時（2026-06-25 1:46）が status ID から復元した日時と一致する。本文を精読した。ページ保存には引用投稿など本人の文章でない部分が混在するため、引用は本人の文章部分からのみ行う。X 原文との直接照合はできていない。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-organic-architecture-user-copy",
+   "grade": 1,
+   "type": "本人の X 長文記事（ユーザー提供の写し）",
+   "title": "organic architecture",
+   "url": "https://x.com/poteto/status/2078527882499150286",
+   "note": "2026-10-29 にユーザーがテキストとスクリーンショット2枚を提供した（URL ファイルは無し）。個別 URL は第三者統合記事（barnabyrobson-on-pstack）のリンクから特定し、status ID の復元日時（2026-07-19 02:10 JST）がスクリーンショットの「最終更新」表示と分単位で一致した。本文はスクリーンショットと一致し、2026-08-21 の gardener 投稿が本記事を引用していることも同一性の傍証になる。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-grok-bot-launch-user-copy",
+   "grade": 1,
+   "type": "本人の X 投稿（ユーザー提供の写し）",
+   "title": "Grok Bot ローンチ告知（Dune へのリファクタリング）",
+   "url": "https://x.com/poteto/status/2087227636590465030",
+   "note": "2026-10-29 にユーザーがテキストとスクリーンショット2枚を提供した。本文はスクリーンショットと一致する。status ID の復元日時（2026-08-12 02:20 JST）は、引用されている @bot の告知（8月12日）と整合する。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-gardener-user-copy",
+   "grade": 1,
+   "type": "本人の X 投稿（ユーザー提供の写し）",
+   "title": "every team needs a gardener",
+   "url": "https://x.com/poteto/status/2090546476464451907",
+   "note": "2026-10-29 にユーザーがテキストとスクリーンショット2枚を提供した。本文はスクリーンショットと一致する。status ID の復元日時は 2026-08-21 06:08 JST（第三者一覧の 2026-08-20 は UTC 表記）。本投稿は organic architecture（2026-07-19）を引用している。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-comments-ban-user-copy",
+   "grade": 1,
+   "type": "本人の X 返信（ユーザー提供の写し）",
+   "title": "Grok Bot のコードベースでのコメント禁止（Jamon Holmgren への返信）",
+   "url": "https://x.com/poteto/status/2093151162333880463",
+   "note": "2026-10-29 にユーザーがテキストとスクリーンショット1枚を提供した。スクリーンショットの表示日時（2026-08-28 10:38）が status ID の復元日時と完全一致する。本文中でリンクされた no-comments スキルが cursor/plugins に実在することを 2026-10-30 に GitHub API で確認した。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-evals-qa-user-copy",
+   "grade": 1,
+   "type": "本人の X 返信（ユーザー提供の写し）",
+   "title": "pstack への質問への回答（モデル選択と eval）",
+   "url": "https://x.com/poteto/status/2098641104480678281",
+   "note": "2026-10-29 にユーザーがテキストとスクリーンショット2枚を提供した。本人の募集投稿「what questions do you have about pstack?」（2026-09-12）への Richard Berry の3問に対する回答で、スクリーンショットの日付表示（9月12日）が status ID の復元日時（2026-09-12 14:13 JST）と一致する。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-pskinnertech-reply-user-copy",
+   "grade": 1,
+   "type": "本人の X 返信（ユーザー提供の写し）",
+   "title": "型システムとエージェントの並行性（Patrick Skinner のスレッドへの返信）",
+   "url": "https://x.com/poteto/status/2106914608745427204",
+   "note": "2026-10-29 にユーザーがテキストとスクリーンショット2枚を提供した。スクリーンショットの表示日時（2026-10-05 10:09）が status ID の復元日時と完全一致する。同フォルダにあったブログ記事の保存は既知の no.lol 記事「Type Narrowing in TypeScript」で、新規性はない。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-first-mile-user-copy",
+   "grade": 1,
+   "type": "本人の X 長文投稿（ユーザー提供の写し）",
+   "title": "First mile and last mile（Grok Bot の使い方と毎日のループ）",
+   "url": "https://x.com/poteto/status/2107510472601985336",
+   "note": "2026-10-29 にユーザーがテキストとスクリーンショット2枚を提供した。本文はスクリーンショットと一致する。status ID の復元日時は 2026-10-07 01:37 JST（第三者一覧の 2026-10-06 は UTC 表記）。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-volume-user-copy",
+   "grade": 1,
+   "type": "本人の X 長文投稿（ユーザー提供の写し）",
+   "title": "volume does matter",
+   "url": "https://x.com/poteto/status/2108290818746528017",
+   "note": "2026-10-29 にユーザーがテキストとスクリーンショット3枚を提供した。本文はスクリーンショットと一致する。status ID の復元日時は 2026-10-09 05:17 JST（第三者一覧の 2026-10-08 は UTC 表記）。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-trust-hierarchy-user-copy",
+   "grade": 1,
+   "type": "本人の X 長文投稿（ユーザー提供の写し）",
+   "title": "how do you trust your agents' work more?（信頼の4層）",
+   "url": "https://x.com/poteto/status/2111133080526495985",
+   "note": "2026-10-29 にユーザーがテキストとスクリーンショット2枚と添付画像1枚を提供した。本文はスクリーンショットと一致する。status ID の復元日時は 2026-10-17 01:32 JST。本文の一部にはエージェントへの指示として読める手順部分が含まれており、安全チェックでも警告されたため、その部分は転記・実行の対象にせず、主張の骨格（信頼の4層）のみを記録した。原文ファイルは Drive とローカルに保持されている。",
+   "verified_on": "2026-10-30"
   }
  ],
  "updated": "2026-10-29"
