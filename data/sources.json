@@ -1,0 +1,132 @@
+{
+  "description": "ローレン・タン調査の情報源一覧。このファイルが単一の正であり、時系列記録（docs/timeline.md）からは id で参照する。格付け（grade）の定義の正は README.md の「信頼性の格付け」。各エントリは実在を確認できたものだけを入れる。",
+  "updated": "2026-10-29",
+  "sources": [
+    {
+      "id": "x-poteto",
+      "type": "本人のX",
+      "title": "Lauren Tan（@poteto）X プロフィール",
+      "url": "https://x.com/poteto",
+      "grade": 1,
+      "verified_on": "2026-10-29",
+      "note": "本人の一次発信の中心。自己紹介に経歴（grok bot @SpaceXAI、react compiler core team、prev cursor, meta, netflix）、所在地 OC、利用開始 2014-09、投稿数 7,848 件（確認時点）。未ログインではプロフィール概要と直近数件の冒頭しか読めない（2026-10-29 実測）ため、遡り調査にはログインが要る。"
+    },
+    {
+      "id": "x-pinned-talk-2026-09",
+      "type": "本人のX（固定投稿・講演動画）",
+      "title": "固定投稿: here's how i shipped 2,500 PRs last month to production（講演動画 38:02）",
+      "url": "https://x.com/poteto",
+      "grade": 1,
+      "verified_on": "2026-10-29",
+      "note": "2026-09-22 にプロフィール上で固定表示を確認。講演は元々 Cursor Compile London 向けに予定され、Grok Bot Galaxy のライブ配信として実施されたもの。個別投稿の URL は未ログイン制限のため未確認（推測で作らない。確認は未解決の問い oq-004）。講演タイトルは 2,500 件だが、講演内では約 2,000 件と発言しており、差の内訳は oq-001 で追う。"
+    },
+    {
+      "id": "github-poteto",
+      "type": "本人のGitHub",
+      "title": "poteto（lauren）GitHub プロフィール",
+      "url": "https://github.com/poteto",
+      "grade": 1,
+      "verified_on": "2026-10-29",
+      "note": "GitHub API で実在確認（login: poteto、表示名 lauren、bio: Software Engineer @xai-org & @react compiler core team、所在地 socal、公開リポジトリ 85 件、アカウント作成 2012-01-30）。blog 欄は空。活動の裏付け（主張に対する独立した確認）の取得先としても使う。"
+    },
+    {
+      "id": "blog-no-lol",
+      "type": "本人のサイト・ブログ",
+      "title": "no.lol — A blog by Lauren Tan",
+      "url": "https://www.no.lol/",
+      "grade": 1,
+      "verified_on": "2026-10-29",
+      "note": "2014-09 開始の本人のブログ。記事ページの表記「A blog by Lauren Tan」で本人のサイトであることを確認。現在の更新状況と、初期の筆名 sugarpirate での文章の所在は未確認（oq-003）。"
+    },
+    {
+      "id": "yt-matt-pocock-live",
+      "type": "インタビュー（動画）",
+      "title": "LIVE: Poteto (creator of pstack) on shipping 1,000's of PR's a month at SpaceX",
+      "url": "https://www.youtube.com/watch?v=MN9dGgmLyso",
+      "grade": 1,
+      "verified_on": "2026-10-29",
+      "note": "Matt Pocock による対談の録画。本人の発言を直接収録している。2026-10-29 にページの実在とタイトルを確認。"
+    },
+    {
+      "id": "yt-session-ojP3Mabj75E",
+      "type": "講演・ワークショップ録画（動画）",
+      "title": "SpaceX AI Engineer Lauren Tan Explains How to Build an AI Agent That Actually Makes Money",
+      "url": "https://www.youtube.com/watch?v=ojP3Mabj75E",
+      "grade": 1,
+      "verified_on": "2026-10-29",
+      "note": "約1時間のセッション録画（Trust Curve、検証スキル、pstack の開発と保守、cloud agents、CI の強制層など）。検索結果で実在確認。掲載チャンネルが公式かどうかは未確認のため、切り抜き・再編集の可能性を前提に扱い、重要な主張は他の一次情報で裏を取る（oq-006）。"
+    },
+    {
+      "id": "yt-session-PcO998TSzIs",
+      "type": "講演・ワークショップ録画（動画）",
+      "title": "Lauren Tan Reveals How to Build a 21+ Agent GrokBot Team",
+      "url": "https://www.youtube.com/watch?v=PcO998TSzIs",
+      "grade": 1,
+      "verified_on": "2026-10-29",
+      "note": "GrokBot のエージェントチーム構築を扱う約1時間のワークショップ録画。検索結果で実在確認。掲載チャンネルが公式かどうかは未確認（oq-006）。"
+    },
+    {
+      "id": "changelog-interview-386",
+      "type": "インタビュー（ポッドキャスト）",
+      "title": "The Changelog #386: Engineer to manager and back again",
+      "url": "https://dev.to/changelog/engineer-to-manager-and-back-again",
+      "grade": 1,
+      "verified_on": "2026-10-29",
+      "note": "2020-03-18 公開（収録 2020-03-06）。Netflix のエンジニアリングマネージャーを辞してエンジニアに戻る決断についての本人の語り。ブログ記事「Does It Spark Joy?」（2020-02-17）が題材。DEV 上の Changelog 公式転載で実在確認。"
+    },
+    {
+      "id": "yt-clip-6hxp0SpGxz8",
+      "type": "第三者解説（動画）",
+      "title": "Lauren Tan Reveals How 30+ AI Agents Ship PRs While You Sleep",
+      "url": "https://www.youtube.com/watch?v=6hxp0SpGxz8",
+      "grade": 3,
+      "verified_on": "2026-10-29",
+      "note": "講演・ワークショップの再編集とみられる第三者チャンネルの動画。手がかり専用とし、主張の単独根拠にしない。"
+    },
+    {
+      "id": "yt-clip-JpZvKcq_OPQ",
+      "type": "第三者解説（動画）",
+      "title": "Lauren Tan Reveals the Trust Curve Behind 1,000 AI-Merged PRs",
+      "url": "https://www.youtube.com/watch?v=JpZvKcq_OPQ",
+      "grade": 3,
+      "verified_on": "2026-10-29",
+      "note": "講演の再編集とみられる第三者チャンネルの動画。手がかり専用とし、主張の単独根拠にしない。"
+    },
+    {
+      "id": "yt-commentary-tZbGWRdlkIs",
+      "type": "第三者解説（動画）",
+      "title": "How a SpaceX AI Engineer Ships 2,000 PRs a Month",
+      "url": "https://www.youtube.com/watch?v=tZbGWRdlkIs",
+      "grade": 3,
+      "verified_on": "2026-10-29",
+      "note": "本人の講演映像を使った第三者の解説動画。講演そのもの（x-pinned-talk-2026-09）へのポインタを含むため手がかりとして有用だが、主張の単独根拠にしない。"
+    },
+    {
+      "id": "redreamality-trust-first",
+      "type": "第三者解説（記事）",
+      "title": "Trust First, Then Parallel: What Lauren Tan's Talk Actually Argues",
+      "url": "https://redreamality.com/blog/lauren-tan-poteto-trust-before-parallel/",
+      "grade": 3,
+      "verified_on": "2026-10-29",
+      "note": "2026-09 の講演の詳細な解説記事。講演内容の当たりを付ける手がかりとして使う。主張の根拠は講演そのもの（一次情報）で取る。"
+    },
+    {
+      "id": "atlasnote-pstack",
+      "type": "第三者解説（記事）",
+      "title": "Poteto's 2,500 PRs: Building AI Agents That Verify Their Work",
+      "url": "https://atlasnote.ai/en/articles/poteto-pstack-ai-agent-verification",
+      "grade": 3,
+      "verified_on": "2026-10-29",
+      "note": "Matt Pocock との対談（yt-matt-pocock-live）の要約記事。2,500 件の内訳（保守・リファクタリング・コードのガーデニングを含む本人の申告）への言及があるが、単独根拠にせず対談そのもので確認する。"
+    },
+    {
+      "id": "grokipedia-lauren-tan",
+      "type": "第三者解説（人物データベース）",
+      "title": "Lauren Tan (software engineer) — Grokipedia",
+      "url": "https://grokipedia.com/page/Lauren_Tan_software_engineer",
+      "grade": 3,
+      "verified_on": "2026-10-29",
+      "note": "経歴・著作・出演の索引として有用だが、編集主体が不透明なため主張の単独根拠にしない。出典リンクの掘り起こしに使う。"
+    }
+  ]
+}
