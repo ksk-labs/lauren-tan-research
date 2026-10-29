@@ -327,11 +327,20 @@
   },
   {
    "id": "galaxy-session-book",
-   "grade": 2,
-   "type": "公式セッションブック（書き起こし集）とされる PDF",
+   "grade": 3,
+   "type": "第三者による書き起こし集成（非公式）",
    "title": "Grok Bot Galaxy: The Complete Session Book",
    "url": "https://storage.googleapis.com/grokbot/main.pdf",
-   "note": "全セッションの書き起こしとリンク集を含むとされる PDF。発行主体（x.ai 公式か）の確認と全文精読は未了のため、格付けは暫定。彼女の Galaxy 発言の原文が取れる可能性が最も高い資料。",
+   "note": "2026-10-29 に実物を確認した。表紙に「Session book · video-grounded · not an official xAI publication」と明記され、著者クレジットは x.com/yashkavaiya（Yash Kavaiya、コミュニティ）である。xAI 公式ではなく、公式リプレイ3件の書き起こしに基づく第三者の集成。当初 grade 2 で暫定登録していたものを grade 3 へ訂正した。彼女の発言はスタジオ共同ホスト部分に散在し、「Grok Bot for Engineering」セッションの登壇者は彼女ではなく Lingxi。「2,500」の言及は本書に無い。引用の原文確認は公式リプレイ（galaxy-replays）の音声で行う。",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "id": "galaxy-replays",
+   "grade": 1,
+   "type": "公式リプレイ（X ブロードキャスト）",
+   "title": "Grok Bot Galaxy 公式リプレイ Day 1〜3",
+   "url": "https://x.com/i/broadcasts/1AxRnZbVpjaxl",
+   "note": "Day 1 は左記 URL。Day 2 は https://x.com/i/broadcasts/1PKqrNyvmYwGb 、Day 3 は https://x.com/i/broadcasts/1YGNrbXEeazGw 。存在は Luma 公式イベントページとセッションブック表紙の両方から確認した。音声による内容確認は未了（視聴には X ログインが必要な可能性がある）。",
    "verified_on": "2026-10-29"
   },
   {
