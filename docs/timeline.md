@@ -217,6 +217,16 @@
 - 主張の状態: 新規
 - メモ: 作成日時は 2026-07-30T20:07:47Z で、JST では 2026-07-31。pstack の検証スキル群（/create-verification-skill 等）に対応する公開実例とみられるが、対応関係は README では明言されていない。
 
+### 2026-09-01: pstack ガイド Part 1 を X 長文で公開（検証は基幹インフラ、Grok Bot の gardener）
+
+- 要約: X 長文記事「The Complete Guide to pstack, Part 1 – Verification is all you need」の全文を、第三者アーカイブ経由で精読した。pstack を「月に2,000件の PR を本番へ送る」ための自分のスキル集と位置づけ、検証スキルを「基幹インフラ（critical infrastructure）」と呼ぶ。Grok Bot には約2か月前から関わり、自らをその gardener and maintainer と称し、チームが1日に数百件の PR を land するコードベースの品質維持を担うと述べる。設計思想として、Feature Map を「materialized memory（具体化された記憶）」とし、コードベースこそが究極の記憶だという考え方、ボットは作業者ではなく cloud agent を spawn する coordinator として扱う運用（ボット自身の文脈ウィンドウを汚さないため）を明示している。
+- 原文引用: "ship 2,000 PRs a month to production" / "Being Grok @Bot's gardener and maintainer"
+- 情報源: archive-codenewsletter-pstack-guide-1
+- 出所の確かさ: 高（本人の文章の全文。ただし保存主体は第三者アーカイブで、X 原文との照合はできていない）
+- 内容の裏付け: なし（PR 件数やチームの land 数は本人の自己申告）
+- 主張の状態: 新規
+- メモ: 投稿日は status ID から復元した 2026-09-01（JST）。Part 2 の status ID（2097732320606507506、2026-09-10 JST）も判明しているが、全文は未取得。2,000 件という表記は oq-001（数字の使い分け）の実例になる。
+
 ### 2026-09-27: Behind the Craft に出演（Grok Bot のボット群）
 
 - 要約: Peter Yang のポッドキャスト／動画番組 Behind the Craft に、Peng Zheng と共同で出演した。2人は SpaceXAI で Grok Bot のリードエンジニア／デザイナーと紹介され、自分たちが使う14のボットを紹介した。彼女の eng lead bot の名前は「Matcha」で、ボットを設計・監査する Dr. Eggbot、複数都市の旅行を予約するアシスタント bot、彼女が読む前に PR を land する eng bots 等が挙げられている（以上は公式ページの番組側要約による）。本人の発言の逐語引用は未確認。
@@ -236,6 +246,16 @@
 - 内容の裏付け: なし（PR 件数等は本人の自己申告であり、独立した裏付けはない）
 - 主張の状態: 新規
 - メモ: 聴き取り確認済みの区間は約0〜23分、34〜57分、60〜65分。約23〜34分と57〜60分は未確認。YouTube の文字起こし本文は取得できなかった（oq-008）。「1,000件」という数字は確認区間には現れなかった。
+
+### 2026-10-04: pstack 0.15.9 の告知（/correct 新設、Grok Bot 向けプロンプト例）
+
+- 要約: pstack 0.15.9 の告知投稿の全文を、第三者アーカイブ経由で精読した。新スキル /correct の追加、/architect の改善（エージェントに優しいアーキテクチャ設計の指示の追加）、/benchmark-checklist の新設（Brendan Gregg のチェックリストに基づく）。Grok Bot 向けに、/poteto-mode で /correct と /architect を使って再設計を指示するプロンプト例が掲載されている。
+- 原文引用: 引用なし（要約のみ。全文は情報源のアーカイブで確認）
+- 情報源: archive-codenewsletter-pstack-0159
+- 出所の確かさ: 高（本人の文章の全文。ただし保存主体は第三者アーカイブで、X 原文との照合はできていない）
+- 内容の裏付け: なし（バージョンの内容は原典リポジトリ側でも照合可能だが、時点指定の照合は未実施）
+- 主張の状態: 新規
+- メモ: 投稿日は status ID から復元した 2026-10-04（JST）。
 
 ### 日付不明: pstack の公開状態（cursor/plugins、2026-10-29 確認）
 
