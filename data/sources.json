@@ -344,6 +344,24 @@
    "verified_on": "2026-10-29"
   },
   {
+   "id": "x-pinned-talk-user-copy",
+   "grade": 1,
+   "type": "本人の X 固定投稿と講演動画（ユーザー提供の写し）",
+   "title": "固定投稿「here's how i shipped 2,500 PRs last month to production」",
+   "url": "https://twitter.com/poteto/status/2102050467505430555",
+   "note": "2026-10-29 にユーザーが Google Drive フォルダ経由でテキストとスクリーンショットを提供した。スクリーンショットの表示日時（2026-09-22 0:01）が status ID から復元した日時と一致し、投稿本文とテキストが同一であることを確認した。投稿本文は「2,500 PRs」だが、動画のタイトル画面は「i shipped 2000 PRs last month」と表示され、数が食い違う。動画ファイル（38分02秒、1.39 GB）は Drive 上に存在することを確認したが、ローカル取得と音声確認は未了。",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "id": "x-pstack-guide-2-user-copy",
+   "grade": 1,
+   "type": "本人の X 長文記事（ユーザー提供の写し）",
+   "title": "The Complete Guide to pstack Pt. 2",
+   "url": "https://x.com/poteto/status/2097732320606507506",
+   "note": "2026-10-29 にユーザーが Google Drive フォルダ経由でテキスト（19 KB）とスクリーンショット10枚を提供した。スクリーンショットの表示日時（2026-09-10 2:02）が status ID から復元した日時と一致し、スクリーンショットが記事の冒頭から末尾までをカバーすることを確認した。精読は Drive プレビューでの節ごとの読み取りによる。X 原文との直接照合はできていない。",
+   "verified_on": "2026-10-29"
+  },
+  {
    "id": "barnabyrobson-on-pstack",
    "grade": 3,
    "type": "第三者の統合記事",
