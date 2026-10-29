@@ -13,10 +13,10 @@
   {
    "grade": 1,
    "id": "x-pinned-talk-2026-09",
-   "note": "2026-09-22 にプロフィール上で固定表示を確認。講演は元々 Cursor Compile London 向けに予定され、Grok Bot Galaxy のライブ配信として実施されたもの。個別投稿の URL は未ログイン制限のため未確認（推測で作らない。確認は未解決の問い oq-004）。講演タイトルは 2,500 件だが、講演内では約 2,000 件と発言しており、差の内訳は oq-001 で追う。",
+   "note": "2026-09-22 にプロフィール上で固定表示を確認。講演は Grok Bot Galaxy のライブ配信として実施されたもの。個別 URL は、Hacker News の提出レコード（2026-09-22）経由で status ID 2102050467505430555 を特定し、ID から復元した投稿日時（2026-09-22 00:01 JST）が固定表示の確認日と一致する（oq-004）。講演タイトルは 2,500 件だが、講演内では約 2,000 件と発言しており、差の内訳は oq-001 で追う。",
    "title": "固定投稿: here's how i shipped 2,500 PRs last month to production（講演動画 38:02）",
    "type": "本人のX（固定投稿・講演動画）",
-   "url": "https://x.com/poteto",
+   "url": "https://x.com/poteto/status/2102050467505430555",
    "verified_on": "2026-10-29"
   },
   {
@@ -296,6 +296,51 @@
    "title": "QCon San Francisco 2018: Learning to Love Type Systems（公式アーカイブページ）",
    "type": "講演（公式アーカイブページ）",
    "url": "https://archive.qconsf.com/sf2018/presentation/learning-love-type-systems",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "id": "archive-codenewsletter-pstack-guide-1",
+   "grade": 1,
+   "type": "本人のX長文記事（第三者アーカイブに保存された全文）",
+   "title": "The Complete Guide to pstack, Part 1 – Verification is all you need（X 長文記事の全文）",
+   "url": "https://archive.codenewsletter.ai/2094457600259842065",
+   "note": "本人の X 長文記事（status 2094457600259842065、投稿日時は ID から復元して 2026-09-01 JST）の全文を精読した。保存主体は The Code Newsletter の第三者アーカイブであり、X 原文との照合はできていない点に注意。",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "id": "archive-codenewsletter-pstack-0159",
+   "grade": 1,
+   "type": "本人のX投稿（第三者アーカイブに保存された全文）",
+   "title": "pstack 0.15.9 告知投稿（/correct 新設等）の全文",
+   "url": "https://archive.codenewsletter.ai/2106542593656111276",
+   "note": "本人の X 投稿（status 2106542593656111276、投稿日時は ID から復元して 2026-10-04 JST）の全文を精読した。保存主体は第三者アーカイブであり、X 原文との照合はできていない。",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "id": "galaxy-luma-event",
+   "grade": 1,
+   "type": "イベント公式ページ",
+   "title": "Grok Bot Galaxy: Livestream（Luma 公式イベントページ）",
+   "url": "https://luma.com/3ifrgttw",
+   "note": "2026-09-15〜17 のオンラインイベント。Matt Palmer、Lauren Tan、Roshan Sadanani が Grok Bot で製品を作る3日間のライブ配信と明記され、部門別セッションのスケジュールを含む。固定投稿の講演がこの Galaxy の配信だったことの裏付け。",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "id": "galaxy-session-book",
+   "grade": 2,
+   "type": "公式セッションブック（書き起こし集）とされる PDF",
+   "title": "Grok Bot Galaxy: The Complete Session Book",
+   "url": "https://storage.googleapis.com/grokbot/main.pdf",
+   "note": "全セッションの書き起こしとリンク集を含むとされる PDF。発行主体（x.ai 公式か）の確認と全文精読は未了のため、格付けは暫定。彼女の Galaxy 発言の原文が取れる可能性が最も高い資料。",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "id": "barnabyrobson-on-pstack",
+   "grade": 3,
+   "type": "第三者の統合記事",
+   "title": "On pstack（barnabyrobson.org）",
+   "url": "https://barnabyrobson.org/on-pstack/",
+   "note": "cursor/plugins の特定 commit にピンを打って pstack の構成を一覧化し、本人の X 投稿を日付つきで列挙した第三者記事。主張の単独根拠にはしないが、本人の投稿群の存在と日付の当たりを付けるポインタとして有用。",
    "verified_on": "2026-10-29"
   }
  ],
