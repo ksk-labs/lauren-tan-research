@@ -1,1 +1,303 @@
-{"description":"ローレン・タン調査の情報源一覧。このファイルが単一の正であり、時系列記録（docs/timeline.md）からは id で参照する。格付け（grade）の定義の正は README.md の「信頼性の格付け」。各エントリは実在を確認できたものだけを入れる。","sources":[{"grade":1,"id":"x-poteto","note":"本人の一次発信の中心。自己紹介に経歴（grok bot @SpaceXAI、react compiler core team、prev cursor, meta, netflix）、所在地 OC、利用開始 2014-09、投稿数 7,848 件（確認時点）。未ログインではプロフィール概要と直近数件の冒頭しか読めない（2026-10-29 実測）ため、遡り調査にはログインが要る。","title":"Lauren Tan（@poteto）X プロフィール","type":"本人のX","url":"https://x.com/poteto","verified_on":"2026-10-29"},{"grade":1,"id":"x-pinned-talk-2026-09","note":"2026-09-22 にプロフィール上で固定表示を確認。講演は元々 Cursor Compile London 向けに予定され、Grok Bot Galaxy のライブ配信として実施されたもの。個別投稿の URL は未ログイン制限のため未確認（推測で作らない。確認は未解決の問い oq-004）。講演タイトルは 2,500 件だが、講演内では約 2,000 件と発言しており、差の内訳は oq-001 で追う。","title":"固定投稿: here's how i shipped 2,500 PRs last month to production（講演動画 38:02）","type":"本人のX（固定投稿・講演動画）","url":"https://x.com/poteto","verified_on":"2026-10-29"},{"grade":1,"id":"github-poteto","note":"GitHub API で実在確認（login: poteto、表示名 lauren、bio: Software Engineer @xai-org & @react compiler core team、所在地 socal、公開リポジトリ 85 件、アカウント作成 2012-01-30）。blog 欄は空。活動の裏付け（主張に対する独立した確認）の取得先としても使う。","title":"poteto（lauren）GitHub プロフィール","type":"本人のGitHub","url":"https://github.com/poteto","verified_on":"2026-10-29"},{"grade":1,"id":"blog-no-lol","note":"2014-09 開始の本人のブログ。記事ページの表記「A blog by Lauren Tan」で本人のサイトであることを確認。2026-10-29 に記事一覧（全33件、最古 2014-09-25、最新 2020-05-12）を確認し、最新記事「This Time Is Different」と「Does It Spark Joy?」「Type Narrowing in TypeScript」の本文を精読した。2020-05-12 以降の新規記事は確認できず、トップページの自己紹介も Facebook 在籍時点の記述のまま（oq-003 のブログ現況は解決済み）。初期の筆名 sugarpirate での文章の所在は oq-007 で追う。","title":"no.lol — A blog by Lauren Tan","type":"本人のサイト・ブログ","url":"https://www.no.lol/","verified_on":"2026-10-29"},{"grade":1,"id":"yt-matt-pocock-live","note":"Matt Pocock による対談の録画。本人の発言を直接収録している。2026-10-29 にページの実在とタイトルを確認。同日にページのテキストを取得したが、確認できたのは説明文（対談の趣旨）のみで、字幕・書き起こし・公開日には到達できなかった（oq-008）。","title":"LIVE: Poteto (creator of pstack) on shipping 1,000's of PR's a month at SpaceX","type":"インタビュー（動画）","url":"https://www.youtube.com/watch?v=MN9dGgmLyso","verified_on":"2026-10-29"},{"grade":1,"id":"yt-session-ojP3Mabj75E","note":"約1時間のセッション録画（Trust Curve、検証スキル、pstack の開発と保守、cloud agents、CI の強制層など）。検索結果で実在確認。2026-10-29 に説明文を確認したが、第三者の宣伝文体で書かれており、本人の一次テキストは取得できなかった。掲載チャンネルが公式かどうかは未確認のため、切り抜き・再編集の可能性を前提に扱い、重要な主張は他の一次情報で裏を取る（oq-006）。","title":"SpaceX AI Engineer Lauren Tan Explains How to Build an AI Agent That Actually Makes Money","type":"講演・ワークショップ録画（動画）","url":"https://www.youtube.com/watch?v=ojP3Mabj75E","verified_on":"2026-10-29"},{"grade":1,"id":"yt-session-PcO998TSzIs","note":"GrokBot のエージェントチーム構築を扱う約1時間のワークショップ録画。検索結果で実在確認。2026-10-29 に説明文を確認したが、第三者の宣伝文体であり、エージェント数の表記（21+）も ojP3Mabj75E の説明文（15+）と食い違う。本人の発言として扱えるテキストは取得できなかった（oq-006）。","title":"Lauren Tan Reveals How to Build a 21+ Agent GrokBot Team","type":"講演・ワークショップ録画（動画）","url":"https://www.youtube.com/watch?v=PcO998TSzIs","verified_on":"2026-10-29"},{"grade":1,"id":"changelog-interview-386","note":"2020-03-18 公開（収録 2020-03-06）。Netflix のエンジニアリングマネージャーを辞してエンジニアに戻る決断についての本人の語り。ブログ記事「Does It Spark Joy?」（2020-02-17）が題材。公式ページに全文書き起こしがあり、2026-10-29 に精読した（番組内で Facebook への移籍を本人が公表）。DEV 上の Changelog 公式転載（https://dev.to/changelog/engineer-to-manager-and-back-again）でも実在確認。","title":"The Changelog #386: Engineer to manager and back again","type":"インタビュー（ポッドキャスト）","url":"https://changelog.com/podcast/386","verified_on":"2026-10-29"},{"grade":1,"id":"github-cursor-plugins-pstack","note":"pstack の原典。本人の個人アカウントではなく、Cursor 公式プラグインリポジトリ cursor/plugins の pstack ディレクトリで公開されている（MIT ライセンス）。本人執筆の README に、入口スキル /poteto-mode、プレイブック 23 種、スキル群、原則（principles）24 件、サブエージェント 2 種（poteto-agent、Comment Sicko）、benny automation pack の説明がある。2026-10-29 に README 全文を確認。README は更新され続けており、記述は確認時点の状態。oq-005 の根拠。","title":"cursor/plugins — pstack（Lauren Tan 著）","type":"本人のGitHub（Cursor 公式プラグインリポジトリ内）","url":"https://github.com/cursor/plugins/tree/main/pstack","verified_on":"2026-10-29"},{"grade":1,"id":"github-poteto-noodle","note":"2026-02-22 作成（2026-02-22T03:30:41Z）。スキルベースのエージェント・オーケストレーションを Go で実装。スター 564、コミット 1,412、最終更新 2026-03-19（いずれも 2026-10-29 時点）。pstack との関係は README から読み取れず、oq-009 で追う。","title":"poteto/noodle — Orchestrate agents using skills","type":"本人のGitHub","url":"https://github.com/poteto/noodle","verified_on":"2026-10-29"},{"grade":1,"id":"github-poteto-brainmaxxing","note":"2026-02-27 作成（2026-02-27T06:34:07Z）。Claude Code 向けの永続メモリ（Markdown 保管庫）と自己改善ループ。工学原則 16 件とスキル 6 件を含む。スター 347（2026-10-29 時点）。","title":"poteto/brainmaxxing — stupid simple persistent memory and skill improvement","type":"本人のGitHub","url":"https://github.com/poteto/brainmaxxing","verified_on":"2026-10-29"},{"grade":1,"id":"github-poteto-how","note":"2026-04-14 作成（2026-04-14T19:37:58Z、JST では 2026-04-15）。コードベースの仕組みを説明する Cursor スキル /how の単独公開（pstack にも同名スキルを収録）。スター 931（2026-10-29 時点）。","title":"poteto/how — skill for explaining architecture","type":"本人のGitHub","url":"https://github.com/poteto/how","verified_on":"2026-10-29"},{"grade":1,"id":"github-poteto-verification-skill-example","note":"2026-07-30 作成（2026-07-30T20:07:47Z、JST では 2026-07-31）。架空のアプリ「Atlas / Harbor Labs」を題材に大幅にフィクション化した、プロジェクトローカルの検証スキルと機能マップの実例（本人がその旨を明記）。スター 177（2026-10-29 時点）。","title":"poteto/verification-skill-example — project-local verification skill + feature map の実例","type":"本人のGitHub","url":"https://github.com/poteto/verification-skill-example","verified_on":"2026-10-29"},{"grade":1,"id":"github-poteto-hiring-without-whiteboards","note":"2017-03-15 作成（2017-03-15T05:09:01Z）。ホワイトボード面接を行わない企業のリスト。スター 52,965、コミット 2,176（2026-10-29 時点）で、本人の個人リポジトリで最大のスター数。プロフィールのピン留めにも入っている。","title":"poteto/hiring-without-whiteboards — Companies that don't have a broken hiring process","type":"本人のGitHub","url":"https://github.com/poteto/hiring-without-whiteboards","verified_on":"2026-10-29"},{"grade":3,"id":"yt-clip-6hxp0SpGxz8","note":"講演・ワークショップの再編集とみられる第三者チャンネルの動画。手がかり専用とし、主張の単独根拠にしない。","title":"Lauren Tan Reveals How 30+ AI Agents Ship PRs While You Sleep","type":"第三者解説（動画）","url":"https://www.youtube.com/watch?v=6hxp0SpGxz8","verified_on":"2026-10-29"},{"grade":3,"id":"yt-clip-JpZvKcq_OPQ","note":"講演の再編集とみられる第三者チャンネルの動画。手がかり専用とし、主張の単独根拠にしない。","title":"Lauren Tan Reveals the Trust Curve Behind 1,000 AI-Merged PRs","type":"第三者解説（動画）","url":"https://www.youtube.com/watch?v=JpZvKcq_OPQ","verified_on":"2026-10-29"},{"grade":3,"id":"yt-commentary-tZbGWRdlkIs","note":"本人の講演映像を使った第三者の解説動画。講演そのもの（x-pinned-talk-2026-09）へのポインタを含むため手がかりとして有用だが、主張の単独根拠にしない。","title":"How a SpaceX AI Engineer Ships 2,000 PRs a Month","type":"第三者解説（動画）","url":"https://www.youtube.com/watch?v=tZbGWRdlkIs","verified_on":"2026-10-29"},{"grade":3,"id":"redreamality-trust-first","note":"2026-09 の講演の詳細な解説記事。講演内容の当たりを付ける手がかりとして使う。主張の根拠は講演そのもの（一次情報）で取る。","title":"Trust First, Then Parallel: What Lauren Tan's Talk Actually Argues","type":"第三者解説（記事）","url":"https://redreamality.com/blog/lauren-tan-poteto-trust-before-parallel/","verified_on":"2026-10-29"},{"grade":3,"id":"atlasnote-pstack","note":"Matt Pocock との対談（yt-matt-pocock-live）の要約記事。2,500 件の内訳（保守・リファクタリング・コードのガーデニングを含む本人の申告）への言及があるが、単独根拠にせず対談そのもので確認する。","title":"Poteto's 2,500 PRs: Building AI Agents That Verify Their Work","type":"第三者解説（記事）","url":"https://atlasnote.ai/en/articles/poteto-pstack-ai-agent-verification","verified_on":"2026-10-29"},{"grade":3,"id":"grokipedia-lauren-tan","note":"経歴・著作・出演の索引として有用だが、編集主体が不透明なため主張の単独根拠にしない。出典リンクの掘り起こしに使う。","title":"Lauren Tan (software engineer) — Grokipedia","type":"第三者解説（人物データベース）","url":"https://grokipedia.com/page/Lauren_Tan_software_engineer","verified_on":"2026-10-29"},{"grade":1,"id":"speakerdeck-poteto","note":"本人のスピーカー紹介 Gist（gist-speaker-profile）から本人がリンクしており、本人アカウントと確認した。講演スライドのデッキ17件を掲載（EmberConf 2015–2017、TSConf 2019、DotJS 2018、EmberFest 2017、CodeEurope 2017、ElixirConf 2016、EmberCamp 2016 等）。2026-10-29 にプロフィールとデッキ一覧を確認。","title":"Lauren Tan（@poteto）Speaker Deck プロフィール","type":"本人のスライド置き場（Speaker Deck）","url":"https://speakerdeck.com/poteto","verified_on":"2026-10-29"},{"grade":1,"id":"gist-speaker-profile","note":"本人が作成した講演者向けプロフィール。登壇歴（2015–2019年、>15 talks）、スライド（speakerdeck.com/poteto）と講演動画一覧へのリンク（bit.ly/talks-by-lauren-tan、遷移先は未確認＝oq-016）、出演ポッドキャストの一覧（Front End Happy Hour、Hanselminutes、EmberWeekend、ElixirFountain）を本人が記載している。Netflix 在籍時点の記述。2026-10-29 に全文を確認。","title":"スピーカー紹介（GitHub Gist、本人作成）","type":"本人のプロフィール（GitHub Gist）","url":"https://gist.github.com/poteto/8e109b10ac0997b8c5749f5cce4dcf1b","verified_on":"2026-10-29"},{"grade":1,"id":"hanselminutes-516","note":"番組公式ページで出演を確認（Show #516、2016-02-26 公開）。当時 DockYard の Senior Developer として、Ember と講演「Ambitious UX for Ambitious Apps」について Scott Hanselman と対談した。公式ページに書き起こしがあるが未精読。本人のスピーカー紹介 Gist の出演一覧にも載っている。","title":"Hanselminutes #516: Ambitious UX and Ambitious Apps with Ember and Lauren Tan","type":"インタビュー（ポッドキャスト）","url":"http://www.hanselminutes.com/516/ambitious-ux-and-ambitious-apps-with-ember-and-lauren-tan","verified_on":"2026-10-29"},{"grade":1,"id":"fehh-066","note":"Kunal Bohra と共同ゲストで、JavaScript の静的型システムを論じた回。番組公式サイトのエピソードページは直接取得できず、番組フィードのショーノートを転載する集約ページでゲスト記載（Lauren Tan - @sugarpirate_）を確認した。本人のスピーカー紹介 Gist の出演一覧でも裏付けられる。公開日はフィードの記録では 2018-09-17（米国表記で 2018-09-16 とされる場合がある）。","title":"Front End Happy Hour Episode 066: Type systems - a static drink list","type":"インタビュー（ポッドキャスト）","url":"https://podcast24.co.uk/episodes/front-end-happy-hour/episode-066-type-systems-a-static-drink-list-wyGoor_8T","verified_on":"2026-10-29"},{"grade":1,"id":"fehh-070","note":"シニアエンジニアとは何かを論じた回。第066回と同じく番組フィードのショーノート転載（集約ページ）でゲスト記載（Lauren Tan - @sugarpirate_）を確認した。公開日 2018-11-25 は第三者のエピソード一覧の表記に基づく。","title":"Front End Happy Hour Episode 070: Senior Engineer - Master Brewer","type":"インタビュー（ポッドキャスト）","url":"https://podcast24.fr/episodes/front-end-happy-hour/episode-070-senior-engineer-master-brewer-Mk1VxtxQJP","verified_on":"2026-10-29"},{"grade":1,"id":"fehh-089","note":"Priyankaa Vijayakumar と共同ゲストで、Netflix のスタジオエンジニアリングを語った回。番組の dev.to 公式プロフィールのエピソード一覧（2019-10-27）でも存在を確認した。ショーノートのゲスト表記は @_sugarpirate。","title":"Front End Happy Hour Episode 089: Hollywood Martinis - Netflix Studio Engineering","type":"インタビュー（ポッドキャスト）","url":"https://podcast24.fr/episodes/front-end-happy-hour/episode-089-hollywood-martinis-netflix-studio-engineering-uAPyvKMNH","verified_on":"2026-10-29"},{"grade":1,"id":"juniortosenior-29","note":"番組公式ページで確認（2021-02-01 公開、39分）。当時の所属は Facebook の React Data Team。コードを超えて考えること、経験とコアスキルの関係、採用プロセスが主題。公式ページに本人の発言の引用集（Quotable Quotes）がある。2026-10-29 に公式ページを精読した。","title":"Junior to Senior with David Guttman: Lauren Tan - React Data Team Engineer at Facebook","type":"インタビュー（ポッドキャスト）","url":"https://juniortosenior.io/29","verified_on":"2026-10-29"},{"grade":1,"id":"single-threaded-lauren-tan","note":"Jenn Creighton のポッドキャスト。2021-03-24 公開、41分。IC からエンジニアリングマネージャーへの転身と復帰が主題。番組は Anchor で配信されており、フィードを転載する Listen Notes でエピソードの存在と説明文を確認した（番組公式ページの直接取得は未了）。書き起こしは未公開（掲載ページに Transcript: Coming soon! の表記）。","title":"single-threaded: Lauren Tan on Manager vs. Individual Contributor","type":"インタビュー（ポッドキャスト）","url":"https://www.listennotes.com/ja/podcasts/single-threaded-a/lauren-tan-on-manager-vs-vxhNqVg_kY-/","verified_on":"2026-10-29"},{"grade":1,"id":"typp-70","note":"ADAPT Careers のポッドキャスト。運営元 ADAPT の公式サイトのゲスト一覧で本人の出演を確認した。2021-07-11 公開（エピソード一覧サイトの表記）。番組説明では、Facebook の React Data Team 在籍、Monash 大学で Bachelor of Commerce を取得、メルボルンで UX デザイナーを経て渡米、と紹介されている。","title":"The Young Professionals Podcast #70: Lauren Tan | Software Engineer @ Facebook","type":"インタビュー（ポッドキャスト）","url":"https://castbox.fm/episode/70%3A-Lauren-Tan-|-Software-Engineer-%40-Facebook-id3366875-id403617492","verified_on":"2026-10-29"},{"grade":1,"id":"behind-the-craft-grok-bot","note":"Peter Yang の番組 Behind the Craft。公式ページで確認（2026-09-27 公開、45分）。Peng Zheng と共同出演し、SpaceXAI の Grok Bot のリードエンジニア／デザイナーとして、各自のボット（彼女の eng lead bot「Matcha」等）を紹介している。YouTube 版の動画 ID は xZ5TEaleUdg（公式ページの埋め込みで確認）。公式ページの記事は番組側の要約であり、本人の発言の逐語引用は未確認。","title":"Behind the Craft: We Built Grok Bot. Here Are Our 14 Best Bots | Peng Zheng & Lauren Tan","type":"インタビュー（ポッドキャスト・動画）","url":"https://creatoreconomy.so/p/grok-bot-team-14-best-bots-peng-zheng-lauren-tan","verified_on":"2026-10-29"},{"grade":1,"id":"reactconf-2024-day1","note":"2024-05-15–16 に Henderson, Nevada で開催された React Conf 2024 の Day 1 全編配信。説明文のチャプターで本人の単独講演「Forget About Memo」（3:20:20）と React team Q&A（7:38:38）を確認した。Day 1 キーノートの State of React（29:48 開始）も本人が担当したことが、React 公式ブログの Recap（react.dev）で確認できる。","title":"React Conf 2024 Day 1 公式配信（State of React キーノート／Forget About Memo）","type":"講演録画（公式配信）","url":"https://www.youtube.com/watch?v=T8TZQ6k4SLE","verified_on":"2026-10-29"},{"grade":1,"id":"reactconf-2025-day1","note":"2025-10-07–08 に Henderson, Nevada で開催された React Conf 2025 の Day 1 配信。URL の位置指定（1067秒＝0:17:47）は React Keynote の開始点。React 公式ブログの Recap（react.dev）で、本人がキーノートで React Compiler v1.0 を発表したことを確認した。説明文のチャプターには React Team Q&A（7:18:24）もある。","title":"React Conf 2025 Day 1 公式配信（React Compiler v1.0 発表キーノート）","type":"講演録画（公式配信）","url":"https://www.youtube.com/watch?v=zyVRg2QR6LA&t=1067s","verified_on":"2026-10-29"},{"grade":1,"id":"qconsf-2018-type-systems","note":"QCon 公式アーカイブで、講演「Learning to Love Type Systems: Swipe Left, Uncaught TypeError」の概要（abstract）とスピーカー紹介（Engineering Manager @Netflix）を確認した。スライドは speakerdeck-poteto にも掲載がある。講演録画そのものの URL は未確認（oq-015）。","title":"QCon San Francisco 2018: Learning to Love Type Systems（公式アーカイブページ）","type":"講演（公式アーカイブページ）","url":"https://archive.qconsf.com/sf2018/presentation/learning-love-type-systems","verified_on":"2026-10-29"}],"updated":"2026-10-29"}
+{
+ "description": "ローレン・タン調査の情報源一覧。このファイルが単一の正であり、時系列記録（docs/timeline.md）からは id で参照する。格付け（grade）の定義の正は README.md の「信頼性の格付け」。各エントリは実在を確認できたものだけを入れる。",
+ "sources": [
+  {
+   "grade": 1,
+   "id": "x-poteto",
+   "note": "本人の一次発信の中心。自己紹介に経歴（grok bot @SpaceXAI、react compiler core team、prev cursor, meta, netflix）、所在地 OC、利用開始 2014-09、投稿数 7,848 件（確認時点）。未ログインではプロフィール概要と直近数件の冒頭しか読めない（2026-10-29 実測）ため、遡り調査にはログインが要る。",
+   "title": "Lauren Tan（@poteto）X プロフィール",
+   "type": "本人のX",
+   "url": "https://x.com/poteto",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "grade": 1,
+   "id": "x-pinned-talk-2026-09",
+   "note": "2026-09-22 にプロフィール上で固定表示を確認。講演は元々 Cursor Compile London 向けに予定され、Grok Bot Galaxy のライブ配信として実施されたもの。個別投稿の URL は未ログイン制限のため未確認（推測で作らない。確認は未解決の問い oq-004）。講演タイトルは 2,500 件だが、講演内では約 2,000 件と発言しており、差の内訳は oq-001 で追う。",
+   "title": "固定投稿: here's how i shipped 2,500 PRs last month to production（講演動画 38:02）",
+   "type": "本人のX（固定投稿・講演動画）",
+   "url": "https://x.com/poteto",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "grade": 1,
+   "id": "github-poteto",
+   "note": "GitHub API で実在確認（login: poteto、表示名 lauren、bio: Software Engineer @xai-org & @react compiler core team、所在地 socal、公開リポジトリ 85 件、アカウント作成 2012-01-30）。blog 欄は空。活動の裏付け（主張に対する独立した確認）の取得先としても使う。",
+   "title": "poteto（lauren）GitHub プロフィール",
+   "type": "本人のGitHub",
+   "url": "https://github.com/poteto",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "grade": 1,
+   "id": "blog-no-lol",
+   "note": "2014-09 開始の本人のブログ。記事ページの表記「A blog by Lauren Tan」で本人のサイトであることを確認。2026-10-29 に記事一覧（全33件、最古 2014-09-25、最新 2020-05-12）を確認し、最新記事「This Time Is Different」と「Does It Spark Joy?」「Type Narrowing in TypeScript」の本文を精読した。2020-05-12 以降の新規記事は確認できず、トップページの自己紹介も Facebook 在籍時点の記述のまま（oq-003 のブログ現況は解決済み）。初期の筆名 sugarpirate での文章の所在は oq-007 で追う。",
+   "title": "no.lol — A blog by Lauren Tan",
+   "type": "本人のサイト・ブログ",
+   "url": "https://www.no.lol/",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "grade": 1,
+   "id": "yt-matt-pocock-live",
+   "note": "Matt Pocock による対談の録画（2026-10-03 ライブ配信）。本人の発言を直接収録している。2026-10-29 に音声の聴き取りで内容を確認した（文字起こし本文は取得できず、約23〜34分と57〜60分は未確認）。PR 件数について本人の使い分け（2,500件＝先月の実績、2,000件＝概数）を確認（oq-001）。",
+   "title": "LIVE: Poteto (creator of pstack) on shipping 1,000's of PR's a month at SpaceX",
+   "type": "インタビュー（動画）",
+   "url": "https://www.youtube.com/watch?v=MN9dGgmLyso",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "grade": 1,
+   "id": "yt-session-ojP3Mabj75E",
+   "note": "約1時間のセッション録画（Trust Curve、検証スキル、pstack の開発と保守、cloud agents、CI の強制層など）。検索結果で実在確認。2026-10-29 に説明文を確認したが、第三者の宣伝文体で書かれており、本人の一次テキストは取得できなかった。掲載チャンネルが公式かどうかは未確認のため、切り抜き・再編集の可能性を前提に扱い、重要な主張は他の一次情報で裏を取る（oq-006）。",
+   "title": "SpaceX AI Engineer Lauren Tan Explains How to Build an AI Agent That Actually Makes Money",
+   "type": "講演・ワークショップ録画（動画）",
+   "url": "https://www.youtube.com/watch?v=ojP3Mabj75E",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "grade": 1,
+   "id": "yt-session-PcO998TSzIs",
+   "note": "GrokBot のエージェントチーム構築を扱う約1時間のワークショップ録画。検索結果で実在確認。2026-10-29 に説明文を確認したが、第三者の宣伝文体であり、エージェント数の表記（21+）も ojP3Mabj75E の説明文（15+）と食い違う。本人の発言として扱えるテキストは取得できなかった（oq-006）。",
+   "title": "Lauren Tan Reveals How to Build a 21+ Agent GrokBot Team",
+   "type": "講演・ワークショップ録画（動画）",
+   "url": "https://www.youtube.com/watch?v=PcO998TSzIs",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "grade": 1,
+   "id": "changelog-interview-386",
+   "note": "2020-03-18 公開（収録 2020-03-06）。Netflix のエンジニアリングマネージャーを辞してエンジニアに戻る決断についての本人の語り。ブログ記事「Does It Spark Joy?」（2020-02-17）が題材。公式ページに全文書き起こしがあり、2026-10-29 に精読した（番組内で Facebook への移籍を本人が公表）。DEV 上の Changelog 公式転載（https://dev.to/changelog/engineer-to-manager-and-back-again）でも実在確認。",
+   "title": "The Changelog #386: Engineer to manager and back again",
+   "type": "インタビュー（ポッドキャスト）",
+   "url": "https://changelog.com/podcast/386",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "grade": 1,
+   "id": "github-cursor-plugins-pstack",
+   "note": "pstack の原典。本人の個人アカウントではなく、Cursor 公式プラグインリポジトリ cursor/plugins の pstack ディレクトリで公開されている（MIT ライセンス）。本人執筆の README に、入口スキル /poteto-mode、プレイブック 23 種、スキル群、原則（principles）24 件、サブエージェント 2 種（poteto-agent、Comment Sicko）、benny automation pack の説明がある。2026-10-29 に README 全文を確認。README は更新され続けており、記述は確認時点の状態。oq-005 の根拠。",
+   "title": "cursor/plugins — pstack（Lauren Tan 著）",
+   "type": "本人のGitHub（Cursor 公式プラグインリポジトリ内）",
+   "url": "https://github.com/cursor/plugins/tree/main/pstack",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "grade": 1,
+   "id": "github-poteto-noodle",
+   "note": "2026-02-22 作成（2026-02-22T03:30:41Z）。スキルベースのエージェント・オーケストレーションを Go で実装。スター 564、コミット 1,412、最終更新 2026-03-19（いずれも 2026-10-29 時点）。pstack との関係は README から読み取れず、oq-009 で追う。",
+   "title": "poteto/noodle — Orchestrate agents using skills",
+   "type": "本人のGitHub",
+   "url": "https://github.com/poteto/noodle",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "grade": 1,
+   "id": "github-poteto-brainmaxxing",
+   "note": "2026-02-27 作成（2026-02-27T06:34:07Z）。Claude Code 向けの永続メモリ（Markdown 保管庫）と自己改善ループ。工学原則 16 件とスキル 6 件を含む。スター 347（2026-10-29 時点）。",
+   "title": "poteto/brainmaxxing — stupid simple persistent memory and skill improvement",
+   "type": "本人のGitHub",
+   "url": "https://github.com/poteto/brainmaxxing",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "grade": 1,
+   "id": "github-poteto-how",
+   "note": "2026-04-14 作成（2026-04-14T19:37:58Z、JST では 2026-04-15）。コードベースの仕組みを説明する Cursor スキル /how の単独公開（pstack にも同名スキルを収録）。スター 931（2026-10-29 時点）。",
+   "title": "poteto/how — skill for explaining architecture",
+   "type": "本人のGitHub",
+   "url": "https://github.com/poteto/how",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "grade": 1,
+   "id": "github-poteto-verification-skill-example",
+   "note": "2026-07-30 作成（2026-07-30T20:07:47Z、JST では 2026-07-31）。架空のアプリ「Atlas / Harbor Labs」を題材に大幅にフィクション化した、プロジェクトローカルの検証スキルと機能マップの実例（本人がその旨を明記）。スター 177（2026-10-29 時点）。",
+   "title": "poteto/verification-skill-example — project-local verification skill + feature map の実例",
+   "type": "本人のGitHub",
+   "url": "https://github.com/poteto/verification-skill-example",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "grade": 1,
+   "id": "github-poteto-hiring-without-whiteboards",
+   "note": "2017-03-15 作成（2017-03-15T05:09:01Z）。ホワイトボード面接を行わない企業のリスト。スター 52,965、コミット 2,176（2026-10-29 時点）で、本人の個人リポジトリで最大のスター数。プロフィールのピン留めにも入っている。",
+   "title": "poteto/hiring-without-whiteboards — Companies that don't have a broken hiring process",
+   "type": "本人のGitHub",
+   "url": "https://github.com/poteto/hiring-without-whiteboards",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "grade": 3,
+   "id": "yt-clip-6hxp0SpGxz8",
+   "note": "講演・ワークショップの再編集とみられる第三者チャンネルの動画。手がかり専用とし、主張の単独根拠にしない。",
+   "title": "Lauren Tan Reveals How 30+ AI Agents Ship PRs While You Sleep",
+   "type": "第三者解説（動画）",
+   "url": "https://www.youtube.com/watch?v=6hxp0SpGxz8",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "grade": 3,
+   "id": "yt-clip-JpZvKcq_OPQ",
+   "note": "講演の再編集とみられる第三者チャンネルの動画。手がかり専用とし、主張の単独根拠にしない。",
+   "title": "Lauren Tan Reveals the Trust Curve Behind 1,000 AI-Merged PRs",
+   "type": "第三者解説（動画）",
+   "url": "https://www.youtube.com/watch?v=JpZvKcq_OPQ",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "grade": 3,
+   "id": "yt-commentary-tZbGWRdlkIs",
+   "note": "本人の講演映像を使った第三者の解説動画。講演そのもの（x-pinned-talk-2026-09）へのポインタを含むため手がかりとして有用だが、主張の単独根拠にしない。",
+   "title": "How a SpaceX AI Engineer Ships 2,000 PRs a Month",
+   "type": "第三者解説（動画）",
+   "url": "https://www.youtube.com/watch?v=tZbGWRdlkIs",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "grade": 3,
+   "id": "redreamality-trust-first",
+   "note": "2026-09 の講演の詳細な解説記事。講演内容の当たりを付ける手がかりとして使う。主張の根拠は講演そのもの（一次情報）で取る。",
+   "title": "Trust First, Then Parallel: What Lauren Tan's Talk Actually Argues",
+   "type": "第三者解説（記事）",
+   "url": "https://redreamality.com/blog/lauren-tan-poteto-trust-before-parallel/",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "grade": 3,
+   "id": "atlasnote-pstack",
+   "note": "Matt Pocock との対談（yt-matt-pocock-live）の要約記事。2,500 件の内訳（保守・リファクタリング・コードのガーデニングを含む本人の申告）への言及があるが、単独根拠にせず対談そのもので確認する。",
+   "title": "Poteto's 2,500 PRs: Building AI Agents That Verify Their Work",
+   "type": "第三者解説（記事）",
+   "url": "https://atlasnote.ai/en/articles/poteto-pstack-ai-agent-verification",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "grade": 3,
+   "id": "grokipedia-lauren-tan",
+   "note": "経歴・著作・出演の索引として有用だが、編集主体が不透明なため主張の単独根拠にしない。出典リンクの掘り起こしに使う。",
+   "title": "Lauren Tan (software engineer) — Grokipedia",
+   "type": "第三者解説（人物データベース）",
+   "url": "https://grokipedia.com/page/Lauren_Tan_software_engineer",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "grade": 1,
+   "id": "speakerdeck-poteto",
+   "note": "本人のスピーカー紹介 Gist（gist-speaker-profile）から本人がリンクしており、本人アカウントと確認した。講演スライドのデッキ17件を掲載（EmberConf 2015–2017、TSConf 2019、DotJS 2018、EmberFest 2017、CodeEurope 2017、ElixirConf 2016、EmberCamp 2016 等）。2026-10-29 にプロフィールとデッキ一覧を確認。",
+   "title": "Lauren Tan（@poteto）Speaker Deck プロフィール",
+   "type": "本人のスライド置き場（Speaker Deck）",
+   "url": "https://speakerdeck.com/poteto",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "grade": 1,
+   "id": "gist-speaker-profile",
+   "note": "本人が作成した講演者向けプロフィール。登壇歴（2015–2019年、>15 talks）、スライド（speakerdeck.com/poteto）と講演動画一覧へのリンク（bit.ly/talks-by-lauren-tan、遷移先は未確認＝oq-016）、出演ポッドキャストの一覧（Front End Happy Hour、Hanselminutes、EmberWeekend、ElixirFountain）を本人が記載している。Netflix 在籍時点の記述。2026-10-29 に全文を確認。",
+   "title": "スピーカー紹介（GitHub Gist、本人作成）",
+   "type": "本人のプロフィール（GitHub Gist）",
+   "url": "https://gist.github.com/poteto/8e109b10ac0997b8c5749f5cce4dcf1b",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "grade": 1,
+   "id": "hanselminutes-516",
+   "note": "番組公式ページで出演を確認（Show #516、2016-02-26 公開）。当時 DockYard の Senior Developer として、Ember と講演「Ambitious UX for Ambitious Apps」について Scott Hanselman と対談した。公式ページに書き起こしがあるが未精読。本人のスピーカー紹介 Gist の出演一覧にも載っている。",
+   "title": "Hanselminutes #516: Ambitious UX and Ambitious Apps with Ember and Lauren Tan",
+   "type": "インタビュー（ポッドキャスト）",
+   "url": "http://www.hanselminutes.com/516/ambitious-ux-and-ambitious-apps-with-ember-and-lauren-tan",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "grade": 1,
+   "id": "fehh-066",
+   "note": "Kunal Bohra と共同ゲストで、JavaScript の静的型システムを論じた回。番組公式サイトのエピソードページは直接取得できず、番組フィードのショーノートを転載する集約ページでゲスト記載（Lauren Tan - @sugarpirate_）を確認した。本人のスピーカー紹介 Gist の出演一覧でも裏付けられる。公開日はフィードの記録では 2018-09-17（米国表記で 2018-09-16 とされる場合がある）。",
+   "title": "Front End Happy Hour Episode 066: Type systems - a static drink list",
+   "type": "インタビュー（ポッドキャスト）",
+   "url": "https://podcast24.co.uk/episodes/front-end-happy-hour/episode-066-type-systems-a-static-drink-list-wyGoor_8T",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "grade": 1,
+   "id": "fehh-070",
+   "note": "シニアエンジニアとは何かを論じた回。第066回と同じく番組フィードのショーノート転載（集約ページ）でゲスト記載（Lauren Tan - @sugarpirate_）を確認した。公開日 2018-11-25 は第三者のエピソード一覧の表記に基づく。",
+   "title": "Front End Happy Hour Episode 070: Senior Engineer - Master Brewer",
+   "type": "インタビュー（ポッドキャスト）",
+   "url": "https://podcast24.fr/episodes/front-end-happy-hour/episode-070-senior-engineer-master-brewer-Mk1VxtxQJP",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "grade": 1,
+   "id": "fehh-089",
+   "note": "Priyankaa Vijayakumar と共同ゲストで、Netflix のスタジオエンジニアリングを語った回。番組の dev.to 公式プロフィールのエピソード一覧（2019-10-27）でも存在を確認した。ショーノートのゲスト表記は @_sugarpirate。",
+   "title": "Front End Happy Hour Episode 089: Hollywood Martinis - Netflix Studio Engineering",
+   "type": "インタビュー（ポッドキャスト）",
+   "url": "https://podcast24.fr/episodes/front-end-happy-hour/episode-089-hollywood-martinis-netflix-studio-engineering-uAPyvKMNH",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "grade": 1,
+   "id": "juniortosenior-29",
+   "note": "番組公式ページで確認（2021-02-01 公開、39分）。当時の所属は Facebook の React Data Team。コードを超えて考えること、経験とコアスキルの関係、採用プロセスが主題。公式ページに本人の発言の引用集（Quotable Quotes）がある。2026-10-29 に公式ページを精読した。",
+   "title": "Junior to Senior with David Guttman: Lauren Tan - React Data Team Engineer at Facebook",
+   "type": "インタビュー（ポッドキャスト）",
+   "url": "https://juniortosenior.io/29",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "grade": 1,
+   "id": "single-threaded-lauren-tan",
+   "note": "Jenn Creighton のポッドキャスト。2021-03-24 公開、41分。IC からエンジニアリングマネージャーへの転身と復帰が主題。番組は Anchor で配信されており、フィードを転載する Listen Notes でエピソードの存在と説明文を確認した（番組公式ページの直接取得は未了）。書き起こしは未公開（掲載ページに Transcript: Coming soon! の表記）。",
+   "title": "single-threaded: Lauren Tan on Manager vs. Individual Contributor",
+   "type": "インタビュー（ポッドキャスト）",
+   "url": "https://www.listennotes.com/ja/podcasts/single-threaded-a/lauren-tan-on-manager-vs-vxhNqVg_kY-/",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "grade": 1,
+   "id": "typp-70",
+   "note": "ADAPT Careers のポッドキャスト。運営元 ADAPT の公式サイトのゲスト一覧で本人の出演を確認した。2021-07-11 公開（エピソード一覧サイトの表記）。番組説明では、Facebook の React Data Team 在籍、Monash 大学で Bachelor of Commerce を取得、メルボルンで UX デザイナーを経て渡米、と紹介されている。",
+   "title": "The Young Professionals Podcast #70: Lauren Tan | Software Engineer @ Facebook",
+   "type": "インタビュー（ポッドキャスト）",
+   "url": "https://castbox.fm/episode/70%3A-Lauren-Tan-|-Software-Engineer-%40-Facebook-id3366875-id403617492",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "grade": 1,
+   "id": "behind-the-craft-grok-bot",
+   "note": "Peter Yang の番組 Behind the Craft。公式ページで確認（2026-09-27 公開、45分）。Peng Zheng と共同出演し、SpaceXAI の Grok Bot のリードエンジニア／デザイナーとして、各自のボット（彼女の eng lead bot「Matcha」等）を紹介している。YouTube 版の動画 ID は xZ5TEaleUdg（公式ページの埋め込みで確認）。公式ページの記事は番組側の要約であり、本人の発言の逐語引用は未確認。",
+   "title": "Behind the Craft: We Built Grok Bot. Here Are Our 14 Best Bots | Peng Zheng & Lauren Tan",
+   "type": "インタビュー（ポッドキャスト・動画）",
+   "url": "https://creatoreconomy.so/p/grok-bot-team-14-best-bots-peng-zheng-lauren-tan",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "grade": 1,
+   "id": "reactconf-2024-day1",
+   "note": "2024-05-15–16 に Henderson, Nevada で開催された React Conf 2024 の Day 1 全編配信。説明文のチャプターで本人の単独講演「Forget About Memo」（3:20:20）と React team Q&A（7:38:38）を確認した。Day 1 キーノートの State of React（29:48 開始）も本人が担当したことが、React 公式ブログの Recap（react.dev）で確認できる。",
+   "title": "React Conf 2024 Day 1 公式配信（State of React キーノート／Forget About Memo）",
+   "type": "講演録画（公式配信）",
+   "url": "https://www.youtube.com/watch?v=T8TZQ6k4SLE",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "grade": 1,
+   "id": "reactconf-2025-day1",
+   "note": "2025-10-07–08 に Henderson, Nevada で開催された React Conf 2025 の Day 1 配信。URL の位置指定（1067秒＝0:17:47）は React Keynote の開始点。React 公式ブログの Recap（react.dev）で、本人がキーノートで React Compiler v1.0 を発表したことを確認した。説明文のチャプターには React Team Q&A（7:18:24）もある。",
+   "title": "React Conf 2025 Day 1 公式配信（React Compiler v1.0 発表キーノート）",
+   "type": "講演録画（公式配信）",
+   "url": "https://www.youtube.com/watch?v=zyVRg2QR6LA&t=1067s",
+   "verified_on": "2026-10-29"
+  },
+  {
+   "grade": 1,
+   "id": "qconsf-2018-type-systems",
+   "note": "QCon 公式アーカイブで、講演「Learning to Love Type Systems: Swipe Left, Uncaught TypeError」の概要（abstract）とスピーカー紹介（Engineering Manager @Netflix）を確認した。スライドは speakerdeck-poteto にも掲載がある。講演録画そのものの URL は未確認（oq-015）。",
+   "title": "QCon San Francisco 2018: Learning to Love Type Systems（公式アーカイブページ）",
+   "type": "講演（公式アーカイブページ）",
+   "url": "https://archive.qconsf.com/sf2018/presentation/learning-love-type-systems",
+   "verified_on": "2026-10-29"
+  }
+ ],
+ "updated": "2026-10-29"
+}
