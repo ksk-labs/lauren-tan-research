@@ -27,6 +27,16 @@
 
 ## 記録
 
+### 2016-02-26: Hanselminutes #516 に出演（Ember と Ambitious UX）
+
+- 要約: ポッドキャスト Hanselminutes の第516回に出演し、Scott Hanselman と Ember.js や自身の講演「Ambitious UX for Ambitious Apps」について対談した。当時は DockYard の Senior Developer。番組公式ページに書き起こしがあるが未精読であり、ここでは出演と主題のみを記録する。
+- 原文引用: 引用なし（書き起こしは存在するが未精読であり、取得したのは番組側の説明文のみのため）
+- 情報源: hanselminutes-516
+- 出所の確かさ: 高（番組公式ページで出演を確認。本人のスピーカー紹介 Gist の出演一覧にも記載がある）
+- 内容の裏付け: なし
+- 主張の状態: 新規
+- メモ: 公開日は番組公式ページの表記（Feb 26, 2016）による。
+
 ### 2017-03-15: hiring-without-whiteboards を GitHub で公開
 
 - 要約: ホワイトボード面接（CS のトリビア質問型の面接）を行わない企業のリストを公開し、実務に近い面接（実課題のペアプログラミング、持ち帰り課題など）を推す立場を明示した。以後コミュニティの PR で更新が続いており、2026-10-29 時点でスター 52,965、コミット 2,176。本人の個人リポジトリで最大のスター数。
@@ -37,6 +47,26 @@
 - 主張の状態: 新規
 - メモ: 作成日時は 2017-03-15T05:09:01Z（JST でも同日）。
 
+### 2018-09-17: Front End Happy Hour Episode 066 に出演（型システム）
+
+- 要約: ポッドキャスト Front End Happy Hour の Episode 066「Type systems - a static drink list」に Kunal Bohra と共同でゲスト出演し、JavaScript における静的型システムの利点を論じた。ショーノートのゲスト表記は Lauren Tan（@sugarpirate_）。発言の逐語記録は未取得であり、出演と主題のみを記録する。
+- 原文引用: 引用なし（取得できたのは番組側のショーノートのみで、本人の逐語発言は未確認のため）
+- 情報源: fehh-066
+- 出所の確かさ: 中（番組フィードのショーノート転載で確認。本人のスピーカー紹介 Gist の出演一覧でも裏付けられるが、番組公式サイトのエピソードページは直接取得できていない）
+- 内容の裏付け: なし
+- 主張の状態: 新規
+- メモ: 公開日はフィードの記録（2018-09-17 UTC）に基づく。米国表記で 2018-09-16 とされる場合がある。
+
+### 2018-11-25: Front End Happy Hour Episode 070 に出演（シニアエンジニア論）
+
+- 要約: Front End Happy Hour の Episode 070「Senior Engineer - Master Brewer」にゲスト出演し、ソフトウェアエンジニアとシニアエンジニアを分けるものについて論じた。発言の逐語記録は未取得であり、出演と主題のみを記録する。
+- 原文引用: 引用なし（取得できたのは番組側のショーノートのみのため）
+- 情報源: fehh-070
+- 出所の確かさ: 中（ショーノート転載で確認。裏付けの事情は Episode 066 と同じ）
+- 内容の裏付け: なし
+- 主張の状態: 新規
+- メモ: 公開日は第三者のエピソード一覧の表記に基づく。
+
 ### 2019-03-17: ブログを Medium から自前サイト（Gatsby）へ移行
 
 - 要約: ブログを Medium から、Gatsby で構築し Netlify へ配信する自前サイトへ移行したと報告した。ブログ自体は 2014-09 に始まり、最古の記事は 2014-09-25 の Ember.js 記事。
@@ -46,6 +76,16 @@
 - 内容の裏付け: なし
 - 主張の状態: 新規
 - メモ: 記事本文ではなく一覧ページの抜粋で確認した。oq-003 の手がかり。
+
+### 2019-10-27: Front End Happy Hour Episode 089 に出演（Netflix Studio Engineering）
+
+- 要約: Front End Happy Hour の Episode 089「Hollywood Martinis - Netflix Studio Engineering」に Priyankaa Vijayakumar と共同でゲスト出演し、Netflix が自社コンテンツ制作のために構築しているスタジオ向けのエンジニアリングについて語った。発言の逐語記録は未取得であり、出演と主題のみを記録する。
+- 原文引用: 引用なし（取得できたのは番組側のショーノートのみのため）
+- 情報源: fehh-089
+- 出所の確かさ: 中（ショーノート転載と、番組の dev.to 公式プロフィールのエピソード一覧で確認）
+- 内容の裏付け: なし
+- 主張の状態: 新規
+- メモ: 本人の Netflix 在籍は、本人のブログ等の一次情報とも矛盾しない。
 
 ### 2019-12-28: 自作プログラミング言語の開発を報告（Type Narrowing in TypeScript）
 
@@ -87,6 +127,56 @@
 - 主張の状態: 新規
 - メモ: 表示日は 2020-05-12、URL スラッグは 2020-05-11。oq-003 のブログ現況部分はこれで解消し、解決済みへ移した。
 
+### 2021-02-01: Junior to Senior に出演（コアスキルと採用）
+
+- 要約: ポッドキャスト Junior to Senior（David Guttman）に出演した。当時の肩書きは Facebook の React Data Team エンジニア。コードを超えて考えること、経験年数と「コアスキル」は相関しないこと、採用プロセスの設計について語った。番組公式ページに本人の発言の引用集（Quotable Quotes）がある。
+- 原文引用: "I don't like calling certain skills 'soft' skills. I like calling them 'core' skills." / "The technical interview is a very artificial process."
+- 情報源: juniortosenior-29
+- 出所の確かさ: 高（番組公式ページで出演と発言引用を確認）
+- 内容の裏付け: なし（キャリア論は本人の見解の表明）
+- 主張の状態: 新規
+- メモ: 公開日と長さ（39分）は番組公式ページの表記による。Facebook 在籍の一次アンカーの一つ（oq-002 に関連）。
+
+### 2021-03-24: single-threaded に出演（マネージャーと IC）
+
+- 要約: ポッドキャスト single-threaded（Jenn Creighton）の回「Lauren Tan on Manager vs. Individual Contributor」に出演し、IC からエンジニアリングマネージャーへの転身と IC への復帰について語った（番組説明文による）。書き起こしは未公開で、発言の逐語記録は未取得。
+- 原文引用: 引用なし（取得できたのは番組側の説明文のみのため）
+- 情報源: single-threaded-lauren-tan
+- 出所の確かさ: 中（番組フィードの転載で確認。番組公式ページの直接取得は未了）
+- 内容の裏付け: なし
+- 主張の状態: 再確認された（マネージャー転身と IC 復帰という主題は、2020-02-17 のブログと 2020-03-18 の Changelog #386 で本人が既に語っている。ただし本回での再述は番組説明文からのものであり、音声そのものは未確認）
+- メモ: 公開日（2021-03-24）と長さ（41分）は転載ページの表記による。
+
+### 2021-07-11: The Young Professionals Podcast #70 に出演
+
+- 要約: ADAPT Careers のポッドキャスト The Young Professionals Podcast の第70回に出演した（運営元の公式ゲスト一覧で確認）。番組説明では、Facebook のソフトウェアエンジニア（React Data Team）であり、Monash 大学で Bachelor of Commerce を取得し、メルボルンで UX デザイナーを経て渡米した経歴が紹介されている。発言内容そのものは未確認であり、出演のみを記録する。
+- 原文引用: 引用なし（取得できたのは番組側の説明文のみのため）
+- 情報源: typp-70
+- 出所の確かさ: 高（運営元 ADAPT の公式ゲスト一覧で出演を確認）
+- 内容の裏付け: なし
+- 主張の状態: 新規
+- メモ: 公開日はエピソード一覧サイトの表記（Jul 11, 2021）による。
+
+### 2024-05-15: React Conf 2024 で State of React キーノートと「Forget About Memo」
+
+- 要約: React Conf 2024（Henderson, Nevada）の Day 1 キーノートで State of React を担当し、単独講演「Forget About Memo」を行ったほか、React team Q&A にも登壇した。公式の Day 1 全編配信で、講演（3:20:20）と Q&A（7:38:38）のチャプターを確認した。発言の逐語引用は未取得であり、登壇の事実と主題のみを記録する。
+- 原文引用: 引用なし（配信は確認したが、発言の逐語引用は取得していないため）
+- 情報源: reactconf-2024-day1
+- 出所の確かさ: 高（公式配信のチャプターと React 公式ブログの Recap で確認）
+- 内容の裏付け: 対象外（登壇の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 日付は開催地の現地日付（Day 1 = 2024-05-15）。本人の Meta／React チーム所属を示す一次資料の一つ（oq-002 に関連）。
+
+### 2025-10-07: React Conf 2025 のキーノートで React Compiler v1.0 を発表
+
+- 要約: React Conf 2025（Henderson）の Day 1 キーノートで React Compiler v1.0 のリリースを発表した（React 公式ブログの Recap の記述による）。同日の React Team Q&A にも登壇した。公式配信ではキーノート開始点（0:17:47）への位置指定リンクで所在を確認した。発言の逐語引用は未取得。
+- 原文引用: 引用なし（公式 Recap は発表の事実を伝えるが、本人の逐語発言は取得していないため）
+- 情報源: reactconf-2025-day1
+- 出所の確かさ: 高（React 公式ブログの Recap と公式配信で確認）
+- 内容の裏付け: 対象外（発表の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 日付は開催地の現地日付（Day 1 = 2025-10-07）。
+
 ### 2026-02-22: noodle を公開（スキルベースのエージェント・オーケストレーション、Go）
 
 - 要約: GitHub に noodle を公開した。説明は「Orchestrate agents using skills」で、README の要約は "Skill-based agent orchestration. Built in Go."。2026-10-29 時点でスター 564、フォーク 55、コミット 1,412、最終更新 2026-03-19。
@@ -127,6 +217,16 @@
 - 主張の状態: 新規
 - メモ: 作成日時は 2026-07-30T20:07:47Z で、JST では 2026-07-31。pstack の検証スキル群（/create-verification-skill 等）に対応する公開実例とみられるが、対応関係は README では明言されていない。
 
+### 2026-09-27: Behind the Craft に出演（Grok Bot のボット群）
+
+- 要約: Peter Yang のポッドキャスト／動画番組 Behind the Craft に、Peng Zheng と共同で出演した。2人は SpaceXAI で Grok Bot のリードエンジニア／デザイナーと紹介され、自分たちが使う14のボットを紹介した。彼女の eng lead bot の名前は「Matcha」で、ボットを設計・監査する Dr. Eggbot、複数都市の旅行を予約するアシスタント bot、彼女が読む前に PR を land する eng bots 等が挙げられている（以上は公式ページの番組側要約による）。本人の発言の逐語引用は未確認。
+- 原文引用: 引用なし（公式ページの記事は番組側の要約であり、本人の逐語引用を確認していないため）
+- 情報源: behind-the-craft-grok-bot
+- 出所の確かさ: 高（番組公式ページで出演を確認）
+- 内容の裏付け: あり（x-poteto の自己紹介に grok bot @SpaceXAI の記載があり、Grok Bot 担当という役割は裏付けられる。ボット個々の詳細は番組側要約のみ）
+- 主張の状態: 新規
+- メモ: 2026-09 の固定投稿の講演（x-pinned-talk-2026-09）と同時期の出演であり、Grok Bot の運用実態を語る一次資料として重要。YouTube 版の動画 ID は xZ5TEaleUdg。
+
 ### 日付不明: pstack の公開状態（cursor/plugins、2026-10-29 確認）
 
 - 要約: エージェント向けスキル集 pstack は、本人の個人アカウントではなく Cursor 公式プラグインリポジトリ cursor/plugins の pstack ディレクトリで公開されている（MIT ライセンス）。入口は /poteto-mode で、プレイブック 23 種、スキル群、原則（principles）24 件、サブエージェント 2 種（poteto-agent、Comment Sicko）、自動化パック「benny」を含む。本人は README で、AI が粗いコード（slop）を量産するという見方に同意し、「速く行きたければ、まず深く行け」とする立場、コード行数の最大化ではなく「少なく、より高品質に書く」ことが目標だと明示した。検証の原則では、成果物そのもので確かめることを求めている。計画専用スキルを意図的に入れていない理由として、計画を信じていないことと「最良の仕様はコードである」ことを挙げている。公開日そのものはリポジトリのページから確認できなかったため日付不明とし、ここに記すのは 2026-10-29 確認時点の README の状態である。
@@ -156,3 +256,23 @@
 - 内容の裏付け: なし
 - 主張の状態: 新規
 - メモ: 説明文同士の数字の食い違い（15+ と 21+）は第三者の記述同士のものであり、本人の主張としては扱わない。oq-006（公式性）について、第三者再編集の疑いが強まる手がかりになった。
+
+### 日付不明: QCon San Francisco 2018 で「Learning to Love Type Systems」を講演（2026-10-29 確認）
+
+- 要約: QCon San Francisco 2018 で、講演「Learning to Love Type Systems: Swipe Left, Uncaught TypeError」を行った。QCon 公式アーカイブに講演概要とスピーカー紹介（Engineering Manager @Netflix）が残っている。講演の正確な日付と録画の所在は未確認。
+- 原文引用: "Sometimes, undefined is not a function."（講演概要の冒頭）
+- 情報源: qconsf-2018-type-systems
+- 出所の確かさ: 高（会議公式アーカイブで確認）
+- 内容の裏付け: 対象外（講演の存在自体が主題）
+- 主張の状態: 新規
+- メモ: 同題の講演は DotJS 2018 でも行われた（speakerdeck-poteto のデッキ「DotJS 2018 - Learning to Love Type Systems」）。InfoQ に47分の録画が 2019-01-26 に公開されたと第三者（grokipedia-lauren-tan）が伝えるが、InfoQ 本体では未検証（oq-015）。
+
+### 日付不明: 本人の講演スライド集（Speaker Deck）とスピーカー紹介 Gist（2026-10-29 確認）
+
+- 要約: 本人の Speaker Deck（@poteto）に講演スライド17件が公開されている（2015年の EmberConf 等を含む）。また本人の GitHub Gist にスピーカー紹介があり、2015–2019年の登壇歴（>15 talks）、スライドと講演動画へのリンク、出演ポッドキャストの一覧（Front End Happy Hour、Hanselminutes、EmberWeekend、ElixirFountain）が本人の手でまとめられている。今回の追加収集では、この一覧が Changelog 以外のポッドキャスト出演を掘り起こす一次手がかりになった。EmberWeekend と ElixirFountain は、回単位の特定が残っている（oq-010）。
+- 原文引用: "Front End Happy Hour, Hanselminutes, EmberWeekend, ElixirFountain"（Gist の「Podcasts I've been in:」の記載）
+- 情報源: speakerdeck-poteto、gist-speaker-profile
+- 出所の確かさ: 高（Gist は本人の GitHub アカウントの投稿であり、Speaker Deck へはその Gist から本人がリンクしている）
+- 内容の裏付け: 対象外（本人の自己申告の一覧そのもの）
+- 主張の状態: 新規
+- メモ: Gist は Netflix 在籍時点の記述であり、最終更新日は未確認。Gist 内の講演動画リンク（bit.ly/talks-by-lauren-tan）の遷移先は未確認（oq-016）。
