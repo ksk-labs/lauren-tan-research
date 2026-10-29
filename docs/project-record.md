@@ -80,6 +80,7 @@
 
 ## 進捗
 
+- 2026-10-29: 発言の場の追加洗い出しを実施した。Changelog 以外のポッドキャスト出演7番組9回（2016年の Hanselminutes から 2026年9月の Behind the Craft まで）、React Conf 2024／2025 の公式配信、Speaker Deck の講演スライド17件を確認し、情報源は全33件（格付け1が27）、時系列は25項目になった。Behind the Craft の公式ページと React 公式 Recap はメインが現物で再確認済み（Grok Bot のボット群と eng lead bot「Matcha」、React Compiler v1.0 発表）。本人の YouTube チャンネルは確認できず（oq-013）。Bluesky の同名アカウントは本人確認が取れず未登録（oq-012）。
 - 2026-10-29: X 不要分の一次情報収集を実施した。時系列記録へ13件を追記（2017年の hiring-without-whiteboards から 2026年の noodle、brainmaxxing、how、verification-skill-example まで）。主な発見：pstack は個人アカウントではなく Cursor 公式プラグインリポジトリ cursor/plugins で公開されている（oq-005 解決。メインが GitHub API で実在を再確認済み）。ブログ no.lol は全33件、最古 2014-09-25、最新 2020-05-12 で実質休止。Changelog #386 の公式書き起こしを精読し、在籍期間の一次アンカーを得た（oq-002 一部解消）。情報源は全20件（格付け1が14、格付け3が6）。Matt Pocock 対談の本文と YouTube 録画の内容は未確認のまま（存在のみ記録）。X アカウントは Muse のブラウザ環境からの作成が X 側に拒否され、ユーザーが自端末で作成する方針になった（別工程）。
 - 2026-10-29: 土台を構築した。対象の特定（@poteto／poteto、経歴は本人の自己紹介に基づく）、X の未ログイン到達範囲の実測（プロフィール概要と直近数件のみ、検索・遡り・個別投稿の全文は不可）、情報源の実在確認（GitHub は API、ブログ no.lol は記事ページの表記、YouTube は検索とページ確認）を経て、リポジトリ・記録・情報源一覧・月次追跡を用意した。
 
