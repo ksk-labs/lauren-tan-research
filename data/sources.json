@@ -585,6 +585,33 @@
    "grade": 1,
    "note": "2026-10-30 に直接確認。2026-10-24 10:20 JST 表示、@JackEllis への返信。Cursor Projects を27個運用していると回答した数字の自己申告。",
    "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-create-fv-skill-direct",
+   "title": "/create-formal-verification-skill の発表（pstack v0.15.27）（本人の X 投稿、直接確認）",
+   "type": "本人の X 投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2111926622278521253",
+   "grade": 1,
+   "note": "2026-10-30 に直接確認。2026-10-19 06:05 JST 表示。形式的検証のスイートを生成するメタスキル /create-formal-verification-skill の発表（TLA+、Rust の kani、Bend への言及）。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-agent-ui-poll-direct",
+   "title": "エージェント UI の将来に関する考察（本人の X 投稿、直接確認）",
+   "type": "本人の X 投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2111911178503082422",
+   "grade": 1,
+   "note": "2026-10-30 に直接確認。2026-10-19 05:03 JST 表示。自身の投票「is chat the final form of agent ui?」（約70%が no）への考察。エージェントを心の拡張と見る立場と、独立した存在と見る立場の対比。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-statechart-method-direct",
+   "title": "statechart と TLA+ でバグを探す手法（本人の X 投稿、直接確認）",
+   "type": "本人の X 投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2112736749281759566",
+   "grade": 1,
+   "note": "2026-10-30 に直接確認。2026-10-21 11:44 JST 表示。エージェントに statechart を描かせ、/create-formal-verification-skill と TLA+ でバグを見つける手法の投稿。2026-10-30 の /statechart 安定版告知の前史にあたる。",
+   "verified_on": "2026-10-30"
   }
  ],
  "updated": "2026-10-30"
