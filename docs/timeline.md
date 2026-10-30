@@ -451,9 +451,9 @@
 
 - 要約: Ron Minsky（Jane Street）の講演「Now more than ever: building reliable software in the age of agents」の要点をまとめて共有した。型はエージェントへの最良のフィードバックの一つであり、不正な状態を型で表現不能にすればコードベース全体へ規則を強制できること、プロパティベーステストや fuzz、決定的なシミュレーションテスト、振る舞いを可読にする expect tests の有用性、形式的検証はエージェントの登場で費用対効果が変わったこと、が要点である。同日の返信では、本番投入に近い厳密で検証可能な言語は Rust + Verus が最も近いという見立てと、Jane Street の OxCaml と形式検証への関心も述べている。
 - 原文引用: "agents thrive on feedback, and types are one of the best kinds"
-- 情報源: x-yminsky-talk-direct、x-fv-maturity-direct
+- 情報源: x-yminsky-talk-direct、x-fv-maturity-direct、yt-yminsky-bugbash
 - 出所の確かさ: 高（本人の X 投稿と返信を 2026-10-30 に直接確認）
-- 内容の裏付け: 型と制約、検証の階層という本人の従来の主張と整合する。講演内容の部分は本人の要約であり、講演そのものの一次確認はしていない
+- 内容の裏付け: 講演そのものの実在と題名・話者は、YouTube の録画（yt-yminsky-bugbash）と BugBash 2026 公式アジェンダで 2026-10-30 に確認した。要約の各点は講演の書き起こしの主題とも大筋で一致する。型と制約、検証の階層という本人の従来の主張とも整合する
 - 主張の状態: 新規（本人の関心が Jane Street 系の形式手法へ及んでいることが一次発言で判明した）
 - メモ: X 調査（2026年10月分）の確認で取得した。
 
