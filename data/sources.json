@@ -1827,6 +1827,258 @@
       "type": "本人の X 返信（直接確認）",
       "url": "https://x.com/poteto/status/2099858742892487070",
       "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-skills-saved-prompts-direct",
+      "note": "2026-10-30 に直接確認。2026-09-14 12:35 JST 表示。skills は保存されたプロンプトにすぎず、なくなることはないという見解",
+      "title": "skills は保存されたプロンプトにすぎない（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2099341281893966293",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-skills-markdown-longevity-direct",
+      "note": "2026-10-30 に直接確認。2026-09-14 12:42 JST 表示。対象は時間とともに縮むが、markdown ファイルなので極限でも有用性は十分あるという見解",
+      "title": "skills の有用性は markdown であるため長く保たれる（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2099342900324905286",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-pstack-usage-three-direct",
+      "note": "2026-10-30 に直接確認。2026-09-13 02:15 JST 表示。厳密さが必要なエンジニアリング作業に主に使う／自分のガイドを読む／pstack で構築された Grok Bot クライアントの性能を見る、の3点",
+      "title": "pstack の使い方3点（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098822925549982146",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-poteto-mode-auto-select-direct",
+      "note": "2026-10-30 に直接確認。2026-09-13 02:14 JST 表示。/poteto-mode は適切な playbook と skills を自動選択するので /figure-it-out の呼び出しは省略できる",
+      "title": "/poteto-mode の自動選択（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098822549266387068",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-coordinator-model-advice-direct",
+      "note": "2026-10-30 に直接確認。2026-09-13 02:13 JST 表示。メイン coordinator には Grok 4.6 high/xhigh、作業用には安いモデル。poteto-mode は poteto-agents を spawn するはず",
+      "title": "coordinator と作業用モデルの使い分けの助言（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098822394471432312",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-pstack-token-quantification-direct",
+      "note": "2026-10-30 に直接確認。2026-09-13 02:12 JST 表示。定量化は単純でないが、本番へのバグ出荷による恥と収益損失を防ぎ修正トークンも節約できる",
+      "title": "pstack のトークン消費の定量化について（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098822005168763279",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-pstack-fork-harness-direct",
+      "note": "2026-10-30 に直接確認。2026-09-13 01:54 JST 表示。fork は存在するが自社 harness 向け設計のため Cursor と Grok Bot で最もよく機能する",
+      "title": "pstack の fork と harness 適合（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098817639892353395",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-galaxy-announcement-direct",
+      "note": "2026-10-30 に直接確認。2026-09-13 01:48 JST 表示。翌週に @mattyp、@roshan_s と Grok Bot のみで新会社を3日間で構築するライブ配信の告知。カード遷移先 https://x.ai/galaxy の実在を確認",
+      "title": "Grok Bot Galaxy の事前告知（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2098815981787414978",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-one-project-per-project-direct",
+      "note": "2026-10-30 に直接確認。2026-09-12 15:25 JST 表示。Grok Bot の性能改善用、React 19.3 アップグレード用など目的別に Project を分ける運用",
+      "title": "プロジェクトは目的別に1つずつ（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098659341054398514",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-pstack-trust-automerge-direct",
+      "note": "2026-10-30 に直接確認。2026-09-12 14:47 JST 表示。予算があればエージェントに Grok Bot の PR を自らマージさせるほどの信頼。予算重視なら /setup-pstack で安いモデルを選ぶ",
+      "title": "pstack への信頼と自動マージ（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098649778158797128",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-compaction-context-rot-direct",
+      "note": "2026-10-30 に直接確認。2026-09-12 14:45 JST 表示。Cursor/Grok Bot の compaction は非常に良く、context rot を心配しなくてよい",
+      "title": "compaction と context rot（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098649173478527037",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-pstack-origin-noodle-direct",
+      "note": "2026-10-30 に直接確認。2026-09-12 14:44 JST 表示。原則は Cursor 入社前のサイドプロジェクト noodle に由来。skills＋原則が有機的に pstack になり、内部の /lauren-mode の公開版が /poteto-mode。本文リンク先 github.com/poteto/noodle の実在を確認",
+      "title": "pstack の起源は noodle（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098648935619551698",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-not-auto-invoked-direct",
+      "note": "2026-10-30 に直接確認。2026-09-12 14:33 JST 表示。「that one's not automatically invoked」という短い技術的明確化",
+      "title": "自動呼び出しについての明確化（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098646117294752075",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-fable-coordinator-grok-subagents-direct",
+      "note": "2026-10-30 に直接確認。2026-09-12 14:30 JST 表示。Fable を project coordinator に使い、Grok subagents を監督させる構成",
+      "title": "Fable を coordinator とするモデル構成（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098645508122394643",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-pstack-0150-fable-direct",
+      "note": "2026-10-30 に直接確認。2026-09-12 14:27 JST 表示。自身の9月9日投稿を引用し、0.15.0 リリースと、Fable をメイン coordinator とする運用の継続を述べた",
+      "title": "pstack 0.15.0 と Fable coordinator の継続（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098644549476520273",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-eval-playbook-improve-pstack-direct",
+      "note": "2026-10-30 に直接確認。2026-09-12 14:19 JST 表示。poteto-mode には pstack 自体を改善するための eval playbook がある",
+      "title": "pstack 自体を改善する eval playbook（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098642615910752541",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-pstack-engineering-scope-direct",
+      "note": "2026-10-30 に直接確認。2026-09-12 14:18 JST 表示。pstack はエンジニアリング focused。単純そうに見えるバグが実は難しいこともある",
+      "title": "pstack の適用範囲はエンジニアリング（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098642398192750769",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-setup-pstack-models-advice-direct",
+      "note": "2026-10-30 に直接確認。2026-09-12 14:17 JST 表示。/setup-pstack を実行し、自分に合うモデルと推論レベルを選ぶこと",
+      "title": "/setup-pstack でのモデル選択の助言（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098642025063264759",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-skill-evals-periodically-direct",
+      "note": "2026-10-30 に直接確認。2026-09-12 14:15 JST 表示。「i run evals on the skills periodically!」",
+      "title": "skills の evals を定期的に実施（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098641753763193087",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-dr-eggbot-recommend-direct",
+      "note": "2026-10-30 に直接確認。2026-09-12 14:14 JST 表示。dr eggbot は pstack と cloud agents を使う eng bots を作る。カード遷移先 https://x.ai/bot/_jOdbfkB16zxu7MRcmReE を確認",
+      "title": "dr eggbot の推薦（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098641418013254044",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-cursor-models-settings-direct",
+      "note": "2026-10-30 に直接確認。2026-09-12 14:08 JST 表示。Settings > Models で選んだモデルの一覧からのみ agent は subagent を spawn できる",
+      "title": "Cursor のモデル設定と subagent spawn（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098639761758183899",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-setup-pstack-efficient-direct",
+      "note": "2026-10-30 に直接確認。2026-09-12 14:01 JST 表示。/setup-pstack を実行すれば効率的なモデルを選べる",
+      "title": "/setup-pstack で効率的なモデルを選ぶ（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098638045977383352",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-start-from-zero-skills-direct",
+      "note": "2026-10-30 に直接確認。2026-09-12 14:00 JST 表示。skill 0個から始めて失敗箇所を自分で観察する。pstack を入れて一部 skill だけ選ぶこともできる",
+      "title": "skill 0個から始める推奨（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098637947021205856",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-harness-projects-fit-direct",
+      "note": "2026-10-30 に直接確認。2026-09-12 13:58 JST 表示。Cursor/Grok Bot には優れた harness があり cloud で agent を動かせる。Projects 機能は pstack と相性が良い",
+      "title": "harness と Projects の相性（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098637456199565729",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-thousands-prs-claim-direct",
+      "note": "2026-10-30 に直接確認。2026-09-12 13:54 JST 表示。pstack を Grok Bot の構築に使い、月に数千件の PR という自己申告",
+      "title": "月に数千件の PR（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098636331673121274",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-pstack-questions-post-direct",
+      "note": "2026-10-30 に直接確認。2026-09-12 13:47 JST 表示。「what questions do you have about pstack?」返信133件の親投稿。カード遷移先 https://x.ai/bot/plugin/9717366 を確認",
+      "title": "pstack の質問募集投稿（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2098634643323142286",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-main-agent-cloud-local-direct",
+      "note": "2026-10-30 に直接確認。2026-09-12 03:43 JST 表示。メイン agent は cloud で動き、望めば自分のコンピュータに local workers を spawn できる",
+      "title": "メイン agent の cloud 実行と local workers（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098482521222836383",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-projects-pstack-credits-direct",
+      "note": "2026-10-30 に直接確認。2026-09-12 03:16 JST 表示。Cursor Projects + pstack の組み合わせを推薦し、credits を送る用意があると述べた。本文リンク先 https://cursor.com/marketplace/cursor/pstack を確認",
+      "title": "Projects + pstack の推薦（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098475853009322348",
+      "verified_on": "2026-10-30"
     }
   ],
   "updated": "2026-10-30"
