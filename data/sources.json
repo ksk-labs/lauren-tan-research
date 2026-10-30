@@ -468,7 +468,52 @@
    "grade": 1,
    "note": "2026-10-30 にフレーム確認で同定。SpaceXAI のスタジオで本人が自らの資料を画面共有しながら解説する約57分のセッション録画。第三者 @ecommartinez が字幕を焼き込んで再編集したコピーで、原典のイベント名・日付は未特定（oq-018）。内容は本人の発言そのものであるため格付け1（yt-session の2件と同じ扱い）。投稿元の X の URL は写しに含まれず不明のため、受け渡しフォルダの URL を出所として記録する。",
    "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-correction-hierarchy-direct",
+   "title": "Correction hierarchy（本人の X 投稿、直接確認）",
+   "type": "本人の X 投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2089067865098113024",
+   "grade": 1,
+   "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-08-17 04:12 JST 表示の単独投稿。エージェントへの介入を不要化する是正の階層（アーキテクチャとデータ構造／lint と CI／スキル／人間のレビュー）。oq-017 の原文取得が完了した。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-sandcastle-direct",
+   "title": "Sandcastle（release manager Team Bot）（本人の X 投稿、直接確認）",
+   "type": "本人の X 投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2107527180263829827",
+   "grade": 1,
+   "note": "2026-10-30 に Muse 専用アカウントでログインして直接確認。2026-10-07 02:43 JST 表示の単独投稿（自己返信で検証スキルと pstack への誘導あり）。Team Bot の sandcastle（release manager）と poteto（engineer bot）によるリリース・QA 自動化の手順を開示。oq-017 の原文取得が完了した。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-comments-reason-direct",
+   "title": "コメント禁止の理由（本人の X 返信、直接確認）",
+   "type": "本人の X 返信（直接確認）",
+   "url": "https://x.com/poteto/status/2115644484226777581",
+   "grade": 1,
+   "note": "2026-10-30 に直接確認。2026-10-29 12:18 JST 表示、@erikdunteman への返信。コードベースでコメントを禁止した理由（エージェントがコメントで安易なハックを正当化し拡散する）を本人が説明した一次発言。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-comments-exceptions-direct",
+   "title": "コメント禁止の例外（本人の X 返信、直接確認）",
+   "type": "本人の X 返信（直接確認）",
+   "url": "https://x.com/poteto/status/2115664844863201667",
+   "grade": 1,
+   "note": "2026-10-30 に直接確認。2026-10-29 13:39 JST 表示の返信。コメント禁止の例外として、上流の issue・RFC 等への URL を含むものと、法律・ライセンス関係は許容されると説明。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-statechart-direct",
+   "title": "/statechart スキル安定版の告知（pstack v0.15.36）（本人の X 投稿、直接確認）",
+   "type": "本人の X 投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2115880102601101414",
+   "grade": 1,
+   "note": "2026-10-30 に直接確認。2026-10-30 03:55 JST 表示の単独投稿。pstack v0.15.36 で /statechart スキルが安定版になったとの告知（小さな TLC コンパイラを内蔵し、mermaid 記法へ出力）。",
+   "verified_on": "2026-10-30"
   }
  ],
- "updated": "2026-10-29"
+ "updated": "2026-10-30"
 }
