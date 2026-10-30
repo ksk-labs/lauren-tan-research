@@ -1656,6 +1656,105 @@
       "type": "本人の X 投稿（直接確認）",
       "url": "https://x.com/poteto/status/2108232222163812795",
       "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-most-used-prompt-direct",
+      "note": "2026-10-30 に直接確認。2026-09-29 10:27 JST 表示の単独投稿。最近最も使うプロンプトとして、エージェントに自分の言葉で目標と解こうとしている問題を言い直させる指示を公開した",
+      "title": "最も使うプロンプト（目標と問題の言い直し）（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2104744961904394699",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-yap-then-restate-direct",
+      "note": "2026-10-30 に直接確認。2026-09-29 10:30 JST 表示の自己返信。音声で10分話してから、問題と目標を言い直させるという補足",
+      "title": "音声で話してから言い直させる補足（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2104745542828122358",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-poteto-mode-as-mode-direct",
+      "note": "2026-10-30 に直接確認。2026-09-28 16:06 JST 表示の返信。pstack の使い方として、/poteto-mode を実際のモードとして起動し、あとは忘れるという運用を回答した",
+      "title": "/poteto-mode の使い方（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2104467693697221049",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-coding-is-dead-article-direct",
+      "note": "2026-10-30 に直接確認。2026-09-26 04:44 JST 表示の X 長文記事「Coding is dead, long live Coding」。本人の成果物として実在と本文の骨子を確認した",
+      "title": "X 長文記事「Coding is dead, long live Coding」（本人の X 記事（直接確認））",
+      "type": "本人の X 記事（直接確認）",
+      "url": "https://x.com/poteto/status/2103571281014861957",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-setup-pstack-models-direct",
+      "note": "2026-10-30 に直接確認。2026-09-26 06:48 JST 表示の返信。/setup-pstack で使うモデルを選択できるという回答（未選択モデルが呼ばれてトークン消費が膨らむ懸念への応答）",
+      "title": "/setup-pstack でのモデル選択（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2103602533428326661",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-projects-parallel-10-direct",
+      "note": "2026-10-30 に直接確認。2026-09-25 07:37 JST 表示の単独投稿。Cursor Projects と pstack で常時10件以上のプロジェクトを並行稼働させているという自己申告。カードは Cursor 公式ブログ「Introducing Projects」",
+      "title": "Cursor Projects で10件以上の並行稼働（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2103252563999232092",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-project-per-problem-space-direct",
+      "note": "2026-10-30 に直接確認。2026-09-25 09:19 JST 表示の返信。Projects はリポジトリ単位ではなく「問題領域」単位で分けるという使い方",
+      "title": "Project は問題領域単位で分ける（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2103278176852119858",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-project-skills-in-repo-direct",
+      "note": "2026-10-30 に直接確認。2026-09-25 08:57 JST 表示の返信。スキルがリポジトリ内にインストールされていれば Project でも引き継がれるという説明。返信先ハンドルは投稿ページのタイトルでは @Rogemar_dev、スレッド上の直接の返信先は @coach_rogemar と表記が食い違う",
+      "title": "Project でのスキルの引き継ぎ（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2103272541360099800",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-cursor-grokbot-split-direct",
+      "note": "2026-10-30 に直接確認。2026-09-25 08:55 JST 表示の返信。コーディングは Cursor（Grok Bot がクラウドエージェントを起動する）、それ以外は Grok Bot という使い分け",
+      "title": "Cursor と Grok Bot の使い分け（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2103272103042773502",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-coordinator-local-worker-direct",
+      "note": "2026-10-30 に直接確認。2026-09-25 07:46 JST 表示の返信。Projects のローカル対応は、コーディネーターにローカルワーカーを spawn させることで可能だという回答",
+      "title": "コーディネーターによるローカルワーカーの spawn（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2103254832245354522",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-dr-eggbot-review-routines-direct",
+      "note": "2026-10-30 に直接確認。2026-09-25 07:57 JST 表示の返信。Dr Eggbot にはボットの定期レビュー（微調整や引退の判断）を行う routines があるという回答",
+      "title": "Dr Eggbot の定期レビュー routines（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2103257627908325582",
+      "verified_on": "2026-10-30"
     }
   ],
   "updated": "2026-10-30"
