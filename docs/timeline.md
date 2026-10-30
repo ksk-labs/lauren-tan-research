@@ -247,6 +247,16 @@
 - 主張の状態: 新規
 - メモ: ガイド Part 2 では /technical-writing を「Dune の文書のために作った」と述べており、Dune が文書面でも実在の開発対象であることがうかがえる。Dune の公開範囲は未確認。
 
+### 2026-08-17: 是正の階層（Correction hierarchy）を提示
+
+- 要約: エージェントの出力を人が介入して直すたびに、その介入自体を不要にする方法を考えるべきだという是正の階層を提示した。価値の順に、(1) アーキテクチャやデータ構造の選択で問題をカテゴリとして排除する、(2) lint ルールやテストにして CI で捕まえる、(3) スキルやルールにする、(4) 人間のレビューで捕まえる（本人は「ngmi」と評する）。同日に @iampatrickjane への返信で、コードベースも記憶の一形態だとも述べている。
+- 原文引用: "every time you intervene and correct your agent, you should think about how to eliminate it entirely"
+- 情報源: x-correction-hierarchy-direct
+- 出所の確かさ: 高（本人の X 投稿を 2026-10-30 に直接確認）
+- 内容の裏付け: 2026-10-17 の信頼の4層（x-trust-hierarchy-user-copy）とガイド Part 2 の /correct の階層（x-pstack-guide-2-user-copy）と同型で整合する。実践の実態は本人の自己申告
+- 主張の状態: 新規
+- メモ: oq-017 で URL のみ特定されていた原文を、ログインして直接確認した（2026-10-30）。この項目をもって oq-017 は解消した。
+
 ### 2026-08-21: 「every team needs a gardener」を公開（抜いた雑草はルールになる）
 
 - 要約: どのチームにも gardener（庭師）が要る。PR の流れを静かに見守り、今週3つ目の isRecord や、丁寧に計画された庭に蔦のように這う lint 抑制といった「におい」に気づく人。丁寧に手入れすれば庭は庭のままであり、抜いた雑草はすべてルールになって二度と生えない。手入れがなければ、ただ生えただけのものになる。本投稿は organic architecture（2026-07-19）を引用しており、その実践編にあたる。
@@ -365,7 +375,17 @@
 - 出所の確かさ: 高（本人の投稿。ユーザー提供の写しで本文とスクリーンショットが一致）
 - 内容の裏付け: ループの構成要素（routines、/swarm 的な fuzz、coordinator 型の引き継ぎ）はガイド Part 1 の記述と整合する。日々の運用の実態は本人の自己申告
 - 主張の状態: 新規（外側ループの具体像が一次資料で判明した）
-- メモ: 第三者の一覧では 2026-10-06 とされるが、status ID の復元では JST 2026-10-07 01:37（UTC では 10-06）。同日未明には release-manager Team Bot「Sandcastle」の投稿もあったと第三者統合記事が伝える（原文は未取得。status 2107527180263829827、oq-017）。
+- メモ: 第三者の一覧では 2026-10-06 とされるが、status ID の復元では JST 2026-10-07 01:37（UTC では 10-06）。同日未明には release-manager Team Bot「Sandcastle」の投稿もあった（原文は 2026-10-30 に直接確認し、同日の項目として別に記録した）。
+
+### 2026-10-07: Team Bot「Sandcastle」によるリリース・QA 自動化を報告
+
+- 要約: リリースと QA の工程を Grok Bot で自動化したと報告した。Team Bot を2つ作り、release manager の「sandcastle」と engineer bot の「poteto」を Slack のリリース管理チャンネルへ追加した。流れは次のとおり。本人が sandcastle にリリースの切り出しを指示すると、寄稿者全員へ各自の PR へのリンク付きの DM を送り、ブロッカーや異議があれば返信を受け付ける。続いてビルドを開始して自動で監視し、自動の fuzz swarm を走らせる（通常は10以上のエージェントが Grok 4.7 xhigh で、検証スキルと feature map を使って実ユーザーのように操作し、一部は「chaos monkey」としてランダムに操作して壊れ方を見る）。問題が見つかれば engineer bot の poteto が Cursor Project を起こして高優先度の問題を切り分け・修正し、深刻度に応じてリリースブランチへ修正を取り込んでパッチリリースを切るか、既存の問題は次回リリースに含める。自己返信では、この仕組みは高品質な検証スキルがあったから可能だったとして、cursor/plugins の pstack へ誘導している。
+- 原文引用: "i just automated our release and QA process!"
+- 情報源: x-sandcastle-direct
+- 出所の確かさ: 高（本人の X 投稿を 2026-10-30 に直接確認）
+- 内容の裏付け: 同日の「First mile and last mile」（x-first-mile-user-copy）の毎日のループ（routines、fuzz の群れ、Cursor クラウドエージェントへの引き継ぎ）と構成が整合する。運用の実態は本人の自己申告
+- 主張の状態: 新規（Team Bot によるリリース自動化の具体像が一次資料で判明した）
+- メモ: oq-017 で URL のみ特定されていた原文を、ログインして直接確認した（2026-10-30）。
 
 ### 2026-10-09: 「volume does matter」を公開（量が意味を持つ条件は信頼）
 
@@ -386,6 +406,26 @@
 - 内容の裏付け: /create-verification-skill の実在は cursor/plugins で 2026-10-30 に確認した。枠組み自体は本人の見解の表明
 - 主張の状態: 再確認（/correct の是正階層（2026-09-01 の項目）や、第三者経由で知られていた 2026-08-17 の Correction hierarchy と同型の枠組みを、信頼の観点から再提示したもの）
 - メモ: 本文には、読み手が自分のエージェントへ渡すことを想定した手順部分も含まれている。その部分は彼女の主張そのものではないため転記していない（原文は Drive とローカルに保持。情報源の注記を参照）。
+
+### 2026-10-29: コメント禁止の理由と例外を返信で説明
+
+- 要約: @erikdunteman への返信で、コードベースでコメントを禁止した理由を説明した。エージェントはコメントを使って安易なハックを正当化し、気づけばそのハックが全体に広がってしまう、というのが理由である。同日、別の返信で例外も示した。上流の issue や RFC 等への URL を含むコメントと、法律・ライセンス関係のコメントは許容される。
+- 原文引用: "agents love justifying their lazy hacks with comments, and before you know it the hack spreads everywhere"
+- 情報源: x-comments-reason-direct、x-comments-exceptions-direct
+- 出所の確かさ: 高（本人の X 返信を 2026-10-30 に直接確認）
+- 内容の裏付け: 2026-08-28 の本人の主張（x-comments-ban-user-copy）および固定投稿の講演での説明（音声確認済み）と整合する
+- 主張の状態: 再確認された（禁止の理由と例外の範囲が一次発言で具体化した）
+- メモ: X 調査（2026年10月分）の確認で取得した。
+
+### 2026-10-30: /statechart スキルが安定版になったと告知（pstack v0.15.36）
+
+- 要約: pstack v0.15.36 の /statechart スキルが安定版になったと告知した。/create-formal-verification-skill と組み合わせ、状態機械や分散システムを抽象的にモデル化してバグを探す用途である。スキルには小さな TLC コンパイラが含まれ、記述を小さな中間表現へ下げて mermaid 記法へ出力するバックエンドを持つ。本人はこのスキルで実際のバグを2件見つけたと述べている。
+- 原文引用: "the /statechart skill in pstack v0.15.36 is now stable and ready for use!"
+- 情報源: x-statechart-direct
+- 出所の確かさ: 高（本人の X 投稿を 2026-10-30 に直接確認）
+- 内容の裏付け: 形式的検証のスキル群の実在は cursor/plugins の pstack で確認済みの系統である。v0.15.36 という版数と、バグ2件の発見は本人の自己申告
+- 主張の状態: 新規
+- メモ: X 調査（2026年10月分）の確認で取得した。
 
 ### 日付不明: pstack の公開状態（cursor/plugins、2026-10-29 確認）
 
