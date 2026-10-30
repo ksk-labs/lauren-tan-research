@@ -101,12 +101,6 @@
 - 手がかり: 2026-10-29 に遷移先の取得を試みたが、この環境では bit.ly ドメインへの取得がポリシーでブロックされ、確認できなかった。
 - 状態: 未解消（手段の制約）
 
-### oq-017: Sandcastle 投稿と Correction hierarchy 投稿の原文
-
-- 問い: 2026-10-07 の release-manager Team Bot「Sandcastle」の投稿と、2026-08-17 の「Correction hierarchy」投稿の原文（全文）はどこで確認できるか。
-- 手がかり: 第三者統合記事（barnabyrobson-on-pstack）のリンクから個別 URL は特定できた（Sandcastle: https://x.com/poteto/status/2107527180263829827、2026-10-07 02:43 JST。Correction hierarchy: https://x.com/poteto/status/2089067865098113024、2026-08-17 04:12 JST）。Correction hierarchy の骨格は「アーキテクチャとデータ構造→lint と CI→スキル→人間のレビュー（本人は ngmi と評する）」と第三者が伝えており、2026-10-17 の信頼の4層の投稿と同型である。ユーザーが 2026-10-29 に X 内で探したが、この2件は見つからなかった（または見落とし）。
-- 状態: 未解消（URL は特定済み。本文の取得が残る）
-
 ### oq-018: ユーザーが見つけた第三者の投稿動画（@ecommartinez）の同定
 
 - 問い: 2026-10-29 にユーザーが Google Drive へ追加保存した「@ecommartinez による投稿」の動画（約473 MB）は、彼女のどの発言・出演を切り取ったものか。公式の原典はどこか。
@@ -115,6 +109,11 @@
 - 状態: 一部解消（内容は同定済み。原典のイベント名・開催日と、音声の全編確認が残る）
 
 ## 解決済み
+
+### oq-017: Sandcastle 投稿と Correction hierarchy 投稿の原文
+
+- 解けたこと: 両投稿とも本人の X にログインして直接確認し、全文を取得した（2026-10-30）。Correction hierarchy（2026-08-17）は是正の4段の階層（アーキテクチャとデータ構造→lint と CI→スキル→人間のレビュー（ngmi））であり、2026-10-17 の信頼の4層と同型だった。Sandcastle（2026-10-07）は、release manager の Team Bot によるリリース・QA 自動化の具体的な手順の開示だった。
+- 根拠: x-correction-hierarchy-direct、x-sandcastle-direct（いずれも 2026-10-30 に直接確認）。timeline の 2026-08-17 と 2026-10-07 の項目を参照。
 
 ### oq-003: 本人のブログ・執筆の現況（ブログ部分）
 
