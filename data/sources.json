@@ -1,951 +1,1122 @@
 {
- "description": "ローレン・タン調査の情報源一覧。このファイルが単一の正であり、時系列記録（docs/timeline.md）からは id で参照する。格付け（grade）の定義の正は README.md の「信頼性の格付け」。各エントリは実在を確認できたものだけを入れる。",
- "sources": [
-  {
-   "grade": 1,
-   "id": "x-poteto",
-   "note": "本人の一次発信の中心。自己紹介に経歴（grok bot @SpaceXAI、react compiler core team、prev cursor, meta, netflix）、所在地 OC、利用開始 2014-09、投稿数 7,848 件（確認時点）。未ログインではプロフィール概要と直近数件の冒頭しか読めない（2026-10-29 実測）ため、遡り調査にはログインが要る。",
-   "title": "Lauren Tan（@poteto）X プロフィール",
-   "type": "本人のX",
-   "url": "https://x.com/poteto",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "grade": 1,
-   "id": "x-pinned-talk-2026-09",
-   "note": "2026-09-22 にプロフィール上で固定表示を確認。講演は Grok Bot Galaxy のライブ配信として実施されたもの。個別 URL は、Hacker News の提出レコード（2026-09-22）経由で status ID 2102050467505430555 を特定し、ID から復元した投稿日時（2026-09-22 00:01 JST）が固定表示の確認日と一致する（oq-004）。講演タイトルは 2,500 件だが、講演内では約 2,000 件と発言しており、差の内訳は oq-001 で追う。",
-   "title": "固定投稿: here's how i shipped 2,500 PRs last month to production（講演動画 38:02）",
-   "type": "本人のX（固定投稿・講演動画）",
-   "url": "https://x.com/poteto/status/2102050467505430555",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "grade": 1,
-   "id": "github-poteto",
-   "note": "GitHub API で実在確認（login: poteto、表示名 lauren、bio: Software Engineer @xai-org & @react compiler core team、所在地 socal、公開リポジトリ 85 件、アカウント作成 2012-01-30）。blog 欄は空。活動の裏付け（主張に対する独立した確認）の取得先としても使う。",
-   "title": "poteto（lauren）GitHub プロフィール",
-   "type": "本人のGitHub",
-   "url": "https://github.com/poteto",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "grade": 1,
-   "id": "blog-no-lol",
-   "note": "2014-09 開始の本人のブログ。記事ページの表記「A blog by Lauren Tan」で本人のサイトであることを確認。2026-10-29 に記事一覧（全33件、最古 2014-09-25、最新 2020-05-12）を確認し、最新記事「This Time Is Different」と「Does It Spark Joy?」「Type Narrowing in TypeScript」の本文を精読した。2020-05-12 以降の新規記事は確認できず、トップページの自己紹介も Facebook 在籍時点の記述のまま（oq-003 のブログ現況は解決済み）。初期の筆名 sugarpirate での文章の所在は oq-007 で追う。",
-   "title": "no.lol — A blog by Lauren Tan",
-   "type": "本人のサイト・ブログ",
-   "url": "https://www.no.lol/",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "grade": 1,
-   "id": "yt-matt-pocock-live",
-   "note": "Matt Pocock による対談の録画（2026-10-03 ライブ配信）。本人の発言を直接収録している。2026-10-29 に音声の聴き取りで内容を確認した（文字起こし本文は取得できず、約23〜34分と57〜60分は未確認）。PR 件数について本人の使い分け（2,500件＝先月の実績、2,000件＝概数）を確認（oq-001）。",
-   "title": "LIVE: Poteto (creator of pstack) on shipping 1,000's of PR's a month at SpaceX",
-   "type": "インタビュー（動画）",
-   "url": "https://www.youtube.com/watch?v=MN9dGgmLyso",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "grade": 1,
-   "id": "yt-session-ojP3Mabj75E",
-   "note": "同一講演の再編集（掲載は第三者チャンネル「Get into AI」）。2026-10-29 に音声をサンプリング確認し、話者が本人とみられること、講演の骨子、本人が述べた数字（先月1,000件の PR 等）を確認した。タイトルと説明文は掲載チャンネル側の記述であり、本人の言葉として扱わない。原典（イベント公式録画）は未確認（oq-006）。",
-   "title": "SpaceX AI Engineer Lauren Tan Explains How to Build an AI Agent That Actually Makes Money",
-   "type": "講演・ワークショップ録画（動画）",
-   "url": "https://www.youtube.com/watch?v=ojP3Mabj75E",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "grade": 1,
-   "id": "yt-session-PcO998TSzIs",
-   "note": "yt-session-ojP3Mabj75E と同一講演の別編集（掲載は第三者チャンネル「Ai insider」）。2026-10-29 に音声をサンプリング確認した。「21+」はタイトル・説明文だけの数字で、確認範囲の音声では本人の発言として確認できなかった。原典（イベント公式録画）は未確認（oq-006）。",
-   "title": "Lauren Tan Reveals How to Build a 21+ Agent GrokBot Team",
-   "type": "講演・ワークショップ録画（動画）",
-   "url": "https://www.youtube.com/watch?v=PcO998TSzIs",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "grade": 1,
-   "id": "changelog-interview-386",
-   "note": "2020-03-18 公開（収録 2020-03-06）。Netflix のエンジニアリングマネージャーを辞してエンジニアに戻る決断についての本人の語り。ブログ記事「Does It Spark Joy?」（2020-02-17）が題材。公式ページに全文書き起こしがあり、2026-10-29 に精読した（番組内で Facebook への移籍を本人が公表）。DEV 上の Changelog 公式転載（https://dev.to/changelog/engineer-to-manager-and-back-again）でも実在確認。",
-   "title": "The Changelog #386: Engineer to manager and back again",
-   "type": "インタビュー（ポッドキャスト）",
-   "url": "https://changelog.com/podcast/386",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "grade": 1,
-   "id": "github-cursor-plugins-pstack",
-   "note": "pstack の原典。本人の個人アカウントではなく、Cursor 公式プラグインリポジトリ cursor/plugins の pstack ディレクトリで公開されている（MIT ライセンス）。本人執筆の README に、入口スキル /poteto-mode、プレイブック 23 種、スキル群、原則（principles）24 件、サブエージェント 2 種（poteto-agent、Comment Sicko）、benny automation pack の説明がある。2026-10-29 に README 全文を確認。README は更新され続けており、記述は確認時点の状態。oq-005 の根拠。加えて 2026-10-29 にガイド文書全10章＋索引（pstack/docs/guide/）を精読した。要点は timeline の 2026-09-01 の項目に記録。",
-   "title": "cursor/plugins — pstack（Lauren Tan 著）",
-   "type": "本人のGitHub（Cursor 公式プラグインリポジトリ内）",
-   "url": "https://github.com/cursor/plugins/tree/main/pstack",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "grade": 1,
-   "id": "github-poteto-noodle",
-   "note": "2026-02-22 作成（2026-02-22T03:30:41Z）。スキルベースのエージェント・オーケストレーションを Go で実装。スター 564、コミット 1,412、最終更新 2026-03-19（いずれも 2026-10-29 時点）。pstack との関係は README から読み取れず、oq-009 で追う。",
-   "title": "poteto/noodle — Orchestrate agents using skills",
-   "type": "本人のGitHub",
-   "url": "https://github.com/poteto/noodle",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "grade": 1,
-   "id": "github-poteto-brainmaxxing",
-   "note": "2026-02-27 作成（2026-02-27T06:34:07Z）。Claude Code 向けの永続メモリ（Markdown 保管庫）と自己改善ループ。工学原則 16 件とスキル 6 件を含む。スター 347（2026-10-29 時点）。",
-   "title": "poteto/brainmaxxing — stupid simple persistent memory and skill improvement",
-   "type": "本人のGitHub",
-   "url": "https://github.com/poteto/brainmaxxing",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "grade": 1,
-   "id": "github-poteto-how",
-   "note": "2026-04-14 作成（2026-04-14T19:37:58Z、JST では 2026-04-15）。コードベースの仕組みを説明する Cursor スキル /how の単独公開（pstack にも同名スキルを収録）。スター 931（2026-10-29 時点）。",
-   "title": "poteto/how — skill for explaining architecture",
-   "type": "本人のGitHub",
-   "url": "https://github.com/poteto/how",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "grade": 1,
-   "id": "github-poteto-verification-skill-example",
-   "note": "2026-07-30 作成（2026-07-30T20:07:47Z、JST では 2026-07-31）。架空のアプリ「Atlas / Harbor Labs」を題材に大幅にフィクション化した、プロジェクトローカルの検証スキルと機能マップの実例（本人がその旨を明記）。スター 177（2026-10-29 時点）。",
-   "title": "poteto/verification-skill-example — project-local verification skill + feature map の実例",
-   "type": "本人のGitHub",
-   "url": "https://github.com/poteto/verification-skill-example",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "grade": 1,
-   "id": "github-poteto-hiring-without-whiteboards",
-   "note": "2017-03-15 作成（2017-03-15T05:09:01Z）。ホワイトボード面接を行わない企業のリスト。スター 52,965、コミット 2,176（2026-10-29 時点）で、本人の個人リポジトリで最大のスター数。プロフィールのピン留めにも入っている。",
-   "title": "poteto/hiring-without-whiteboards — Companies that don't have a broken hiring process",
-   "type": "本人のGitHub",
-   "url": "https://github.com/poteto/hiring-without-whiteboards",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "grade": 3,
-   "id": "yt-clip-6hxp0SpGxz8",
-   "note": "講演・ワークショップの再編集とみられる第三者チャンネルの動画。手がかり専用とし、主張の単独根拠にしない。",
-   "title": "Lauren Tan Reveals How 30+ AI Agents Ship PRs While You Sleep",
-   "type": "第三者解説（動画）",
-   "url": "https://www.youtube.com/watch?v=6hxp0SpGxz8",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "grade": 3,
-   "id": "yt-clip-JpZvKcq_OPQ",
-   "note": "講演の再編集とみられる第三者チャンネルの動画。手がかり専用とし、主張の単独根拠にしない。",
-   "title": "Lauren Tan Reveals the Trust Curve Behind 1,000 AI-Merged PRs",
-   "type": "第三者解説（動画）",
-   "url": "https://www.youtube.com/watch?v=JpZvKcq_OPQ",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "grade": 3,
-   "id": "yt-commentary-tZbGWRdlkIs",
-   "note": "本人の講演映像を使った第三者の解説動画。講演そのもの（x-pinned-talk-2026-09）へのポインタを含むため手がかりとして有用だが、主張の単独根拠にしない。",
-   "title": "How a SpaceX AI Engineer Ships 2,000 PRs a Month",
-   "type": "第三者解説（動画）",
-   "url": "https://www.youtube.com/watch?v=tZbGWRdlkIs",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "grade": 3,
-   "id": "redreamality-trust-first",
-   "note": "2026-09 の講演の詳細な解説記事。講演内容の当たりを付ける手がかりとして使う。主張の根拠は講演そのもの（一次情報）で取る。",
-   "title": "Trust First, Then Parallel: What Lauren Tan's Talk Actually Argues",
-   "type": "第三者解説（記事）",
-   "url": "https://redreamality.com/blog/lauren-tan-poteto-trust-before-parallel/",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "grade": 3,
-   "id": "atlasnote-pstack",
-   "note": "Matt Pocock との対談（yt-matt-pocock-live）の要約記事。2,500 件の内訳（保守・リファクタリング・コードのガーデニングを含む本人の申告）への言及があるが、単独根拠にせず対談そのもので確認する。",
-   "title": "Poteto's 2,500 PRs: Building AI Agents That Verify Their Work",
-   "type": "第三者解説（記事）",
-   "url": "https://atlasnote.ai/en/articles/poteto-pstack-ai-agent-verification",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "grade": 3,
-   "id": "grokipedia-lauren-tan",
-   "note": "経歴・著作・出演の索引として有用だが、編集主体が不透明なため主張の単独根拠にしない。出典リンクの掘り起こしに使う。",
-   "title": "Lauren Tan (software engineer) — Grokipedia",
-   "type": "第三者解説（人物データベース）",
-   "url": "https://grokipedia.com/page/Lauren_Tan_software_engineer",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "grade": 1,
-   "id": "speakerdeck-poteto",
-   "note": "本人のスピーカー紹介 Gist（gist-speaker-profile）から本人がリンクしており、本人アカウントと確認した。講演スライドのデッキ17件を掲載（EmberConf 2015–2017、TSConf 2019、DotJS 2018、EmberFest 2017、CodeEurope 2017、ElixirConf 2016、EmberCamp 2016 等）。2026-10-29 にプロフィールとデッキ一覧を確認。",
-   "title": "Lauren Tan（@poteto）Speaker Deck プロフィール",
-   "type": "本人のスライド置き場（Speaker Deck）",
-   "url": "https://speakerdeck.com/poteto",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "grade": 1,
-   "id": "gist-speaker-profile",
-   "note": "本人が作成した講演者向けプロフィール。登壇歴（2015–2019年、>15 talks）、スライド（speakerdeck.com/poteto）と講演動画一覧へのリンク（bit.ly/talks-by-lauren-tan、遷移先は未確認＝oq-016）、出演ポッドキャストの一覧（Front End Happy Hour、Hanselminutes、EmberWeekend、ElixirFountain）を本人が記載している。Netflix 在籍時点の記述。2026-10-29 に全文を確認。",
-   "title": "スピーカー紹介（GitHub Gist、本人作成）",
-   "type": "本人のプロフィール（GitHub Gist）",
-   "url": "https://gist.github.com/poteto/8e109b10ac0997b8c5749f5cce4dcf1b",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "grade": 1,
-   "id": "hanselminutes-516",
-   "note": "番組公式ページで出演を確認（Show #516、2016-02-26 公開）。当時 DockYard の Senior Developer として、Ember と講演「Ambitious UX for Ambitious Apps」について Scott Hanselman と対談した。公式ページに書き起こしがあるが未精読。本人のスピーカー紹介 Gist の出演一覧にも載っている。",
-   "title": "Hanselminutes #516: Ambitious UX and Ambitious Apps with Ember and Lauren Tan",
-   "type": "インタビュー（ポッドキャスト）",
-   "url": "http://www.hanselminutes.com/516/ambitious-ux-and-ambitious-apps-with-ember-and-lauren-tan",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "grade": 1,
-   "id": "fehh-066",
-   "note": "Kunal Bohra と共同ゲストで、JavaScript の静的型システムを論じた回。番組公式サイトのエピソードページは直接取得できず、番組フィードのショーノートを転載する集約ページでゲスト記載（Lauren Tan - @sugarpirate_）を確認した。本人のスピーカー紹介 Gist の出演一覧でも裏付けられる。公開日はフィードの記録では 2018-09-17（米国表記で 2018-09-16 とされる場合がある）。",
-   "title": "Front End Happy Hour Episode 066: Type systems - a static drink list",
-   "type": "インタビュー（ポッドキャスト）",
-   "url": "https://podcast24.co.uk/episodes/front-end-happy-hour/episode-066-type-systems-a-static-drink-list-wyGoor_8T",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "grade": 1,
-   "id": "fehh-070",
-   "note": "シニアエンジニアとは何かを論じた回。第066回と同じく番組フィードのショーノート転載（集約ページ）でゲスト記載（Lauren Tan - @sugarpirate_）を確認した。公開日 2018-11-25 は第三者のエピソード一覧の表記に基づく。",
-   "title": "Front End Happy Hour Episode 070: Senior Engineer - Master Brewer",
-   "type": "インタビュー（ポッドキャスト）",
-   "url": "https://podcast24.fr/episodes/front-end-happy-hour/episode-070-senior-engineer-master-brewer-Mk1VxtxQJP",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "grade": 1,
-   "id": "fehh-089",
-   "note": "Priyankaa Vijayakumar と共同ゲストで、Netflix のスタジオエンジニアリングを語った回。番組の dev.to 公式プロフィールのエピソード一覧（2019-10-27）でも存在を確認した。ショーノートのゲスト表記は @_sugarpirate。",
-   "title": "Front End Happy Hour Episode 089: Hollywood Martinis - Netflix Studio Engineering",
-   "type": "インタビュー（ポッドキャスト）",
-   "url": "https://podcast24.fr/episodes/front-end-happy-hour/episode-089-hollywood-martinis-netflix-studio-engineering-uAPyvKMNH",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "grade": 1,
-   "id": "juniortosenior-29",
-   "note": "番組公式ページで確認（2021-02-01 公開、39分）。当時の所属は Facebook の React Data Team。コードを超えて考えること、経験とコアスキルの関係、採用プロセスが主題。公式ページに本人の発言の引用集（Quotable Quotes）がある。2026-10-29 に公式ページを精読した。",
-   "title": "Junior to Senior with David Guttman: Lauren Tan - React Data Team Engineer at Facebook",
-   "type": "インタビュー（ポッドキャスト）",
-   "url": "https://juniortosenior.io/29",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "grade": 1,
-   "id": "single-threaded-lauren-tan",
-   "note": "Jenn Creighton のポッドキャスト。2021-03-24 公開、41分。IC からエンジニアリングマネージャーへの転身と復帰が主題。番組は Anchor で配信されており、フィードを転載する Listen Notes でエピソードの存在と説明文を確認した（番組公式ページの直接取得は未了）。書き起こしは未公開（掲載ページに Transcript: Coming soon! の表記）。",
-   "title": "single-threaded: Lauren Tan on Manager vs. Individual Contributor",
-   "type": "インタビュー（ポッドキャスト）",
-   "url": "https://www.listennotes.com/ja/podcasts/single-threaded-a/lauren-tan-on-manager-vs-vxhNqVg_kY-/",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "grade": 1,
-   "id": "typp-70",
-   "note": "ADAPT Careers のポッドキャスト。運営元 ADAPT の公式サイトのゲスト一覧で本人の出演を確認した。2021-07-11 公開（エピソード一覧サイトの表記）。番組説明では、Facebook の React Data Team 在籍、Monash 大学で Bachelor of Commerce を取得、メルボルンで UX デザイナーを経て渡米、と紹介されている。",
-   "title": "The Young Professionals Podcast #70: Lauren Tan | Software Engineer @ Facebook",
-   "type": "インタビュー（ポッドキャスト）",
-   "url": "https://castbox.fm/episode/70%3A-Lauren-Tan-|-Software-Engineer-%40-Facebook-id3366875-id403617492",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "grade": 1,
-   "id": "behind-the-craft-grok-bot",
-   "note": "Peter Yang の番組 Behind the Craft。公式ページで確認（2026-09-27 公開、45分）。Peng Zheng と共同出演し、SpaceXAI の Grok Bot のリードエンジニア／デザイナーとして、各自のボット（彼女の eng lead bot「Matcha」等）を紹介している。YouTube 版の動画 ID は xZ5TEaleUdg（公式ページの埋め込みで確認）。公式ページの記事は番組側の要約であり、本人の発言の逐語引用は未確認。",
-   "title": "Behind the Craft: We Built Grok Bot. Here Are Our 14 Best Bots | Peng Zheng & Lauren Tan",
-   "type": "インタビュー（ポッドキャスト・動画）",
-   "url": "https://creatoreconomy.so/p/grok-bot-team-14-best-bots-peng-zheng-lauren-tan",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "grade": 1,
-   "id": "reactconf-2024-day1",
-   "note": "2024-05-15–16 に Henderson, Nevada で開催された React Conf 2024 の Day 1 全編配信。説明文のチャプターで本人の単独講演「Forget About Memo」（3:20:20）と React team Q&A（7:38:38）を確認した。Day 1 キーノートの State of React（29:48 開始）も本人が担当したことが、React 公式ブログの Recap（react.dev）で確認できる。",
-   "title": "React Conf 2024 Day 1 公式配信（State of React キーノート／Forget About Memo）",
-   "type": "講演録画（公式配信）",
-   "url": "https://www.youtube.com/watch?v=T8TZQ6k4SLE",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "grade": 1,
-   "id": "reactconf-2025-day1",
-   "note": "2025-10-07–08 に Henderson, Nevada で開催された React Conf 2025 の Day 1 配信。URL の位置指定（1067秒＝0:17:47）は React Keynote の開始点。React 公式ブログの Recap（react.dev）で、本人がキーノートで React Compiler v1.0 を発表したことを確認した。説明文のチャプターには React Team Q&A（7:18:24）もある。",
-   "title": "React Conf 2025 Day 1 公式配信（React Compiler v1.0 発表キーノート）",
-   "type": "講演録画（公式配信）",
-   "url": "https://www.youtube.com/watch?v=zyVRg2QR6LA&t=1067s",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "grade": 1,
-   "id": "qconsf-2018-type-systems",
-   "note": "QCon 公式アーカイブで、講演「Learning to Love Type Systems: Swipe Left, Uncaught TypeError」の概要（abstract）とスピーカー紹介（Engineering Manager @Netflix）を確認した。スライドは speakerdeck-poteto にも掲載がある。講演録画そのものの URL は未確認（oq-015）。",
-   "title": "QCon San Francisco 2018: Learning to Love Type Systems（公式アーカイブページ）",
-   "type": "講演（公式アーカイブページ）",
-   "url": "https://archive.qconsf.com/sf2018/presentation/learning-love-type-systems",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "id": "archive-codenewsletter-pstack-guide-1",
-   "grade": 1,
-   "type": "本人のX長文記事（第三者アーカイブに保存された全文）",
-   "title": "The Complete Guide to pstack, Part 1 – Verification is all you need（X 長文記事の全文）",
-   "url": "https://archive.codenewsletter.ai/2094457600259842065",
-   "note": "本人の X 長文記事（status 2094457600259842065、投稿日時は ID から復元して 2026-09-01 JST）の全文を精読した。保存主体は The Code Newsletter の第三者アーカイブであり、X 原文との照合はできていない点に注意。",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "id": "archive-codenewsletter-pstack-0159",
-   "grade": 1,
-   "type": "本人のX投稿（第三者アーカイブに保存された全文）",
-   "title": "pstack 0.15.9 告知投稿（/correct 新設等）の全文",
-   "url": "https://archive.codenewsletter.ai/2106542593656111276",
-   "note": "本人の X 投稿（status 2106542593656111276、投稿日時は ID から復元して 2026-10-04 JST）の全文を精読した。保存主体は第三者アーカイブであり、X 原文との照合はできていない。",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "id": "galaxy-luma-event",
-   "grade": 1,
-   "type": "イベント公式ページ",
-   "title": "Grok Bot Galaxy: Livestream（Luma 公式イベントページ）",
-   "url": "https://luma.com/3ifrgttw",
-   "note": "2026-09-15〜17 のオンラインイベント。Matt Palmer、Lauren Tan、Roshan Sadanani が Grok Bot で製品を作る3日間のライブ配信と明記され、部門別セッションのスケジュールを含む。固定投稿の講演がこの Galaxy の配信だったことの裏付け。",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "id": "galaxy-session-book",
-   "grade": 3,
-   "type": "第三者による書き起こし集成（非公式）",
-   "title": "Grok Bot Galaxy: The Complete Session Book",
-   "url": "https://storage.googleapis.com/grokbot/main.pdf",
-   "note": "2026-10-29 に実物を確認した。表紙に「Session book · video-grounded · not an official xAI publication」と明記され、著者クレジットは x.com/yashkavaiya（Yash Kavaiya、コミュニティ）である。xAI 公式ではなく、公式リプレイ3件の書き起こしに基づく第三者の集成。当初 grade 2 で暫定登録していたものを grade 3 へ訂正した。彼女の発言はスタジオ共同ホスト部分に散在し、「Grok Bot for Engineering」セッションの登壇者は彼女ではなく Lingxi。「2,500」の言及は本書に無い。引用の原文確認は公式リプレイ（galaxy-replays）の音声で行う。",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "id": "galaxy-replays",
-   "grade": 1,
-   "type": "公式リプレイ（X ブロードキャスト）",
-   "title": "Grok Bot Galaxy 公式リプレイ Day 1〜3",
-   "url": "https://x.com/i/broadcasts/1AxRnZbVpjaxl",
-   "note": "Day 1 は左記 URL。Day 2 は https://x.com/i/broadcasts/1PKqrNyvmYwGb 、Day 3 は https://x.com/i/broadcasts/1YGNrbXEeazGw 。存在は Luma 公式イベントページとセッションブック表紙の両方から確認した。音声による内容確認は未了（視聴には X ログインが必要な可能性がある）。",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "id": "x-pinned-talk-user-copy",
-   "grade": 1,
-   "type": "本人の X 固定投稿と講演動画（ユーザー提供の写し）",
-   "title": "固定投稿「here's how i shipped 2,500 PRs last month to production」",
-   "url": "https://twitter.com/poteto/status/2102050467505430555",
-   "note": "2026-10-29 にユーザーが Google Drive フォルダ経由でテキストとスクリーンショットを提供した。スクリーンショットの表示日時（2026-09-22 0:01）が status ID から復元した日時と一致し、投稿本文とテキストが同一であることを確認した。投稿本文は「2,500 PRs」だが、動画のタイトル画面は「i shipped 2000 PRs last month」と表示され、数が食い違う。動画ファイル（38分02秒、1.39 GB）は Drive 上に存在することを確認したが、ローカル取得と音声確認は未了。",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "id": "x-pstack-guide-2-user-copy",
-   "grade": 1,
-   "type": "本人の X 長文記事（ユーザー提供の写し）",
-   "title": "The Complete Guide to pstack Pt. 2",
-   "url": "https://x.com/poteto/status/2097732320606507506",
-   "note": "2026-10-29 にユーザーが Google Drive フォルダ経由でテキスト（19 KB）とスクリーンショット10枚を提供した。スクリーンショットの表示日時（2026-09-10 2:02）が status ID から復元した日時と一致し、スクリーンショットが記事の冒頭から末尾までをカバーすることを確認した。精読は Drive プレビューでの節ごとの読み取りによる。X 原文との直接照合はできていない。",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "id": "barnabyrobson-on-pstack",
-   "grade": 3,
-   "type": "第三者の統合記事",
-   "title": "On pstack（barnabyrobson.org）",
-   "url": "https://barnabyrobson.org/on-pstack/",
-   "note": "cursor/plugins の特定 commit にピンを打って pstack の構成を一覧化し、本人の X 投稿を日付つきで列挙した第三者記事。主張の単独根拠にはしないが、本人の投稿群の存在と日付の当たりを付けるポインタとして有用。",
-   "verified_on": "2026-10-29"
-  },
-  {
-   "id": "x-loops-essay-user-copy",
-   "grade": 1,
-   "type": "本人の X 長文記事（ユーザー提供の写し）",
-   "title": "Loops You Can Trust",
-   "url": "https://x.com/poteto/status/2069824386283319343",
-   "note": "2026-10-29 にユーザーが Google Drive フォルダ経由で本文（ウェブページ保存、17.8 KB）とスクリーンショット10枚を提供した。スクリーンショットの表示日時（2026-06-25 1:46）が status ID から復元した日時と一致する。本文を精読した。ページ保存には引用投稿など本人の文章でない部分が混在するため、引用は本人の文章部分からのみ行う。X 原文との直接照合はできていない。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-organic-architecture-user-copy",
-   "grade": 1,
-   "type": "本人の X 長文記事（ユーザー提供の写し）",
-   "title": "organic architecture",
-   "url": "https://x.com/poteto/status/2078527882499150286",
-   "note": "2026-10-29 にユーザーがテキストとスクリーンショット2枚を提供した（URL ファイルは無し）。個別 URL は第三者統合記事（barnabyrobson-on-pstack）のリンクから特定し、status ID の復元日時（2026-07-19 02:10 JST）がスクリーンショットの「最終更新」表示と分単位で一致した。本文はスクリーンショットと一致し、2026-08-21 の gardener 投稿が本記事を引用していることも同一性の傍証になる。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-grok-bot-launch-user-copy",
-   "grade": 1,
-   "type": "本人の X 投稿（ユーザー提供の写し）",
-   "title": "Grok Bot ローンチ告知（Dune へのリファクタリング）",
-   "url": "https://x.com/poteto/status/2087227636590465030",
-   "note": "2026-10-29 にユーザーがテキストとスクリーンショット2枚を提供した。本文はスクリーンショットと一致する。status ID の復元日時（2026-08-12 02:20 JST）は、引用されている @bot の告知（8月12日）と整合する。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-gardener-user-copy",
-   "grade": 1,
-   "type": "本人の X 投稿（ユーザー提供の写し）",
-   "title": "every team needs a gardener",
-   "url": "https://x.com/poteto/status/2090546476464451907",
-   "note": "2026-10-29 にユーザーがテキストとスクリーンショット2枚を提供した。本文はスクリーンショットと一致する。status ID の復元日時は 2026-08-21 06:08 JST（第三者一覧の 2026-08-20 は UTC 表記）。本投稿は organic architecture（2026-07-19）を引用している。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-comments-ban-user-copy",
-   "grade": 1,
-   "type": "本人の X 返信（ユーザー提供の写し）",
-   "title": "Grok Bot のコードベースでのコメント禁止（Jamon Holmgren への返信）",
-   "url": "https://x.com/poteto/status/2093151162333880463",
-   "note": "2026-10-29 にユーザーがテキストとスクリーンショット1枚を提供した。スクリーンショットの表示日時（2026-08-28 10:38）が status ID の復元日時と完全一致する。本文中でリンクされた no-comments スキルが cursor/plugins に実在することを 2026-10-30 に GitHub API で確認した。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-evals-qa-user-copy",
-   "grade": 1,
-   "type": "本人の X 返信（ユーザー提供の写し）",
-   "title": "pstack への質問への回答（モデル選択と eval）",
-   "url": "https://x.com/poteto/status/2098641104480678281",
-   "note": "2026-10-29 にユーザーがテキストとスクリーンショット2枚を提供した。本人の募集投稿「what questions do you have about pstack?」（2026-09-12）への Richard Berry の3問に対する回答で、スクリーンショットの日付表示（9月12日）が status ID の復元日時（2026-09-12 14:13 JST）と一致する。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-pskinnertech-reply-user-copy",
-   "grade": 1,
-   "type": "本人の X 返信（ユーザー提供の写し）",
-   "title": "型システムとエージェントの並行性（Patrick Skinner のスレッドへの返信）",
-   "url": "https://x.com/poteto/status/2106914608745427204",
-   "note": "2026-10-29 にユーザーがテキストとスクリーンショット2枚を提供した。スクリーンショットの表示日時（2026-10-05 10:09）が status ID の復元日時と完全一致する。同フォルダにあったブログ記事の保存は既知の no.lol 記事「Type Narrowing in TypeScript」で、新規性はない。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-first-mile-user-copy",
-   "grade": 1,
-   "type": "本人の X 長文投稿（ユーザー提供の写し）",
-   "title": "First mile and last mile（Grok Bot の使い方と毎日のループ）",
-   "url": "https://x.com/poteto/status/2107510472601985336",
-   "note": "2026-10-29 にユーザーがテキストとスクリーンショット2枚を提供した。本文はスクリーンショットと一致する。status ID の復元日時は 2026-10-07 01:37 JST（第三者一覧の 2026-10-06 は UTC 表記）。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-volume-user-copy",
-   "grade": 1,
-   "type": "本人の X 長文投稿（ユーザー提供の写し）",
-   "title": "volume does matter",
-   "url": "https://x.com/poteto/status/2108290818746528017",
-   "note": "2026-10-29 にユーザーがテキストとスクリーンショット3枚を提供した。本文はスクリーンショットと一致する。status ID の復元日時は 2026-10-09 05:17 JST（第三者一覧の 2026-10-08 は UTC 表記）。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-trust-hierarchy-user-copy",
-   "grade": 1,
-   "type": "本人の X 長文投稿（ユーザー提供の写し）",
-   "title": "how do you trust your agents' work more?（信頼の4層）",
-   "url": "https://x.com/poteto/status/2111133080526495985",
-   "note": "2026-10-29 にユーザーがテキストとスクリーンショット2枚と添付画像1枚を提供した。本文はスクリーンショットと一致する。status ID の復元日時は 2026-10-17 01:32 JST。本文の一部にはエージェントへの指示として読める手順部分が含まれており、安全チェックでも警告されたため、その部分は転記・実行の対象にせず、主張の骨格（信頼の4層）のみを記録した。原文ファイルは Drive とローカルに保持されている。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-ecommartinez-session-user-copy",
-   "title": "スタジオセッション録画（@ecommartinez の再編集コピー、ユーザー提供の写し）",
-   "type": "講演・セッション録画（動画、ユーザー提供の写し）",
-   "url": "https://drive.google.com/drive/folders/1jkzoIcSACkNwLVMHJJBv8k63YR4sRIvl",
-   "grade": 1,
-   "note": "2026-10-30 にフレーム確認で同定。SpaceXAI のスタジオで本人が自らの資料を画面共有しながら解説する約57分のセッション録画。第三者 @ecommartinez が字幕を焼き込んで再編集したコピーで、原典のイベント名・日付は未特定（oq-018）。内容は本人の発言そのものであるため格付け1（yt-session の2件と同じ扱い）。投稿元の X の URL は写しに含まれず不明のため、受け渡しフォルダの URL を出所として記録する。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-correction-hierarchy-direct",
-   "title": "Correction hierarchy（本人の X 投稿、直接確認）",
-   "type": "本人の X 投稿（直接確認）",
-   "url": "https://x.com/poteto/status/2089067865098113024",
-   "grade": 1,
-   "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-08-17 04:12 JST 表示の単独投稿。エージェントへの介入を不要化する是正の階層（アーキテクチャとデータ構造／lint と CI／スキル／人間のレビュー）。oq-017 の原文取得が完了した。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-sandcastle-direct",
-   "title": "Sandcastle（release manager Team Bot）（本人の X 投稿、直接確認）",
-   "type": "本人の X 投稿（直接確認）",
-   "url": "https://x.com/poteto/status/2107527180263829827",
-   "grade": 1,
-   "note": "2026-10-30 に Muse 専用アカウントでログインして直接確認。2026-10-07 02:43 JST 表示の単独投稿（自己返信で検証スキルと pstack への誘導あり）。Team Bot の sandcastle（release manager）と poteto（engineer bot）によるリリース・QA 自動化の手順を開示。oq-017 の原文取得が完了した。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-comments-reason-direct",
-   "title": "コメント禁止の理由（本人の X 返信、直接確認）",
-   "type": "本人の X 返信（直接確認）",
-   "url": "https://x.com/poteto/status/2115644484226777581",
-   "grade": 1,
-   "note": "2026-10-30 に直接確認。2026-10-29 12:18 JST 表示、@erikdunteman への返信。コードベースでコメントを禁止した理由（エージェントがコメントで安易なハックを正当化し拡散する）を本人が説明した一次発言。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-comments-exceptions-direct",
-   "title": "コメント禁止の例外（本人の X 返信、直接確認）",
-   "type": "本人の X 返信（直接確認）",
-   "url": "https://x.com/poteto/status/2115664844863201667",
-   "grade": 1,
-   "note": "2026-10-30 に直接確認。2026-10-29 13:39 JST 表示の返信。コメント禁止の例外として、上流の issue・RFC 等への URL を含むものと、法律・ライセンス関係は許容されると説明。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-statechart-direct",
-   "title": "/statechart スキル安定版の告知（pstack v0.15.36）（本人の X 投稿、直接確認）",
-   "type": "本人の X 投稿（直接確認）",
-   "url": "https://x.com/poteto/status/2115880102601101414",
-   "grade": 1,
-   "note": "2026-10-30 に直接確認。2026-10-30 03:55 JST 表示の単独投稿。pstack v0.15.36 で /statechart スキルが安定版になったとの告知（小さな TLC コンパイラを内蔵し、mermaid 記法へ出力）。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-pstack-distribution-direct",
-   "title": "pstack のプラグイン設計の理由（本人の X 返信、直接確認）",
-   "type": "本人の X 返信（直接確認）",
-   "url": "https://x.com/poteto/status/2115500996659122327",
-   "grade": 1,
-   "note": "2026-10-30 に直接確認。2026-10-29 02:48 JST 表示、@MelkeyDev への返信。pstack をプラグイン形式にした理由（配布と更新のしやすさ、組み合わせて使う前提）を説明。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-tibot-direct",
-   "title": "X アカウント管理ボット tibot の共有（本人の X 投稿、直接確認）",
-   "type": "本人の X 投稿（直接確認）",
-   "url": "https://x.com/poteto/status/2115205951649423585",
-   "grade": 1,
-   "note": "2026-10-30 に直接確認。2026-10-28 07:16 JST 表示。自分の X アカウント運用を補助する Team Bot「tibot」の公開（メンション監視、日次ダイジェスト、荒らしの自動ブロック、投稿は代行しない）。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-team-prs-direct",
-   "title": "Grok Bot チームの出荷ペース（本人の X 投稿、直接確認）",
-   "type": "本人の X 投稿（直接確認）",
-   "url": "https://x.com/poteto/status/2115133011352240581",
-   "grade": 1,
-   "note": "2026-10-30 に直接確認。2026-10-28 02:26 JST 表示。エンジニア・デザイナー・PM 全員が1日に複数百件の PR を出すというチーム全体の数字と、エージェントに優しいコードへの投資を述べる。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-yminsky-talk-direct",
-   "title": "@yminsky の講演の要点まとめ（本人の X 投稿、直接確認）",
-   "type": "本人の X 投稿（直接確認）",
-   "url": "https://x.com/poteto/status/2114626630429913383",
-   "grade": 1,
-   "note": "2026-10-30 に直接確認。2026-10-26 16:54 JST 表示。Ron Minsky（Jane Street）の講演「Now more than ever: building reliable software in the age of agents」（Bug Bash 2026）の要点を本人がまとめて共有したもの。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-fv-maturity-direct",
-   "title": "形式検証言語の成熟度（本人の X 返信、直接確認）",
-   "type": "本人の X 返信（直接確認）",
-   "url": "https://x.com/poteto/status/2114613597515190666",
-   "grade": 1,
-   "note": "2026-10-30 に直接確認。2026-10-26 16:02 JST 表示、@enrub_en への返信。本番投入に近い厳密で検証可能な言語は Rust + Verus が最も近い、という本人の見立て。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-bots-collaborate-direct",
-   "title": "ボット同士の協働（本人の X 投稿、直接確認）",
-   "type": "本人の X 投稿（直接確認）",
-   "url": "https://x.com/poteto/status/2114071326411690209",
-   "grade": 1,
-   "note": "2026-10-30 に直接確認。2026-10-25 表示。自分のボット同士を協働させるのが好きだという投稿（Slack のスクリーンショット付き）。2026-10-29 の @nathanbarry への返信（status 2115492618931151002）でも、Team Bot を Slack へ追加でき、ボット同士が協働できると説明している。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-pstack-simplification-direct",
-   "title": "pstack の継続的な簡素化（本人の X 返信、直接確認）",
-   "type": "本人の X 返信（直接確認）",
-   "url": "https://x.com/poteto/status/2114099131845423142",
-   "grade": 1,
-   "note": "2026-10-30 に直接確認。2026-10-25 表示、@PawelJLisowski への返信。モデルが賢くなるほど指示は少なくて済み、スキルは最終的に保存済みプロンプト程度まで縮むと予想する。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-cursor-projects-27-direct",
-   "title": "Cursor Projects を27個運用（本人の X 返信、直接確認）",
-   "type": "本人の X 返信（直接確認）",
-   "url": "https://x.com/poteto/status/2113802710248288641",
-   "grade": 1,
-   "note": "2026-10-30 に直接確認。2026-10-24 10:20 JST 表示、@JackEllis への返信。Cursor Projects を27個運用していると回答した数字の自己申告。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-create-fv-skill-direct",
-   "title": "/create-formal-verification-skill の発表（pstack v0.15.27）（本人の X 投稿、直接確認）",
-   "type": "本人の X 投稿（直接確認）",
-   "url": "https://x.com/poteto/status/2111926622278521253",
-   "grade": 1,
-   "note": "2026-10-30 に直接確認。2026-10-19 06:05 JST 表示。形式的検証のスイートを生成するメタスキル /create-formal-verification-skill の発表（TLA+、Rust の kani、Bend への言及）。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-agent-ui-poll-direct",
-   "title": "エージェント UI の将来に関する考察（本人の X 投稿、直接確認）",
-   "type": "本人の X 投稿（直接確認）",
-   "url": "https://x.com/poteto/status/2111911178503082422",
-   "grade": 1,
-   "note": "2026-10-30 に直接確認。2026-10-19 05:03 JST 表示。自身の投票「is chat the final form of agent ui?」（約70%が no）への考察。エージェントを心の拡張と見る立場と、独立した存在と見る立場の対比。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-statechart-method-direct",
-   "title": "statechart と TLA+ でバグを探す手法（本人の X 投稿、直接確認）",
-   "type": "本人の X 投稿（直接確認）",
-   "url": "https://x.com/poteto/status/2112736749281759566",
-   "grade": 1,
-   "note": "2026-10-30 に直接確認。2026-10-21 11:44 JST 表示。エージェントに statechart を描かせ、/create-formal-verification-skill と TLA+ でバグを見つける手法の投稿。2026-10-30 の /statechart 安定版告知の前史にあたる。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "yt-yminsky-bugbash",
-   "title": "Ron Minsky 講演「Now more than ever: building reliable software in the age of agents」（Bug Bash 2026、YouTube）",
-   "type": "講演録画（動画）",
-   "url": "https://www.youtube.com/watch?v=rUYP4C29yCw",
-   "grade": 1,
-   "note": "2026-10-30 に実在を確認。Lauren Tan が 2026-10-26 の投稿で要点をまとめた講演そのもの。題名と話者（Jane Street の Ron Minsky）は BugBash 2026 公式アジェンダ（antithesis.com）とも一致する。彼女の要約の各点（型はフィードバック、expect tests、形式的検証）は書き起こし要約の主題とも大筋で一致する。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-excel-finance-direct",
-   "title": "Excel がプログラミングの入口だったこと、金融インターンと転向についての返信群（2026-10-26）",
-   "type": "本人の X 返信（直接確認）",
-   "url": "https://x.com/poteto/status/2114595621151944816",
-   "grade": 1,
-   "note": "2026-10-30 に本人のアカウントで直接確認した返信3件（status 2114595621151944816、2114600632703459740、2114604317089177622）。経歴の小片。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-grokbot-cost-direct",
-   "title": "Grok Bot のコストの主因は routines である旨の返信（2026-10-23）",
-   "type": "本人の X 返信（直接確認）",
-   "url": "https://x.com/poteto/status/2113479806952276140",
-   "grade": 1,
-   "note": "2026-10-30 に本人のアカウントで直接確認。コスト対策として高額なルーチンの確認とボット間メッセージの削減に言及。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-fv-sync-direct",
-   "title": "形式検証の革新とコード／仕様の同期についての返信（2026-10-23）",
-   "type": "本人の X 返信（直接確認）",
-   "url": "https://x.com/poteto/status/2113440410442072232",
-   "grade": 1,
-   "note": "2026-10-30 に本人のアカウントで直接確認。@aidenybai への返信。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-statechart-teaser-direct",
-   "title": "statechart のコンパニオンスキルの予告（2026-10-23）",
-   "type": "本人の X 投稿（直接確認）",
-   "url": "https://x.com/poteto/status/2113398433977659654",
-   "grade": 1,
-   "note": "2026-10-30 に本人のアカウントで直接確認。statechart の描画と仕様照合を行うコンパニオンスキル（Pele 使用）の予告。2026-10-30 の /statechart 安定版告知の前史。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "blog-this-time-is-different",
-   "title": "ブログ記事「This Time Is Different」（no.lol、2020-05-12）",
-   "type": "本人のブログ記事",
-   "url": "https://www.no.lol/2020-05-11-this-time-is-different/",
-   "grade": 1,
-   "note": "発行日はサイトの RSS フィードの pubDate（2020-05-12 00:17:26 GMT）で確認。URL スラッグの日付（2020-05-11）とずれる。記事内のリンクは data/blog-ledger.jsonl に記録。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "blog-does-it-spark-joy",
-   "title": "ブログ記事「Does It Spark Joy?」（no.lol、2020-02-17）",
-   "type": "本人のブログ記事",
-   "url": "https://www.no.lol/2020-01-17-does-it-spark-joy/",
-   "grade": 1,
-   "note": "発行日はサイトの RSS フィードの pubDate（2020-02-17 20:29:57 GMT）で確認。URL スラッグの日付（2020-01-17）とずれる。記事内のリンクは data/blog-ledger.jsonl に記録。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "blog-type-narrowing",
-   "title": "ブログ記事「Type Narrowing in TypeScript」（no.lol、2019-12-28）",
-   "type": "本人のブログ記事",
-   "url": "https://www.no.lol/2019-12-27-type-narrowing/",
-   "grade": 1,
-   "note": "発行日はサイトの RSS フィードの pubDate（2019-12-28 04:15:24 GMT）で確認。URL スラッグの日付（2019-12-27）とずれる。本人が 2026-10-05 の X 返信でこの記事へリンクしている。記事内のリンクは data/blog-ledger.jsonl に記録。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-comments-original-direct",
-   "title": "コメント禁止の元投稿「ban and delete most if not all code comments!」（本人の X 投稿、直接確認）",
-   "type": "本人のX投稿（直接確認）",
-   "url": "https://x.com/poteto/status/2110149626133438732",
-   "grade": 1,
-   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-comments-vision-direct",
-   "title": "散文から決定論への移行というビジョン（@zeeg への返信、直接確認）",
-   "type": "本人のX返信（直接確認）",
-   "url": "https://x.com/poteto/status/2110166571335455209",
-   "grade": 1,
-   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-comments-cluster-direct",
-   "title": "コメント論の要約（陳腐化・回避策・強制力・トークン）（@wangzhr4 への返信、直接確認）",
-   "type": "本人のX返信（直接確認）",
-   "url": "https://x.com/poteto/status/2110214216783401042",
-   "grade": 1,
-   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-comments-lint-reply-direct",
-   "title": "アーキテクチャ規則の lint 化・型の一意化、API drift と codegen（@CanadianOddity への返信、直接確認）",
-   "type": "本人のX返信（直接確認）",
-   "url": "https://x.com/poteto/status/2110205947079721252",
-   "grade": 1,
-   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-refactor-agent-era-direct",
-   "title": "高性能エージェント時代のリファクタリング（@SuperIronBob への返信、直接確認）",
-   "type": "本人のX返信（直接確認）",
-   "url": "https://x.com/poteto/status/2110229209130086668",
-   "grade": 1,
-   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-comments-unenforceable-direct",
-   "title": "コメントの非強制性と lint・API 削除の優位（2026-10-15、直接確認）",
-   "type": "本人のX返信（直接確認）",
-   "url": "https://x.com/poteto/status/2110635971884802049",
-   "grade": 1,
-   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-comments-audit-prompt-direct",
-   "title": "コメント監査プロンプトの案内（自身の元投稿への自己返信、2026-10-16、直接確認）",
-   "type": "本人のX返信（直接確認）",
-   "url": "https://x.com/poteto/status/2110758788525621282",
-   "grade": 1,
-   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-in-your-own-words-direct",
-   "title": "pstack 0.15.23 の新スキル /in-your-own-words の発表（本人の X 投稿、直接確認）",
-   "type": "本人のX投稿（直接確認）",
-   "url": "https://x.com/poteto/status/2110047236369547621",
-   "grade": 1,
-   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-verification-skill-wip-direct",
-   "title": "新しい verification skill を開発中だとする表明（2026-10-18、直接確認）",
-   "type": "本人のX投稿（直接確認）",
-   "url": "https://x.com/poteto/status/2111596610836955561",
-   "grade": 1,
-   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-pstack-principles-direct",
-   "title": "pstack の工学原則（簡潔なスキルと原則の索引）（2026-10-15、直接確認）",
-   "type": "本人のX投稿（直接確認）",
-   "url": "https://x.com/poteto/status/2110496830429839869",
-   "grade": 1,
-   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-guide-principles-direct",
-   "title": "原則ガイド 08-principles への案内（@dkfiander への返信、直接確認）",
-   "type": "本人のX返信（直接確認）",
-   "url": "https://x.com/poteto/status/2110498927829238110",
-   "grade": 1,
-   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-disable-invocation-direct",
-   "title": "全スキルの disable-model-invocation 既定と /poteto-mode の使い方（@osaka_87 への返信、直接確認）",
-   "type": "本人のX返信（直接確認）",
-   "url": "https://x.com/poteto/status/2110535901600481520",
-   "grade": 1,
-   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-pstack-mix-match-direct",
-   "title": "pstack スキルの併用と自動注入なしの設計（@DomAtSiteSage への返信、2026-10-16、直接確認）",
-   "type": "本人のX返信（直接確認）",
-   "url": "https://x.com/poteto/status/2110760668987322408",
-   "grade": 1,
-   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-skills-workflow-direct",
-   "title": "スキルはワークフローを記述したもの（/arena の例）（@NickADobos への返信、直接確認）",
-   "type": "本人のX返信（直接確認）",
-   "url": "https://x.com/poteto/status/2110502000437924249",
-   "grade": 1,
-   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-skills-cost-direct",
-   "title": "スキルの柔軟性と pstack のコストの出所（@taylorhbuilds への返信、直接確認）",
-   "type": "本人のX返信（直接確認）",
-   "url": "https://x.com/poteto/status/2110498629307990461",
-   "grade": 1,
-   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-skills-ablation-direct",
-   "title": "スキルの継続的な調整と不要な節の除去（ablation）（直接確認）",
-   "type": "本人のX返信（直接確認）",
-   "url": "https://x.com/poteto/status/2110415199962612120",
-   "grade": 1,
-   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-poteto-mode-habit-direct",
-   "title": "エージェントを /poteto-mode に置く運用習慣（直接確認）",
-   "type": "本人のX返信（直接確認）",
-   "url": "https://x.com/poteto/status/2110504678048014571",
-   "grade": 1,
-   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-local-workers-direct",
-   "title": "coordinator にローカルワーカーだけを spawn させる指定（直接確認）",
-   "type": "本人のX返信（直接確認）",
-   "url": "https://x.com/poteto/status/2110245700256850156",
-   "grade": 1,
-   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-pstack-tutorial-direct",
-   "title": "pstack 紹介と10秒チュートリアル（2026-10-16、直接確認）",
-   "type": "本人のX投稿（直接確認）",
-   "url": "https://x.com/poteto/status/2110757066709356851",
-   "grade": 1,
-   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-plugin-submissions-direct",
-   "title": "Grok Bot プラグインの投稿受付の案内（2026-10-16、直接確認）",
-   "type": "本人のX投稿（直接確認）",
-   "url": "https://x.com/poteto/status/2110840796954202186",
-   "grade": 1,
-   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-grokbot-communities-direct",
-   "title": "Grok Bot X Communities の参加募集（本人の X 投稿、直接確認）",
-   "type": "本人のX投稿（直接確認）",
-   "url": "https://x.com/poteto/status/2110029484758028732",
-   "grade": 1,
-   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-bot-mail-direct",
-   "title": "ボット間メールとマルチプレイヤー Grok Bot の用途（本人の X 投稿、直接確認）",
-   "type": "本人のX投稿（直接確認）",
-   "url": "https://x.com/poteto/status/2110192382096679248",
-   "grade": 1,
-   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-tibot-bugreport-direct",
-   "title": "tibot へのバグ報告メールの案内（自身への返信、直接確認）",
-   "type": "本人のX返信（直接確認）",
-   "url": "https://x.com/poteto/status/2110192878379278662",
-   "grade": 1,
-   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-opinions-future-direct",
-   "title": "創作の摩擦と参入障壁についての意見（カメラの例）（@kunchenguid への返信、直接確認）",
-   "type": "本人のX返信（直接確認）",
-   "url": "https://x.com/poteto/status/2110467183180730856",
-   "grade": 1,
-   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-opinions-3dprinting-direct",
-   "title": "将来と3Dプリントについての意見（@kunchenguid への返信、直接確認）",
-   "type": "本人のX返信（直接確認）",
-   "url": "https://x.com/poteto/status/2110463759005446651",
-   "grade": 1,
-   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-last-question-direct",
-   "title": "Asimov『The Last Question』の全文ページの紹介（2026-10-16、直接確認）",
-   "type": "本人のX返信（直接確認）",
-   "url": "https://x.com/poteto/status/2110815525781819764",
-   "grade": 1,
-   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-agent-ui-poll-post-direct",
-   "title": "投票「is chat the final form of agent ui?」の実施（2026-10-17、直接確認）",
-   "type": "本人のX投稿（直接確認）",
-   "url": "https://x.com/poteto/status/2111321176769442251",
-   "grade": 1,
-   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-prose-deterministic-direct",
-   "title": "散文を決定論的にすることの意義（@JoshARosen への返信、2026-10-17、直接確認）",
-   "type": "本人のX返信（直接確認）",
-   "url": "https://x.com/poteto/status/2111211085575716902",
-   "grade": 1,
-   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
-   "verified_on": "2026-10-30"
-  },
-  {
-   "id": "x-first-bot-benny-direct",
-   "title": "最初のボットの名前は Benny だったとする訂正（2026-10-18、直接確認）",
-   "type": "本人のX返信（直接確認）",
-   "url": "https://x.com/poteto/status/2111506381551566951",
-   "grade": 1,
-   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
-   "verified_on": "2026-10-30"
-  }
- ],
- "updated": "2026-10-30"
+  "description": "ローレン・タン調査の情報源一覧。このファイルが単一の正であり、時系列記録（docs/timeline.md）からは id で参照する。格付け（grade）の定義の正は README.md の「信頼性の格付け」。各エントリは実在を確認できたものだけを入れる。",
+  "sources": [
+    {
+      "grade": 1,
+      "id": "x-poteto",
+      "note": "本人の一次発信の中心。自己紹介に経歴（grok bot @SpaceXAI、react compiler core team、prev cursor, meta, netflix）、所在地 OC、利用開始 2014-09、投稿数 7,848 件（確認時点）。未ログインではプロフィール概要と直近数件の冒頭しか読めない（2026-10-29 実測）ため、遡り調査にはログインが要る。",
+      "title": "Lauren Tan（@poteto）X プロフィール",
+      "type": "本人のX",
+      "url": "https://x.com/poteto",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 1,
+      "id": "x-pinned-talk-2026-09",
+      "note": "2026-09-22 にプロフィール上で固定表示を確認。講演は Grok Bot Galaxy のライブ配信として実施されたもの。個別 URL は、Hacker News の提出レコード（2026-09-22）経由で status ID 2102050467505430555 を特定し、ID から復元した投稿日時（2026-09-22 00:01 JST）が固定表示の確認日と一致する（oq-004）。講演タイトルは 2,500 件だが、講演内では約 2,000 件と発言しており、差の内訳は oq-001 で追う。",
+      "title": "固定投稿: here's how i shipped 2,500 PRs last month to production（講演動画 38:02）",
+      "type": "本人のX（固定投稿・講演動画）",
+      "url": "https://x.com/poteto/status/2102050467505430555",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 1,
+      "id": "github-poteto",
+      "note": "GitHub API で実在確認（login: poteto、表示名 lauren、bio: Software Engineer @xai-org & @react compiler core team、所在地 socal、公開リポジトリ 85 件、アカウント作成 2012-01-30）。blog 欄は空。活動の裏付け（主張に対する独立した確認）の取得先としても使う。",
+      "title": "poteto（lauren）GitHub プロフィール",
+      "type": "本人のGitHub",
+      "url": "https://github.com/poteto",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 1,
+      "id": "blog-no-lol",
+      "note": "2014-09 開始の本人のブログ。記事ページの表記「A blog by Lauren Tan」で本人のサイトであることを確認。2026-10-29 に記事一覧（全33件、最古 2014-09-25、最新 2020-05-12）を確認し、最新記事「This Time Is Different」と「Does It Spark Joy?」「Type Narrowing in TypeScript」の本文を精読した。2020-05-12 以降の新規記事は確認できず、トップページの自己紹介も Facebook 在籍時点の記述のまま（oq-003 のブログ現況は解決済み）。初期の筆名 sugarpirate での文章の所在は oq-007 で追う。",
+      "title": "no.lol — A blog by Lauren Tan",
+      "type": "本人のサイト・ブログ",
+      "url": "https://www.no.lol/",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 1,
+      "id": "yt-matt-pocock-live",
+      "note": "Matt Pocock による対談の録画（2026-10-03 ライブ配信）。本人の発言を直接収録している。2026-10-29 に音声の聴き取りで内容を確認した（文字起こし本文は取得できず、約23〜34分と57〜60分は未確認）。PR 件数について本人の使い分け（2,500件＝先月の実績、2,000件＝概数）を確認（oq-001）。",
+      "title": "LIVE: Poteto (creator of pstack) on shipping 1,000's of PR's a month at SpaceX",
+      "type": "インタビュー（動画）",
+      "url": "https://www.youtube.com/watch?v=MN9dGgmLyso",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 1,
+      "id": "yt-session-ojP3Mabj75E",
+      "note": "同一講演の再編集（掲載は第三者チャンネル「Get into AI」）。2026-10-29 に音声をサンプリング確認し、話者が本人とみられること、講演の骨子、本人が述べた数字（先月1,000件の PR 等）を確認した。タイトルと説明文は掲載チャンネル側の記述であり、本人の言葉として扱わない。原典（イベント公式録画）は未確認（oq-006）。",
+      "title": "SpaceX AI Engineer Lauren Tan Explains How to Build an AI Agent That Actually Makes Money",
+      "type": "講演・ワークショップ録画（動画）",
+      "url": "https://www.youtube.com/watch?v=ojP3Mabj75E",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 1,
+      "id": "yt-session-PcO998TSzIs",
+      "note": "yt-session-ojP3Mabj75E と同一講演の別編集（掲載は第三者チャンネル「Ai insider」）。2026-10-29 に音声をサンプリング確認した。「21+」はタイトル・説明文だけの数字で、確認範囲の音声では本人の発言として確認できなかった。原典（イベント公式録画）は未確認（oq-006）。",
+      "title": "Lauren Tan Reveals How to Build a 21+ Agent GrokBot Team",
+      "type": "講演・ワークショップ録画（動画）",
+      "url": "https://www.youtube.com/watch?v=PcO998TSzIs",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 1,
+      "id": "changelog-interview-386",
+      "note": "2020-03-18 公開（収録 2020-03-06）。Netflix のエンジニアリングマネージャーを辞してエンジニアに戻る決断についての本人の語り。ブログ記事「Does It Spark Joy?」（2020-02-17）が題材。公式ページに全文書き起こしがあり、2026-10-29 に精読した（番組内で Facebook への移籍を本人が公表）。DEV 上の Changelog 公式転載（https://dev.to/changelog/engineer-to-manager-and-back-again）でも実在確認。",
+      "title": "The Changelog #386: Engineer to manager and back again",
+      "type": "インタビュー（ポッドキャスト）",
+      "url": "https://changelog.com/podcast/386",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 1,
+      "id": "github-cursor-plugins-pstack",
+      "note": "pstack の原典。本人の個人アカウントではなく、Cursor 公式プラグインリポジトリ cursor/plugins の pstack ディレクトリで公開されている（MIT ライセンス）。本人執筆の README に、入口スキル /poteto-mode、プレイブック 23 種、スキル群、原則（principles）24 件、サブエージェント 2 種（poteto-agent、Comment Sicko）、benny automation pack の説明がある。2026-10-29 に README 全文を確認。README は更新され続けており、記述は確認時点の状態。oq-005 の根拠。加えて 2026-10-29 にガイド文書全10章＋索引（pstack/docs/guide/）を精読した。要点は timeline の 2026-09-01 の項目に記録。",
+      "title": "cursor/plugins — pstack（Lauren Tan 著）",
+      "type": "本人のGitHub（Cursor 公式プラグインリポジトリ内）",
+      "url": "https://github.com/cursor/plugins/tree/main/pstack",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 1,
+      "id": "github-poteto-noodle",
+      "note": "2026-02-22 作成（2026-02-22T03:30:41Z）。スキルベースのエージェント・オーケストレーションを Go で実装。スター 564、コミット 1,412、最終更新 2026-03-19（いずれも 2026-10-29 時点）。pstack との関係は README から読み取れず、oq-009 で追う。",
+      "title": "poteto/noodle — Orchestrate agents using skills",
+      "type": "本人のGitHub",
+      "url": "https://github.com/poteto/noodle",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 1,
+      "id": "github-poteto-brainmaxxing",
+      "note": "2026-02-27 作成（2026-02-27T06:34:07Z）。Claude Code 向けの永続メモリ（Markdown 保管庫）と自己改善ループ。工学原則 16 件とスキル 6 件を含む。スター 347（2026-10-29 時点）。",
+      "title": "poteto/brainmaxxing — stupid simple persistent memory and skill improvement",
+      "type": "本人のGitHub",
+      "url": "https://github.com/poteto/brainmaxxing",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 1,
+      "id": "github-poteto-how",
+      "note": "2026-04-14 作成（2026-04-14T19:37:58Z、JST では 2026-04-15）。コードベースの仕組みを説明する Cursor スキル /how の単独公開（pstack にも同名スキルを収録）。スター 931（2026-10-29 時点）。",
+      "title": "poteto/how — skill for explaining architecture",
+      "type": "本人のGitHub",
+      "url": "https://github.com/poteto/how",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 1,
+      "id": "github-poteto-verification-skill-example",
+      "note": "2026-07-30 作成（2026-07-30T20:07:47Z、JST では 2026-07-31）。架空のアプリ「Atlas / Harbor Labs」を題材に大幅にフィクション化した、プロジェクトローカルの検証スキルと機能マップの実例（本人がその旨を明記）。スター 177（2026-10-29 時点）。",
+      "title": "poteto/verification-skill-example — project-local verification skill + feature map の実例",
+      "type": "本人のGitHub",
+      "url": "https://github.com/poteto/verification-skill-example",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 1,
+      "id": "github-poteto-hiring-without-whiteboards",
+      "note": "2017-03-15 作成（2017-03-15T05:09:01Z）。ホワイトボード面接を行わない企業のリスト。スター 52,965、コミット 2,176（2026-10-29 時点）で、本人の個人リポジトリで最大のスター数。プロフィールのピン留めにも入っている。",
+      "title": "poteto/hiring-without-whiteboards — Companies that don't have a broken hiring process",
+      "type": "本人のGitHub",
+      "url": "https://github.com/poteto/hiring-without-whiteboards",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 3,
+      "id": "yt-clip-6hxp0SpGxz8",
+      "note": "講演・ワークショップの再編集とみられる第三者チャンネルの動画。手がかり専用とし、主張の単独根拠にしない。",
+      "title": "Lauren Tan Reveals How 30+ AI Agents Ship PRs While You Sleep",
+      "type": "第三者解説（動画）",
+      "url": "https://www.youtube.com/watch?v=6hxp0SpGxz8",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 3,
+      "id": "yt-clip-JpZvKcq_OPQ",
+      "note": "講演の再編集とみられる第三者チャンネルの動画。手がかり専用とし、主張の単独根拠にしない。",
+      "title": "Lauren Tan Reveals the Trust Curve Behind 1,000 AI-Merged PRs",
+      "type": "第三者解説（動画）",
+      "url": "https://www.youtube.com/watch?v=JpZvKcq_OPQ",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 3,
+      "id": "yt-commentary-tZbGWRdlkIs",
+      "note": "本人の講演映像を使った第三者の解説動画。講演そのもの（x-pinned-talk-2026-09）へのポインタを含むため手がかりとして有用だが、主張の単独根拠にしない。",
+      "title": "How a SpaceX AI Engineer Ships 2,000 PRs a Month",
+      "type": "第三者解説（動画）",
+      "url": "https://www.youtube.com/watch?v=tZbGWRdlkIs",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 3,
+      "id": "redreamality-trust-first",
+      "note": "2026-09 の講演の詳細な解説記事。講演内容の当たりを付ける手がかりとして使う。主張の根拠は講演そのもの（一次情報）で取る。",
+      "title": "Trust First, Then Parallel: What Lauren Tan's Talk Actually Argues",
+      "type": "第三者解説（記事）",
+      "url": "https://redreamality.com/blog/lauren-tan-poteto-trust-before-parallel/",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 3,
+      "id": "atlasnote-pstack",
+      "note": "Matt Pocock との対談（yt-matt-pocock-live）の要約記事。2,500 件の内訳（保守・リファクタリング・コードのガーデニングを含む本人の申告）への言及があるが、単独根拠にせず対談そのもので確認する。",
+      "title": "Poteto's 2,500 PRs: Building AI Agents That Verify Their Work",
+      "type": "第三者解説（記事）",
+      "url": "https://atlasnote.ai/en/articles/poteto-pstack-ai-agent-verification",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 3,
+      "id": "grokipedia-lauren-tan",
+      "note": "経歴・著作・出演の索引として有用だが、編集主体が不透明なため主張の単独根拠にしない。出典リンクの掘り起こしに使う。",
+      "title": "Lauren Tan (software engineer) — Grokipedia",
+      "type": "第三者解説（人物データベース）",
+      "url": "https://grokipedia.com/page/Lauren_Tan_software_engineer",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 1,
+      "id": "speakerdeck-poteto",
+      "note": "本人のスピーカー紹介 Gist（gist-speaker-profile）から本人がリンクしており、本人アカウントと確認した。講演スライドのデッキ17件を掲載（EmberConf 2015–2017、TSConf 2019、DotJS 2018、EmberFest 2017、CodeEurope 2017、ElixirConf 2016、EmberCamp 2016 等）。2026-10-29 にプロフィールとデッキ一覧を確認。",
+      "title": "Lauren Tan（@poteto）Speaker Deck プロフィール",
+      "type": "本人のスライド置き場（Speaker Deck）",
+      "url": "https://speakerdeck.com/poteto",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 1,
+      "id": "gist-speaker-profile",
+      "note": "本人が作成した講演者向けプロフィール。登壇歴（2015–2019年、>15 talks）、スライド（speakerdeck.com/poteto）と講演動画一覧へのリンク（bit.ly/talks-by-lauren-tan、遷移先は未確認＝oq-016）、出演ポッドキャストの一覧（Front End Happy Hour、Hanselminutes、EmberWeekend、ElixirFountain）を本人が記載している。Netflix 在籍時点の記述。2026-10-29 に全文を確認。",
+      "title": "スピーカー紹介（GitHub Gist、本人作成）",
+      "type": "本人のプロフィール（GitHub Gist）",
+      "url": "https://gist.github.com/poteto/8e109b10ac0997b8c5749f5cce4dcf1b",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 1,
+      "id": "hanselminutes-516",
+      "note": "番組公式ページで出演を確認（Show #516、2016-02-26 公開）。当時 DockYard の Senior Developer として、Ember と講演「Ambitious UX for Ambitious Apps」について Scott Hanselman と対談した。公式ページに書き起こしがあるが未精読。本人のスピーカー紹介 Gist の出演一覧にも載っている。",
+      "title": "Hanselminutes #516: Ambitious UX and Ambitious Apps with Ember and Lauren Tan",
+      "type": "インタビュー（ポッドキャスト）",
+      "url": "http://www.hanselminutes.com/516/ambitious-ux-and-ambitious-apps-with-ember-and-lauren-tan",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 1,
+      "id": "fehh-066",
+      "note": "Kunal Bohra と共同ゲストで、JavaScript の静的型システムを論じた回。番組公式サイトのエピソードページは直接取得できず、番組フィードのショーノートを転載する集約ページでゲスト記載（Lauren Tan - @sugarpirate_）を確認した。本人のスピーカー紹介 Gist の出演一覧でも裏付けられる。公開日はフィードの記録では 2018-09-17（米国表記で 2018-09-16 とされる場合がある）。",
+      "title": "Front End Happy Hour Episode 066: Type systems - a static drink list",
+      "type": "インタビュー（ポッドキャスト）",
+      "url": "https://podcast24.co.uk/episodes/front-end-happy-hour/episode-066-type-systems-a-static-drink-list-wyGoor_8T",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 1,
+      "id": "fehh-070",
+      "note": "シニアエンジニアとは何かを論じた回。第066回と同じく番組フィードのショーノート転載（集約ページ）でゲスト記載（Lauren Tan - @sugarpirate_）を確認した。公開日 2018-11-25 は第三者のエピソード一覧の表記に基づく。",
+      "title": "Front End Happy Hour Episode 070: Senior Engineer - Master Brewer",
+      "type": "インタビュー（ポッドキャスト）",
+      "url": "https://podcast24.fr/episodes/front-end-happy-hour/episode-070-senior-engineer-master-brewer-Mk1VxtxQJP",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 1,
+      "id": "fehh-089",
+      "note": "Priyankaa Vijayakumar と共同ゲストで、Netflix のスタジオエンジニアリングを語った回。番組の dev.to 公式プロフィールのエピソード一覧（2019-10-27）でも存在を確認した。ショーノートのゲスト表記は @_sugarpirate。",
+      "title": "Front End Happy Hour Episode 089: Hollywood Martinis - Netflix Studio Engineering",
+      "type": "インタビュー（ポッドキャスト）",
+      "url": "https://podcast24.fr/episodes/front-end-happy-hour/episode-089-hollywood-martinis-netflix-studio-engineering-uAPyvKMNH",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 1,
+      "id": "juniortosenior-29",
+      "note": "番組公式ページで確認（2021-02-01 公開、39分）。当時の所属は Facebook の React Data Team。コードを超えて考えること、経験とコアスキルの関係、採用プロセスが主題。公式ページに本人の発言の引用集（Quotable Quotes）がある。2026-10-29 に公式ページを精読した。",
+      "title": "Junior to Senior with David Guttman: Lauren Tan - React Data Team Engineer at Facebook",
+      "type": "インタビュー（ポッドキャスト）",
+      "url": "https://juniortosenior.io/29",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 1,
+      "id": "single-threaded-lauren-tan",
+      "note": "Jenn Creighton のポッドキャスト。2021-03-24 公開、41分。IC からエンジニアリングマネージャーへの転身と復帰が主題。番組は Anchor で配信されており、フィードを転載する Listen Notes でエピソードの存在と説明文を確認した（番組公式ページの直接取得は未了）。書き起こしは未公開（掲載ページに Transcript: Coming soon! の表記）。",
+      "title": "single-threaded: Lauren Tan on Manager vs. Individual Contributor",
+      "type": "インタビュー（ポッドキャスト）",
+      "url": "https://www.listennotes.com/ja/podcasts/single-threaded-a/lauren-tan-on-manager-vs-vxhNqVg_kY-/",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 1,
+      "id": "typp-70",
+      "note": "ADAPT Careers のポッドキャスト。運営元 ADAPT の公式サイトのゲスト一覧で本人の出演を確認した。2021-07-11 公開（エピソード一覧サイトの表記）。番組説明では、Facebook の React Data Team 在籍、Monash 大学で Bachelor of Commerce を取得、メルボルンで UX デザイナーを経て渡米、と紹介されている。",
+      "title": "The Young Professionals Podcast #70: Lauren Tan | Software Engineer @ Facebook",
+      "type": "インタビュー（ポッドキャスト）",
+      "url": "https://castbox.fm/episode/70%3A-Lauren-Tan-|-Software-Engineer-%40-Facebook-id3366875-id403617492",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 1,
+      "id": "behind-the-craft-grok-bot",
+      "note": "Peter Yang の番組 Behind the Craft。公式ページで確認（2026-09-27 公開、45分）。Peng Zheng と共同出演し、SpaceXAI の Grok Bot のリードエンジニア／デザイナーとして、各自のボット（彼女の eng lead bot「Matcha」等）を紹介している。YouTube 版の動画 ID は xZ5TEaleUdg（公式ページの埋め込みで確認）。公式ページの記事は番組側の要約であり、本人の発言の逐語引用は未確認。",
+      "title": "Behind the Craft: We Built Grok Bot. Here Are Our 14 Best Bots | Peng Zheng & Lauren Tan",
+      "type": "インタビュー（ポッドキャスト・動画）",
+      "url": "https://creatoreconomy.so/p/grok-bot-team-14-best-bots-peng-zheng-lauren-tan",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 1,
+      "id": "reactconf-2024-day1",
+      "note": "2024-05-15–16 に Henderson, Nevada で開催された React Conf 2024 の Day 1 全編配信。説明文のチャプターで本人の単独講演「Forget About Memo」（3:20:20）と React team Q&A（7:38:38）を確認した。Day 1 キーノートの State of React（29:48 開始）も本人が担当したことが、React 公式ブログの Recap（react.dev）で確認できる。",
+      "title": "React Conf 2024 Day 1 公式配信（State of React キーノート／Forget About Memo）",
+      "type": "講演録画（公式配信）",
+      "url": "https://www.youtube.com/watch?v=T8TZQ6k4SLE",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 1,
+      "id": "reactconf-2025-day1",
+      "note": "2025-10-07–08 に Henderson, Nevada で開催された React Conf 2025 の Day 1 配信。URL の位置指定（1067秒＝0:17:47）は React Keynote の開始点。React 公式ブログの Recap（react.dev）で、本人がキーノートで React Compiler v1.0 を発表したことを確認した。説明文のチャプターには React Team Q&A（7:18:24）もある。",
+      "title": "React Conf 2025 Day 1 公式配信（React Compiler v1.0 発表キーノート）",
+      "type": "講演録画（公式配信）",
+      "url": "https://www.youtube.com/watch?v=zyVRg2QR6LA&t=1067s",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 1,
+      "id": "qconsf-2018-type-systems",
+      "note": "QCon 公式アーカイブで、講演「Learning to Love Type Systems: Swipe Left, Uncaught TypeError」の概要（abstract）とスピーカー紹介（Engineering Manager @Netflix）を確認した。スライドは speakerdeck-poteto にも掲載がある。講演録画そのものの URL は未確認（oq-015）。",
+      "title": "QCon San Francisco 2018: Learning to Love Type Systems（公式アーカイブページ）",
+      "type": "講演（公式アーカイブページ）",
+      "url": "https://archive.qconsf.com/sf2018/presentation/learning-love-type-systems",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 1,
+      "id": "archive-codenewsletter-pstack-guide-1",
+      "note": "本人の X 長文記事（status 2094457600259842065、投稿日時は ID から復元して 2026-09-01 JST）の全文を精読した。保存主体は The Code Newsletter の第三者アーカイブであり、X 原文との照合はできていない点に注意。",
+      "title": "The Complete Guide to pstack, Part 1 – Verification is all you need（X 長文記事の全文）",
+      "type": "本人のX長文記事（第三者アーカイブに保存された全文）",
+      "url": "https://archive.codenewsletter.ai/2094457600259842065",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 1,
+      "id": "archive-codenewsletter-pstack-0159",
+      "note": "本人の X 投稿（status 2106542593656111276、投稿日時は ID から復元して 2026-10-04 JST）の全文を精読した。保存主体は第三者アーカイブであり、X 原文との照合はできていない。",
+      "title": "pstack 0.15.9 告知投稿（/correct 新設等）の全文",
+      "type": "本人のX投稿（第三者アーカイブに保存された全文）",
+      "url": "https://archive.codenewsletter.ai/2106542593656111276",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 1,
+      "id": "galaxy-luma-event",
+      "note": "2026-09-15〜17 のオンラインイベント。Matt Palmer、Lauren Tan、Roshan Sadanani が Grok Bot で製品を作る3日間のライブ配信と明記され、部門別セッションのスケジュールを含む。固定投稿の講演がこの Galaxy の配信だったことの裏付け。",
+      "title": "Grok Bot Galaxy: Livestream（Luma 公式イベントページ）",
+      "type": "イベント公式ページ",
+      "url": "https://luma.com/3ifrgttw",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 3,
+      "id": "galaxy-session-book",
+      "note": "2026-10-29 に実物を確認した。表紙に「Session book · video-grounded · not an official xAI publication」と明記され、著者クレジットは x.com/yashkavaiya（Yash Kavaiya、コミュニティ）である。xAI 公式ではなく、公式リプレイ3件の書き起こしに基づく第三者の集成。当初 grade 2 で暫定登録していたものを grade 3 へ訂正した。彼女の発言はスタジオ共同ホスト部分に散在し、「Grok Bot for Engineering」セッションの登壇者は彼女ではなく Lingxi。「2,500」の言及は本書に無い。引用の原文確認は公式リプレイ（galaxy-replays）の音声で行う。",
+      "title": "Grok Bot Galaxy: The Complete Session Book",
+      "type": "第三者による書き起こし集成（非公式）",
+      "url": "https://storage.googleapis.com/grokbot/main.pdf",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 1,
+      "id": "galaxy-replays",
+      "note": "Day 1 は左記 URL。Day 2 は https://x.com/i/broadcasts/1PKqrNyvmYwGb 、Day 3 は https://x.com/i/broadcasts/1YGNrbXEeazGw 。存在は Luma 公式イベントページとセッションブック表紙の両方から確認した。音声による内容確認は未了（視聴には X ログインが必要な可能性がある）。",
+      "title": "Grok Bot Galaxy 公式リプレイ Day 1〜3",
+      "type": "公式リプレイ（X ブロードキャスト）",
+      "url": "https://x.com/i/broadcasts/1AxRnZbVpjaxl",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 1,
+      "id": "x-pinned-talk-user-copy",
+      "note": "2026-10-29 にユーザーが Google Drive フォルダ経由でテキストとスクリーンショットを提供した。スクリーンショットの表示日時（2026-09-22 0:01）が status ID から復元した日時と一致し、投稿本文とテキストが同一であることを確認した。投稿本文は「2,500 PRs」だが、動画のタイトル画面は「i shipped 2000 PRs last month」と表示され、数が食い違う。動画ファイル（38分02秒、1.39 GB）は Drive 上に存在することを確認したが、ローカル取得と音声確認は未了。",
+      "title": "固定投稿「here's how i shipped 2,500 PRs last month to production」",
+      "type": "本人の X 固定投稿と講演動画（ユーザー提供の写し）",
+      "url": "https://twitter.com/poteto/status/2102050467505430555",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 1,
+      "id": "x-pstack-guide-2-user-copy",
+      "note": "2026-10-29 にユーザーが Google Drive フォルダ経由でテキスト（19 KB）とスクリーンショット10枚を提供した。スクリーンショットの表示日時（2026-09-10 2:02）が status ID から復元した日時と一致し、スクリーンショットが記事の冒頭から末尾までをカバーすることを確認した。精読は Drive プレビューでの節ごとの読み取りによる。X 原文との直接照合はできていない。",
+      "title": "The Complete Guide to pstack Pt. 2",
+      "type": "本人の X 長文記事（ユーザー提供の写し）",
+      "url": "https://x.com/poteto/status/2097732320606507506",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 3,
+      "id": "barnabyrobson-on-pstack",
+      "note": "cursor/plugins の特定 commit にピンを打って pstack の構成を一覧化し、本人の X 投稿を日付つきで列挙した第三者記事。主張の単独根拠にはしないが、本人の投稿群の存在と日付の当たりを付けるポインタとして有用。",
+      "title": "On pstack（barnabyrobson.org）",
+      "type": "第三者の統合記事",
+      "url": "https://barnabyrobson.org/on-pstack/",
+      "verified_on": "2026-10-29"
+    },
+    {
+      "grade": 1,
+      "id": "x-loops-essay-user-copy",
+      "note": "2026-10-29 にユーザーが Google Drive フォルダ経由で本文（ウェブページ保存、17.8 KB）とスクリーンショット10枚を提供した。スクリーンショットの表示日時（2026-06-25 1:46）が status ID から復元した日時と一致する。本文を精読した。ページ保存には引用投稿など本人の文章でない部分が混在するため、引用は本人の文章部分からのみ行う。X 原文との直接照合はできていない。",
+      "title": "Loops You Can Trust",
+      "type": "本人の X 長文記事（ユーザー提供の写し）",
+      "url": "https://x.com/poteto/status/2069824386283319343",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-organic-architecture-user-copy",
+      "note": "2026-10-29 にユーザーがテキストとスクリーンショット2枚を提供した（URL ファイルは無し）。個別 URL は第三者統合記事（barnabyrobson-on-pstack）のリンクから特定し、status ID の復元日時（2026-07-19 02:10 JST）がスクリーンショットの「最終更新」表示と分単位で一致した。本文はスクリーンショットと一致し、2026-08-21 の gardener 投稿が本記事を引用していることも同一性の傍証になる。",
+      "title": "organic architecture",
+      "type": "本人の X 長文記事（ユーザー提供の写し）",
+      "url": "https://x.com/poteto/status/2078527882499150286",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-grok-bot-launch-user-copy",
+      "note": "2026-10-29 にユーザーがテキストとスクリーンショット2枚を提供した。本文はスクリーンショットと一致する。status ID の復元日時（2026-08-12 02:20 JST）は、引用されている @bot の告知（8月12日）と整合する。",
+      "title": "Grok Bot ローンチ告知（Dune へのリファクタリング）",
+      "type": "本人の X 投稿（ユーザー提供の写し）",
+      "url": "https://x.com/poteto/status/2087227636590465030",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-gardener-user-copy",
+      "note": "2026-10-29 にユーザーがテキストとスクリーンショット2枚を提供した。本文はスクリーンショットと一致する。status ID の復元日時は 2026-08-21 06:08 JST（第三者一覧の 2026-08-20 は UTC 表記）。本投稿は organic architecture（2026-07-19）を引用している。",
+      "title": "every team needs a gardener",
+      "type": "本人の X 投稿（ユーザー提供の写し）",
+      "url": "https://x.com/poteto/status/2090546476464451907",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-comments-ban-user-copy",
+      "note": "2026-10-29 にユーザーがテキストとスクリーンショット1枚を提供した。スクリーンショットの表示日時（2026-08-28 10:38）が status ID の復元日時と完全一致する。本文中でリンクされた no-comments スキルが cursor/plugins に実在することを 2026-10-30 に GitHub API で確認した。",
+      "title": "Grok Bot のコードベースでのコメント禁止（Jamon Holmgren への返信）",
+      "type": "本人の X 返信（ユーザー提供の写し）",
+      "url": "https://x.com/poteto/status/2093151162333880463",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-evals-qa-user-copy",
+      "note": "2026-10-29 にユーザーがテキストとスクリーンショット2枚を提供した。本人の募集投稿「what questions do you have about pstack?」（2026-09-12）への Richard Berry の3問に対する回答で、スクリーンショットの日付表示（9月12日）が status ID の復元日時（2026-09-12 14:13 JST）と一致する。",
+      "title": "pstack への質問への回答（モデル選択と eval）",
+      "type": "本人の X 返信（ユーザー提供の写し）",
+      "url": "https://x.com/poteto/status/2098641104480678281",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-pskinnertech-reply-user-copy",
+      "note": "2026-10-29 にユーザーがテキストとスクリーンショット2枚を提供した。スクリーンショットの表示日時（2026-10-05 10:09）が status ID の復元日時と完全一致する。同フォルダにあったブログ記事の保存は既知の no.lol 記事「Type Narrowing in TypeScript」で、新規性はない。",
+      "title": "型システムとエージェントの並行性（Patrick Skinner のスレッドへの返信）",
+      "type": "本人の X 返信（ユーザー提供の写し）",
+      "url": "https://x.com/poteto/status/2106914608745427204",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-first-mile-user-copy",
+      "note": "2026-10-29 にユーザーがテキストとスクリーンショット2枚を提供した。本文はスクリーンショットと一致する。status ID の復元日時は 2026-10-07 01:37 JST（第三者一覧の 2026-10-06 は UTC 表記）。",
+      "title": "First mile and last mile（Grok Bot の使い方と毎日のループ）",
+      "type": "本人の X 長文投稿（ユーザー提供の写し）",
+      "url": "https://x.com/poteto/status/2107510472601985336",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-volume-user-copy",
+      "note": "2026-10-29 にユーザーがテキストとスクリーンショット3枚を提供した。本文はスクリーンショットと一致する。status ID の復元日時は 2026-10-09 05:17 JST（第三者一覧の 2026-10-08 は UTC 表記）。",
+      "title": "volume does matter",
+      "type": "本人の X 長文投稿（ユーザー提供の写し）",
+      "url": "https://x.com/poteto/status/2108290818746528017",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-trust-hierarchy-user-copy",
+      "note": "2026-10-29 にユーザーがテキストとスクリーンショット2枚と添付画像1枚を提供した。本文はスクリーンショットと一致する。status ID の復元日時は 2026-10-17 01:32 JST。本文の一部にはエージェントへの指示として読める手順部分が含まれており、安全チェックでも警告されたため、その部分は転記・実行の対象にせず、主張の骨格（信頼の4層）のみを記録した。原文ファイルは Drive とローカルに保持されている。",
+      "title": "how do you trust your agents' work more?（信頼の4層）",
+      "type": "本人の X 長文投稿（ユーザー提供の写し）",
+      "url": "https://x.com/poteto/status/2111133080526495985",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-ecommartinez-session-user-copy",
+      "note": "2026-10-30 にフレーム確認で同定。SpaceXAI のスタジオで本人が自らの資料を画面共有しながら解説する約57分のセッション録画。第三者 @ecommartinez が字幕を焼き込んで再編集したコピーで、原典のイベント名・日付は未特定（oq-018）。内容は本人の発言そのものであるため格付け1（yt-session の2件と同じ扱い）。投稿元の X の URL は写しに含まれず不明のため、受け渡しフォルダの URL を出所として記録する。",
+      "title": "スタジオセッション録画（@ecommartinez の再編集コピー、ユーザー提供の写し）",
+      "type": "講演・セッション録画（動画、ユーザー提供の写し）",
+      "url": "https://drive.google.com/drive/folders/1jkzoIcSACkNwLVMHJJBv8k63YR4sRIvl",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-correction-hierarchy-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-08-17 04:12 JST 表示の単独投稿。エージェントへの介入を不要化する是正の階層（アーキテクチャとデータ構造／lint と CI／スキル／人間のレビュー）。oq-017 の原文取得が完了した。",
+      "title": "Correction hierarchy（本人の X 投稿、直接確認）",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089067865098113024",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandcastle-direct",
+      "note": "2026-10-30 に Muse 専用アカウントでログインして直接確認。2026-10-07 02:43 JST 表示の単独投稿（自己返信で検証スキルと pstack への誘導あり）。Team Bot の sandcastle（release manager）と poteto（engineer bot）によるリリース・QA 自動化の手順を開示。oq-017 の原文取得が完了した。",
+      "title": "Sandcastle（release manager Team Bot）（本人の X 投稿、直接確認）",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2107527180263829827",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-comments-reason-direct",
+      "note": "2026-10-30 に直接確認。2026-10-29 12:18 JST 表示、@erikdunteman への返信。コードベースでコメントを禁止した理由（エージェントがコメントで安易なハックを正当化し拡散する）を本人が説明した一次発言。",
+      "title": "コメント禁止の理由（本人の X 返信、直接確認）",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2115644484226777581",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-comments-exceptions-direct",
+      "note": "2026-10-30 に直接確認。2026-10-29 13:39 JST 表示の返信。コメント禁止の例外として、上流の issue・RFC 等への URL を含むものと、法律・ライセンス関係は許容されると説明。",
+      "title": "コメント禁止の例外（本人の X 返信、直接確認）",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2115664844863201667",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-statechart-direct",
+      "note": "2026-10-30 に直接確認。2026-10-30 03:55 JST 表示の単独投稿。pstack v0.15.36 で /statechart スキルが安定版になったとの告知（小さな TLC コンパイラを内蔵し、mermaid 記法へ出力）。",
+      "title": "/statechart スキル安定版の告知（pstack v0.15.36）（本人の X 投稿、直接確認）",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2115880102601101414",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-pstack-distribution-direct",
+      "note": "2026-10-30 に直接確認。2026-10-29 02:48 JST 表示、@MelkeyDev への返信。pstack をプラグイン形式にした理由（配布と更新のしやすさ、組み合わせて使う前提）を説明。",
+      "title": "pstack のプラグイン設計の理由（本人の X 返信、直接確認）",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2115500996659122327",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-tibot-direct",
+      "note": "2026-10-30 に直接確認。2026-10-28 07:16 JST 表示。自分の X アカウント運用を補助する Team Bot「tibot」の公開（メンション監視、日次ダイジェスト、荒らしの自動ブロック、投稿は代行しない）。",
+      "title": "X アカウント管理ボット tibot の共有（本人の X 投稿、直接確認）",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2115205951649423585",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-team-prs-direct",
+      "note": "2026-10-30 に直接確認。2026-10-28 02:26 JST 表示。エンジニア・デザイナー・PM 全員が1日に複数百件の PR を出すというチーム全体の数字と、エージェントに優しいコードへの投資を述べる。",
+      "title": "Grok Bot チームの出荷ペース（本人の X 投稿、直接確認）",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2115133011352240581",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-yminsky-talk-direct",
+      "note": "2026-10-30 に直接確認。2026-10-26 16:54 JST 表示。Ron Minsky（Jane Street）の講演「Now more than ever: building reliable software in the age of agents」（Bug Bash 2026）の要点を本人がまとめて共有したもの。",
+      "title": "@yminsky の講演の要点まとめ（本人の X 投稿、直接確認）",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2114626630429913383",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-fv-maturity-direct",
+      "note": "2026-10-30 に直接確認。2026-10-26 16:02 JST 表示、@enrub_en への返信。本番投入に近い厳密で検証可能な言語は Rust + Verus が最も近い、という本人の見立て。",
+      "title": "形式検証言語の成熟度（本人の X 返信、直接確認）",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2114613597515190666",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-bots-collaborate-direct",
+      "note": "2026-10-30 に直接確認。2026-10-25 表示。自分のボット同士を協働させるのが好きだという投稿（Slack のスクリーンショット付き）。2026-10-29 の @nathanbarry への返信（status 2115492618931151002）でも、Team Bot を Slack へ追加でき、ボット同士が協働できると説明している。",
+      "title": "ボット同士の協働（本人の X 投稿、直接確認）",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2114071326411690209",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-pstack-simplification-direct",
+      "note": "2026-10-30 に直接確認。2026-10-25 表示、@PawelJLisowski への返信。モデルが賢くなるほど指示は少なくて済み、スキルは最終的に保存済みプロンプト程度まで縮むと予想する。",
+      "title": "pstack の継続的な簡素化（本人の X 返信、直接確認）",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2114099131845423142",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-cursor-projects-27-direct",
+      "note": "2026-10-30 に直接確認。2026-10-24 10:20 JST 表示、@JackEllis への返信。Cursor Projects を27個運用していると回答した数字の自己申告。",
+      "title": "Cursor Projects を27個運用（本人の X 返信、直接確認）",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2113802710248288641",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-create-fv-skill-direct",
+      "note": "2026-10-30 に直接確認。2026-10-19 06:05 JST 表示。形式的検証のスイートを生成するメタスキル /create-formal-verification-skill の発表（TLA+、Rust の kani、Bend への言及）。",
+      "title": "/create-formal-verification-skill の発表（pstack v0.15.27）（本人の X 投稿、直接確認）",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2111926622278521253",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-agent-ui-poll-direct",
+      "note": "2026-10-30 に直接確認。2026-10-19 05:03 JST 表示。自身の投票「is chat the final form of agent ui?」（約70%が no）への考察。エージェントを心の拡張と見る立場と、独立した存在と見る立場の対比。",
+      "title": "エージェント UI の将来に関する考察（本人の X 投稿、直接確認）",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2111911178503082422",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-statechart-method-direct",
+      "note": "2026-10-30 に直接確認。2026-10-21 11:44 JST 表示。エージェントに statechart を描かせ、/create-formal-verification-skill と TLA+ でバグを見つける手法の投稿。2026-10-30 の /statechart 安定版告知の前史にあたる。",
+      "title": "statechart と TLA+ でバグを探す手法（本人の X 投稿、直接確認）",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2112736749281759566",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "yt-yminsky-bugbash",
+      "note": "2026-10-30 に実在を確認。Lauren Tan が 2026-10-26 の投稿で要点をまとめた講演そのもの。題名と話者（Jane Street の Ron Minsky）は BugBash 2026 公式アジェンダ（antithesis.com）とも一致する。彼女の要約の各点（型はフィードバック、expect tests、形式的検証）は書き起こし要約の主題とも大筋で一致する。",
+      "title": "Ron Minsky 講演「Now more than ever: building reliable software in the age of agents」（Bug Bash 2026、YouTube）",
+      "type": "講演録画（動画）",
+      "url": "https://www.youtube.com/watch?v=rUYP4C29yCw",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-excel-finance-direct",
+      "note": "2026-10-30 に本人のアカウントで直接確認した返信3件（status 2114595621151944816、2114600632703459740、2114604317089177622）。経歴の小片。",
+      "title": "Excel がプログラミングの入口だったこと、金融インターンと転向についての返信群（2026-10-26）",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2114595621151944816",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-grokbot-cost-direct",
+      "note": "2026-10-30 に本人のアカウントで直接確認。コスト対策として高額なルーチンの確認とボット間メッセージの削減に言及。",
+      "title": "Grok Bot のコストの主因は routines である旨の返信（2026-10-23）",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2113479806952276140",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-fv-sync-direct",
+      "note": "2026-10-30 に本人のアカウントで直接確認。@aidenybai への返信。",
+      "title": "形式検証の革新とコード／仕様の同期についての返信（2026-10-23）",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2113440410442072232",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-statechart-teaser-direct",
+      "note": "2026-10-30 に本人のアカウントで直接確認。statechart の描画と仕様照合を行うコンパニオンスキル（Pele 使用）の予告。2026-10-30 の /statechart 安定版告知の前史。",
+      "title": "statechart のコンパニオンスキルの予告（2026-10-23）",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2113398433977659654",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "blog-this-time-is-different",
+      "note": "発行日はサイトの RSS フィードの pubDate（2020-05-12 00:17:26 GMT）で確認。URL スラッグの日付（2020-05-11）とずれる。記事内のリンクは data/blog-ledger.jsonl に記録。",
+      "title": "ブログ記事「This Time Is Different」（no.lol、2020-05-12）",
+      "type": "本人のブログ記事",
+      "url": "https://www.no.lol/2020-05-11-this-time-is-different/",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "blog-does-it-spark-joy",
+      "note": "発行日はサイトの RSS フィードの pubDate（2020-02-17 20:29:57 GMT）で確認。URL スラッグの日付（2020-01-17）とずれる。記事内のリンクは data/blog-ledger.jsonl に記録。",
+      "title": "ブログ記事「Does It Spark Joy?」（no.lol、2020-02-17）",
+      "type": "本人のブログ記事",
+      "url": "https://www.no.lol/2020-01-17-does-it-spark-joy/",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "blog-type-narrowing",
+      "note": "発行日はサイトの RSS フィードの pubDate（2019-12-28 04:15:24 GMT）で確認。URL スラッグの日付（2019-12-27）とずれる。本人が 2026-10-05 の X 返信でこの記事へリンクしている。記事内のリンクは data/blog-ledger.jsonl に記録。",
+      "title": "ブログ記事「Type Narrowing in TypeScript」（no.lol、2019-12-28）",
+      "type": "本人のブログ記事",
+      "url": "https://www.no.lol/2019-12-27-type-narrowing/",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-comments-original-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+      "title": "コメント禁止の元投稿「ban and delete most if not all code comments!」（本人の X 投稿、直接確認）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2110149626133438732",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-comments-vision-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+      "title": "散文から決定論への移行というビジョン（@zeeg への返信、直接確認）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/poteto/status/2110166571335455209",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-comments-cluster-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+      "title": "コメント論の要約（陳腐化・回避策・強制力・トークン）（@wangzhr4 への返信、直接確認）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/poteto/status/2110214216783401042",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-comments-lint-reply-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+      "title": "アーキテクチャ規則の lint 化・型の一意化、API drift と codegen（@CanadianOddity への返信、直接確認）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/poteto/status/2110205947079721252",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-refactor-agent-era-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+      "title": "高性能エージェント時代のリファクタリング（@SuperIronBob への返信、直接確認）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/poteto/status/2110229209130086668",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-comments-unenforceable-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+      "title": "コメントの非強制性と lint・API 削除の優位（2026-10-15、直接確認）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/poteto/status/2110635971884802049",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-comments-audit-prompt-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+      "title": "コメント監査プロンプトの案内（自身の元投稿への自己返信、2026-10-16、直接確認）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/poteto/status/2110758788525621282",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-in-your-own-words-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+      "title": "pstack 0.15.23 の新スキル /in-your-own-words の発表（本人の X 投稿、直接確認）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2110047236369547621",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-verification-skill-wip-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+      "title": "新しい verification skill を開発中だとする表明（2026-10-18、直接確認）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2111596610836955561",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-pstack-principles-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+      "title": "pstack の工学原則（簡潔なスキルと原則の索引）（2026-10-15、直接確認）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2110496830429839869",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-guide-principles-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+      "title": "原則ガイド 08-principles への案内（@dkfiander への返信、直接確認）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/poteto/status/2110498927829238110",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-disable-invocation-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+      "title": "全スキルの disable-model-invocation 既定と /poteto-mode の使い方（@osaka_87 への返信、直接確認）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/poteto/status/2110535901600481520",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-pstack-mix-match-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+      "title": "pstack スキルの併用と自動注入なしの設計（@DomAtSiteSage への返信、2026-10-16、直接確認）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/poteto/status/2110760668987322408",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-skills-workflow-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+      "title": "スキルはワークフローを記述したもの（/arena の例）（@NickADobos への返信、直接確認）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/poteto/status/2110502000437924249",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-skills-cost-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+      "title": "スキルの柔軟性と pstack のコストの出所（@taylorhbuilds への返信、直接確認）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/poteto/status/2110498629307990461",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-skills-ablation-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+      "title": "スキルの継続的な調整と不要な節の除去（ablation）（直接確認）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/poteto/status/2110415199962612120",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-poteto-mode-habit-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+      "title": "エージェントを /poteto-mode に置く運用習慣（直接確認）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/poteto/status/2110504678048014571",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-local-workers-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+      "title": "coordinator にローカルワーカーだけを spawn させる指定（直接確認）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/poteto/status/2110245700256850156",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-pstack-tutorial-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+      "title": "pstack 紹介と10秒チュートリアル（2026-10-16、直接確認）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2110757066709356851",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-plugin-submissions-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+      "title": "Grok Bot プラグインの投稿受付の案内（2026-10-16、直接確認）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2110840796954202186",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-grokbot-communities-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+      "title": "Grok Bot X Communities の参加募集（本人の X 投稿、直接確認）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2110029484758028732",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-bot-mail-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+      "title": "ボット間メールとマルチプレイヤー Grok Bot の用途（本人の X 投稿、直接確認）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2110192382096679248",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-tibot-bugreport-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+      "title": "tibot へのバグ報告メールの案内（自身への返信、直接確認）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/poteto/status/2110192878379278662",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-opinions-future-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+      "title": "創作の摩擦と参入障壁についての意見（カメラの例）（@kunchenguid への返信、直接確認）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/poteto/status/2110467183180730856",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-opinions-3dprinting-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+      "title": "将来と3Dプリントについての意見（@kunchenguid への返信、直接確認）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/poteto/status/2110463759005446651",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-last-question-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+      "title": "Asimov『The Last Question』の全文ページの紹介（2026-10-16、直接確認）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/poteto/status/2110815525781819764",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-agent-ui-poll-post-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+      "title": "投票「is chat the final form of agent ui?」の実施（2026-10-17、直接確認）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2111321176769442251",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-prose-deterministic-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+      "title": "散文を決定論的にすることの意義（@JoshARosen への返信、2026-10-17、直接確認）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/poteto/status/2111211085575716902",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-first-bot-benny-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+      "title": "最初のボットの名前は Benny だったとする訂正（2026-10-18、直接確認）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/poteto/status/2111506381551566951",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-writing-is-thinking-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第5チャンク）。",
+      "title": "文章は自分で書く—書くことは考えること（2026-10-13、直接確認）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2109885001584292091",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-slop-codebase-memory-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第5チャンク）。",
+      "title": "slopへの対処—検証手段と「コードベースは記憶」（2026-10-13、直接確認）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2109699980248408574",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-unified-subscription-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第5チャンク）。",
+      "title": "統一サブスクリプションの発表を引用（2026-10-13、直接確認）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2109784281916878885",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-maintainability-update-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第5チャンク）。",
+      "title": "保守性・クリーンコード前提への反論（2026-10-12、直接確認）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2109356992032817621",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-agents-correct-code-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第5チャンク）。",
+      "title": "エージェントが正しいコードを書く条件（2026-10-12、直接確認）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2109436202554372476",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-grokbot-0702-fix-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第5チャンク）。",
+      "title": "Grok Bot 0.70.2 の修正リリース（2026-10-12、直接確認）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2109437986870100379",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-grokbot-use-ideas-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第5チャンク）。",
+      "title": "Grok Bot の活用アイデア募集（2026-10-12、直接確認）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2109326308950032501",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-good-code-slop-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第5チャンク）。",
+      "title": "コードベースには常に slop があった—Good Code の3性質（2026-10-11、直接確認）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2109110547824378140",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-pstack-smaller-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第5チャンク）。",
+      "title": "pstack を10%小型化（2026-10-11、直接確認）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2109116030761230571",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-cursor-projects-16-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第5チャンク）。",
+      "title": "Cursor Projects を16個並行実行（2026-10-11、直接確認）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2109024196760305861",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-evals-playbook-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第5チャンク）。",
+      "title": "evals プレイブックへのリンク提示（2026-10-11、直接確認）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/poteto/status/2109132333140091244",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-skill-compression-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第5チャンク）。",
+      "title": "「skill compression」—技能の圧縮（2026-10-10、直接確認）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2108697834581340358",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-swe-interviews-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第5チャンク）。",
+      "title": "SWE 面接は技術2ラウンドへ集約できる（2026-10-10、直接確認）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2108689504811012135",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-what-did-you-get-done-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第5チャンク）。",
+      "title": "「what did you get done this week with @bot?」の問いかけ（2026-10-10、直接確認）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2108808972954423578",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-alien-chess-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第5チャンク）。",
+      "title": "「The Resilience of Alien Chess」への言及と見解（2026-10-10、直接確認）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/poteto/status/2108717389240287359",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-pr-volume-sources-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第5チャンク）。",
+      "title": "自分の PR 量の出所の列挙（2026-10-09、直接確認）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/poteto/status/2108279582088671583",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-agentic-code-review-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第5チャンク）。",
+      "title": "agentic code review によるマージ運用（2026-10-09、直接確認）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/poteto/status/2108283057581195413",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-prioritization-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第5チャンク）。",
+      "title": "優先順位はエージェント以前と変わらない（2026-10-09、直接確認）",
+      "type": "本人のX返信（直接確認）",
+      "url": "https://x.com/poteto/status/2108300758605320594",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-omarchy-plugins-direct",
+      "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第5チャンク）。",
+      "title": "Omarchy 向け Grok Bot プラグインのフィードバック募集（2026-10-09、直接確認）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2108261735199371451",
+      "verified_on": "2026-10-30"
+    }
+  ],
+  "updated": "2026-10-30"
 }
