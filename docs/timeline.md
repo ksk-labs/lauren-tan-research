@@ -296,7 +296,16 @@
 - 出所の確かさ: 高（本人の文章。ユーザー提供の写しで、スクリーンショットの表示日時が status ID の復元日時と一致し、記事全体をカバーすることを確認。精読は節ごとの読み取りによる）
 - 内容の裏付け: なし（2,462 件などの数字は本人の自己申告）
 - 主張の状態: 新規
-- メモ: Part 3 への予告で締められている。本文は「3つの具体例」と述べるが実際は Example 1〜4 の4件が列挙されている（本人の文章内の数の不一致として記録）。2026-09-01 の項目のメモにあった「Part 2 の全文は未取得」は、この取得で解消した。
+- メモ: Part 3 への予告で締められている。本文は「3つの具体例」と述べるが実際は Example 1〜4 の4件が列挙されている（本人の文章内の数の不一致として記録）。2026-09-01 の項目のメモにあった「Part 2 の全文は未取得」は、この取得で解消した。 第10チャンクで原投稿そのもの（status 2097732320606507506、表示 2026-09-10 02:02 JST、記事 URL https://x.com/poteto/article/2097732320606507506）も X で直接確認した。
+
+### 2026-09-11: Cursor Projects の公開への反応と全面 Project 化の運用
+
+- 要約: Cursor の新機能 Projects の公開日に、公式の紹介投稿を引用して「it's here!」と投稿し、Projects をしばらく使って数千件の PR を出荷したこと、pstack との併用で coordinator が数百〜数千の agent を統括して cloud で並列化できること、配管なしに個人の software factory（彼女の比喩では Michelin kitchen）を作れることを述べた。同日に「clean up your sidebar!」と題して、Projects をチャットの特別なフォルダと考えるヒント（coordinator agent が project 内の agent を監督し、既存チャットをドラッグして入れられる）も投稿し、自分のチャットは通常チャットが0件で全部 Project だと明かした。モデル構成については、Fable をメイン coordinator とし Grok subagents を workhorse として多く使う傾向を改めて述べた。
+- 情報源: x-projects-launch-quote-direct、x-clean-up-sidebar-direct、x-most-beautiful-sidebar-direct、x-fable-coordinator-workhorse-direct
+- 出所の確かさ: 高（本人の投稿・返信を 2026-10-30 に直接確認）
+- 内容の裏付け: なし（PR 件数や agent 数は本人の自己申告。Projects の機能自体は Cursor 公式の紹介投稿が存在する）
+- 主張の状態: 新規（Projects 併用の規模感の表明）。モデル構成は9月12日の表明とあわせて再確認として扱う
+- メモ: 同日の返信群には、目的別に Project を分ける運用、ADR は agent のノイズになるのでリポジトリに置かないという判断、自分のプロジェクトの一部は自ら PR をマージし land 後にレビューするという運用も含まれる（台帳に記録）。
 
 ### 2026-09-12: pstack の質問募集と集中回答（起源は noodle、evals の定期実施）
 
