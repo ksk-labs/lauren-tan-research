@@ -657,6 +657,33 @@
    "grade": 1,
    "note": "2026-10-30 に本人のアカウントで直接確認。statechart の描画と仕様照合を行うコンパニオンスキル（Pele 使用）の予告。2026-10-30 の /statechart 安定版告知の前史。",
    "verified_on": "2026-10-30"
+  },
+  {
+   "id": "blog-this-time-is-different",
+   "title": "ブログ記事「This Time Is Different」（no.lol、2020-05-12）",
+   "type": "本人のブログ記事",
+   "url": "https://www.no.lol/2020-05-11-this-time-is-different/",
+   "grade": 1,
+   "note": "発行日はサイトの RSS フィードの pubDate（2020-05-12 00:17:26 GMT）で確認。URL スラッグの日付（2020-05-11）とずれる。記事内のリンクは data/blog-ledger.jsonl に記録。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "blog-does-it-spark-joy",
+   "title": "ブログ記事「Does It Spark Joy?」（no.lol、2020-02-17）",
+   "type": "本人のブログ記事",
+   "url": "https://www.no.lol/2020-01-17-does-it-spark-joy/",
+   "grade": 1,
+   "note": "発行日はサイトの RSS フィードの pubDate（2020-02-17 20:29:57 GMT）で確認。URL スラッグの日付（2020-01-17）とずれる。記事内のリンクは data/blog-ledger.jsonl に記録。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "blog-type-narrowing",
+   "title": "ブログ記事「Type Narrowing in TypeScript」（no.lol、2019-12-28）",
+   "type": "本人のブログ記事",
+   "url": "https://www.no.lol/2019-12-27-type-narrowing/",
+   "grade": 1,
+   "note": "発行日はサイトの RSS フィードの pubDate（2019-12-28 04:15:24 GMT）で確認。URL スラッグの日付（2019-12-27）とずれる。本人が 2026-10-05 の X 返信でこの記事へリンクしている。記事内のリンクは data/blog-ledger.jsonl に記録。",
+   "verified_on": "2026-10-30"
   }
  ],
  "updated": "2026-10-30"
