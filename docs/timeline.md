@@ -328,6 +328,24 @@
 - 主張の状態: 新規
 - メモ: 講演が Galaxy の配信そのものだったという以前の推測は、本人の投稿本文により訂正された（Galaxy のため Compile に行けず、別途収録して X に公開したもの）。2026-10-30 に音声を書き起こして内容を確認した（書き起こしは自動生成のため固有名詞に表記揺れを含むが、数字と主張の骨格は明瞭）。講演内では一貫して「2,000 PRs」と述べており、タイトル画面の 2,000 と一致する。確認できた主な内容: Cursor 入社直後に Agents Window の性能問題を任された経緯と、最初に作った検証スキル「Control Glass」（Chrome DevTools Protocol でアプリを操作し、トレースとヒープスナップショットを取る）、Feature Map は "materialized memory"、信頼の階層（コードベース→静的解析→ルール／Bug Bot／スキル→人間のレビュー。是正は「カテゴリカルに不可能にする」ことが最上位）、Dune の3原則（技術的負債の削除、単一の舗装路、悪いパターンには lint ルールを書く）、コメント禁止の理由（エージェントがコメントを回避策の正当化に使うため）、庭師（gardener）の役割、Grok Bot は外側のループで routines が Cursor のクラウドエージェントを起動する構図。
 
+### 2026-09-25: Cursor Projects と pstack で10件以上のプロジェクトを並行稼働
+
+- 要約: Cursor Projects と pstack の組み合わせで、常時少なくとも10件のプロジェクトを並行稼働させていると投稿した。対象は性能改善、技術的負債の解消、Bend2 や Rust の実験、ユーザーフィードバック対応、新しいダッシュボードやゲームの開発など多岐にわたる。投稿への返信群では使い方の詳細を答えている：Project はリポジトリ単位ではなく「問題領域」単位で分ける、スキルがリポジトリ内にあれば Project でも引き継がれる、使い分けはコーディングが Cursor（Grok Bot がクラウドエージェントを起動）でそれ以外は Grok Bot、ローカルで完結させたい作業はコーディネーターにローカルワーカーを spawn させる。Dr Eggbot にはボット群の定期レビュー（微調整や引退の判断）を行う routines があるとも述べた。自己返信では毎日8〜9時間の睡眠を取っているという生活習慣の申告もある。
+- 原文引用: "i now routinely have at least 10 projects running in parallel"
+- 情報源: x-projects-parallel-10-direct、x-project-per-problem-space-direct、x-project-skills-in-repo-direct、x-cursor-grokbot-split-direct、x-coordinator-local-worker-direct、x-dr-eggbot-review-routines-direct
+- 出所の確かさ: 高（本人の投稿・返信を 2026-10-30 に直接確認）
+- 内容の裏付け: なし（並行件数や運用の実態は本人の自己申告。カード先の Cursor 公式ブログ「Introducing Projects」の実在は確認した）
+- 主張の状態: 新規（Projects の運用規模と使い分けの具体像）
+
+### 2026-09-26: X 長文記事「Coding is dead, long live Coding」を公開
+
+- 要約: コーディングの喪失を嘆く人々へ宛てた X 長文記事を公開した。コードを書くクラフトは形を変えて生き続けること、独学でプログラミングを始めた自分の来歴に触れつつ、より多くの人がものづくりの喜びを発見することへの期待を述べている。同日、/setup-pstack で使うモデルを選択できるという返信（トークン消費の懸念への応答）も確認した。
+- 原文引用: "I can't wait to see what you build!"
+- 情報源: x-coding-is-dead-article-direct、x-setup-pstack-models-direct
+- 出所の確かさ: 高（本人の記事・返信を 2026-10-30 に直接確認。本文の骨子は投稿ページで確認）
+- 内容の裏付け: なし（本人の見解の表明）
+- 主張の状態: 新規（コーディングの将来についてのエッセイ）
+
 ### 2026-09-27: Behind the Craft に出演（Grok Bot のボット群）
 
 - 要約: Peter Yang のポッドキャスト／動画番組 Behind the Craft に、Peng Zheng と共同で出演した。2人は SpaceXAI で Grok Bot のリードエンジニア／デザイナーと紹介され、自分たちが使う14のボットを紹介した。彼女の eng lead bot の名前は「Matcha」で、ボットを設計・監査する Dr. Eggbot、複数都市の旅行を予約するアシスタント bot、彼女が読む前に PR を land する eng bots 等が挙げられている（以上は公式ページの番組側要約による）。本人の発言の逐語引用は未確認。
@@ -337,6 +355,24 @@
 - 内容の裏付け: あり（x-poteto の自己紹介に grok bot @SpaceXAI の記載があり、Grok Bot 担当という役割は裏付けられる。ボット個々の詳細は番組側要約のみ）
 - 主張の状態: 新規
 - メモ: 2026-09 の固定投稿の講演（x-pinned-talk-2026-09）と同時期の出演であり、Grok Bot の運用実態を語る一次資料として重要。YouTube 版の動画 ID は xZ5TEaleUdg。
+
+### 2026-09-28: /poteto-mode の使い方と、Behind the Craft 出演の共有
+
+- 要約: pstack の使い方を尋ねられ、/poteto-mode を実際のモードとして起動し（補完時に opt + enter）、あとは忘れるという運用だと答えた。同日、Peter Yang の番組出演（前日の Behind the Craft）を引用投稿で共有している。
+- 原文引用: "just /poteto-mode as an actual mode"
+- 情報源: x-poteto-mode-as-mode-direct、behind-the-craft-grok-bot
+- 出所の確かさ: 高（本人の返信・投稿を 2026-10-30 に直接確認）
+- 内容の裏付け: なし（本人の運用の自己申告）
+- 主張の状態: 新規（poteto-mode の日常的な起動方法の具体像）
+
+### 2026-09-29: 最も使うプロンプトは「自分の言葉で言い直させる」
+
+- 要約: 最近最も使うプロンプトとして、エージェントに「自分の言葉で、あなたの目標と解こうとしている問題を言い直して」と指示するものを公開した。自己返信では応用として、音声で10分話して（yap）から言い直させる方法も補足している。同日、ガイド Part 2 の自分の投稿を引用して「check out my guide for more tips!」と案内もした。
+- 原文引用: "restate in your own words what you think my goals are"
+- 情報源: x-most-used-prompt-direct、x-yap-then-restate-direct
+- 出所の確かさ: 高（本人の投稿・返信を 2026-10-30 に直接確認）
+- 内容の裏付け: なし（本人の実践の自己申告。「意図の指定不足が失敗モード」というガイド Part 2 の主張と整合する）
+- 主張の状態: 新規（意図の伝達に関する実践の具体例）
 
 ### 2026-10-01: Grok Bot とクラウドエージェントの活用例（Bot はマネージャー役に専念）
 
