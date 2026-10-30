@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""X 調査の投稿台帳（data/x-ledger.jsonl）の検証。
+"""調査の台帳（JSONL）の検証。取得の共通規約（docs/capture-conventions.md）の
+スキーマを全チャンネルの台帳に適用する共通エンジン。
 
 使い方: python3 scripts/check_x_ledger.py [台帳パス] [情報源パス]
 省略時のパスはこのリポジトリの data/x-ledger.jsonl と data/sources.json。
 
-検査する性質（docs/x-sweep-procedure.md のスキーマが正）:
+検査する性質（docs/capture-conventions.md のスキーマが正）:
 - 全行が JSON オブジェクトで、必須項目（id, date, kind, substantive,
   source_id, gist, links）を持つ
 - id は数字の文字列で重複しない。date は実在する YYYY-MM-DD
