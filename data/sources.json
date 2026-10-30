@@ -2313,6 +2313,231 @@
       "type": "本人の X 返信（直接確認）",
       "url": "https://x.com/poteto/status/2097755428969136410",
       "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-writing-last-skill-direct",
+      "note": "2026-10-30 に直接確認。2026-09-09 16:03 JST 表示。文章力と思考の明晰さ（実質的に同じもの）が最後の人間のスキルであり、磨くべきだという意見",
+      "title": "文章力が最後の人間のスキル（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2097581754534297847",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-english-composition-post-direct",
+      "note": "2026-10-30 に直接確認。2026-09-09 15:57 JST 表示。10年間コードの書き方を学んできたが、最終的に必要だったのは英語の作文力だった。機械は指示どおりに何でもするので、残るのは明確な考えを言葉にできるかどうかだ、という意見",
+      "title": "最終的なスキルは英語の作文力（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2097580035930751417",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-writing-wont-give-up-direct",
+      "note": "2026-10-30 に直接確認。2026-09-09 15:48 JST 表示。何でも agent 化しようとしても、文章を書くことだけは手放さないという表明",
+      "title": "文章を書くことは手放さない（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2097577897750044766",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-eggbot-auto-version-direct",
+      "note": "2026-10-30 に直接確認。2026-09-09 09:37 JST 表示。Dr Eggbot の更新は自動で適切なバージョンを使うという技術的明確化",
+      "title": "Dr Eggbot の自動バージョン選択（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2097484498518905118",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-setup-pstack-first-advice-direct",
+      "note": "2026-10-30 に直接確認。2026-09-09 07:52 JST 表示。/setup-pstack を先に実行して使うモデルを選ぶこと",
+      "title": "/setup-pstack を先に実行する助言（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2097458088139956536",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-new-skill-existence-check-direct",
+      "note": "2026-10-30 に直接確認。2026-09-09 04:02 JST 表示。例として /principle-attack-the-premise を挙げ、新しい skill は実際に呼んでみれば存在が分かるという助言",
+      "title": "新 skill の存在確認方法（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2097400088415125847",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-fable-guide-share-direct",
+      "note": "2026-10-30 に直接確認。2026-09-09 03:42 JST 表示。本文なし。Claude Platform Docs「Prompting Claude Fable 5.1」のカードのみを共有。遷移先を実際に開いて確認した",
+      "title": "Anthropic の Fable プロンプトガイドの共有（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2097395102159442065",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-use-dr-eggbot-direct",
+      "note": "2026-10-30 に直接確認。2026-09-09 03:15 JST 表示。dr eggbot は pstack を自動で使う bot を作る。カード遷移先 https://x.ai/bot/_jOdbfkB16zxu7MRcmReE を確認",
+      "title": "dr eggbot の利用回答（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2097388483015057719",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-update-automatically-direct",
+      "note": "2026-10-30 に直接確認。2026-09-09 03:07 JST 表示。再インストール不要かという質問への技術的明確化",
+      "title": "pstack の自動更新（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2097386335334264940",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-pstack-auto-update-direct",
+      "note": "2026-10-30 に直接確認。2026-09-09 02:43 JST 表示。0.15.0 スレッド内の自己返信。Cursor／Grok Bot の利用者には pstack が自動で更新される旨",
+      "title": "pstack は自動更新される（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2097380402000486878",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-pstack-0150-announcement-direct",
+      "note": "2026-10-30 に直接確認。2026-09-09 02:42 JST 表示。トークン使用量の改善（読み込まれる skill 数により3〜11%削減）、文体ノイズの除去、新原則2件（attack the premise、test behavior not implementation）。カード遷移先 https://x.ai/bot/plugin/9717366 を確認",
+      "title": "pstack 0.15.0 の告知（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2097380152703615396",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-pstack-card-share-0908-direct",
+      "note": "2026-10-30 に直接確認。2026-09-08 04:23 JST 表示。「yes!」＋pstack for Grok Bot カード。遷移先は9月9日の告知投稿の同一カードで実測し、本投稿のカードは同一であることを目視確認",
+      "title": "pstack カードの共有（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2097043198262813152",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-desktop-perf-models-direct",
+      "note": "2026-10-30 に直接確認。2026-09-07 12:27 JST 表示。性能改善は Grok 4.6 xhigh が実施し、Fable 5.1 が計画を支援したという説明",
+      "title": "デスクトップ性能改善のモデル分担（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2096802412350894302",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-desktop-app-speed-post-direct",
+      "note": "2026-10-30 に直接確認。2026-09-07 11:22 JST 表示。過去1週間の性能改善の数値を列挙（cold start 系の各指標で16〜41%の改善など）。変化なしの指標も併記",
+      "title": "デスクトップアプリ高速化の告知（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2096786161981366338",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-recreate-bot-unneeded-direct",
+      "note": "2026-10-30 に直接確認。2026-09-06 04:38 JST 表示。bot の作り直しや頻繁な更新は不要という技術的明確化",
+      "title": "bot の作り直しは不要（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2096322189553496074",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-harness-efficiency-quote-direct",
+      "note": "2026-10-30 に直接確認。2026-09-06 04:09 JST 表示。@jediahkatz の harness 改善投稿を引用した告知",
+      "title": "harness 改善による利用効率向上（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2096314789022896522",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-usage-reset-quote-direct",
+      "note": "2026-10-30 に直接確認。2026-09-06 03:51 JST 表示。@bot の利用制限リセット告知を引用した拡散",
+      "title": "利用制限リセット告知の引用（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2096310320537256252",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-reuse-cursor-mobile-ux-direct",
+      "note": "2026-10-30 に直接確認。2026-09-05 15:25 JST 表示。Cursor のモバイル UX を再利用すべきだという意見",
+      "title": "Cursor モバイル UX の再利用（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2096122413721538771",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-in-app-feedback-0905a-direct",
+      "note": "2026-10-30 に直接確認。2026-09-05 13:35 JST 表示。アプリ内フィードバックでの提出を案内",
+      "title": "アプリ内フィードバックの案内（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2096094948500312325",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-swipe-right-feature-direct",
+      "note": "2026-10-30 に直接確認。2026-09-05 13:35 JST 表示。右スワイプ機能が既にあること（非常に隠れている）の技術的明確化と改善意向",
+      "title": "右スワイプ機能の明確化（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2096094867726504426",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-in-app-feedback-0905b-direct",
+      "note": "2026-10-30 に直接確認。2026-09-05 13:24 JST 表示。アプリ内 Send Feedback の利用を案内",
+      "title": "アプリ内フィードバックの案内（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2096091967801487809",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-triage-cloud-agent-spec-direct",
+      "note": "2026-10-30 に直接確認。2026-09-05 13:20 JST 表示。Slack チャンネルのメンションを監視し、/lauren-mode で調査、/control-grok-bot で再現確認して main で直っているか報告させる、メンション監視型トリアージエージェントの仕様",
+      "title": "トリアージ用クラウドエージェントの仕様（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2096091102311051665",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-bug-report-call-direct",
+      "note": "2026-10-30 に直接確認。2026-09-05 13:15 JST 表示。アプリ内 Send Feedback でバグ報告を募り、特定の合言葉を書けば自分の bot 群が調査する。bot に送信を頼むこともできる",
+      "title": "バグ報告の募集（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2096089814672314420",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-dr-eggbot-roster-direct",
+      "note": "2026-10-30 に直接確認。2026-09-05 04:34 JST 表示。全 bot のヘルスチェックを予定し高品質な bot を作る。自分のチームの bot はすべて彼で作っている。カード遷移先 https://x.ai/bot/marketplace/bots/dr-eggbot-v2 を確認（9月9日分の遷移先とは異なる）",
+      "title": "Dr Eggbot の推奨（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2095958774716760487",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-bot-templates-share-direct",
+      "note": "2026-10-30 に直接確認。2026-09-05 04:34 JST 表示。@bot の Bot テンプレート投稿を引用した紹介",
+      "title": "Bot テンプレートの紹介（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2095958773110366554",
+      "verified_on": "2026-10-30"
     }
   ],
   "updated": "2026-10-30"
