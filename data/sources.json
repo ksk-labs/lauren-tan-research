@@ -684,6 +684,267 @@
    "grade": 1,
    "note": "発行日はサイトの RSS フィードの pubDate（2019-12-28 04:15:24 GMT）で確認。URL スラッグの日付（2019-12-27）とずれる。本人が 2026-10-05 の X 返信でこの記事へリンクしている。記事内のリンクは data/blog-ledger.jsonl に記録。",
    "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-comments-original-direct",
+   "title": "コメント禁止の元投稿「ban and delete most if not all code comments!」（本人の X 投稿、直接確認）",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2110149626133438732",
+   "grade": 1,
+   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-comments-vision-direct",
+   "title": "散文から決定論への移行というビジョン（@zeeg への返信、直接確認）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2110166571335455209",
+   "grade": 1,
+   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-comments-cluster-direct",
+   "title": "コメント論の要約（陳腐化・回避策・強制力・トークン）（@wangzhr4 への返信、直接確認）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2110214216783401042",
+   "grade": 1,
+   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-comments-lint-reply-direct",
+   "title": "アーキテクチャ規則の lint 化・型の一意化、API drift と codegen（@CanadianOddity への返信、直接確認）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2110205947079721252",
+   "grade": 1,
+   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-refactor-agent-era-direct",
+   "title": "高性能エージェント時代のリファクタリング（@SuperIronBob への返信、直接確認）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2110229209130086668",
+   "grade": 1,
+   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-comments-unenforceable-direct",
+   "title": "コメントの非強制性と lint・API 削除の優位（2026-10-15、直接確認）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2110635971884802049",
+   "grade": 1,
+   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-comments-audit-prompt-direct",
+   "title": "コメント監査プロンプトの案内（自身の元投稿への自己返信、2026-10-16、直接確認）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2110758788525621282",
+   "grade": 1,
+   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-in-your-own-words-direct",
+   "title": "pstack 0.15.23 の新スキル /in-your-own-words の発表（本人の X 投稿、直接確認）",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2110047236369547621",
+   "grade": 1,
+   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-verification-skill-wip-direct",
+   "title": "新しい verification skill を開発中だとする表明（2026-10-18、直接確認）",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2111596610836955561",
+   "grade": 1,
+   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-pstack-principles-direct",
+   "title": "pstack の工学原則（簡潔なスキルと原則の索引）（2026-10-15、直接確認）",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2110496830429839869",
+   "grade": 1,
+   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-guide-principles-direct",
+   "title": "原則ガイド 08-principles への案内（@dkfiander への返信、直接確認）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2110498927829238110",
+   "grade": 1,
+   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-disable-invocation-direct",
+   "title": "全スキルの disable-model-invocation 既定と /poteto-mode の使い方（@osaka_87 への返信、直接確認）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2110535901600481520",
+   "grade": 1,
+   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-pstack-mix-match-direct",
+   "title": "pstack スキルの併用と自動注入なしの設計（@DomAtSiteSage への返信、2026-10-16、直接確認）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2110760668987322408",
+   "grade": 1,
+   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-skills-workflow-direct",
+   "title": "スキルはワークフローを記述したもの（/arena の例）（@NickADobos への返信、直接確認）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2110502000437924249",
+   "grade": 1,
+   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-skills-cost-direct",
+   "title": "スキルの柔軟性と pstack のコストの出所（@taylorhbuilds への返信、直接確認）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2110498629307990461",
+   "grade": 1,
+   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-skills-ablation-direct",
+   "title": "スキルの継続的な調整と不要な節の除去（ablation）（直接確認）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2110415199962612120",
+   "grade": 1,
+   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-poteto-mode-habit-direct",
+   "title": "エージェントを /poteto-mode に置く運用習慣（直接確認）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2110504678048014571",
+   "grade": 1,
+   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-local-workers-direct",
+   "title": "coordinator にローカルワーカーだけを spawn させる指定（直接確認）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2110245700256850156",
+   "grade": 1,
+   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-pstack-tutorial-direct",
+   "title": "pstack 紹介と10秒チュートリアル（2026-10-16、直接確認）",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2110757066709356851",
+   "grade": 1,
+   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-plugin-submissions-direct",
+   "title": "Grok Bot プラグインの投稿受付の案内（2026-10-16、直接確認）",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2110840796954202186",
+   "grade": 1,
+   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-grokbot-communities-direct",
+   "title": "Grok Bot X Communities の参加募集（本人の X 投稿、直接確認）",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2110029484758028732",
+   "grade": 1,
+   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-bot-mail-direct",
+   "title": "ボット間メールとマルチプレイヤー Grok Bot の用途（本人の X 投稿、直接確認）",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2110192382096679248",
+   "grade": 1,
+   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-tibot-bugreport-direct",
+   "title": "tibot へのバグ報告メールの案内（自身への返信、直接確認）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2110192878379278662",
+   "grade": 1,
+   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-opinions-future-direct",
+   "title": "創作の摩擦と参入障壁についての意見（カメラの例）（@kunchenguid への返信、直接確認）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2110467183180730856",
+   "grade": 1,
+   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-opinions-3dprinting-direct",
+   "title": "将来と3Dプリントについての意見（@kunchenguid への返信、直接確認）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2110463759005446651",
+   "grade": 1,
+   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-last-question-direct",
+   "title": "Asimov『The Last Question』の全文ページの紹介（2026-10-16、直接確認）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2110815525781819764",
+   "grade": 1,
+   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-agent-ui-poll-post-direct",
+   "title": "投票「is chat the final form of agent ui?」の実施（2026-10-17、直接確認）",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2111321176769442251",
+   "grade": 1,
+   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-prose-deterministic-direct",
+   "title": "散文を決定論的にすることの意義（@JoshARosen への返信、2026-10-17、直接確認）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2111211085575716902",
+   "grade": 1,
+   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-first-bot-benny-direct",
+   "title": "最初のボットの名前は Benny だったとする訂正（2026-10-18、直接確認）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2111506381551566951",
+   "grade": 1,
+   "note": "ログイン済みブラウザで投稿ページを直接確認（2026-10-30、X 調査第4チャンク）。",
+   "verified_on": "2026-10-30"
   }
  ],
  "updated": "2026-10-30"
