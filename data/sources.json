@@ -513,6 +513,78 @@
    "grade": 1,
    "note": "2026-10-30 に直接確認。2026-10-30 03:55 JST 表示の単独投稿。pstack v0.15.36 で /statechart スキルが安定版になったとの告知（小さな TLC コンパイラを内蔵し、mermaid 記法へ出力）。",
    "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-pstack-distribution-direct",
+   "title": "pstack のプラグイン設計の理由（本人の X 返信、直接確認）",
+   "type": "本人の X 返信（直接確認）",
+   "url": "https://x.com/poteto/status/2115500996659122327",
+   "grade": 1,
+   "note": "2026-10-30 に直接確認。2026-10-29 02:48 JST 表示、@MelkeyDev への返信。pstack をプラグイン形式にした理由（配布と更新のしやすさ、組み合わせて使う前提）を説明。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-tibot-direct",
+   "title": "X アカウント管理ボット tibot の共有（本人の X 投稿、直接確認）",
+   "type": "本人の X 投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2115205951649423585",
+   "grade": 1,
+   "note": "2026-10-30 に直接確認。2026-10-28 07:16 JST 表示。自分の X アカウント運用を補助する Team Bot「tibot」の公開（メンション監視、日次ダイジェスト、荒らしの自動ブロック、投稿は代行しない）。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-team-prs-direct",
+   "title": "Grok Bot チームの出荷ペース（本人の X 投稿、直接確認）",
+   "type": "本人の X 投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2115133011352240581",
+   "grade": 1,
+   "note": "2026-10-30 に直接確認。2026-10-28 02:26 JST 表示。エンジニア・デザイナー・PM 全員が1日に複数百件の PR を出すというチーム全体の数字と、エージェントに優しいコードへの投資を述べる。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-yminsky-talk-direct",
+   "title": "@yminsky の講演の要点まとめ（本人の X 投稿、直接確認）",
+   "type": "本人の X 投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2114626630429913383",
+   "grade": 1,
+   "note": "2026-10-30 に直接確認。2026-10-26 16:54 JST 表示。Ron Minsky（Jane Street）の講演「Now more than ever: building reliable software in the age of agents」（Bug Bash 2026）の要点を本人がまとめて共有したもの。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-fv-maturity-direct",
+   "title": "形式検証言語の成熟度（本人の X 返信、直接確認）",
+   "type": "本人の X 返信（直接確認）",
+   "url": "https://x.com/poteto/status/2114613597515190666",
+   "grade": 1,
+   "note": "2026-10-30 に直接確認。2026-10-26 16:02 JST 表示、@enrub_en への返信。本番投入に近い厳密で検証可能な言語は Rust + Verus が最も近い、という本人の見立て。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-bots-collaborate-direct",
+   "title": "ボット同士の協働（本人の X 投稿、直接確認）",
+   "type": "本人の X 投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2114071326411690209",
+   "grade": 1,
+   "note": "2026-10-30 に直接確認。2026-10-25 表示。自分のボット同士を協働させるのが好きだという投稿（Slack のスクリーンショット付き）。2026-10-29 の @nathanbarry への返信（status 2115492618931151002）でも、Team Bot を Slack へ追加でき、ボット同士が協働できると説明している。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-pstack-simplification-direct",
+   "title": "pstack の継続的な簡素化（本人の X 返信、直接確認）",
+   "type": "本人の X 返信（直接確認）",
+   "url": "https://x.com/poteto/status/2114099131845423142",
+   "grade": 1,
+   "note": "2026-10-30 に直接確認。2026-10-25 表示、@PawelJLisowski への返信。モデルが賢くなるほど指示は少なくて済み、スキルは最終的に保存済みプロンプト程度まで縮むと予想する。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-cursor-projects-27-direct",
+   "title": "Cursor Projects を27個運用（本人の X 返信、直接確認）",
+   "type": "本人の X 返信（直接確認）",
+   "url": "https://x.com/poteto/status/2113802710248288641",
+   "grade": 1,
+   "note": "2026-10-30 に直接確認。2026-10-24 10:20 JST 表示、@JackEllis への返信。Cursor Projects を27個運用していると回答した数字の自己申告。",
+   "verified_on": "2026-10-30"
   }
  ],
  "updated": "2026-10-30"
