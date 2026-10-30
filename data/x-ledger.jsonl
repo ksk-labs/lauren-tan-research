@@ -66,7 +66,7 @@
 {"id": "2114634530674164215", "date": "2026-10-26", "kind": "reply", "substantive": false, "source_id": null, "gist": "@theo へ返信"}
 {"id": "2114633917399732238", "date": "2026-10-26", "kind": "reply", "substantive": false, "source_id": null, "gist": "@Yash456k / @theo へ返信"}
 {"id": "2114630175040348590", "date": "2026-10-26", "kind": "reply", "substantive": false, "source_id": null, "gist": "自身 / @yminsky への返信。expect tests の例を紹介"}
-{"id": "2114626630429913383", "date": "2026-10-26", "kind": "post", "substantive": true, "source_id": "x-yminsky-talk-direct", "gist": "@yminsky の講演（エージェント時代の信頼性あるソフトウェア構築）の要点まとめ"}
+{"id": "2114626630429913383", "date": "2026-10-26", "kind": "post", "substantive": true, "source_id": "x-yminsky-talk-direct", "gist": "@yminsky の講演（エージェント時代の信頼性あるソフトウェア構築）の要点まとめ", "links": ["https://www.youtube.com/watch?v=rUYP4C29yCw"]}
 {"id": "2114620076494311796", "date": "2026-10-26", "kind": "reply", "substantive": false, "source_id": null, "gist": "@dorjelu / @venkatvemuri28 へ返信。Jane Street の OxCaml と形式検証への関心"}
 {"id": "2114619779080237331", "date": "2026-10-26", "kind": "reply", "substantive": false, "source_id": null, "gist": "@enrub_en へ返信。環境を正しい振る舞いへ制約することに同意"}
 {"id": "2114619209640718517", "date": "2026-10-26", "kind": "reply", "substantive": false, "source_id": null, "gist": "自身への返信"}
