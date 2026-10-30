@@ -56,3 +56,12 @@
 
 - 検証スクリプトが FAIL を返す間は、その範囲のリンク確認は未完了として扱い、完了と報告しない。
 - 棚卸しは、FAIL 一覧の投稿を対象に、ブラウザで投稿を開いてリンク先を展開・確認し、台帳の links を更新する作業である。終わったら検証スクリプトで再確認する。
+
+## 失敗時の再実行と状態ファイル（安全網）
+
+発端: 2026-10-30 23:48、第12チャンクのブラウザ作業が最終報告なしで失敗した際、メインが「再実行待ち」として置いたまま即時再実行せず、約4時間47分にわたって調査が止まった（ユーザーの指摘で表面化）。承認済みパイプラインの工程の失敗は、報告で終わらせず、その場で再実行まで進める。再実行の可否をメインの注意力に依存させないため、次の仕組みを置く。
+
+- 状態ファイル: `~/workspace/lauren_tan_research/.scratch/x-sweep-state.json`。項目は goal（第1弾の範囲）、completed_through（統合が完了した最も新しい日付。遡行方向ではこれより古い側が残り）、next_range（次に走査する日付範囲。from が新しい側、to が古い側）、status（running／failed／dispatch_blocked／complete のいずれか）、attempts（next_range に対する試行回数）、last_dispatch_at、last_failure、updated_at。
+- メインの遷移規則: ブラウザへ送信したら status=running と last_dispatch_at を書く。報告を受けて統合まで終えたら、completed_through と next_range を進め、attempts を 0 に戻し、続けて次の範囲を送信する。送信が受理されなかったら status=dispatch_blocked と理由を書く。ブラウザが失敗・無報告で終わったら status=failed と last_failure を書き、**その場で範囲を絞って（最大3日分）再送信する**。再送信できない事情がある場合だけ、その事情と再開条件を状態ファイルとプロジェクト記録に書いて止める。
+- 安全網 Cron `x-sweep-watchdog`（1時間間隔）: 状態ファイルを読む。status が failed または dispatch_blocked なら、next_range を最大3日分に絞ってブラウザへ再送信し、status=running、attempts+1、last_dispatch_at を更新して、再送信したことをメインチャットへ報告する。status が running で last_dispatch_at から3時間を超えていたら停滞とみなし、同じ再送信を行う。同一範囲で attempts が3に達したら、それ以上は自動再送せず、status=blocked_report としてユーザーへ報告する（無限リトライの防止）。2026年分（1月1日まで）の統合が完了していたら status=complete とし、完了を報告してこの Cron 自身を止める。
+- この安全網は「失敗の検出と再実行」を担うもので、統合と検証は従来どおりメインが行う（統合済みの範囲を二重に走査しないよう、再送信は必ず状態ファイルの next_range に対して行う）。
