@@ -612,6 +612,15 @@
    "grade": 1,
    "note": "2026-10-30 に直接確認。2026-10-21 11:44 JST 表示。エージェントに statechart を描かせ、/create-formal-verification-skill と TLA+ でバグを見つける手法の投稿。2026-10-30 の /statechart 安定版告知の前史にあたる。",
    "verified_on": "2026-10-30"
+  },
+  {
+   "id": "yt-yminsky-bugbash",
+   "title": "Ron Minsky 講演「Now more than ever: building reliable software in the age of agents」（Bug Bash 2026、YouTube）",
+   "type": "講演録画（動画）",
+   "url": "https://www.youtube.com/watch?v=rUYP4C29yCw",
+   "grade": 1,
+   "note": "2026-10-30 に実在を確認。Lauren Tan が 2026-10-26 の投稿で要点をまとめた講演そのもの。題名と話者（Jane Street の Ron Minsky）は BugBash 2026 公式アジェンダ（antithesis.com）とも一致する。彼女の要約の各点（型はフィードバック、expect tests、形式的検証）は書き起こし要約の主題とも大筋で一致する。",
+   "verified_on": "2026-10-30"
   }
  ],
  "updated": "2026-10-30"
