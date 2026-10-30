@@ -1503,6 +1503,159 @@
       "type": "本人の X 返信（直接確認）",
       "url": "https://x.com/poteto/status/2107161410216280348",
       "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-poteto-help-announce-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-06 表示の単独投稿。pstack v0.15.13 の新スキル /poteto-help の発表。カードの遷移先は https://x.ai/bot/plugin/9717366（pstack for Grok Bot）と再確認で確定",
+      "title": "pstack 新スキル /poteto-help の発表（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2107158163145576902",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-grokbot-101-direct",
+      "note": "2026-10-30 に直接確認。2026-10-06 表示の単独投稿。Grok Bot 101（ライブワークショップ）の告知。カードの遷移先は https://luma.com/cduktxci と再確認で確定",
+      "title": "Grok Bot 101 の告知（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2107312605429940583",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-template-rewards-terms-direct",
+      "note": "2026-10-30 に直接確認。2026-10-06 表示の返信。「terms are here:」＋カードの遷移先は https://legal.x.com/en/grok-bot-template-rewards-terms.html（Grok Bot Template Rewards Terms）と再確認で確定",
+      "title": "テンプレート報酬の規約への案内（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2107241362085347400",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-one-skill-start-direct",
+      "note": "2026-10-30 に直接確認。2026-10-06 表示の返信。スキルの段階的導入の例示（1つのスキルから始められる）。カードの遷移先は https://github.com/cursor/plugins/blob/main/pstack/docs/guide/04-design.md#settle-the-shape-with-architect と再確認で確定",
+      "title": "スキルの段階的導入の例示（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2107170147979125135",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-born-in-singapore-direct",
+      "note": "2026-10-30 に直接確認。2026-10-06 02:48 JST 表示の返信。「yes i was born there!」の「there」がシンガポールを指すことをスレッド文脈で確定。本人がシンガポール生まれと明言した経歴的事実",
+      "title": "シンガポール生まれの明言（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2107165977813410118",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-grokbot-cloud-agents-use-case-direct",
+      "note": "2026-10-30 に直接確認。2026-10-01 04:19 JST 表示の単独投稿（引用）。Grok Bot と Cursor クラウドエージェントの組み合わせの活用例：Team Bot を Slack に置いてコーディング作業を任せ、Projects で関連エージェントをまとめ、Bot 自身はマネージャー役に専念する",
+      "title": "Grok Bot とクラウドエージェントの活用例（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2105377066942349794",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-bot-brain-autopilot-direct",
+      "note": "2026-10-30 に直接確認。2026-10-01 17:33 JST 表示の単独投稿。Bot に自分の「脳」を与えたという比喩と、full autopilot のバグ修正フロー（再現→修正→回帰テスト→同じ操作の再確認→PR、根本原因と before/after を投稿）のスクリーンショット",
+      "title": "Bot への「脳」の比喩と full autopilot 修正フロー（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2105576730413134291",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-burnout-recovery-direct",
+      "note": "2026-10-30 に直接確認。2026-10-01 01:37 JST 表示の単独投稿（引用）。前職（Cursor 入社前）に燃え尽きていたが、仕事の楽しさによって回復し今は thriving だという自己申告",
+      "title": "燃え尽きと回復の自己申告（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2105336247548006760",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-deleting-the-product-direct",
+      "note": "2026-10-30 に直接確認。2026-10-03 10:59 JST 表示の単独投稿。「deleting the product」というチーム文化と、OKR・個人評価指標への批判の全文",
+      "title": "「deleting the product」チーム文化と評価指標への批判（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2106202416853262408",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-matt-pocock-2500prs-post-direct",
+      "note": "2026-10-30 に直接確認。2026-10-03 06:28 JST 表示の単独投稿。Matt Pocock 対談の紹介で、カード見出しに「2,500 PRs last month」。リンク先は https://www.youtube.com/watch?v=MN9dGgmLyso 。数字は見出し上の本人の自己申告系表記",
+      "title": "Matt Pocock 対談の紹介投稿（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2106134336705843554",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-verification-skill-slack-context-direct",
+      "note": "2026-10-30 に直接確認。2026-10-03 03:08 JST 表示の返信。検証スキルの共有と、Slack による文脈共有について述べた返信",
+      "title": "検証スキルの共有と Slack の文脈共有（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2106084005682790549",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-pstack-0159-direct",
+      "note": "2026-10-30 に X 原文を直接確認。2026-10-04 09:31 JST 表示の単独投稿（引用）。pstack 0.15.9 の発表（/correct 新設、/architect 改善、/benchmark-checklist 新設）。第三者アーカイブ（archive-codenewsletter-pstack-0159）の全文と X 原文の照合が成立した。自己返信でプラグイン https://x.ai/bot/plugin/9717366 と Dr Eggbot https://x.ai/bot/93gOz3op1UQdBdbekQFLK へのリンクも確認",
+      "title": "pstack 0.15.9 の発表（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2106542593656111276",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-constraints-freedom-direct",
+      "note": "2026-10-30 に直接確認。2026-10-05 10:17 JST 表示の単独投稿。制約が人間とエージェントを自由にするという方法論。依拠する講演は https://www.youtube.com/watch?v=GqmsQeSzMdw",
+      "title": "制約が人間とエージェントを自由にする（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2106916667599278365",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-ship-thousands-lecture-post-direct",
+      "note": "2026-10-30 に直接確認。2026-10-05 表示の単独投稿。「how we ship thousands of PRs」講演の紹介。リンク先は https://www.youtube.com/watch?v=MN9dGgmLyso（Matt Pocock 対談）",
+      "title": "「how we ship thousands of PRs」講演の紹介（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2106893179605876927",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-projects-grouping-direct",
+      "note": "2026-10-30 に直接確認。2026-10-05 02:03 JST 表示。Cursor Projects のグループ化の考え方を述べた投稿（同日の最後の詳細投稿）。投稿／返信の別は最終報告に明記がないため、種別は投稿と総称する",
+      "title": "Projects のグループ化の考え方（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2106792360143454465",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-agent-visualization-direct",
+      "note": "2026-10-30 の10月9日単日再照合で直接確認。2026-10-09 05:45 JST 表示の返信。理解を助けるためにエージェントへ可視化や図を考えさせる使い方を勧めた返信",
+      "title": "エージェントによる可視化の活用（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2108297694561394852",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-bot-x-digest-routine-direct",
+      "note": "2026-10-30 の10月9日単日再照合で直接確認。2026-10-09 表示の単独投稿（引用）。自分の Bot への指示として、X 上で Grok Bot の面白い活用事例を探し、毎朝9時に Slack でダイジェストを送り、関連するものは自分のワークフロー改善案も添えるよう依頼した routine の実例",
+      "title": "Bot による X 活用事例の毎朝ダイジェスト routine（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2108232222163812795",
+      "verified_on": "2026-10-30"
     }
   ],
   "updated": "2026-10-30"
