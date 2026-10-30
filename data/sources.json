@@ -2079,6 +2079,240 @@
       "type": "本人の X 返信（直接確認）",
       "url": "https://x.com/poteto/status/2098475853009322348",
       "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-dr-eggbot-share-0911-direct",
+      "note": "2026-10-30 に直接確認。2026-09-11 17:44 JST 表示。自身の投稿への自己返信で dr eggbot のカードを共有。遷移先 https://x.ai/bot/_jOdbfkB16zxu7MRcmReE",
+      "title": "dr eggbot カードの共有（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098331943872143430",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-architect-explicit-reason-direct",
+      "note": "2026-10-30 に直接確認。2026-09-11 16:02 JST 表示。ガイド Part 2 の Example #2 で /architect を明示したのは、説明目的で裏側の動作を示すため。省略も可、確実にさせたい場合は指定も可",
+      "title": "/architect を明示的に呼んだ理由（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098306157450580225",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-coordinator-reads-transcript-direct",
+      "note": "2026-10-30 に直接確認。2026-09-11 10:38 JST 表示。coordinator は Project にドラッグして入れたものを認識し、その transcript を読めるはず",
+      "title": "coordinator が transcript を読めること（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098224680587174143",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-self-merge-review-after-direct",
+      "note": "2026-10-30 に直接確認。2026-09-11 10:37 JST 表示。自分のプロジェクトの一部は自ら PR をマージし、自分は land 後にレビューする",
+      "title": "自らマージするプロジェクトと land 後のレビュー（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098224482372800668",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-adr-noise-direct",
+      "note": "2026-10-30 に直接確認。2026-09-11 09:59 JST 表示。ADR をリポジトリに置くと agent にとってノイズになるので、判断に役立つ場合以外は Google ドキュメント等に置くのがよい",
+      "title": "ADR は agent のノイズになる（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098214871943033209",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-setup-pstack-card-0911-direct",
+      "note": "2026-10-30 に直接確認。2026-09-11 09:01 JST 表示。「pstack and run /setup-pstack to choose efficient models」＋カード。遷移先 https://cursor.com/marketplace/cursor/pstack",
+      "title": "/setup-pstack の助言と pstack カード（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098200247558430837",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-projects-per-purpose-0911-direct",
+      "note": "2026-10-30 に直接確認。2026-09-11 08:49 JST 表示。同じアプリでも Grok Bot の性能改善用と新機能用など、目的別に Project を分ける",
+      "title": "目的別に Project を分ける運用（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098197278465077323",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-pro-tip-drag-project-direct",
+      "note": "2026-10-30 に直接確認。2026-09-11 08:07 JST 表示。「pro tip: drag your chats into a Project!」自身の「clean up your sidebar!」投稿を引用した自己返信",
+      "title": "チャットを Project へドラッグするヒント（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098186602241822974",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-clean-up-sidebar-direct",
+      "note": "2026-10-30 に直接確認。2026-09-11 08:05 JST 表示。Projects をチャットの特別なフォルダと考え、coordinator agent が project 内の agent を監督し、既存チャットをドラッグして入れられるというヒント＋動画",
+      "title": "「clean up your sidebar!」Projects の使い方（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2098186080839475568",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-try-pstack-projects-direct",
+      "note": "2026-10-30 に直接確認。2026-09-11 07:48 JST 表示。「try pstack with Projects!」先に /setup-pstack で好みのモデルを選ぶこと＋pstack カード",
+      "title": "pstack と Projects の併用の推奨（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098181726782841254",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-drag-chats-project-direct",
+      "note": "2026-10-30 に直接確認。2026-09-11 07:46 JST 表示。既存チャットを Project にドラッグできる。Project 内でプロンプトして新規作成でき coordinator が監督する。別プロジェクトなら新規作成する",
+      "title": "Project へのドラッグと新規作成（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098181365237940385",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-most-beautiful-sidebar-direct",
+      "note": "2026-10-30 に直接確認。2026-09-11 07:42 JST 表示。Cursor のサイドバーを最も美しいと評し、自分の通常チャットは0件で全部 Project。他のコーディングアプリも追随すると予測＋画像",
+      "title": "全部を Project 化した運用（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2098180318612300142",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-cursor-320-rollout-direct",
+      "note": "2026-10-30 に直接確認。2026-09-11 07:29 JST 表示。Projects は 3.20 に含まれ、まだ展開中で、後で更新が利用可能になる見込み",
+      "title": "Cursor 3.20 の展開状況（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098177040025530786",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-fable-coordinator-workhorse-direct",
+      "note": "2026-10-30 に直接確認。2026-09-11 07:16 JST 表示。モデル選択次第で、自分は Fable をメイン coordinator にし、Grok subagents を workhorse として多く使う傾向",
+      "title": "Fable coordinator と Grok workhorse（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098173712294166609",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-projects-section-new-direct",
+      "note": "2026-10-30 に直接確認。2026-09-11 06:52 JST 表示。Projects は新しい機能で、サイドバーに新しい Projects セクションが表示されるはず",
+      "title": "Projects セクションの新設（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098167850833944855",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-comment-workaround-fix-direct",
+      "note": "2026-10-30 に直接確認。2026-09-11 06:00 JST 表示。コメントを削除する前に、コメント中の workaround をコード自体で修正しようとするという、no-comments 運用の具体的な動作",
+      "title": "コメント削除前に workaround を直す（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098154785488908294",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-setup-pstack-miko-direct",
+      "note": "2026-10-30 に直接確認。2026-09-11 03:29 JST 表示。「try /setup-pstack and choose more efficient models」",
+      "title": "/setup-pstack の助言（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098116590189572601",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-use-both-eggbot-direct",
+      "note": "2026-10-30 に直接確認。2026-09-11 03:28 JST 表示。「i use both, and yes! try」＋dr eggbot カード",
+      "title": "併用の回答と dr eggbot カード（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098116415438098826",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-projects-launch-quote-direct",
+      "note": "2026-10-30 に直接確認。2026-09-11 06:43 JST 表示。@cursor_ai の「Introducing Projects」投稿を引用。Projects で数千件の PR を出荷したこと、coordinator が数百〜数千の agent を統括し cloud で並列化できること、個人の software factory を作れるという表明",
+      "title": "Projects 公開への引用投稿（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2098165460714057863",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-setup-pstack-sergiu-direct",
+      "note": "2026-10-30 に直接確認。2026-09-11 06:37 JST 表示。「try /setup-pstack and choose more efficient models」",
+      "title": "/setup-pstack の助言（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2098164079068336602",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-setup-pstack-zilvestro-direct",
+      "note": "2026-10-30 に直接確認。2026-09-10 15:27 JST 表示。「run /setup-pstack and choose more efficient models!」",
+      "title": "/setup-pstack の助言（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2097934930143789357",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-feedback-procedure-direct",
+      "note": "2026-10-30 に直接確認。2026-09-10 07:04 JST 表示。対象のチャットを開いたまま Help > Send feedback を使い、メッセージに「poteto」と書けば自分が見に行く、という具体的手順",
+      "title": "不具合報告の手順の指示（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2097808415552913893",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-bot-try-harder-direct",
+      "note": "2026-10-30 に直接確認。2026-09-10 06:26 JST 表示。機能は文書化されていないが存在するので、Bot にもっと試させるよう求めるという短い技術的助言",
+      "title": "Bot へもっと試させる助言（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2097798950736794098",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-grokbot-qol-updates-direct",
+      "note": "2026-10-30 に直接確認。2026-09-10 03:58 JST 表示。@bot の QoL 投稿を引用し、アカウント切り替えを含む QoL アップデートの実装を告知",
+      "title": "Grok Bot の QoL アップデート告知（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2097761647331062005",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-playbooks-broad-coverage-direct",
+      "note": "2026-10-30 に直接確認。2026-09-10 03:36 JST 表示。/poteto-mode の playbooks は広く、思いつくほぼすべてのタスクをカバーする。本当に自明なものでは省略できる",
+      "title": "playbook の網羅性（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2097756049717747901",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-cursor-api-key-advice-direct",
+      "note": "2026-10-30 に直接確認。2026-09-10 03:34 JST 表示。Cursor の API キーを Bot に渡し、API で automations を管理させることができる。本文リンクの遷移先 https://cursor.com/dashboard/api が API キー画面であることを確認（画面そのものは未サインインで未確認）",
+      "title": "Cursor API キーを Bot に渡す助言（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2097755428969136410",
+      "verified_on": "2026-10-30"
     }
   ],
   "updated": "2026-10-30"
