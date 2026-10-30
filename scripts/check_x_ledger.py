@@ -29,11 +29,16 @@ def main() -> int:
     ledger_path = Path(sys.argv[1]) if len(sys.argv) > 1 else root / "data" / "x-ledger.jsonl"
     sources_path = Path(sys.argv[2]) if len(sys.argv) > 2 else root / "data" / "sources.json"
 
-    source_ids = set()
-    if sources_path.exists():
-        source_ids = {s["id"] for s in json.loads(sources_path.read_text(encoding="utf-8"))["sources"]}
-
     fails: list[str] = []
+    source_ids: set[str] = set()
+    try:
+        raw_sources = json.loads(sources_path.read_text(encoding="utf-8"))["sources"]
+        source_ids = {s["id"] for s in raw_sources if isinstance(s, dict) and s.get("id")}
+        if not source_ids:
+            fails.append("情報源台帳が空です（source_id の照合ができない）")
+    except Exception as e:
+        fails.append(f"情報源台帳が読めません: {e}")
+
     seen_ids: set[str] = set()
     total = 0
     substantive = 0
@@ -62,16 +67,23 @@ def main() -> int:
             fails.append(f"L{lineno}: id が重複している: {rid}")
         else:
             seen_ids.add(rid)
-        try:
-            datetime.strptime(r["date"], "%Y-%m-%d")
-        except (ValueError, TypeError):
-            fails.append(f"L{lineno}: date が実在する YYYY-MM-DD でない: {r['date']!r}")
+        date_ok = isinstance(r["date"], str) and len(r["date"]) == 10 \
+            and r["date"][4] == "-" and r["date"][7] == "-"
+        if date_ok:
+            try:
+                datetime.strptime(r["date"], "%Y-%m-%d")
+            except ValueError:
+                date_ok = False
+        if not date_ok:
+            fails.append(f"L{lineno}: date が YYYY-MM-DD 形式の実在する日付でない: {r['date']!r}")
         links = r["links"]
         if links is not None:
             if not isinstance(links, list) or not all(
                 isinstance(u, str) and u.startswith(("http://", "https://")) for u in links
             ):
                 fails.append(f"L{lineno} (id={rid}): links が URL のリストでない: {links!r}")
+        if not isinstance(r["substantive"], bool):
+            fails.append(f"L{lineno} (id={rid}): substantive が真偽値でない: {r['substantive']!r}")
         sid = r["source_id"]
         if sid is not None and source_ids and sid not in source_ids:
             fails.append(f"L{lineno} (id={rid}): source_id が情報源台帳に無い: {sid}")
