@@ -1116,6 +1116,393 @@
       "type": "本人のX投稿（直接確認）",
       "url": "https://x.com/poteto/status/2108261735199371451",
       "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-grokbot-shell-cli-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-08 16:36 JST 表示の返信。Grok Botは開発中（wip）だが、シェルコマンドやマシンにインストールされたCLIを実行できる",
+      "title": "Grok Botのシェルコマンド・CLI実行（開発中）（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2108099135228510453",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-feature-map-purpose-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-08 16:33 JST 表示の返信。Feature Mapの目的：エージェントがアプリの全機能とユーザー視点での到達方法を理解しやすくすること（docsのようなもの）",
+      "title": "Feature Mapの目的（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2108098335152521311",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-bot-count-advice-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-08 16:29 JST 表示の返信。Bot運用の助言：まず1つのBotから始め、管理が難しくなったら新規Botを作る。作りすぎると不要なBotが増える",
+      "title": "Botの数に関する助言（まず1つから）（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2108097362283597916",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-grokbot-computer-control-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-08 16:07 JST 表示の返信。Grok Botは既にコンピュータを操作できる（指示すればよい。a11y treeのような仕組みは無い）",
+      "title": "Grok Botのコンピュータ操作（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2108091890935738704",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-grokcom-signin-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-08 15:54 JST 表示の返信。grok.comにXアカウントでサインインすれば自分のBotを使える。ただし当面はメールアドレスがGrok Botのメールと一致する必要がある",
+      "title": "grok.comへのサインインとBot利用の条件（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2108088554677285251",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-review-scope-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-08 15:52 JST 表示の返信。対象はリスクの高い一部のPRのみだとする返信",
+      "title": "対象はリスクの高い一部のPRのみ（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2108088020146720913",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-template-reinstall-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-08 09:18 JST 表示の返信。Botテンプレートは更新を得るには再インストールが必要",
+      "title": "Botテンプレートの再インストールと更新（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2107988934345318426",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-search-read-free-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-08 09:02 JST 表示の返信。search/read系の機能は無料だとする返信",
+      "title": "search/read系の機能は無料（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2107984949223817511",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-cursor-grokbot-access-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-08 09:01 JST 表示の返信。Cursorを持っていればGrok Botにアクセスできるはずだとし、Cursor内でのBot体験のセットアップの意味を尋ねた",
+      "title": "CursorユーザーのGrok Botアクセス（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2107984596768059639",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-connector-all-users-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-08 07:37 JST 表示の返信。X連携機能は全ユーザーが利用可能で、Xコネクタの設定は不要（自己返信）",
+      "title": "X連携機能は全ユーザー利用可能（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2107963575105192357",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-monitor-x-loop-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-08 07:37 JST 表示の単独投稿。Grok BotにXを監視させ、製品フィードバックをissue trackerへ、バグ報告をCursorクラウドエージェント等へ送るループが完成したと紹介（@botのX検索・監視機能の投稿を引用）",
+      "title": "Grok BotによるX監視ループの完成（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2107963437154435182",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-cloud-vs-projects-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-08 07:01 JST 表示の返信。Cloud agentsは単発の小さい作業（バグ修正等）に、Projectsは作業のまとまり（Slackで報告されたバグ群の修正等）に使う",
+      "title": "Cloud agentsとProjectsの使い分け（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2107954395979944361",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-setup-pstack-budget-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-08 06:42 JST 表示の返信。pstackの /setup-pstack で予算を指定できるようになった",
+      "title": "/setup-pstackでの予算指定（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2107949669695582437",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-power-user-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-08 05:36 JST 表示の返信。Grok BotとCursor両方のパワーユーザーであるよう努めている（良いフィードバックを与え、体験を良くする変更をするため）",
+      "title": "Grok BotとCursorのパワーユーザーを目指す姿勢（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2107933215348637841",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-elixir-history-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-08 05:05 JST 表示の返信。Elixirが好きで懐かしいが、長く書いていないと経歴に触れた返信",
+      "title": "Elixirへの言及（経歴）（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2107925381340905809",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-agent-metrics-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-08 04:57 JST 表示の返信。エージェント活用の測定指標の候補：エージェントが書いたコードのマージ率、revert/rework率、承認されたPRあたりの人間のメッセージ数（少ないほど良い）",
+      "title": "エージェント活用の測定指標の候補（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2107923381001781362",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-ttr-token-efficiency-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-08 04:53 JST 表示の返信。検証できないエージェントはバグと手戻りを生みトークンを浪費する。TTRの決定的な改善策は高品質なテストスイートやXState・Effect等のライブラリ。コードベースはエージェントの記憶であり入力である",
+      "title": "TTRとトークン効率（検証とテストスイート）（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2107922229711585334",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-rewrite-thought-experiment-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-08 04:45 JST 表示の返信。良いエンジニアリングは依然重要。書き直しを想像し逆算することで、既存レガシーコードの改善点を見つけられる",
+      "title": "書き直しの思考実験とレガシーコード改善（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2107920188494709220",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-ttr-post-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-08 04:18 JST 表示の単独投稿。TTR（time to fully automated hands-off rewrite）思考実験の提案：コードベースがエージェント向けにどれだけ整っているかの粗いヒューリスティック。検証手段の欠如は書き直し結果への信頼を下げ、現在の作業も遅くする",
+      "title": "TTR（全面書き直しまでの時間）思考実験の提案（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2107913381751730352",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-grokbot-first-setup-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-07 22:48 JST 表示の単独投稿。Grok Bot初回利用の案内：日常使うアプリ（カレンダー、Slack、issue tracker、CRM、Google Drive等）を接続して文脈を与える。まず1つのBotで全部やることを推奨し、専門化・整理のために後からBotを増やす。BotマーケットプレイスとDr Eggbotを紹介",
+      "title": "Grok Bot初回利用の案内（まず1つのBotで）（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2107830403549831186",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-best-product-opinion-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-07 21:25 JST 表示の返信。モデルが自社製かどうかは気にせず、ユーザーに最良の製品を作ることだけを気にする（私見）。次期モデルが競争力を持つことを期待する",
+      "title": "最良の製品を作ることだけを気にする（私見）（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2107809560388108392",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-agents-test-prod-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-07 10:13 JST 表示の返信。テスト手法：数体のエージェントにテストアカウントで本番環境の実アプリを操作させ、実ユーザーのようにクリックして問題を探させる",
+      "title": "エージェントによる本番環境テスト（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2107640440908595699",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-request-id-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-07 09:56 JST 表示の返信。不具合（lazy behavior）を再び見たら、チャットメッセージを右クリックしてrequest idをコピーし知らせるよう依頼",
+      "title": "不具合報告とrequest id（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2107636227524730921",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-tag-bot-live-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-07 09:51 JST 表示の単独投稿。XでGrok @Botをタグ付けできるようになった（@larsenccの発表投稿を引用）",
+      "title": "XでのGrok @Botタグ付けの開始（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2107634927617638858",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-model-one-piece-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-07 08:02 JST 表示の返信。良い製品とAIアシスタントはモデルだけではない。agent harnessチームとプロダクトeng/designチームの仕事が大きく、モデルはパズルの1ピースにすぎない",
+      "title": "モデルはパズルの1ピースにすぎない（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2107607575151952062",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-teams-plugin-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-07 07:19 JST 表示の単独投稿。Microsoft TeamsをGrok Botに追加できる（Teamsプラグインの発表）",
+      "title": "Microsoft Teamsプラグインの発表（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2107596645122875439",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-fuzz-verification-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-07 06:30 JST 表示の返信。検証スキルの説明：アプリ用の検証スキルを作り、ファズとは実テストユーザーアカウントで本番バックエンドに対し全機能をe2eテストのように操作すること",
+      "title": "検証スキルによるファズの説明（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2107584297351970839",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-direction-then-pstack-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-07 05:23 JST 表示の返信。エージェントへの指示の出し方：最初は十分な方向付けを与え、その後はpstackと自己検証で走らせる",
+      "title": "エージェントへの方向付けとpstackによる自律実行（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2107567417316831523",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-her-scope-pr-size-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-07 04:37 JST 表示の返信。自分の担当範囲：モバイルアプリ、バックエンド、CI基盤等にもPRを出す。PRは数千行ではなく数百行規模が多い。製品の維持には機能開発以外にも多くの改善がある",
+      "title": "自分の担当範囲とPRの規模（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2107555957584937373",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-her-pr-mix-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-07 03:29 JST 表示の返信。自分のPRの内訳：リファクタリング、性能改善、バグ修正が中心。チームが速く自信を持って動けることに注力する",
+      "title": "自分のPRの内訳（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2107538850344296622",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-sandcastle-verification-reply-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-07 02:51 JST 表示の返信。自己返信：Sandcastleの自動化は高品質な検証スキルがあったからこそ可能だったと補足し、create-verification-skillへのリンクを提示。あわせて提示した x.ai/bot/plugin/971 は到達できなかった",
+      "title": "Sandcastleと検証スキル（自己返信）（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2107529149355319657",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-team-bots-launch-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-07 01:02 JST 表示の返信。Team Botsをローンチした。+ボタンで作成でき、チーム全体で共有でき、Slackにも追加できる",
+      "title": "Team Botsのローンチ（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2107501837293338742",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-bots-cloud-agents-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-06 14:56 JST 表示の返信。Botsでcloud agents（とprojects）を使える。対応モデルでprojectやcloud agentをspawnするよう頼むだけ",
+      "title": "Botsからcloud agentsとprojectsを使う（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2107349229224206346",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-community-plugins-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-06 08:37 JST 表示の返信。コミュニティプラグインの受け入れに取り組んでいる（デザイン作業の都合で保留中）",
+      "title": "コミュニティプラグインの見通し（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2107253925481259023",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-projects-context-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-06 08:28 JST 表示の返信。Projectsの使い方：文脈はGrok Bot経由でProjectsへ送る（Botは全プロジェクトを見て管理できる）。詳細はCursorで近く見る",
+      "title": "Projectsへの文脈の送り方（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2107251521553637426",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-projects-coordinator-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-06 08:01 JST 表示の返信。Projectsの利点：賢いコーディネータがスレッドを管理すれば、サイドバーのスレッドの散らかりを見る必要がない。エージェントの使い方が完全に変わった",
+      "title": "Projectsとコーディネータによるスレッド管理（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2107244768917172618",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-template-howto-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-06 07:47 JST 表示の返信。テンプレートは招待不要で、作って投稿すればよい（手順は引用投稿内）",
+      "title": "テンプレートの作り方（招待不要）（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2107241169294090288",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-template-rewards-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-06 07:27 JST 表示の単独投稿。高品質なGrok Botテンプレート作成への報酬（Creator Rewards）を告知（@SawyerMerrittの投稿を引用）",
+      "title": "Grok Botテンプレート報酬（Creator Rewards）の告知（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2107236325271404601",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-poteto-help-intro-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-06 05:41 JST 表示の返信。pstackの新スキル /poteto-help の紹介（pstackのすべてを教えてくれる）",
+      "title": "/poteto-helpスキルの紹介（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2107209706309837151",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-voice-transcript-ui-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-06 04:31 JST 表示の返信。音声通話のトランスクリプト表示の説明：通話行をクリックするとボトムシートでトランスクリプトが開く",
+      "title": "音声通話のトランスクリプト表示（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2107191880572395580",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-voice-mode-claim-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-06 04:10 JST 表示の単独投稿。音声モードの主張：Grok Botの音声モードは非常に滑らかで、実際に仕事もこなす（@johnbaiの音声通話デモを引用）",
+      "title": "Grok Botの音声モードの主張（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2107186688472813638",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-poteto-help-autoupdate-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-06 02:31 JST 表示の返信。/poteto-helpは自動更新される",
+      "title": "/poteto-helpの自動更新（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2107161688265113630",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-skills-incremental-direct",
+      "note": "2026-10-30 に Muse 専用アカウント（@muse_ksk）でログインして直接確認。2026-10-06 02:30 JST 表示の返信。スキルは段階的に採用できる（全部入りでなくてよい）",
+      "title": "スキルの段階的導入（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2107161410216280348",
+      "verified_on": "2026-10-30"
     }
   ],
   "updated": "2026-10-30"
