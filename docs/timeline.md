@@ -367,6 +367,33 @@
 - 内容の裏付け: なし（本人の見解の表明）
 - 主張の状態: 再確認（organic architecture の主張と同型の考え方を、対談の文脈で再び述べている）
 
+### 2026-10-06: pstack の新スキル /poteto-help を発表（スキルの段階的導入と自動更新）
+
+- 要約: pstack v0.15.13 の新スキル /poteto-help の発表（発表投稿自体は、カードリンクの遷移先確認が未了のため台帳登録を保留中。ここでは同日の紹介・関連返信群を根拠とする）。自分が書いたガイド群を学習させ、pstack のスキルや poteto-mode が役立つ場面を尋ねられるようにした。関連する返信では、スキルは全部入りでなく段階的に採用できること、/poteto-help は自動更新されること、まずは1つのスキルから始められることを繰り返し述べている。
+- 原文引用: "not true, you can adopt these skills incrementally"
+- 情報源: x-poteto-help-intro-direct、x-skills-incremental-direct、x-poteto-help-autoupdate-direct
+- 出所の確かさ: 高（本人の投稿・返信を 2026-10-30 に直接確認）
+- 内容の裏付け: なし（本人の発表・自己申告）
+- 主張の状態: 新規（スキルの使い方を教える側のスキルの追加）
+
+### 2026-10-06: Grok Bot テンプレート報酬（Creator Rewards）の告知
+
+- 要約: 高品質な Grok Bot テンプレートの作成者への報酬制度を告知し、作った・使っている良いテンプレートをスレッドで共有するよう呼びかけた。関連返信では、テンプレートは招待不要で作って投稿すればよいと述べた。規約への案内（legal.x.com のカード）は遷移先が未確認のため台帳登録を保留中。
+- 原文引用: "you can get rewarded for creating high quality Grok Bot templates!"
+- 情報源: x-template-rewards-direct、x-template-howto-direct
+- 出所の確かさ: 高（本人の投稿・返信を 2026-10-30 に直接確認）
+- 内容の裏付け: なし（本人の告知。制度の紹介は @SawyerMerritt の投稿を引用したもの）
+- 主張の状態: 新規
+
+### 2026-10-06: Projects の使い方（文脈は Grok Bot 経由、コーディネータがスレッドを管理）
+
+- 要約: Cursor Projects の使い方について、文脈は Grok Bot 経由で Projects へ送る（Bot は全プロジェクトを見て管理できる）と述べ、詳細は Cursor で近く見る。別の返信では、賢いコーディネータがスレッドを管理すればサイドバーのスレッドの散らかりを見る必要がなく、エージェントの使い方が完全に変わったと述べた。Bots から対応モデルで project や cloud agent を spawn できることも説明した。
+- 原文引用: "you don't need to see threads cluttering up your sidebar if you have a smart coordinator managing them"
+- 情報源: x-projects-context-direct、x-projects-coordinator-direct、x-bots-cloud-agents-direct
+- 出所の確かさ: 高（本人の返信を 2026-10-30 に直接確認）
+- 内容の裏付け: coordinator 分担の考え方はガイド Part 1・Sandcastle の記述と整合する。運用の実態は本人の自己申告
+- 主張の状態: 再確認（coordinator 型作業分担の具体像の追加）
+
 ### 2026-10-07: 「First mile and last mile」を公開（Grok Bot の使い方と毎日のループ）
 
 - 要約: Grok Bot の一番の用途は、仕事の「最初の1マイル」と「最後の1マイル」だという。最初の1マイルは「そもそも何をすべきか」を決める段階で、Bot をカレンダー、CRM、Slack、メール等のアプリやサービスに接続して文脈を集めさせ、細かく指示する代わりに文脈を与える。routines（定時実行と、Slack の新着のような出来事への反応）でさらに自動化できる。最後の1マイルは実行と締めであり、工学作業は Cursor のクラウドエージェント（自分のコンピュータでコードを書く）へ引き継ぐ。毎日使うループの実例を具体的に開示している：Slack チャンネルのフィードバックを監視→Linear にチケットを作成→Cursor クラウドエージェントが pstack を使って単独で切り分けと再現→明確に再現したら修正を出し、小さなエージェントの群れで PR を fuzz→問題がなければ Slack で本人に知らせ、1時間後に（変更要求がなければ）rebase して自動マージ。末尾では自分のボット Dr Eggbot を入れて同様のループの組み方を教わらせる使い方にも触れる。
@@ -386,6 +413,69 @@
 - 内容の裏付け: 同日の「First mile and last mile」（x-first-mile-user-copy）の毎日のループ（routines、fuzz の群れ、Cursor クラウドエージェントへの引き継ぎ）と構成が整合する。運用の実態は本人の自己申告
 - 主張の状態: 新規（Team Bot によるリリース自動化の具体像が一次資料で判明した）
 - メモ: oq-017 で URL のみ特定されていた原文を、ログインして直接確認した（2026-10-30）。
+
+### 2026-10-07: Team Bots のローンチとプラグインの展開（Teams・Atlassian・Xero）
+
+- 要約: Team Bots をローンチしたと返信で伝え、+ボタンで作成してチーム全体で共有でき、Slack にも追加できると述べた。同日、Microsoft Teams を Grok Bot に追加できることを単独投稿で発表し、Atlassian と Xero のプラグインへのリンクも返信で示した。
+- 原文引用: "We recently launched Team Bots!"
+- 情報源: x-team-bots-launch-direct、x-teams-plugin-direct
+- 出所の確かさ: 高（本人の投稿・返信を 2026-10-30 に直接確認）
+- 内容の裏付け: Teams プラグインのページ（x.ai/bot/plugin/63354504）の実在を直接確認。Atlassian（同 717）・Xero（同 56809991）へのリンクも投稿内で確認した
+- 主張の状態: 新規
+
+### 2026-10-07: Grok Bot 初回利用の案内（まず1つの Bot で全部やる）
+
+- 要約: 初めて Grok Bot を試す人向けに、日常使うアプリ（カレンダー、Slack、issue tracker、CRM、Google Drive 等）をまず接続して Bot に文脈を与えるよう勧めた。複数の Bot を急いで作る必要はなく、主 Bot 1つで全部やることから始め、専門化と整理のために後から Bot を増やす。増やす際は Bot マーケットプレイスと、自作ボット設計用の Dr Eggbot を案内した。
+- 原文引用: "i'd even recommend doing everything with one bot first before you make new ones"
+- 情報源: x-grokbot-first-setup-direct
+- 出所の確かさ: 高（本人の投稿を 2026-10-30 に直接確認）
+- 内容の裏付け: マーケットプレイスのページを直接確認し、Featured に「dr eggbot by Lauren Tan」、Engineering 欄に彼女の「tinkabot」も掲載されていることを確認した
+- 主張の状態: 新規（利用者向けの導入論。10月6日の Bot 数の助言とも整合）
+
+### 2026-10-07: 自分の PR の内訳と担当範囲（リファクタリング・性能改善・バグ修正が中心）
+
+- 要約: 自分の PR はリファクタリング、性能改善、バグ修正が中心で、チームが速く自信を持って動けることに注力すると述べた。担当は1つではなく、モバイルアプリ、バックエンド、CI 基盤等にも PR を出し、PR は数千行ではなく数百行規模が多いとも述べた。
+- 原文引用: "most of my PRs are refactoring, performance improvements, bug fixes"
+- 情報源: x-her-pr-mix-direct、x-her-scope-pr-size-direct
+- 出所の確かさ: 高（本人の返信を 2026-10-30 に直接確認）
+- 内容の裏付け: なし（本人の自己申告。件数の主張ではなく内訳と規模感の申告であり、独立した測定はない）
+- 主張の状態: 新規（PR 件数の主張に対する内訳の補足。庭師の役割像と整合）
+
+### 2026-10-07: 検証スキルによるファズの説明（エージェントが実ユーザーのように操作）
+
+- 要約: 検証の実務を説明した。アプリ用の検証スキルを作り、ファズとは実テストユーザーアカウントで本番バックエンドに対し、全機能を e2e テストのように操作することだと述べた。別の返信では、数体のエージェントにテストアカウントで本番環境の実アプリを操作させ、実ユーザーのようにクリックして問題を探させると述べ、エージェントへの指示は最初は十分な方向付けを与え、その後は pstack と自己検証で走らせるとした。
+- 原文引用: "fuzzing just means running through all the features like an e2e test on a real test user account against the prod backend"
+- 情報源: x-fuzz-verification-direct、x-agents-test-prod-direct、x-direction-then-pstack-direct
+- 出所の確かさ: 高（本人の返信を 2026-10-30 に直接確認。検索フィードに現れずスレッド表示でのみ発見された返信を含む）
+- 内容の裏付け: create-verification-skill の SKILL.md の実在を直接確認（44行・6.38 KB）。運用の実態は本人の自己申告
+- 主張の状態: 再確認（検証中心の方法論の具体化）
+
+### 2026-10-08: TTR（全面書き直しまでの時間）思考実験の提案
+
+- 要約: コードベースがエージェント向けにどれだけ整っているかを近似する思考実験として「TTR（time to fully automated, hands-off rewrite）」を提案した。別言語・別アーキテクチャへ書き直すと決めたとき、どれだけかかるか。数値自体は比較可能な実数ではなく粗いヒューリスティックだと本人が明記する。TTR が高い理由（例：エージェントが自分の作業を検証できず結果を信頼できない）は、そのまま現在の作業の遅さの理由にもなる。関連返信では、検証できないエージェントはバグと手戻りを生んでトークンを浪費すること、決定的な改善策は高品質なテストスイートや XState・Effect 等のライブラリであること、コードベースはエージェントの記憶であり入力であることを述べた。
+- 原文引用: "think of it as a thought experiment and rough heuristic, not a real number that can be compared"
+- 情報源: x-ttr-post-direct、x-ttr-token-efficiency-direct、x-rewrite-thought-experiment-direct
+- 出所の確かさ: 高（本人の投稿・返信を 2026-10-30 に直接確認）
+- 内容の裏付け: なし（本人の方法論の提案。検証中心の主張群と整合する）
+- 主張の状態: 新規（「律速は検証」を測る側の思考実験としての提示）
+
+### 2026-10-08: エージェント活用の測定指標の候補を提示
+
+- 要約: エージェント活用の良し悪しの測り方について、候補として3つを挙げた。エージェントが書いたコードがマージされる割合、revert／rework 率、承認された PR あたりの人間のメッセージ数（少ないほど良い）。
+- 原文引用: "# of human messages per accepted PR (less is better)"
+- 情報源: x-agent-metrics-direct
+- 出所の確かさ: 高（本人の返信を 2026-10-30 に直接確認）
+- 内容の裏付け: なし（指標の候補提示であり、実測値の主張ではない）
+- 主張の状態: 新規（TTR 思考実験と同じ日の、測定への関心の表れ）
+
+### 2026-10-08: Feature Map の目的を説明
+
+- 要約: Feature Map について、エージェントがアプリの全機能と、ユーザー視点で各機能へどう到達するかを理解しやすくするためのものだと説明した。「docs のようなもの」だとも述べた。
+- 原文引用: "just makes it easier for your agents to understand all the features available in your app"
+- 情報源: x-feature-map-purpose-direct
+- 出所の確かさ: 高（本人の返信を 2026-10-30 に直接確認）
+- 内容の裏付け: Feature Map＝materialized memory というガイド Part 1 の記述と整合する
+- 主張の状態: 再確認
 
 ### 2026-10-09: 「volume does matter」を公開（量が意味を持つ条件は信頼）
 
