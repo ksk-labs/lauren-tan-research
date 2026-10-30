@@ -2538,7 +2538,223 @@
       "type": "本人の X 投稿（直接確認）",
       "url": "https://x.com/poteto/status/2095958773110366554",
       "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-leave-it-on-direct",
+      "note": "2026-10-31 に直接確認。2026-09-04 10:20 JST 表示。機能は自分を解放するためにオンのままにしておくのが通常で、軽微なタスクでは省略できるという助言",
+      "title": "機能をオンのままにする運用（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2095683342750671149",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "grade": 1,
+      "id": "x-rules-token-cut-direct",
+      "note": "2026-10-31 に直接確認。2026-09-04 03:35 JST 表示。自分の rules に追加してよいことと、自分はトークン削減のために外したという明確化",
+      "title": "rules への追加とトークン削減（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2095581519566049357",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "grade": 1,
+      "id": "x-build-night-luma-direct",
+      "note": "2026-10-31 に直接確認。2026-09-04 02:32 JST 表示。Luma イベント（Grok Bot build night for women、2026-09-03 17:00–21:00 GMT-7、a16z San Francisco）のカード共有。遷移先 https://luma.com/a16zgrokbotbuildnight を確認",
+      "title": "Grok Bot build night の共有（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2095565678212420058",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "grade": 1,
+      "id": "x-mac-build-arch-direct",
+      "note": "2026-10-31 に直接確認。2026-09-03 13:54 JST 表示。arm64 か x64 かというビルドのアーキテクチャ確認の助言",
+      "title": "Mac ビルドのアーキテクチャ確認（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2095374909216305485",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "grade": 1,
+      "id": "x-eggbot-copy-over-direct",
+      "note": "2026-10-31 に直接確認。2026-09-03 13:25 JST 表示。既存 eggbot のリンクを貼れば、新しい eggbot が新内容をコピーできるという助言",
+      "title": "既存 eggbot からのコピー（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2095367514754842988",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "grade": 1,
+      "id": "x-webhook-routines-direct",
+      "note": "2026-10-31 に直接確認。2026-09-03 12:47 JST 表示。webhook routines の存在を明示する機能情報",
+      "title": "webhook routines の存在（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2095358055940870339",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "grade": 1,
+      "id": "x-eggbot-bug-cause-direct",
+      "note": "2026-10-31 に直接確認。2026-09-03 12:43 JST 表示。バグ原因は新しい routines がテンプレートに含まれていなかったことだという説明",
+      "title": "Dr Eggbot のバグ原因の説明（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2095356984933728708",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "grade": 1,
+      "id": "x-eggbot-bug-fixed-direct",
+      "note": "2026-10-31 に直接確認。2026-09-03 12:40 JST 表示。自身の v0.2.0 告知を引用し、バグ修正と再追加の対処手順を告知",
+      "title": "Dr Eggbot のバグ修正告知（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2095356243963707747",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "grade": 1,
+      "id": "x-grokbot-own-computer-direct",
+      "note": "2026-10-31 に直接確認。2026-09-03 04:06 JST 表示。Grok Bot の実行環境についての技術的明確化",
+      "title": "Grok Bot は独自のコンピュータを持つ（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2095226845948162151",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "grade": 1,
+      "id": "x-try-recovering-direct",
+      "note": "2026-10-31 に直接確認。2026-09-03 03:24 JST 表示。不具合報告に対し recovering を試すよう具体的に提案",
+      "title": "recovering の提案（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2095216421479514584",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "grade": 1,
+      "id": "x-android-live-direct",
+      "note": "2026-10-31 に直接確認。2026-09-03 00:40 JST 表示。@bot の公開投稿を引用した告知。本文リンクの遷移先（Google Play）を確認",
+      "title": "Grok Bot Android 版の公開告知（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2095175089969074243",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "grade": 1,
+      "id": "x-x-plugin-reauth-direct",
+      "note": "2026-10-31 に直接確認。2026-09-02 14:26 JST 表示。認証解除と再認証という具体的トラブルシューティング",
+      "title": "X プラグインの再認証手順（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2095020611458470231",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "grade": 1,
+      "id": "x-pstack-in-grokbot-too-direct",
+      "note": "2026-10-31 に直接確認。2026-09-02 13:16 JST 表示。技術的明確化＋pstack カード。遷移先 https://x.ai/bot/plugin/9717366 を確認",
+      "title": "pstack は Grok Bot でも使える（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2095002825671795094",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "grade": 1,
+      "id": "x-poteto-mode-eval-hillclimb-direct",
+      "note": "2026-10-31 に直接確認。2026-09-02 13:00 JST 表示。/poteto-mode で skill を更新・eval し、hillclimb もできるという助言。カード遷移先（eval playbook の GitHub ページ）を確認",
+      "title": "poteto-mode の eval と hillclimb（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094998865229607159",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "grade": 1,
+      "id": "x-poteto-mode-control-app-direct",
+      "note": "2026-10-31 に直接確認。2026-09-02 12:29 JST 表示。併用方法の具体的説明。control-app の feature map も通常は更新され、外れた場合は /maintain-verification-skill の定期実行が拾う",
+      "title": "poteto-mode と control-app の併用（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094991020048138661",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "grade": 1,
+      "id": "x-healthcheck-routines-setup-direct",
+      "note": "2026-10-31 に直接確認。2026-09-02 12:21 JST 表示。routine healthcheck と transcript healthcheck のセットアップを指示する具体的助言",
+      "title": "ヘルスチェック routines のセットアップ指示（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094988968249204824",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "grade": 1,
+      "id": "x-dr-eggbot-v020-direct",
+      "note": "2026-10-31 に直接確認。2026-09-02 10:57 JST 表示。routines のヘルスチェックと、チャットの摩擦を拾う日次 routine の追加。カード遷移先 https://x.ai/bot/93gOz3op1UQdBdbekQFLK を確認",
+      "title": "Dr Eggbot v0.2.0 の告知（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2094967827019243547",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "grade": 1,
+      "id": "x-just-ask-eggbot-direct",
+      "note": "2026-10-31 に直接確認。2026-09-02 08:54 JST 表示。既存 bot の品質を揃えるには Dr Eggbot に直接頼めばよいという指示（短いが具体的）",
+      "title": "Dr Eggbot に直接頼む方法（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094936955813609962",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "grade": 1,
+      "id": "x-readd-required-direct",
+      "note": "2026-10-31 に直接確認。2026-09-02 07:26 JST 表示。bot の更新には再追加が必要という手順情報",
+      "title": "bot の再追加が必要なこと（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094914833535963314",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "grade": 1,
+      "id": "x-plugin-concept-direct",
+      "note": "2026-10-31 に直接確認。2026-09-02 05:49 JST 表示。プラグインは bot に新しいことを教えるものだという説明。Gmail プラグインと pstack を例示し、両リンクの遷移先を確認",
+      "title": "プラグインの概念説明（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094890444752896479",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "grade": 1,
+      "id": "x-eggbot-tinkabot-roles-direct",
+      "note": "2026-10-31 に直接確認。2026-09-02 05:40 JST 表示。Dr Eggbot は bot を作り、tinkabot はプラグインを作るという役割の明確化",
+      "title": "Dr Eggbot と tinkabot の役割（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094888165660373460",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "grade": 1,
+      "id": "x-made-with-dr-eggbot-direct",
+      "note": "2026-10-31 に直接確認。2026-09-02 05:26 JST 表示。「made with dr eggbot」＋カード。遷移先 https://x.ai/bot/93gOz3op1UQdBdbekQFLK を確認",
+      "title": "dr eggbot カードの共有（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094884692621451747",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "grade": 1,
+      "id": "x-tinkabot-v010-direct",
+      "note": "2026-10-31 に直接確認。2026-09-02 05:21 JST 表示。API から MCP や skills を作りプラグイン化する bot の告知。カード遷移先 https://x.ai/bot/br5f3C4mc75QCMEHaszXd を確認",
+      "title": "tinkabot (v0.1.0) の告知（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2094883369188499937",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "grade": 1,
+      "id": "x-new-bot-migration-direct",
+      "note": "2026-10-31 に直接確認。2026-09-02 04:08 JST 表示。旧 bot は削除でき、残したいものは新しい bot に旧 eggbot へ聞いてコピーさせるという助言",
+      "title": "新しい bot への移行手順（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094865086993293597",
+      "verified_on": "2026-10-31"
     }
   ],
-  "updated": "2026-10-30"
+  "updated": "2026-10-31"
 }
