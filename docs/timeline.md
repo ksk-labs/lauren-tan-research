@@ -411,9 +411,9 @@
 
 - 要約: pstack v0.15.27 の新スキル /create-formal-verification-skill を発表した。検証したい性質の特徴から、形式検証のスイート自体を生成するメタスキルで、状態機械や並行システムのモデル化には TLA+、Rust の未定義動作の検査には kani を使う例を挙げている。形式的検証が主流にならなかった理由はモデル化と証明の難しさと、要件との同期の維持だったが、意図どおりに動くことを形式的に確かめられればエージェントが正しいソフトウェアを書く力は大きく伸びる、というのが本人の見立てである。自分のコードを TLA+ でモデル化する実験で、すでに複数のバグを見つけたと述べている。
 - 原文引用: "being able to formally verify that the code does what you intended gives your agents superpowers in writing correct software"
-- 情報源: x-create-fv-skill-direct
+- 情報源: x-create-fv-skill-direct、github-cursor-plugins-pstack
 - 出所の確かさ: 高（本人の X 投稿を 2026-10-30 に直接確認）
-- 内容の裏付け: 形式的検証スキルの実在は cursor/plugins の pstack で確認済みの系統である。バグ発見の件数は本人の自己申告
+- 内容の裏付け: あり（/create-formal-verification-skill の実在を cursor/plugins の pstack 本体と harness 移植版の両方で 2026-10-30 に確認した。GitHub API のツリーによる）。バグ発見の件数は本人の自己申告
 - 主張の状態: 新規
 - メモ: 2026-10-30 の /statechart 安定版告知（既存の項目）へつながる前史。X 調査（2026年10月分）の確認で取得した。
 
@@ -491,9 +491,9 @@
 
 - 要約: pstack v0.15.36 の /statechart スキルが安定版になったと告知した。/create-formal-verification-skill と組み合わせ、状態機械や分散システムを抽象的にモデル化してバグを探す用途である。スキルには小さな TLC コンパイラが含まれ、記述を小さな中間表現へ下げて mermaid 記法へ出力するバックエンドを持つ。本人はこのスキルで実際のバグを2件見つけたと述べている。
 - 原文引用: "the /statechart skill in pstack v0.15.36 is now stable and ready for use!"
-- 情報源: x-statechart-direct
+- 情報源: x-statechart-direct、github-cursor-plugins-pstack
 - 出所の確かさ: 高（本人の X 投稿を 2026-10-30 に直接確認）
-- 内容の裏付け: 形式的検証のスキル群の実在は cursor/plugins の pstack で確認済みの系統である。v0.15.36 という版数と、バグ2件の発見は本人の自己申告
+- 内容の裏付け: あり（/statechart スキルの実在を cursor/plugins の harness 移植版で 2026-10-30 に確認した。GitHub API のツリーによる）。v0.15.36 という版数と、バグ2件の発見は本人の自己申告
 - 主張の状態: 新規
 - メモ: 前史として、2026-10-19 に /create-formal-verification-skill が発表され（別項目）、2026-10-21 には statechart を描かせて TLA+ でバグを探す手法の投稿（x-statechart-method-direct）、2026-10-23 にはコンパニオンスキルの予告があった。X 調査（2026年10月分）の確認で取得した。
 
