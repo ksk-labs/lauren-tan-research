@@ -397,6 +397,76 @@
 - 主張の状態: 再確認（ガイド Part 1 冒頭の主張を単独で展開したもの。Matt Pocock 対談のキッチン比喩とも一致する）
 - メモ: 第三者の一覧では 2026-10-08 とされるが、status ID の復元では JST 2026-10-09 05:17（UTC では 10-08）。
 
+### 2026-10-14: コメント禁止の元投稿を公開（「ban and delete most if not all code comments!」）
+
+- 要約: pstack の /no-comments スキルを紹介する形で、コードコメントの大半を禁止・削除すべきだと主張した単独投稿。エージェントは既存のものを真似るため、一時的な回避策を説明する一見無害なコメントがコードベースにハックと陳腐化したコメントを広げる「ウイルス」になる、というのが理由である。ブラウザの癖を説明するような本来残すべきコメントは残し、回避策はリファクタリングで根本から解くようスキルが導く、としている。@bot への指示例として、/poteto-mode で /swarm を起動し /no-comments で剪定候補を洗い出すプロンプトを提示した。310件の返信・49万表示と、この期間で最も反響の大きい投稿の一つ。
+- 原文引用: "ban and delete most if not all code comments!"
+- 情報源: x-comments-original-direct
+- 出所の確かさ: 高（本人の X 投稿を 2026-10-30 に直接確認）
+- 内容の裏付け: あり（/no-comments スキルの実在と内容を cursor/plugins で確認済み。2026-08-28 のコメント禁止エッセイ（ユーザー提供の写し）とも内容が一致する）
+- 主張の状態: 再確認（2026-08-28 の主張の再提示。以後 10-14〜10-16 にかけて多数の返信で展開）
+- メモ: X 調査（2026年10月分）の確認で取得した。この投稿への応答群が下の項目。
+
+### 2026-10-14: コメント論への大量の応答（陳腐化・非強制性・トークン浪費）
+
+- 要約: 元投稿への @zeeg らとの応酬で、主張を具体化した。コメントはすぐに陳腐化して人とエージェントを混乱させ、エージェントが回避策の説明に使い、強制力がなくトークンを浪費する。散文（コメント、ルール、AGENTS.md、スキル）を、決定論的な lint ルール・良い API 設計・型へ移すことが、はるかに効果的で強制可能でトークン効率が良い、というのが全体のビジョンである。移行ではコメントに頼らず、新規利用を止める lint ルールと既存パターンの書き換え PR を使う。自分の管理外の事情を説明するコメントは残す。「most if not all」であって「all」ではない、という限定も繰り返した。同日の別の返信では、高性能エージェントの時代には action at a distance のようなコードを積極的にリファクタリングすべきだとし、エージェントの書くコメントは質が悪いと述べた。
+- 原文引用: "my whole vision is about moving things out of prose"
+- 情報源: x-comments-vision-direct、x-comments-cluster-direct、x-comments-lint-reply-direct、x-refactor-agent-era-direct
+- 出所の確かさ: 高（本人の X 返信を 2026-10-30 に直接確認）
+- 内容の裏付け: あり（no-comments スキルと comment-sicko サブエージェントの実在・内容を cursor/plugins で確認済み。主張の骨格は本人の自己申告）
+- 主張の状態: 新規（元投稿の主張の具体化）
+- メモ: X 調査（2026年10月分）の確認で取得した。同一文の返信が複数宛先に送られている（2110214216783401042 ほか）。
+
+### 2026-10-14: 新スキル /in-your-own-words を発表（pstack 0.15.23）
+
+- 要約: pstack 0.15.23 の新スキル /in-your-own-words を発表した。9月29日に共有した「自分の言葉で目標と解こうとしている問題を言い直せ」というプロンプトをスキル化したもので、自分とエージェントの目標理解が一致しているかを確認するのに非常に有用だとしている。同日の自己返信で、pstack を Grok Bot や Cursor 経由で入れた場合は自動更新されることも案内した。
+- 原文引用: "extremely useful to ensure that you and your agent are aligned on the goal"
+- 情報源: x-in-your-own-words-direct
+- 出所の確かさ: 高（本人の X 投稿を 2026-10-30 に直接確認）
+- 内容の裏付け: あり（pstack のガイドとスキル群の実在を cursor/plugins で確認済み）
+- 主張の状態: 新規
+- メモ: X 調査（2026年10月分）の確認で取得した。
+
+### 2026-10-14: ボット同士がメールで話す時代と、バグ報告用ボット tibot の案内
+
+- 要約: 「have your bot talk to my bot」が当たり前になる日は近いとして、メール越しのマルチプレイヤー Grok Bot の用途（デバッグ＝自分のボットへのバグ報告、カスタマーサポート、会議やイベントの予約、共同購入、Craigslist での売買）を挙げた。バグ報告は、自分のボットから tibo@mail.grokbot.com 宛てにメールさせるよう案内している（tibot は 2026-10-28 に公開された彼女の X アカウント管理ボットの前史）。同日、Grok Bot の X Communities（GTM、Product、Marketing、Engineering、Recruiting、Design のキュレーション制グループチャット）への参加募集も投稿した。
+- 原文引用: "it won't be long before "have your bot talk to my bot" becomes common!"
+- 情報源: x-bot-mail-direct、x-tibot-bugreport-direct、x-grokbot-communities-direct
+- 出所の確かさ: 高（本人の X 投稿を 2026-10-30 に直接確認）
+- 内容の裏付け: 一部あり（tibot の実在は 2026-10-28 の公開投稿とプラグインページで確認済み。Communities のページ x.ai/bot/community の実在も確認済み）
+- 主張の状態: 新規
+- メモ: X 調査（2026年10月分）の確認で取得した。ボット名は tibot、メールアドレスは tibo@mail.grokbot.com。
+
+### 2026-10-15: pstack の工学原則は約10〜20行の簡潔なスキルだと説明
+
+- 要約: pstack の最も持続的な部分は工学原則だとして、良い実践を核まで蒸留した約10〜20行の簡潔なスキルだと説明した。モデルが賢くなるにつれ、スキルの大半は短い原則かワークフローへ圧縮され、いくつかは削除できるようになると見ている。/poteto-mode は利用可能な原則の短い索引を持ち、エージェントに「判断を形作った原則の名前と、それが変えた具体的な選択」を返信に書かせるため、応答の末尾に「Principles Named or Used」の節が現れる。原則の多くは今年初めからエージェントを是正してきたセッションから抽出したもので、Attack the Premise は VictorTaelin の投稿に着想を得た。原則は /principle-<name> でスキルとしても使える。同日、原則ガイド（08-principles.md、24の原則を個別スキルとして同梱）への案内もした。
+- 原文引用: "perhaps one of the most durable parts of pstack are its engineering principles"
+- 情報源: x-pstack-principles-direct、x-guide-principles-direct
+- 出所の確かさ: 高（本人の X 投稿を 2026-10-30 に直接確認）
+- 内容の裏付け: あり（原則スキル24件とガイド文書の実在・構成を cursor/plugins で実測済み（2026-10-29））
+- 主張の状態: 新規
+- メモ: X 調査（2026年10月分）の確認で取得した。
+
+### 2026-10-15: スキルの運用論（自動投入の無効化、柔軟性、継続的な調整）
+
+- 要約: この日の返信群でスキルの運用を具体化した。pstack のスキルはすべて disable-model-invocation: true が既定で、呼ばない限り読み込まれない（10-16 の返信でも併用時のトークンコストがない理由として再確認）。スキルは省略や随時呼出ができる柔軟性が利点だが、一般的には散文を決定論的なコード（lint ルール、強い型、良い API 設計）へ移す方がコメント・AGENTS.md・ルール・スキルより優れる。コストの主因は大きな swarm を作ることであり、/setup-pstack で予算を選び、セッション中は swarm を作らないよう指示すればよい。スキルは常時調整し、不要になった節を ablation（除去実験）で削る必要がある、とも述べた。自分のエージェント／ボットはたいてい /poteto-mode に置いてスキル選択を任せている。同日、ワークフローとしてのスキル（例：/arena）はエージェントが自動ではやらない手順の列挙だとも説明した。
+- 原文引用: "i'm a big advocate of moving prose into deterministic code"
+- 情報源: x-disable-invocation-direct、x-skills-workflow-direct、x-skills-cost-direct、x-skills-ablation-direct、x-poteto-mode-habit-direct
+- 出所の確かさ: 高（本人の X 返信を 2026-10-30 に直接確認）
+- 内容の裏付け: あり（disable-model-invocation の既定は pstack のスキルファイル群で実測済み。運用習慣の部分は本人の自己申告）
+- 主張の状態: 新規
+- メモ: X 調査（2026年10月分）の確認で取得した。同日には「コメントは非構造的な文章で何も強制しない。lint ルールや API の削除の方がはるかに効果的」という返信（x-comments-unenforceable-direct）もあり、10-14 の主張の再確認にあたる。
+
+### 2026-10-16: pstack の紹介投稿と、コメント監査プロンプトの再提示
+
+- 要約: @taylorotwell の「pstack is the new solid」を引用し、pstack を「エージェントと厳密かつ自律的に作業するための自分のスキル集」と紹介する10秒チュートリアルを投稿した（/setup-pstack で予算選択、厳密にやりたいプロンプトの前に /poteto-mode、迷ったら /poteto-help）。同日、10-14 のコメント禁止投稿を引用する自己返信で、コメント監査用のプロンプトを再提示した。コメントは非構造的で強制力がなく、エージェントに安易なハックの逃げ道を与えるため、強い型・良い API 設計・lint ルールでコメントが不要になる機会を探す監査を勧めている。coordinator にはローカルのワーカーだけを spawn させることもできる（10-14 の返信）。
+- 原文引用: "it's my personal set of skills for rigorous and autonomous engineering with agents"
+- 情報源: x-pstack-tutorial-direct、x-comments-audit-prompt-direct、x-local-workers-direct、x-pstack-mix-match-direct
+- 出所の確かさ: 高（本人の X 投稿・返信を 2026-10-30 に直接確認）
+- 内容の裏付け: あり（pstack 本体と Grok Bot 向けプラグインページ https://x.ai/bot/plugin/9717366 の実在を確認済み。Cursor marketplace 側のリンクの完全形は表示省略のため未確定）
+- 主張の状態: 再確認（pstack の位置づけとコメント論の再提示）
+- メモ: X 調査（2026年10月分）の確認で取得した。同日、Grok Bot（と Grok、Cursor）のプラグイン投稿受付 https://x.ai/bot/marketplace/submit-a-plugin の案内も投稿した（x-plugin-submissions-direct）。
+
 ### 2026-10-17: 「how do you trust your agents' work more?」を公開（信頼の4層の逆ピラミッド）
 
 - 要約: エージェントの仕事をより信頼するための方策を、4層の逆ピラミッドとして提示した。(1) コードベースの改善：優れたソフトウェア工学そのものであり、より良いアーキテクチャ、強い型と不変条件、明確な境界を指す。エージェントは既存のものを真似て最短経路を取るので、「簡単なことを正しいことにせよ」。コードによって問題を範疇的に排除すれば、二度と考えなくてよい。(2) 静的解析：lint ルール、テスト、CI、検証（例：TLA+）。事前に問題を捕まえる、トークン効率の良い方法。(3) 文章：コメント、ルール、AGENTS.md、スキルなど、強制できずエージェントの判断が要るもの。最小限に使うが、/create-verification-skill は使う。(4) 人間のレビュー：最もスケールしない。エージェントがコードを land する速度では全 PR の徹底的なレビューはほぼ不可能であり、その労力は最もレバレッジの高い点、すなわちエージェントが既定で正しいことをする環境の設計に使う。努力は最上位の層に最も多く、最下位に最も少なく配分する。コードベースの改善は決定的であり、トークン効率が良く、夜もよく眠れる、と締める。
@@ -406,6 +476,26 @@
 - 内容の裏付け: /create-verification-skill の実在は cursor/plugins で 2026-10-30 に確認した。枠組み自体は本人の見解の表明
 - 主張の状態: 再確認（/correct の是正階層（2026-09-01 の項目）や、第三者経由で知られていた 2026-08-17 の Correction hierarchy と同型の枠組みを、信頼の観点から再提示したもの）
 - メモ: 本文には、読み手が自分のエージェントへ渡すことを想定した手順部分も含まれている。その部分は彼女の主張そのものではないため転記していない（原文は Drive とローカルに保持。情報源の注記を参照）。
+
+### 2026-10-17: エージェント UI の投票を実施し、散文の決定論化を返信で説明
+
+- 要約: 「is chat the final form of agent ui?」という投票を実施し、25,074票で yes 27.8%／no 72.2% となった（この結果への考察は 2026-10-19 の項目）。同日、@JoshARosen への返信で、自分の投稿の要点は物事を散文から出して決定論的にすることであり、共有しているスキルはそのための道具だと説明した。
+- 原文引用: "to move stuff out of prose and make it deterministic"
+- 情報源: x-agent-ui-poll-post-direct、x-prose-deterministic-direct
+- 出所の確かさ: 高（本人の X 投稿・返信を 2026-10-30 に直接確認）
+- 内容の裏付け: 投票数と結果は投稿ページの表示による。主張の骨格は本人の自己申告
+- 主張の状態: 新規
+- メモ: X 調査（2026年10月分）の確認で取得した。
+
+### 2026-10-18: 新しい verification skill を開発中だと表明。最初のボットの名前は Benny だったと訂正
+
+- 要約: pstack 向けの新しい verification skill を開発中だと投稿した（10-19 の /create-formal-verification-skill 発表、10-30 の /statechart 安定版へつながる流れ）。同日、@mvanhorn の彼女についての記事投稿への返信で、Grok Bot 以前に作った最初のボットの名前は Binnie ではなく Benny だったと訂正し、「自分の職業人生のすべては @X のおかげだ」とも述べた。フォロワーへの感謝を述べる単独投稿も同日。
+- 原文引用: "working on a new verification skill for pstack"
+- 情報源: x-verification-skill-wip-direct、x-first-bot-benny-direct
+- 出所の確かさ: 高（本人の X 投稿・返信を 2026-10-30 に直接確認）
+- 内容の裏付け: verification skill 系の実在は cursor/plugins で確認済み。Benny の件は本人の自己申告（記事側の Binnie 表記との食い違いを本人が訂正したもの）
+- 主張の状態: 新規
+- メモ: X 調査（2026年10月分）の確認で取得した。
 
 ### 2026-10-19: /create-formal-verification-skill を発表（pstack v0.15.27）
 
