@@ -2758,7 +2758,7 @@
     {
       "grade": 1,
       "id": "galaxy-transcripts-vault",
-      "note": "2026-10-30 に実施。公式リプレイ（galaxy-replays）のユーザー提供コピー3本から全編音声を書き起こし、彼女の発言区間38件（confirmed 24件・6151秒）を特定して切り出した。書き起こしは話者分離がなく、話者の帰属は文脈のみに基づく（音声での話者確認は未実施）。成果物は Hugging Face の私的データセット muse-ksk/muse-vault の lauren-tan/galaxy/ 配下（クリップ38本、全編音声3本、書き起こし3本、区間表2件）。台帳は data/vault-manifest.jsonl",
+      "note": "2026-10-30 に実施。公式リプレイ（galaxy-replays）のユーザー提供コピー3本から全編音声を書き起こし、彼女の発言区間38件（confirmed 24件・6151秒）を特定して切り出した。書き起こしは話者分離がなく、話者の帰属は文脈のみに基づく（音声での話者確認は未実施）。成果物は Hugging Face の私的データセット muse-ksk/muse-vault の lauren-tan/galaxy/ 配下（クリップ38本、全編音声3本、書き起こし3本、区間表2件）。台帳は data/vault-manifest.jsonl。2026-10-31 に音声による話者照合を実施（confirmed 24件中18件が彼女の声と整合、反証0件、判定不能6件。probable 14件は consistent 0件）",
       "title": "Galaxy リプレイの書き起こしと彼女の発言区間（保管庫）",
       "type": "公式リプレイの書き起こし（保管庫に収容）",
       "url": "https://huggingface.co/datasets/muse-ksk/muse-vault",
