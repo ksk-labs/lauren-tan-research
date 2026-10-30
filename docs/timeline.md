@@ -298,6 +298,16 @@
 - 主張の状態: 新規
 - メモ: Part 3 への予告で締められている。本文は「3つの具体例」と述べるが実際は Example 1〜4 の4件が列挙されている（本人の文章内の数の不一致として記録）。2026-09-01 の項目のメモにあった「Part 2 の全文は未取得」は、この取得で解消した。
 
+### 2026-09-12: pstack の質問募集と集中回答（起源は noodle、evals の定期実施）
+
+- 要約: 「what questions do you have about pstack?」と質問を募集し（返信133件）、同日から翌日にかけて多数の質問に回答した。主な回答は、pstack の原則は Cursor 入社前のサイドプロジェクト noodle に由来し、過度に具体的でない durable な skills で第一原理から自分の考え方を教えたかったこと。skills の evals は定期的に回していること。poteto-mode には pstack 自体を改善する eval playbook があること。モデル構成は Fable を project coordinator に置き、Grok の subagents を監督させること。Project は目的別に1つずつ分けること（Grok Bot の性能改善用、React 19.3 アップグレード用など）。予算があればエージェントに Grok Bot の PR を自らマージさせるほど pstack を信頼していること。
+- 原文引用: "i run evals on the skills periodically!" / "i like to use fable as my project coordinator though, while it supervises my grok subagents"
+- 情報源: x-pstack-questions-post-direct、x-pstack-origin-noodle-direct、x-skill-evals-periodically-direct、x-fable-coordinator-grok-subagents-direct
+- 出所の確かさ: 高（本人の投稿・返信を 2026-10-30 に直接確認。質問募集投稿のカード遷移先 https://x.ai/bot/plugin/9717366 と、noodle の GitHub リポジトリの実在も確認した）
+- 内容の裏付け: なし（運用は本人の自己申告。noodle リポジトリの実在は独立に確認できたが、原則の由来そのものは本人の説明のみ）
+- 主張の状態: 新規（evals の定期実施と pstack の起源が一次発言で判明。モデル構成は同日の Evals Q&A と同型の表明で、そちらは再確認として扱う）
+- メモ: この募集への回答は9月13日分にも続く（pstack の使い方3点、トークン消費の定量化、fork の位置づけなど。台帳に記録）。回答の全件は台帳に記録し、ここには主張として意味の大きいものを集約した。
+
 ### 2026-09-12: pstack についての質問に回答（モデル選択と eval の実践）
 
 - 要約: 本人の募集投稿「what questions do you have about pstack?」への Richard Berry の3問（優先するワークフローは何か、Composer と Grok はどんな作業に向くか、pstack をどう改善しているか）に回答した。(1) 厳密さが要るものには何でも使い、小さいタスクでは省略できる。(2) Composer は自明で単純なタスク、Grok はそれ以外全般、Fable は最も難しいタスクに勧める。(3) 「evals を回している。poteto-mode の eval プレイブックを見よ」。
@@ -307,6 +317,15 @@
 - 内容の裏付け: なし（本人の実践の自己申告。eval プレイブックの実在は cursor/plugins の構造実測と整合する）
 - 主張の状態: 新規（モデル選択の実務が一次資料で判明した）
 - メモ: 第三者の一覧で「Evals（2026-09-12）」とされていた投稿の原文。Fable はモデルの呼称とみられるが、どのモデルのことかは本文では特定できない。
+
+### 2026-09-13: Grok Bot Galaxy の事前告知（3日間で会社を構築するライブ配信）
+
+- 要約: 翌週に Matt Palmer、Roshan Sadanani とともに、Grok Bot のみを使って新しい会社を3日間で構築するライブ配信（Grok Bot Galaxy）を行うと告知した。失敗すれば pizza にされるという冗談と、Cursor Compile カンファレンス（London／Amsterdam）を欠席し、代わりに自分の講演の拡張版を録画して無料で公開する予定であることも記している。9月15日の彼女の投稿（申込約7万件の報告）がこの告知を引用していたものである（第9チャンクで確認）。
+- 情報源: x-galaxy-announcement-direct
+- 出所の確かさ: 高（本人の投稿を 2026-10-30 に直接確認。カード遷移先 https://x.ai/galaxy の実在も確認した）
+- 内容の裏付け: イベントの実施自体は Luma 公式ページと公式リプレイで裏付けあり
+- 主張の状態: 新規（Galaxy 参加の本人の事前表明）
+- メモ: 原文の全文引用は取得した要旨の範囲に留め、ここでは転記しない。Compile 講演の拡張版を録画して公開する予定は、後の固定投稿の講演（2026-09-22）として実現したものと整合する。
 
 ### 2026-09-15: Grok Bot Galaxy（3日間のライブ配信）にスタジオ共同ホストとして参加
 
