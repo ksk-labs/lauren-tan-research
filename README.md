@@ -8,10 +8,11 @@
 ## 正本（source of truth）
 
 - `data/sources.json` — 情報源一覧（単一の正）。時系列記録や要約は、ここに登録した情報源の id を参照して書く。未登録の情報源を根拠にしない。
+- `docs/capture-conventions.md` — 取得の共通規約（単一の正）。全チャンネルの台帳スキーマと参照先の扱いはここに従う。
 
 ## 構成
 
-- `data/` — 情報源一覧（`sources.json`）
+- `data/` — 情報源一覧（`sources.json`）と、チャンネルごとの記録台帳（`*-ledger.jsonl`。スキーマは取得の共通規約）
 - `docs/project-record.md` — プロジェクトの正本記録（目的・範囲・決定履歴・次のアクション）
 - `docs/timeline.md` — 時系列記録（発言・出来事を日付順に記録する）
 - `docs/open-questions.md` — 未解決の問い（分からないことを放置せず、問いとして保持する）
