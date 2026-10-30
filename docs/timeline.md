@@ -338,6 +338,25 @@
 - 主張の状態: 新規
 - メモ: 2026-09 の固定投稿の講演（x-pinned-talk-2026-09）と同時期の出演であり、Grok Bot の運用実態を語る一次資料として重要。YouTube 版の動画 ID は xZ5TEaleUdg。
 
+### 2026-10-01: Grok Bot とクラウドエージェントの活用例（Bot はマネージャー役に専念）
+
+- 要約: Grok Bot と Cursor クラウドエージェントの組み合わせについて、自分の好きな活用例を投稿した。新しい Team Bot を作って Slack に追加し、コーディング作業を任せたいときに Bot へ声をかける。Bot には Projects（関連するエージェント群を1つの会話にまとめる仕組み）を作らせることもでき、クラウドエージェントは各自のコンピュータで Cursor の任意のモデルを使えるため、Bot 自身はコードを書く役ではなくマネージャー役に専念できる、という。同日夕方には、Bot に自分の「脳」を与えたので何が欲しいか正確に分かっているという比喩とともに、full autopilot のバグ修正フロー（クラウドエージェントがまず再現し、コード変更前にアプリで再現を必須とし、修正・回帰テスト追加・同じ操作の再確認・PR 作成まで行い、PR 後に根本原因とリンクと before/after スクリーンショットを投稿する）のスクリーンショットも投稿した。
+- 原文引用: "it frees up your bot to be more of a manager rather than write the code itself!"
+- 情報源: x-grokbot-cloud-agents-use-case-direct、x-bot-brain-autopilot-direct
+- 出所の確かさ: 高（本人の投稿を 2026-10-30 に直接確認）
+- 内容の裏付け: なし（活用例と運用の実態は本人の自己申告。coordinator 分担の考え方はガイド Part 1・Sandcastle の記述と整合する）
+- 主張の状態: 新規（2026-10-07 の「First mile and last mile」に先立つ、外側ループの活用例の提示）
+- メモ: X 調査の第6チャンク後半（2026-10-01〜05 分）で取得した。
+
+### 2026-10-01: 前職での燃え尽きと回復を自己申告
+
+- 要約: 仕事の楽しさについての投稿（@jennywen の投稿を引用）への自身の言葉として、Cursor と SpaceXAI へ入る前の前職でひどく燃え尽きており、自分はエンジニアに向いていないのではないかとまで思ったが、今は燃え尽きておらず、とても楽しんでいるおかげで thriving（好調）だと述べた。
+- 原文引用: "i was super burnt out at my last job before i joined cursor and spacexai"
+- 情報源: x-burnout-recovery-direct
+- 出所の確かさ: 高（本人の投稿を 2026-10-30 に直接確認）
+- 内容の裏付け: なし（本人の自己申告。経歴・心境に関する申告であり、独立した裏付けはない）
+- 主張の状態: 新規（経歴の小片。前職がどこかはこの投稿では特定できない）
+
 ### 2026-10-03: Matt Pocock とのライブ対談（PR の数、信頼の階、インナー／アウターループ）
 
 - 要約: Matt Pocock のチャンネルでライブ配信された対談（約65分）。PR の数について、本人は先月の実績として2,500件を述べる一方、「2,000 or however many」と概数でも語り、2,500件の多くは新機能ではなく「ガーデニング（手入れ）」だと限定した（oq-001）。方法論の中核は、自分の能力を「スキル」として抽出してエージェントに与える「信頼の階」、最も重要なスキルとしての「検証（エージェントに手と目を与える）」、仕事の流れを内側（意図に向けてコードを書く）と外側（Slack・Linear・X 等からの入力を受ける）に分け、外側を Grokbot、内側の調整役をコーディネーター・エージェントに担わせる二重ループである。レビューは全件ではなく毎日のサンプリングで行い、個別のエージェントではなく環境（スキル・制約・型）を直す。仕事の比喩として「工場」ではなくミシュランのキッチンを用い、人間はキッチン全体を組織するシェフだとした。
@@ -348,12 +367,21 @@
 - 主張の状態: 新規
 - メモ: 聴き取り確認済みの区間は約0〜23分、34〜57分、60〜65分。約23〜34分と57〜60分は未確認。YouTube の文字起こし本文は取得できなかった（oq-008）。「1,000件」という数字は確認区間には現れなかった。
 
+### 2026-10-03: 「deleting the product」—チーム文化と評価指標への批判
+
+- 要約: 「deleting the product」と題する単独投稿で、チーム文化のあり方を論じ、OKR や個人の評価指標がその文化を損なうという趣旨の批判を展開した（全文を直接確認）。同日には、検証スキルの共有と Slack による文脈共有について述べた返信や、Matt Pocock 対談の紹介投稿（見出しに「2,500 PRs last month」。情報源: x-matt-pocock-2500prs-post-direct、x-verification-skill-slack-context-direct）も確認した。
+- 原文引用: 引用なし（要約のみ。全文は情報源で確認）
+- 情報源: x-deleting-the-product-direct
+- 出所の確かさ: 高（本人の投稿を 2026-10-30 に直接確認）
+- 内容の裏付け: なし（本人の見解の表明）
+- 主張の状態: 新規（チーム文化と評価制度についての見解の表明）
+
 ### 2026-10-04: pstack 0.15.9 の告知（/correct 新設、Grok Bot 向けプロンプト例）
 
-- 要約: pstack 0.15.9 の告知投稿の全文を、第三者アーカイブ経由で精読した。新スキル /correct の追加、/architect の改善（エージェントに優しいアーキテクチャ設計の指示の追加）、/benchmark-checklist の新設（Brendan Gregg のチェックリストに基づく）。Grok Bot 向けに、/poteto-mode で /correct と /architect を使って再設計を指示するプロンプト例が掲載されている。
+- 要約: pstack 0.15.9 の告知投稿の全文を、第三者アーカイブ経由で精読した。新スキル /correct の追加、/architect の改善（エージェントに優しいアーキテクチャ設計の指示の追加）、/benchmark-checklist の新設（Brendan Gregg のチェックリストに基づく）。Grok Bot 向けに、/poteto-mode で /correct と /architect を使って再設計を指示するプロンプト例が掲載されている。2026-10-30 の X 調査で X 原文も直接確認し、アーカイブ全文との照合が成立した。自己返信では pstack for Grok Bot のプラグインと Dr Eggbot へのリンクも示している。
 - 原文引用: 引用なし（要約のみ。全文は情報源のアーカイブで確認）
-- 情報源: archive-codenewsletter-pstack-0159
-- 出所の確かさ: 高（本人の文章の全文。ただし保存主体は第三者アーカイブで、X 原文との照合はできていない）
+- 情報源: archive-codenewsletter-pstack-0159、x-pstack-0159-direct
+- 出所の確かさ: 高（本人の文章の全文。保存主体は第三者アーカイブだが、X 原文との照合が成立した）
 - 内容の裏付け: なし（バージョンの内容は原典リポジトリ側でも照合可能だが、時点指定の照合は未実施）
 - 主張の状態: 新規
 - メモ: 投稿日は status ID から復元した 2026-10-04（JST）。
@@ -367,20 +395,29 @@
 - 内容の裏付け: なし（本人の見解の表明）
 - 主張の状態: 再確認（organic architecture の主張と同型の考え方を、対談の文脈で再び述べている）
 
+### 2026-10-05: 制約が人間とエージェントを自由にする
+
+- 要約: 制約が人間とエージェントを自由にするという方法論の単独投稿を確認した（依拠する講演動画へのリンク付き）。同日には「how we ship thousands of PRs」と題する講演（Matt Pocock 対談）の紹介投稿（情報源: x-ship-thousands-lecture-post-direct）や、Projects のグループ化の考え方を述べた投稿（情報源: x-projects-grouping-direct）も確認した。
+- 原文引用: 引用なし（要約のみ）
+- 情報源: x-constraints-freedom-direct
+- 出所の確かさ: 高（本人の投稿を 2026-10-30 に直接確認）
+- 内容の裏付け: なし（本人の方法論の表明。同日の型システムとエージェントの並行性の返信と同型の考え方）
+- 主張の状態: 再確認（制約＝環境を形作るという主張の別形の提示）
+
 ### 2026-10-06: pstack の新スキル /poteto-help を発表（スキルの段階的導入と自動更新）
 
-- 要約: pstack v0.15.13 の新スキル /poteto-help の発表（発表投稿自体は、カードリンクの遷移先確認が未了のため台帳登録を保留中。ここでは同日の紹介・関連返信群を根拠とする）。自分が書いたガイド群を学習させ、pstack のスキルや poteto-mode が役立つ場面を尋ねられるようにした。関連する返信では、スキルは全部入りでなく段階的に採用できること、/poteto-help は自動更新されること、まずは1つのスキルから始められることを繰り返し述べている。
+- 要約: pstack v0.15.13 の新スキル /poteto-help の発表。自分が書いたガイド群を学習させ、pstack のスキルや poteto-mode が役立つ場面を尋ねられるようにした。関連する返信では、スキルは全部入りでなく段階的に採用できること、/poteto-help は自動更新されること、まずは1つのスキルから始められること（例示のカードは pstack ガイドの 04-design へのリンクと確定）を繰り返し述べている。発表投稿のカードの遷移先は pstack for Grok Bot のプラグインページ（x.ai/bot/plugin/9717366）と確定し、台帳へ登録済み。
 - 原文引用: "not true, you can adopt these skills incrementally"
-- 情報源: x-poteto-help-intro-direct、x-skills-incremental-direct、x-poteto-help-autoupdate-direct
+- 情報源: x-poteto-help-announce-direct、x-poteto-help-intro-direct、x-skills-incremental-direct、x-poteto-help-autoupdate-direct、x-one-skill-start-direct
 - 出所の確かさ: 高（本人の投稿・返信を 2026-10-30 に直接確認）
 - 内容の裏付け: なし（本人の発表・自己申告）
 - 主張の状態: 新規（スキルの使い方を教える側のスキルの追加）
 
 ### 2026-10-06: Grok Bot テンプレート報酬（Creator Rewards）の告知
 
-- 要約: 高品質な Grok Bot テンプレートの作成者への報酬制度を告知し、作った・使っている良いテンプレートをスレッドで共有するよう呼びかけた。関連返信では、テンプレートは招待不要で作って投稿すればよいと述べた。規約への案内（legal.x.com のカード）は遷移先が未確認のため台帳登録を保留中。
+- 要約: 高品質な Grok Bot テンプレートの作成者への報酬制度を告知し、作った・使っている良いテンプレートをスレッドで共有するよう呼びかけた。関連返信では、テンプレートは招待不要で作って投稿すればよいと述べた。規約への案内（legal.x.com のカード）の遷移先は Grok Bot Template Rewards Terms のページと確定し、台帳へ登録済み。同日にはワークショップ「Grok Bot 101」の告知（Luma のイベントページへのリンク）も確認した。
 - 原文引用: "you can get rewarded for creating high quality Grok Bot templates!"
-- 情報源: x-template-rewards-direct、x-template-howto-direct
+- 情報源: x-template-rewards-direct、x-template-howto-direct、x-template-rewards-terms-direct、x-grokbot-101-direct
 - 出所の確かさ: 高（本人の投稿・返信を 2026-10-30 に直接確認）
 - 内容の裏付け: なし（本人の告知。制度の紹介は @SawyerMerritt の投稿を引用したもの）
 - 主張の状態: 新規
@@ -393,6 +430,15 @@
 - 出所の確かさ: 高（本人の返信を 2026-10-30 に直接確認）
 - 内容の裏付け: coordinator 分担の考え方はガイド Part 1・Sandcastle の記述と整合する。運用の実態は本人の自己申告
 - 主張の状態: 再確認（coordinator 型作業分担の具体像の追加）
+
+### 2026-10-06: シンガポール生まれと明言（経歴の小片）
+
+- 要約: 返信の中で「yes i was born there!」と述べ、その「there」がシンガポールを指すことをスレッド文脈で確定した。本人がシンガポール生まれであることを明言した経歴的事実である。同日のスレッド内では、@TilburyCody の支払いトラブルへの「checking」という短い返信（検索フィードに現れないスレッド限定返信）も確認した。
+- 原文引用: "yes i was born there!"
+- 情報源: x-born-in-singapore-direct
+- 出所の確かさ: 高（本人の返信を 2026-10-30 に直接確認し、指示対象をスレッド文脈で確定）
+- 内容の裏付け: なし（本人の自己申告。出生地に関する申告であり、独立した裏付けはない）
+- 主張の状態: 新規（経歴の小片）
 
 ### 2026-10-07: 「First mile and last mile」を公開（Grok Bot の使い方と毎日のループ）
 
@@ -491,11 +537,11 @@
 
 - 要約: @emilkowalski への返信で、自分の PR 量の出所を列挙した。継続的な性能改善、ユーザー報告のバグ修正、Grok Bot コードベースのエージェント向けリファクタリング、スキル改善、新機能、UI の磨き込み、harness 改善、開発ツール・リリース管理・可観測性、その他サイドプロジェクトであり、すべてに pstack を使っているという。同日、全 PR をリスク評価し低〜中リスクは人間のレビューなしでマージする agentic code review の運用（BugBot も併用）や、人間のレビュー工程が要るものへの否定的な見方も述べている。また優先順位はエージェント以前と変わらない（ユーザーと体験が最重要、次に自分とチームが速くなること）とも返信した。ただし全部を並行にできるようになった、というのが変化である。
 - 原文引用: 引用なし（要約のみ）
-- 情報源: x-pr-volume-sources-direct、x-agentic-code-review-direct、x-prioritization-direct
+- 情報源: x-pr-volume-sources-direct、x-agentic-code-review-direct、x-prioritization-direct、x-bot-x-digest-routine-direct、x-agent-visualization-direct
 - 出所の確かさ: 高（本人の X 返信を 2026-10-30 に直接確認）
 - 内容の裏付け: なし（PR 量の出所もマージ運用も本人の自己申告であり、独立した測定はない）
 - 主張の状態: 新規（PR 件数の内訳を本人が初めて具体的に列挙した）
-- メモ: 同日、Omarchy 向け Grok Bot プラグインへのフィードバック募集も投稿した（x-omarchy-plugins-direct）。X 調査（2026年10月分）の確認で取得した。
+- メモ: 同日、Omarchy 向け Grok Bot プラグインへのフィードバック募集も投稿した（x-omarchy-plugins-direct）。また、自分の Bot への指示として、X 上で Grok Bot の面白い活用事例を探して毎朝9時に Slack でダイジェストを送る routine の実例（x-bot-x-digest-routine-direct）や、理解のためにエージェントへ可視化や図を考えさせる使い方（x-agent-visualization-direct）も同日に確認した。これらは 2026-10-30 の10月9日単日再照合で新たに取得したものである。
 
 ### 2026-10-10: 「skill compression」と、SWE 面接の技術2ラウンド化
 
