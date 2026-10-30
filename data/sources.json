@@ -1818,6 +1818,15 @@
       "type": "本人の X 投稿（直接確認）",
       "url": "https://x.com/poteto/status/2101384547543978195",
       "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-unslop-invocation-direct",
+      "note": "2026-10-30 に直接確認。2026-09-15 22:51 JST 表示の返信。unslop スキルが disable-model-invocation: true である理由として、pstack を既定で読み込ませないことでトークン効率を狙ったが、unslop だけ常時有効化してもよいかもしれない、という設計判断",
+      "title": "unslop の disable-model-invocation の理由（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2099858742892487070",
+      "verified_on": "2026-10-30"
     }
   ],
   "updated": "2026-10-30"
