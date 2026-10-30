@@ -427,6 +427,15 @@
 - 主張の状態: 新規
 - メモ: 投票そのものは 2026-10-17 の投稿（信頼の4層と同日の別の投稿）。X 調査（2026年10月分）の確認で取得した。
 
+### 2026-10-23: Grok Bot のコストの主因は routines だと返信
+
+- 要約: @itsnotmannyy／@bot への返信で、Grok Bot のコストは routines（定期実行）が嵩むことが主因だと述べ、対策として高額なルーチンの確認とボット同士のメッセージの削減に言及した。
+- 情報源: x-grokbot-cost-direct
+- 出所の確かさ: 高（本人の X 返信を 2026-10-30 に直接確認）
+- 内容の裏付け: なし（本人の自己申告）
+- 主張の状態: 新規
+- メモ: X 調査（2026年10月分）の確認で取得した。当初は台帳のみの記録だったが、2026-10-30 の検証スクリプトの指摘で統合漏れが判明し、項目化した。
+
 ### 2026-10-24: Cursor Projects を27個運用していると回答
 
 - 要約: @JackEllis への返信で、Cursor Projects を27個運用していると回答した。本人の作業環境の規模を示す数字である。同日の他の返信でも、プロジェクトの立ち上げやメールの確認とトリアージを @bot（Grok Bot）へ指示する様子が複数確認できる。
@@ -447,15 +456,25 @@
 - 主張の状態: 新規
 - メモ: 同日、別の返信では pstack を継続的に更新・簡素化していること、モデルが賢くなるほど指示は少なくて済み、スキルは最終的に保存済みプロンプト程度まで縮むという見通しも述べている（x-pstack-simplification-direct）。
 
+### 2026-10-26: 経歴の小片（Excel が入口、金融のインターンで転向）
+
+- 要約: 返信群で、Excel がプログラミングへの入口だったこと、作り込んだスプレッドシート作りの楽しさ、Excel とコーディングでは見え方が違うこと、金融のインターンを経験して金融の道から離れたことを述べている。本人の経歴の初期部分にあたる一次発言である。
+- 原文引用: "excel was my gateway to programming"
+- 情報源: x-excel-finance-direct
+- 出所の確かさ: 高（本人の X 返信3件を 2026-10-30 に直接確認）
+- 内容の裏付け: なし（本人の自己申告）
+- 主張の状態: 新規
+- メモ: X 調査（2026年10月分）の確認で取得した。当初は台帳のみの記録だったが、2026-10-30 の検証スクリプトの指摘で統合漏れが判明し、項目化した。
+
 ### 2026-10-26: エージェント時代の信頼性あるソフトウェア構築（形式検証への関心）
 
 - 要約: Ron Minsky（Jane Street）の講演「Now more than ever: building reliable software in the age of agents」の要点をまとめて共有した。型はエージェントへの最良のフィードバックの一つであり、不正な状態を型で表現不能にすればコードベース全体へ規則を強制できること、プロパティベーステストや fuzz、決定的なシミュレーションテスト、振る舞いを可読にする expect tests の有用性、形式的検証はエージェントの登場で費用対効果が変わったこと、が要点である。同日の返信では、本番投入に近い厳密で検証可能な言語は Rust + Verus が最も近いという見立てと、Jane Street の OxCaml と形式検証への関心も述べている。
 - 原文引用: "agents thrive on feedback, and types are one of the best kinds"
-- 情報源: x-yminsky-talk-direct、x-fv-maturity-direct、yt-yminsky-bugbash
+- 情報源: x-yminsky-talk-direct、x-fv-maturity-direct、x-fv-sync-direct、yt-yminsky-bugbash
 - 出所の確かさ: 高（本人の X 投稿と返信を 2026-10-30 に直接確認）
 - 内容の裏付け: 講演そのものの実在と題名・話者は、YouTube の録画（yt-yminsky-bugbash）と BugBash 2026 公式アジェンダで 2026-10-30 に確認した。要約の各点は講演の書き起こしの主題とも大筋で一致する。型と制約、検証の階層という本人の従来の主張とも整合する
 - 主張の状態: 新規（本人の関心が Jane Street 系の形式手法へ及んでいることが一次発言で判明した）
-- メモ: X 調査（2026年10月分）の確認で取得した。
+- メモ: 2026-10-23 の返信でも、形式検証の革新とコード／仕様の同期について言及していた（x-fv-sync-direct）。X 調査（2026年10月分）の確認で取得した。
 
 ### 2026-10-28: X アカウント管理ボット「tibot」を公開
 
@@ -491,7 +510,7 @@
 
 - 要約: pstack v0.15.36 の /statechart スキルが安定版になったと告知した。/create-formal-verification-skill と組み合わせ、状態機械や分散システムを抽象的にモデル化してバグを探す用途である。スキルには小さな TLC コンパイラが含まれ、記述を小さな中間表現へ下げて mermaid 記法へ出力するバックエンドを持つ。本人はこのスキルで実際のバグを2件見つけたと述べている。
 - 原文引用: "the /statechart skill in pstack v0.15.36 is now stable and ready for use!"
-- 情報源: x-statechart-direct、github-cursor-plugins-pstack
+- 情報源: x-statechart-direct、x-statechart-teaser-direct、github-cursor-plugins-pstack
 - 出所の確かさ: 高（本人の X 投稿を 2026-10-30 に直接確認）
 - 内容の裏付け: あり（/statechart スキルの実在を cursor/plugins の harness 移植版で 2026-10-30 に確認した。GitHub API のツリーによる）。v0.15.36 という版数と、バグ2件の発見は本人の自己申告
 - 主張の状態: 新規
