@@ -621,6 +621,42 @@
    "grade": 1,
    "note": "2026-10-30 に実在を確認。Lauren Tan が 2026-10-26 の投稿で要点をまとめた講演そのもの。題名と話者（Jane Street の Ron Minsky）は BugBash 2026 公式アジェンダ（antithesis.com）とも一致する。彼女の要約の各点（型はフィードバック、expect tests、形式的検証）は書き起こし要約の主題とも大筋で一致する。",
    "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-excel-finance-direct",
+   "title": "Excel がプログラミングの入口だったこと、金融インターンと転向についての返信群（2026-10-26）",
+   "type": "本人の X 返信（直接確認）",
+   "url": "https://x.com/poteto/status/2114595621151944816",
+   "grade": 1,
+   "note": "2026-10-30 に本人のアカウントで直接確認した返信3件（status 2114595621151944816、2114600632703459740、2114604317089177622）。経歴の小片。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-grokbot-cost-direct",
+   "title": "Grok Bot のコストの主因は routines である旨の返信（2026-10-23）",
+   "type": "本人の X 返信（直接確認）",
+   "url": "https://x.com/poteto/status/2113479806952276140",
+   "grade": 1,
+   "note": "2026-10-30 に本人のアカウントで直接確認。コスト対策として高額なルーチンの確認とボット間メッセージの削減に言及。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-fv-sync-direct",
+   "title": "形式検証の革新とコード／仕様の同期についての返信（2026-10-23）",
+   "type": "本人の X 返信（直接確認）",
+   "url": "https://x.com/poteto/status/2113440410442072232",
+   "grade": 1,
+   "note": "2026-10-30 に本人のアカウントで直接確認。@aidenybai への返信。",
+   "verified_on": "2026-10-30"
+  },
+  {
+   "id": "x-statechart-teaser-direct",
+   "title": "statechart のコンパニオンスキルの予告（2026-10-23）",
+   "type": "本人の X 投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2113398433977659654",
+   "grade": 1,
+   "note": "2026-10-30 に本人のアカウントで直接確認。statechart の描画と仕様照合を行うコンパニオンスキル（Pele 使用）の予告。2026-10-30 の /statechart 安定版告知の前史。",
+   "verified_on": "2026-10-30"
   }
  ],
  "updated": "2026-10-30"
