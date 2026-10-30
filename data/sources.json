@@ -1755,6 +1755,69 @@
       "type": "本人の X 返信（直接確認）",
       "url": "https://x.com/poteto/status/2103257627908325582",
       "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-game-studio-recap-direct",
+      "note": "2026-10-30 に直接確認。2026-09-24 04:01 JST 表示の単独投稿。前週に Grok Bot Galaxy の配信でゲームスタジオを始めたことのまとめ。リンク先3件（x.ai/galaxy、thursdayarena.com、x.ai/bot/guides）の実在を開いて確認した",
+      "title": "Galaxy で始めたゲームスタジオのまとめ（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2102835770784694385",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-grokbot-desktop-perf-direct",
+      "note": "2026-10-30 に直接確認。2026-09-23 06:04 JST 表示の単独投稿。Grok Bot デスクトップアプリへ数日で53件の性能修正を出荷したという発表（再接続・復帰・画面切替などの改善値の列挙付き。数値は本人の自己申告）",
+      "title": "Grok Bot デスクトップアプリの性能改善53件（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2102504221648339170",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-agents-merge-own-prs-direct",
+      "note": "2026-10-30 に直接確認。2026-09-22 10:01 JST 表示の返信。固定投稿の講演スレッドで、自分のエージェントが自ら PR をマージし、人間のレビューはないと回答した",
+      "title": "エージェントが自ら PR をマージする（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2102201638824157449",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-bend-no-pstack-direct",
+      "note": "2026-10-30 に直接確認。2026-09-21 10:19 JST 表示の返信。コードがすべて Bend になれば、理論上 pstack は不要になるという見解",
+      "title": "Bend 化すれば pstack は不要になる（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2101843748733006165",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-bot-factory-design-approval-direct",
+      "note": "2026-10-30 に直接確認。2026-09-21 04:29 JST 表示の返信。ボットファクトリーの UI/UX は、ボットにガントレットループを回させ、新デザインの承認は自分が行うという運用",
+      "title": "ボットファクトリーのデザイン承認の分担（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2101755751618502919",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-thursday-arena-s3-direct",
+      "note": "2026-10-30 に直接確認。2026-09-21 04:04 JST 表示の単独投稿。配信で作ったゲーム Thursday Arena のシーズン3告知（自分のボットファクトリーが作ったという申告）",
+      "title": "Thursday Arena シーズン3の告知（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2101749467951296526",
+      "verified_on": "2026-10-30"
+    },
+    {
+      "grade": 1,
+      "id": "x-bullish-on-bend-direct",
+      "note": "2026-10-30 に直接確認。2026-09-20 03:54 JST 表示の引用投稿。Bend に強気だという表明で、自己検証できるコードベースでは信じられない速さで出荷でき、コードレビューは解ける、という主張（@VictorTaelin の投稿を引用）",
+      "title": "Bend への強気と自己検証の主張（本人の X 投稿（直接確認））",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2101384547543978195",
+      "verified_on": "2026-10-30"
     }
   ],
   "updated": "2026-10-30"
