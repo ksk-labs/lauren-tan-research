@@ -247,6 +247,16 @@
 - 主張の状態: 新規
 - メモ: ガイド Part 2 では /technical-writing を「Dune の文書のために作った」と述べており、Dune が文書面でも実在の開発対象であることがうかがえる。Dune の公開範囲は未確認。
 
+### 2026-08-13: Grok 4.6 の登場と、MTSlive への出演
+
+- 要約: SpaceX の公式発表を引用して「4.6 is here!」と Grok 4.6 の登場を伝え、価格あたりの知能の大きな前進だと評価した。同日、@roshan_s とともに @MTSlive のライブに出演する旨を告知し、Grok Bot モバイルの開発が活発に進んでいる（iPad 対応を含む）ことも共有した。返信では、stack の規模は約50行から数百行程度まで幅があると述べた。
+- 原文引用: "a big leap forward in intelligence per $"
+- 情報源: x-grok-46-is-here-direct、x-mtslive-appearance-direct、x-grok-bot-mobile-cooking-direct、x-stack-size-direct
+- 出所の確かさ: 高（いずれも本人の投稿・返信を個別ページで直接確認）
+- 内容の裏付け: 部分的にあり（Grok 4.6 の提供自体は SpaceX の公式発表。性能の数値はベンチマーク表の画像を未読み取りのため未確認）
+- 主張の状態: 新規
+- メモ: MTSlive は翌週以降も彼女の発言の場として繰り返し現れる。
+
 ### 2026-08-14: 「worktrees は終わり、cloud agents が未来」
 
 - 要約: Cursor の公式投稿を引用して、worktrees は終わり cloud agents が未来だと主張した。各エージェントが独自のコンピュータを持ち、コード実行・動画やスクリーンショットの撮影・UI 操作ができるため信頼できること、cloud agents と pstack により月間数千件の PR を高い確信で出荷できること、Grok 4.6 エージェントの検証 swarm で fuzz すれば自律的にマージさせられることを述べた。同日の返信では、主に /in-cloud でクラウドのサブエージェントを起動し、1人の coordinator が管理する運用や、@bot 自身もクラウドエージェントを起動・統括できることを説明している。プロジェクトごとに1つの会話を保ち続ける運用も好みだと述べた。
