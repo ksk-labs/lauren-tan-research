@@ -227,6 +227,16 @@
 - 主張の状態: 新規（後の信頼の階層の土台になる主張）
 - メモ: 第三者の一覧では 2026-07-18 とされるが、status ID の復元では JST 2026-07-19 02:10（UTC では 07-18）であり、時差による表記の差と判断する。
 
+### 2026-07-31: verification skill 2件の発表（create / maintain と feature map）
+
+- 要約: pstack に /create-verification-skill と /maintain-verification-skill が追加されたと発表した。前者は、エージェントにアプリの実行・操作・デバッグ方法を教えるスキルと、アプリの全機能と到達・操作方法を記した「feature map」を作成する。後者は Cursor Cloud Agents の日次自動化として走り、アプリの変更に合わせて feature map を最新に保つ。彼女は強い検証スキルを「チームの重要なインフラ」と位置づけている。同日の返信では、各プロダクトに検証スキルが1つずつあり、参照はオンデマンドでのみ読み込まれるためトークンコストは grep した機能分だけで済むという設計と、具体例リポジトリ（poteto/verification-skill-example、下の項目）の案内、スキルはリポジトリにコミットして共有できるという運用も示された。
+- 原文引用: "a strong verification skill becomes key infrastructure for your team"
+- 情報源: x-verification-skills-launch-direct、x-verification-skill-per-product-direct、x-verification-skill-example-jul31-direct、x-commit-control-skill-direct
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで直接確認し、スキルファイルとリポジトリへのリンクも確認）
+- 内容の裏付け: 部分的にあり（スキルファイルの実在はリポジトリで確認できる。効果の主張は本人申告）
+- 主張の状態: 新規
+- メモ: 「律速は検証である」という彼女の方法論の、具体的な実装の発表。feature map がすぐに古くなる問題を日次自動化で解く設計は、記録の鮮度維持の考え方と同型。
+
 ### 2026-07-31: verification-skill-example を公開（検証スキルの公開実例）
 
 - 要約: プロジェクトローカルの検証スキルと、大規模デスクトップアプリの振る舞いレベルの機能マップの実例を公開した。架空の「Atlas / Harbor Labs」を題材に大幅にフィクション化したものである旨と、「実在の製品ではない」旨を本人が明記している。Wiki ではなくスキル＋機能マップの形式を採る理由として、エージェントは再読のたびにトークンを消費する点を挙げる。機能ファイルは約30件。2026-10-29 時点でスター 177、コミット 1。
