@@ -3681,6 +3681,177 @@
       "grade": 1,
       "note": "本人の返信を個別ページで直接確認",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-meta-burnout-leaving-direct",
+      "title": "X 返信（2026-08-26 16:31 JST）: Meta 時代の燃え尽き感と離職後の再発見",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092515225769836759",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。経歴と心境の自己申告",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-still-read-code-dune-direct",
+      "title": "X 返信（2026-08-26 16:22 JST）: 今もコードを読むことと Dune の設計",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092512896408592713",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。方法論と設計の自己申告",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-usage-doubled-quote-direct",
+      "title": "X 返信＋引用（2026-08-26 15:57 JST）: 使用量が2倍になった",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092506777531392478",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。@leerob の発表投稿を引用",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-spellcasters-direct",
+      "title": "X 返信（2026-08-26 15:37 JST）: 「we are spellcasters now」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092501565727006747",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-mastery-thousand-times-direct",
+      "title": "X 返信（2026-08-26 15:33 JST）: 千回の反復と抽象レベル",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092500605348765769",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認（要旨）",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-motivation-not-stars-direct",
+      "title": "X 返信（2026-08-26 11:41 JST）: 動機はスターではない",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092442160381730908",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-poteto-mode-custom-mode-direct",
+      "title": "X 返信（2026-08-26 11:08 JST）: /poteto-mode のカスタムモード化",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092433889088483708",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-try-pstack-hiring-me-direct",
+      "title": "X 引用投稿（2026-08-26 11:06 JST）: 「try pstack! it's like hiring me but it's free」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092433577942372858",
+      "grade": 1,
+      "note": "本人の引用投稿を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-bots-watch-notify-direct",
+      "title": "X 返信（2026-08-26 09:29 JST）: bot が監視して通知する",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092408940655186409",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-blog-makeover-by-bot-direct",
+      "title": "X 投稿（2026-08-26 08:38 JST）: ブログ no.lol の改装を @bot に作らせる",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092396221306671353",
+      "grade": 1,
+      "note": "本人の投稿を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-partner-lennysan-direct",
+      "title": "X 返信（2026-08-26 08:04 JST）: 提携への応答",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092387786490081472",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。親投稿の動画の内容は未確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-kody-marketplace-direct",
+      "title": "X 返信（2026-08-26 07:24 JST）: Kody が Cursor Marketplace に公開",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092377544339456160",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。カードは Marketplace の Kody ページ",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-bugfix-deploy-soon-direct",
+      "title": "X 返信（2026-08-26 04:40 JST）: 不具合修正とデプロイ予告",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092336344311935279",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-plugin-link-sharing-direct",
+      "title": "X 返信（2026-08-26 03:33 JST）: プラグインリンクの共有方法",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092319573836202485",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。画像付き",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-deeplinks-shipped-direct",
+      "title": "X 投稿（2026-08-26 03:26 JST）: Grok Bot のディープリンクを出荷",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092317628635418739",
+      "grade": 1,
+      "note": "本人の投稿を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-poteto-mode-eval-direct",
+      "title": "X 返信（2026-08-26 03:18 JST）: /poteto-mode eval の案内",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092315606951580137",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。カードは eval プレイブック",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-2k-prs-record-chase-direct",
+      "title": "X 投稿（2026-08-26 02:56 JST）: 2,000 PR の記録への挑戦",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092310250464714828",
+      "grade": 1,
+      "note": "本人の投稿を個別ページで直接確認。画像はランキング画面（#4、4,042 commits の表示）。数値は自己申告",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-custom-mode-followup-direct",
+      "title": "X 返信（2026-08-26 01:23 JST）: カスタムモードの持続",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092286677729595469",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-grok46-efficient-model-direct",
+      "title": "X 返信（2026-08-26 01:15 JST）: 効率的なモデルは Grok 4.6 の非 fast 版",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092284842952249540",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
