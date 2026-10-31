@@ -267,6 +267,25 @@
 - 主張の状態: 再確認（ガイド Part 1 が言及する gardener 像の原型であり、Part 1 は本投稿を指している）
 - メモ: 第三者の一覧では 2026-08-20 とされるが、status ID の復元では JST 2026-08-21 06:08（UTC では 08-20）であり、時差による表記の差と判断する。
 
+### 2026-08-27: 規模の自己申告に訂正と追加（1000PR は月単位、トークンは1日平均約15B）
+
+- 要約: 「1日に1000PRか」という問いへの返信で「not a day, a month!」と訂正し、トークン消費は「1日平均約15B（150億）」と自己申告した。同日の別の投稿では、所属チームが「1日あたり数百の PR をランドしている」とも述べた。いずれも自己申告であり、独立した測定はない。
+- 原文引用: "i probably average about 15b tokens / day"
+- 情報源: x-15b-tokens-per-day-direct、x-bot-smoothest-app-direct
+- 出所の確かさ: 高（本人の返信・投稿を個別ページで直接確認）
+- 内容の裏付け: なし（本人の自己申告のみ）
+- 主張の状態: 新規（PR 件数の単位感覚が月間であることが、従来の月間系の自己申告と整合する形で明確になった）
+- メモ: 主張の監査は docs/claims-audit.md の追記18を参照。
+
+### 2026-08-27: 学習・熟達の助言と、Cursor と @bot の使い分け
+
+- 要約: エージェント時代には仕事で学ぶ時間が失われるため、side projects で深く理解し、興味のあるソフトを再現すること、エージェントを使う場合も hello world から段階的に進めることを勧めた。熟達については「コードは無くならない。無くなるのはタイプ入力だけだ」と述べた。使い分けでは、大規模プロジェクトは Cursor で数百の subagent を管理し、@bot では小〜中規模のタスクを行うとした。/lauren-mode（/poteto-mode の内部名）をリポジトリにインストールしてクラウドエージェントに使わせる運用、インフラ作業の検証の難しさと TLA+ への言及、Cursor チームの運用方針（「PR を開け、PRD ではない」）も同日に語った。
+- 原文引用: "code is not going away, it's just the typing that is solved"
+- 情報源: x-agent-era-learning-direct、x-mastery-steer-code-direct、x-big-projects-cursor-direct、x-lauren-mode-installed-direct、x-verify-infra-tla-direct、x-cursor-team-pr-not-prd-direct
+- 出所の確かさ: 高（いずれも本人の返信を個別ページで直接確認）
+- 内容の裏付け: 部分的にあり（/poteto-mode の実在は cursor/plugins で確認済み。運用の実態は自己申告）
+- 主張の状態: 新規（学習観は2026-08-28 の AMA と同系統で、あちらからは「再確認」に当たる）
+
 ### 2026-08-28: Grok Bot のコードベースでもコメントを禁止していると返信
 
 - 要約: Jamon Holmgren の「エージェントのコメントを禁止せよ。バグが減る」という投稿への返信。「うちも Grok Bot のコードベースではコメントを禁止している。そのためのスキルも作った。エージェントはコメントを、回避策や絆創膏を正当化して核の問題に対処しないために使いがちだ。やがてハックの上にハックが積み上がる」と述べ、pstack の no-comments スキル（cursor/plugins）へリンクした。
