@@ -247,6 +247,26 @@
 - 主張の状態: 新規
 - メモ: ガイド Part 2 では /technical-writing を「Dune の文書のために作った」と述べており、Dune が文書面でも実在の開発対象であることがうかがえる。Dune の公開範囲は未確認。
 
+### 2026-08-14: 「worktrees は終わり、cloud agents が未来」
+
+- 要約: Cursor の公式投稿を引用して、worktrees は終わり cloud agents が未来だと主張した。各エージェントが独自のコンピュータを持ち、コード実行・動画やスクリーンショットの撮影・UI 操作ができるため信頼できること、cloud agents と pstack により月間数千件の PR を高い確信で出荷できること、Grok 4.6 エージェントの検証 swarm で fuzz すれば自律的にマージさせられることを述べた。同日の返信では、主に /in-cloud でクラウドのサブエージェントを起動し、1人の coordinator が管理する運用や、@bot 自身もクラウドエージェントを起動・統括できることを説明している。プロジェクトごとに1つの会話を保ち続ける運用も好みだと述べた。
+- 原文引用: "worktrees are dead, cloud agents are the future"
+- 情報源: x-worktrees-dead-cloud-agents-direct、x-in-cloud-coordinator-direct、x-bot-orchestrate-cloud-agents-direct、x-one-conversation-per-project-direct
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで直接確認）
+- 内容の裏付け: なし（運用形態は本人申告）
+- 主張の状態: 新規（coordinator がコードを書かず統括する二重ループ運用の、X 上の一次資料）
+- メモ: この投稿の当日に、彼女は Cursor の買収完了発表をリポストしている。
+
+### 2026-08-14: クラウドエージェントの self-hosted と高速化、pstack への外部評価
+
+- 要約: Mac Mini を private worker として設定する self-hosted の方法（Cursor 公式ドキュメント）を案内し、クラウドエージェントの起動を3倍高速化したと発表した。プラグインをリポジトリに入れれば全クラウドエージェントから使えること、リポジトリとの同期で rules や skills がそのまま動作することも説明している。あわせて、CTO の友人からの評価として、pstack の eng review が微妙な XSS を発見したという話を紹介した（伝聞）。Grok 4.6（非 fast）は本当に手頃だ、とも述べている。
+- 原文引用: "you can run cloud agents on your own machines!"
+- 情報源: x-mac-minis-private-workers-direct、x-run-cloud-agents-own-machines-direct、x-cloud-agent-startup-3x-direct、x-plugin-accessible-cloud-agents-direct、x-synced-with-repo-direct、x-pstack-god-mode-direct、x-grok-46-affordable-direct
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで直接確認し、ドキュメントのリンクも確認。友人の評価は引用＝伝聞）
+- 内容の裏付け: 部分的にあり（self-hosted の提供自体は Cursor 公式ドキュメントで確認できる）
+- 主張の状態: 新規
+- メモ: 高速化の数値（3倍）は本人申告であり、測定条件は示されていない。
+
 ### 2026-08-15: Cursor が SpaceX の一部になったことへの所感
 
 - 要約: 前日（2026-08-14）に @cursor_ai が公式に発表した「Cursor は SpaceX の一部になり、チームは @spacexai に加わる」という発表を引用し、入社当初から Cursor の特別さを感じていたこと、野心的で意欲的な人々と働く楽しさ、今後への期待を述べた。3日後の8月18日に彼女は SpaceXAI での初日を迎えている。
