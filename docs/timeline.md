@@ -247,6 +247,26 @@
 - 主張の状態: 新規
 - メモ: ガイド Part 2 では /technical-writing を「Dune の文書のために作った」と述べており、Dune が文書面でも実在の開発対象であることがうかがえる。Dune の公開範囲は未確認。
 
+### 2026-08-15: Cursor が SpaceX の一部になったことへの所感
+
+- 要約: 前日（2026-08-14）に @cursor_ai が公式に発表した「Cursor は SpaceX の一部になり、チームは @spacexai に加わる」という発表を引用し、入社当初から Cursor の特別さを感じていたこと、野心的で意欲的な人々と働く楽しさ、今後への期待を述べた。3日後の8月18日に彼女は SpaceXAI での初日を迎えている。
+- 原文引用: "I knew Cursor was special from the day I walked in."
+- 情報源: x-cursor-part-of-spacex-direct
+- 出所の確かさ: 高（本人の引用投稿を個別ページで直接確認。引用先は @cursor_ai の公式発表）
+- 内容の裏付け: あり（買収完了の発表自体は Cursor 公式アカウントの一次発表）
+- 主張の状態: 新規（経歴の区切り。Cursor 期から SpaceXAI 期への移行の文脈）
+- メモ: 彼女の移籍は個人の転職というより、Cursor の SpaceX 参画に伴うものとして記録するのが正確。
+
+### 2026-08-15: Maven 動画の公開と、autopilot playbook の案内
+
+- 要約: Maven の無料レッスン「How Cursor Turned AI Agents Into Better Engineers」（Colin Matthews との共演）の動画公開を告知した。同日、積み重ねた PR の運用には autopilot stack playbook を、自身で PR をマージさせたい場合は full autopilot を使うよう案内し、@bot が会議に出席して議事録を取る事例にも反応している。
+- 原文引用: "Video is up!"
+- 情報源: x-maven-video-up-direct、x-autopilot-stack-playbook-direct、x-bot-attends-meeting-direct
+- 出所の確かさ: 高（いずれも本人の投稿・返信を個別ページで直接確認し、リンク先も確認）
+- 内容の裏付け: なし（動画の内容自体は未視聴）
+- 主張の状態: 新規
+- メモ: autopilot stack / full autopilot の playbook は pstack（cursor/plugins）内に公開されている。
+
 ### 2026-08-16: @bot へのフィードバック運用と、pstack のコスト助言
 
 - 要約: 「@bot でどんなバグを見たか、直すから教えてほしい」と募集し、報告者には Help > Send feedback から bot を開いたまま送るよう繰り返し依頼した（送信には bot ID が付き、調査に使えるという）。あわせて、bot をセクションで整理する機能を紹介し、月額約200ドルの予算の相談には /setup-pstack で推論の強さを下げることや、高価な Fable を外すことを勧めた。iPad 対応は @lingxi が開発中だとも述べた。
