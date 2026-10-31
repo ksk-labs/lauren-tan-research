@@ -6057,6 +6057,15 @@
       "grade": 1,
       "note": "X 遡行調査の第59チャンクで直接確認した。@mweinbach への一連の返信。pstack を推薦し（ID 2076076544573964786、リンク先は https://github.com/cursor/plugins/tree/main/pstack ）、始め方として /setup-pstack でモデルを選ぶこと、厳密さが要る作業では /poteto-mode を使うこと、他のスキルは状況依存で mode スキルが必要に応じて使うことを説明した。",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-arena-models-direct",
+      "title": "/arena（fable・sol・grok 4.5 の横断実行）を紹介する投稿とスレッド（2026-07-10）",
+      "type": "X投稿・返信（直接確認）",
+      "url": "https://x.com/poteto/status/2075310768984326552",
+      "grade": 1,
+      "note": "X 遡行調査の第61チャンクで直接確認した。今週登場した多数のモデルが Cursor で使えること、pstack の /arena で fable、sol、grok 4.5 を横断して最も難しいタスクに取り組めることを紹介した。自己返信で pstack のマーケットプレイス掲載とプラグイン本体へのリンクを付け、@dagostpro への返信で /arena を「いつも使っている」と述べた。",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
