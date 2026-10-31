@@ -5148,6 +5148,123 @@
       "grade": 1,
       "note": "本人の引用投稿を個別ページで直接確認。引用先は @cursor_ai の公式発表",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-pstack-god-mode-direct",
+      "title": "X 投稿（2026-08-14 16:51 JST）: pstack への CTO の友人の評価",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2088171552961642686",
+      "grade": 1,
+      "note": "本人の投稿を個別ページで直接確認。内容は友人の引用（伝聞）",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-synced-with-repo-direct",
+      "title": "X 返信（2026-08-14 06:00 JST）: リポジトリと同期され rules/skills が動作する",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2088007711992758613",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。製品情報",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-mac-minis-private-workers-direct",
+      "title": "X 返信（2026-08-14 05:58 JST）: Mac Mini を private worker に",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2088007295368393005",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。リンク先を確認済み",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-cloud-agent-startup-3x-direct",
+      "title": "X 返信（2026-08-14 05:57 JST）: クラウドエージェント起動の3倍高速化",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2088007021551595796",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-one-conversation-per-project-direct",
+      "title": "X 返信（2026-08-14 05:55 JST）: プロジェクトごとに1つの会話",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2088006642076111013",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。運用方法論",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-run-cloud-agents-own-machines-direct",
+      "title": "X 返信（2026-08-14 05:51 JST）: 自分のマシンでクラウドエージェントを動かす",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2088005618741449065",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。リンク先を確認済み",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-in-cloud-coordinator-direct",
+      "title": "X 返信（2026-08-14 04:51 JST）: /in-cloud と coordinator 運用",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2087990449529307479",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認（記録のみ）",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-bot-orchestrate-cloud-agents-direct",
+      "title": "X 返信（2026-08-14 04:42 JST）: @bot にクラウドエージェントを統括させる",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2087988284001837362",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認（記録のみ）",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-grok-46-affordable-direct",
+      "title": "X 返信（2026-08-14 04:26 JST）: 「Grok 4.6 は本当に手頃」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2087984129958961354",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。価格評価は本人申告",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-plugin-accessible-cloud-agents-direct",
+      "title": "X 返信（2026-08-14 04:25 JST）: プラグインは全クラウドエージェントから使える",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2087983971619745956",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。製品情報",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-setup-pstack-choose-models-direct",
+      "title": "X 返信（2026-08-14 04:19 JST）: /setup-pstack でモデルを選ぶ",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2087982457291518146",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認（記録のみ）。リンク先を確認済み",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-worktrees-dead-cloud-agents-direct",
+      "title": "X 投稿（2026-08-14 03:58 JST）: 「worktrees は終わり、cloud agents が未来」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2087977008253071816",
+      "grade": 1,
+      "note": "本人の投稿を個別ページで直接確認（要旨）。引用内動画は未確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-frontier-affordable-grok46-direct",
+      "title": "X 引用投稿（2026-08-14 02:04 JST）: 「the frontier has never been so affordable」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2087948380253401417",
+      "grade": 1,
+      "note": "本人の引用投稿を個別ページで直接確認。引用内動画は未確認",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
