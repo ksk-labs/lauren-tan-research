@@ -207,6 +207,16 @@
 - 主張の状態: 新規
 - メモ: 作成日時は 2026-04-14T19:37:58Z で、JST では 2026-04-15 にあたるため見出し日付は JST 基準とした。
 
+### 2026-06-02: 全スキルに disable-model-invocation を付け、スラッシュコマンドで手動で呼び出すという運用
+
+- 要約: @kentcdodds への返信で、自分の全スキルに disable-model-invocation: true を付け、スラッシュコマンドで手動で呼び出すのが自分のやり方だと説明した。
+- 原文引用: “what i do is add disable-model-invocation: true to all my skills, then i manually invoke them with a slash command”
+- 情報源: x-disable-model-invocation-jun02-direct（2026-06-02）
+- 出所の確かさ: 高（本人の X 投稿を直接確認）
+- 内容の裏付け: 本人申告のみ（運用の表明）
+- 主張の状態: 新規（2026-09-15 の、pstack の全スキルに同じ設定を付けるという表明に先立つ初期の明示。後に再確認される）
+- メモ: 返信先投稿の全文は表示範囲から断定できないため、文脈は返信先アカウントのみで記録した。
+
 ### 2026-06-04: 巨大な SCSS から StyleX への移行を一人で取り組んでいるという表明
 
 - 要約: @ThePrimeagen の、AI で出力が100倍になるという人を嘘つきか狂人だとする趣旨の投稿への返信で、巨大な SCSS から StyleX への移行を一人で取り組んでおり、エージェントがなければ試みもしなかったと述べた。
