@@ -2763,6 +2763,42 @@
       "type": "公式リプレイの書き起こし（保管庫に収容）",
       "url": "https://huggingface.co/datasets/muse-ksk/muse-vault",
       "verified_on": "2026-10-31"
+    },
+    {
+      "grade": 1,
+      "id": "x-tla-ts-consideration-direct",
+      "note": "2026-10-31 の前方確認（再走査）で直接確認。2026-10-30 07:01 JST 表示。@aidenybai への返信で、tla-ts への対応を検討すると回答した。リンクなしを確認。当初は非実質・リンク未確認で記録されていたが、再走査で実質的（開発方針）と確定し、台帳側も更新した。",
+      "title": "tla-ts への対応を検討すると回答（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2115926914531819595",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "grade": 1,
+      "id": "x-coding-dead-torrent-direct",
+      "note": "2026-10-31 に直接確認。2026-10-31 00:34 JST 表示。Joseph Cox 氏の投稿（Proton CTO の AI マニフェストに関する 404media の記事）を引用し、より速いペースへの適応には多くのソフトウェアの再構築・書き直しが必要で、コードは一滴ずつではなく激しい流れのように連続して書かれるようになる、コードベースは有機的なアーキテクチャになり、エージェントが活躍できるよう制約とガードレールを設計すべきだと主張した。本人本文にリンクなし（引用元ポスト内に記事リンクあり）。",
+      "title": "「コードは激しい流れのように書かれる」と引用投稿で主張（本人の X 引用投稿（直接確認））",
+      "type": "本人の X 引用投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2116191971714953262",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "grade": 1,
+      "id": "x-software-always-changes-direct",
+      "note": "2026-10-31 に直接確認。2026-10-31 02:16 JST 表示。@bryan_king への返信。ソフトウェアは保守が必要で人の嗜好は時間とともに変わるため、ユーティリティとライブラリ以外、人間向けソフトウェアは常に変化するという見解。リンクなしを確認。",
+      "title": "人間向けソフトウェアは常に変化するという見解（本人の X 返信（直接確認））",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2116217625554698569",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "grade": 1,
+      "id": "x-statechart-share-call-direct",
+      "note": "2026-10-31 に直接確認。2026-10-31 07:52 JST 表示。Kevin Ngo 氏の /statechart 利用例を引用し、/statechart で作ったチャートと /create-formal-verification スキルで見つけたバグの共有を呼びかけ、pstack のインストール先を示した。リンク先 https://github.com/cursor/plugins/tree/main/pstack を確認。",
+      "title": "/statechart のチャートとバグの共有を呼びかけ（本人の X 引用投稿（直接確認））",
+      "type": "本人の X 引用投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2116302165702783320",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
