@@ -6624,6 +6624,24 @@
       "grade": 1,
       "note": "2026-05-21 12:26 JST の @1_missthesun への返信をブラウザで直接確認した。Composer 2.5 を API として提供すべきだという要望に対し、私たちの SDK と ACP で利用可能だと述べた。リンク・画像なし。製品の提供形態についての事実の表明であり、裏付けは本人申告のみ（当時の提供状況の一次証言）。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-rust-port-contributions-may20-direct",
+      "title": "X投稿（React Compiler の Rust 移植の外部コントリビューションの受け方と Cursor でのテストの表明）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2056859379891315159",
+      "grade": 1,
+      "note": "2026-05-20 07:07 JST の @stanzilla への返信をブラウザで直接確認した。Meta がもっと公開してコントリビューションを受ければ速くなるのではという問いに対し、React Foundation の調整が終わっていないため外部コントリビューションの受け方は固まっていないこと、自分も Cursor で（TypeScript コードが多い）Rust 移植版をテストすること、移植 PR（facebook/react#36173）からビルドして自分のコードベースで試し、壊れているものがあれば issue、できれば失敗するテスト付きの PR を当該ブランチへ向けてほしいと述べた。PR は閲覧時点（2026-11-01）では2026-06-09にマージ済みと表示され、対象日時点の状態とは異なる。裏付けは本人申告のみ（進行状況と自分の関与の表明）。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-rust-port-alive-may20-direct",
+      "title": "X投稿（React Compiler の Rust 移植は健在で、Meta と Cursor のモノレポでテスト中だという表明）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2056865079543681329",
+      "grade": 1,
+      "note": "2026-05-20 07:30 JST の、@boshen_c の「公式の React Compiler Rust 移植の進捗は止まっているように見える。独自の Oxc 移植を試みるべきか」という投稿への引用投稿をブラウザで直接確認した。本文は、Rust 移植は健在であり、@mvitousek と @zmofei が Meta のモノレポでテストして問題を直しており、自分も Cursor の TypeScript モノレポでテストして見つけたものを直す、続報を共有する、という内容。リンクなし（メンションのみ）。同スレッドではこれに先立ち、まず Meta の内部でテストされているという短い返信もある。裏付けは本人申告のみ（進行状況の表明）。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"
