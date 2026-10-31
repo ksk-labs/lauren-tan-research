@@ -276,3 +276,12 @@
 - Compile On The Road への登壇（ロンドン 9月16日、アムステルダム 9月22日）（x-compile-on-the-road-direct）: 告知としては一次情報。イベントページ（cursor.com/compile）の存在はリンク先として確認したが、登壇者としての掲載までは未確認。
 - Grok Bot の仮想化は pretext の上に自前の virtualizer を書いた（x-virtualization-pretext-direct）: 製品実装の本人申告のみ。外部からの検証は不能。
 - 無料 Pro+ を24時間配布する企画の再実施（x-dm-rerun-proplus-direct）: 告知は一次情報。配布の実績は未確認。
+
+
+## 2026-10-31 追記24（X 調査・第19チャンク：2026年8月21日分）
+
+- 2026年8月21日分（ブラウザ実行はランタイム実測 2026-10-31 15:07〜15:22 JST）の実質的な投稿9件を監査した。件数サマリと列挙の実質的件数は一致した。
+- 「every team needs a gardener」投稿の原文を X で直接確認した。従来の根拠はユーザー提供の写し（x-gardener-user-copy）だったが、今回 x-gardener-post-direct を追加し、時系列項目の出所を「高」のまま補強した。本文は写しと一致した。
+- dmmulroy/anti-slop が自分の投稿の大きな着想源だった（x-anti-slop-inspiration-direct）: 着想源の本人申告。どの投稿を指すかは文脈上 anti-slop 紹介の連投内であり、特定の記事との対応は未確認。
+- 「Lauren Bot を CTO として雇える」（x-hire-lauren-bot-cto-direct）: 第三者 @RayFernando1337 の実践を彼女が共有したもので、彼女自身の主張ではない。引用動画の内容は未確認。
+- リポジトリプラグインとしてインストールする必要がある（x-repo-plugin-install-direct）: 製品仕様の本人申告。対象が pstack かは文脈からの推定であり、断定しない。
