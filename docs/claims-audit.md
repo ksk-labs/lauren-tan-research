@@ -424,3 +424,10 @@
 - dark factory の稼働とレビューなしの自動マージ（x-dark-factory-on-direct、x-internal-framework-automerge-direct）: 本人申告のみ。8月8日の agentic review の記述、8月12日の自己マージの記述と時系列で整合する（いずれも自己申告の系列）。
 - 3段階の方法論（x-three-steps-autopilot-direct）: 方法論の表明であり、裏付けの対象ではない。
 - /no-comments スキル（x-no-comments-skill-aug03-direct）: リポジトリのファイルで裏付けあり。8月28日にも同スキルの理由を説く投稿がある（x-no-comments-skill-direct）。
+
+
+## 2026-10-31 追記43（X 調査・第40チャンク：2026年7月31日分）
+
+- 2026年7月31日分（ブラウザ実行はランタイム実測 2026-10-31 18:28〜18:32 JST）の実質的な投稿4件を監査した。
+- verification skill 2件の追加（x-verification-skills-launch-direct）: スキルファイルの実在はリポジトリで裏付けあり。「自己検証能力が大きく上がる」という効果は本人申告。
+- 検証スキルの設計（プロダクトごとに1つ、参照はオンデマンド）（x-verification-skill-per-product-direct）: 本人申告の設計説明。
