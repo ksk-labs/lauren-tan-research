@@ -217,6 +217,16 @@
 - 主張の状態: 新規
 - メモ: 返信欄ではモデル選択にも触れている（正確さが要る作業は GPT、曖昧なものの推論は Opus、Composer は…と続くがスクリーンショットでは文が途切れる）。本文に埋め込まれた本人の別投稿（2026-06-12、@theo への返信）では「何も持たずに始めよ。プラグインやスキルはダウンロードするな。失敗モードを観察し、繰り返されたらスキルとして体系化せよ。それより良いのは lint ルールを書くことや、特定のミスを不可能にするコードベースの構造化だ」と述べている。「入社2日目に glass」は oq-002 の一次資料になったが、入社時期そのものはこの文章からは特定できない。末尾の「実例スキルのオープンソース化」は 2026-07-31 の verification-skill-example に対応する。
 
+### 2026-06-26: モデルの使い分け（タスクの性質による）
+
+- 要約: /poteto-mode 等のループを駆動するモデルについて問われ、タスク次第であると答えた。正確に実行したいときは gpt、曖昧な事柄の推論には opus、中間とサブエージェントには composer が良いと述べた。
+- 原文引用: “depends on the task! gpt is great when i want something done very exactly, opus is good for reasoning through vague things, and composer sits somewhere in between. for subagents composer is great”
+- 情報源: x-model-choice-jun26-direct（@magikarptrades への返信、2026-06-26）。同内容は @argarcia_21 への返信でも自己引用された（ID 2070180205197750356）
+- 出所の確かさ: 高（本人の X 投稿を直接確認）
+- 内容の裏付け: 本人申告のみ（自分の実践についての表明）
+- 主張の状態: 未言及に近い別軸の表明（2026-09-12 の表明は難易度による軸で Composer／Grok／Fable だった。本表明はタスクの性質による軸で、モデル名も異なる。どちらがどちらを改訂したとは言えないため、別個の表明として併記する）
+- メモ: モデル名の版は未特定。ツール総覧（docs/tool-stack.md）のモデルの使い分けの節へ、次回更新で本表明を反映する候補。
+
 ### 2026-06-30: Cursor for iOS の立ち上げへの関与
 
 6月30日 02:11（JST）の @cursor_ai の投稿（Cursor for iOS の発表）への引用投稿で、Cursor for iOS のプロジェクトの立ち上げに少し関わったと述べた。
