@@ -247,6 +247,16 @@
 - 主張の状態: 新規
 - メモ: ガイド Part 2 では /technical-writing を「Dune の文書のために作った」と述べており、Dune が文書面でも実在の開発対象であることがうかがえる。Dune の公開範囲は未確認。
 
+### 2026-08-16: @bot へのフィードバック運用と、pstack のコスト助言
+
+- 要約: 「@bot でどんなバグを見たか、直すから教えてほしい」と募集し、報告者には Help > Send feedback から bot を開いたまま送るよう繰り返し依頼した（送信には bot ID が付き、調査に使えるという）。あわせて、bot をセクションで整理する機能を紹介し、月額約200ドルの予算の相談には /setup-pstack で推論の強さを下げることや、高価な Fable を外すことを勧めた。iPad 対応は @lingxi が開発中だとも述べた。
+- 原文引用: "What bugs have you seen in @bot? We will fix them!"
+- 情報源: x-what-bugs-direct、x-feedback-bot-id-direct、x-bot-sections-direct、x-setup-pstack-budget-aug16-direct、x-ipad-support-cooking-direct
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで直接確認）
+- 内容の裏付け: なし（製品情報・運用情報はいずれも自己申告）
+- 主張の状態: 新規
+- メモ: ユーザーからの報告を bot ID つきで受け取り、本人が triage する運用の様子が多数の定型返信から観測できる。後の routines や検証スウォームによる自動化の前段として読める。
+
 ### 2026-08-17: 是正の階層（Correction hierarchy）を提示
 
 - 要約: エージェントの出力を人が介入して直すたびに、その介入自体を不要にする方法を考えるべきだという是正の階層を提示した。価値の順に、(1) アーキテクチャやデータ構造の選択で問題をカテゴリとして排除する、(2) lint ルールやテストにして CI で捕まえる、(3) スキルやルールにする、(4) 人間のレビューで捕まえる（本人は「ngmi」と評する）。同日に @iampatrickjane への返信で、コードベースも記憶の一形態だとも述べている。
