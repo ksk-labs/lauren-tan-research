@@ -207,6 +207,56 @@
 - 主張の状態: 新規
 - メモ: 作成日時は 2026-04-14T19:37:58Z で、JST では 2026-04-15 にあたるため見出し日付は JST 基準とした。
 
+### 2026-05-28: pstack はマルチモデルワークフローで、Opus が他のモデルを統括する管理者だという表明
+
+- 要約: 引用投稿で、pstack にマルチモデルワークフローを使わせたのはこのためだとし、Opus はエージェントの優れた管理者で、Cursor の中で他のすべてのモデルを統括させることができると述べた。
+- 原文引用: “if you like opus (i think it’s a great manager of agents), you can use it to orchestrate all your other models for you in cursor”
+- 情報源: x-multimodel-opus-manager-may28-direct（2026-05-28）
+- 出所の確かさ: 高（本人の X 投稿を直接確認）
+- 内容の裏付け: 本人申告のみ（モデル役割の表明）
+- 主張の状態: 新規（2026-06-19 の Benny の構成（管理者は Opus、作業は Composer）の表明に先立つ、同じ役割分担の初期の形）
+- メモ: 引用元の投稿の全文は表示範囲で途切れており断定しない。
+
+### 2026-05-28: オーケストレーションは深さに適用すると良いもので、pstack を作って毎日使っているという表明
+
+- 要約: @addyosmani の記事「The Orchestration Tax」への返信で、オーケストレーションは深さに適用したときに良いもので、それが pstack を作って毎日使っている理由だと述べ、今まさにそれでスタイリング全体の野心的なリファクタを進めている最中だと述べた。
+- 原文引用: “orchestration is great when it's applied for depth. it's why i made and use [pstack] every day”
+- 情報源: x-pstack-daily-orchestration-depth-may28-direct（2026-05-28）
+- 出所の確かさ: 高（本人の X 投稿を直接確認）
+- 内容の裏付け: 本人申告のみ（考え方と利用実態の表明）
+- 主張の状態: 新規（オーケストレーションの適用条件についての表明）
+- メモ: リンク先は pstack の GitHub ディレクトリ。返信先記事の全文は表示範囲で途切れており断定しない。
+
+### 2026-05-28: pstack の新原則「Build the Lever」――エージェントが自分のための道具を作る振る舞いを原則化
+
+- 要約: 本人投稿で pstack の新原則スキル「Build the Lever」を告知した。StyleX への大規模リファクタの最中に、/poteto-mode を使うエージェントがコンポーネント移行の並列化のために codemod やサブエージェント用のカスタムスキルを自ら書き始めたという創発的な振る舞いに気づき、それを原則化したため、十分大きなタスクで /poteto-mode を呼べばエージェントは自分のための道具を作るようになる、と述べた。
+- 原文引用: “my agent using /poteto-mode started writing codemods and custom skills for its subagents as it tried parallelizing moving components over”
+- 情報源: x-build-the-lever-principle-may28-direct（2026-05-28）
+- 出所の確かさ: 高（本人の X 投稿を直接確認）
+- 内容の裏付け: 本人申告のみ（原則化の経緯の表明。原則スキルの存在そのものは公開リンク先で確認できる）
+- 主張の状態: 新規（観察した創発的な振る舞いを原則として符号化するという、彼女の是正・成文化のやり方の具体例）
+- メモ: リンク先は原則スキルの公開 SKILL.md（手作業ではなく作業を行うツールを作ることを説く内容）。
+
+### 2026-05-28: プラグインは自動で更新されるはずだという表明
+
+- 要約: @tomcoustols への返信で、プラグインの更新がどう管理されるかという問いに対し、自動で更新されるはずだと述べた。
+- 原文引用: “it should be auto updated”
+- 情報源: x-plugin-auto-update-may28-direct（2026-05-28）
+- 出所の確かさ: 高（本人の X 投稿を直接確認）
+- 内容の裏付け: 本人申告のみ（製品の振る舞いについての短い表明）
+- 主張の状態: 新規
+- メモ: 「はずだ」という留保の言い方である点も含めて記録する。
+
+### 2026-05-28: 生成された codemod は使い捨てで、大規模 PR の rebase と再移行に使っているという表明
+
+- 要約: @JustJerry121 への返信で、生成された codemod が実行後も再利用可能かという問いに対し、使い捨てだが、大規模な PR なのでブランチの rebase と変更の再移行のために使っていると述べた。
+- 原文引用: “they’re one off, but since it’s such a large PR I’ve been using them to keep my branch rebased and to remigrate the changes”
+- 情報源: x-codemods-oneoff-may28-direct（2026-05-28）
+- 出所の確かさ: 高（本人の X 投稿を直接確認）
+- 内容の裏付け: 本人申告のみ（作業のやり方の表明）
+- 主張の状態: 新規（同日の新原則「Build the Lever」の codemod の文脈と地続きの、運用の細部）
+- メモ: 特になし。
+
 ### 2026-05-29: Claude Opus 4.8 を Cursor のメインエージェントとして pstack スキルと併用するよう勧める表明
 
 - 要約: @cursor_ai の「Claude Opus 4.8 が Cursor で利用可能に」という投稿の引用で、このモデルが気に入っているとし、Cursor のメインエージェントとして pstack スキルと一緒に試すよう勧めた。
