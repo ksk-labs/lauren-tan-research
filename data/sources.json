@@ -6408,6 +6408,24 @@
       "grade": 1,
       "note": "2026-06-06 18:13 JST の本人投稿をブラウザで直接確認した。pstack v0.8.0 の新スキル /setup-pstack を告知し、ロールごとに使うモデルを選べることと、プラグインの自動更新を述べた。リンク先は cursor/plugins リポジトリの当該 SKILL.md（公開ページ）で、スキルの存在と説明（ロールごとの使用モデルと推論バジェットの設定）はその一次資料で確認できる。",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-automations-usage-jun05-direct",
+      "title": "X投稿（使用量の多くは自動トリアージ・修正の automations によるものという表明、返信3件）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2062735074613973011",
+      "grade": 1,
+      "note": "2026-06-05 12:13〜12:15 JST の返信3件（ID 2062734510484336857、2062734839560966358、2062735074613973011）をブラウザで直接確認した。彼女のトークン使用量（71.2B tokens という反応を含む）への返信で、消費の多くはバグや issue の自動トリアージと自動修正を行う automations によるものだと述べ、いずれも5月26日の自己投稿「How I Use Cursor」を引用した。裏付けは本人申告のみ。2026-06-17 の「トークン消費の大半は automations 経由か」への肯定より前に、同じ内容を明示した表明である。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-trust-agents-pstack-jun05-direct",
+      "title": "X投稿（エージェントを信頼できれば自信を持って出荷できるという表明）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2062641880240964068",
+      "grade": 1,
+      "note": "2026-06-05 06:05 JST の本人投稿をブラウザで直接確認した。「when you can trust your agents, you can ship so much more with confidence!」と述べ、pstack の Cursor マーケットプレイスページ（公開ページ）へリンクした。画像は本人のコントリビューションのグラフ（708 commits、1位、2026年3月〜6月）で、数値は本人が共有した画像の表示に基づく。",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
