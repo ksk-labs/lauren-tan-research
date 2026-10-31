@@ -6273,6 +6273,33 @@
       "grade": 1,
       "note": "2026-06-12 08:50 JST の本人投稿をブラウザで直接確認した。「rewrites are good actually」と、書き直しは実は良いことだという見方を一文で示した。意見の表明であり、検証可能な事実の主張は含まれない。",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-pstack-fable-jun11-direct",
+      "title": "X投稿（pstack と Fable の組み合わせへの肯定）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2064772618373521706",
+      "grade": 1,
+      "note": "2026-06-11 03:12 JST の本人投稿をブラウザで直接確認した。「pstack + fable goes hard」と、自分のスキル集 pstack とモデル Fable の組み合わせを肯定する一文。意見の表明であり、検証可能な主張は含まれない。Fable の実体は未確認のまま（docs/tool-stack.md の未確認事項を参照）。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-pstack-token-cost-jun11-direct",
+      "title": "X投稿（pstack の検証トークンは手戻りの前倒しだという見方）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2064787762998546538",
+      "grade": 1,
+      "note": "2026-06-11 04:12 JST の返信をブラウザで直接確認した。@TotallyNotParth の「pstack はトークンを大量に消費する。もっと効率の良い版は出ないか」という問いへの回答。エージェントに作業を検証させるのは確かにトークン集約的だが、それは手戻りに使っていたトークンを前に移したものだという見方と、「measure twice, cut once（二度測って一度切る）」という考え方を示し、具体的に何がトークンを食うか逆に尋ねた。検証にトークンを割くことの正当化の表明で、従来の「律速は検証」という方法論と整合する。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-stylex-ui-pr-jun11-direct",
+      "title": "X投稿（StyleX への UI 移行 PR のスクリーンショット提示）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2064959430844985829",
+      "grade": 1,
+      "note": "2026-06-11 15:34 JST の引用投稿をブラウザで直接確認した。@sebastienlorber の「100k行の PR を書かなければ本物の開発者ではない」という趣旨の投稿を引用し、「phew im still a real developer」と述べて、@anysphere/ui のプリミティブとコンポーネントを StyleX へ移行する PR（見出し「ui: migrate all @anysphere/ui primitives & components to StyleX #125416」、Merged 表示、450 commits、Files changed 2077）のスクリーンショットを添えた。数値は PR 画面の表示に基づくが、裏付けは本人の投稿のみで、対象は非公開とみられるため外部からは検証できない。画像の細部の文字までは読み取れていない。6月24日の「UI ライブラリを移行済み」という表明（x-ui-library-migration-jun24-direct、移行先は未特定）の移行先が StyleX である可能性を示すが、同一の移行かどうかは断定しない。",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
