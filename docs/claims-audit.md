@@ -248,3 +248,14 @@
 - routines は高くつくことがある（x-routines-expensive-direct、x-routines-conversation-ids-direct）: 使用量についての本人申告のみ。具体的な金額や消費量の提示はない。
 - プランに関する製品情報（「pro+ になった」x-grok-pro-plus-direct、「Ultra ではないが open」x-not-ultra-still-open-direct、「SuperGrok Plus で Grok Bot を使える」x-supergrok-plus-grok-bot-direct）: いずれも本人申告のみ。製品側の一次発表での裏付けは未確認。
 - ツールコールの表示は意図的な設計判断（x-tool-calls-design-choice-direct）、現時点の挙動は意図どおり（x-intended-for-now-direct）: 主張というより設計判断の表明として記録する。
+
+
+## 2026-10-31 追記21（X 調査・第16チャンク：2026年8月24日分）
+
+- 2026年8月24日分（ブラウザ実行はランタイム実測 2026-10-31 14:23〜14:42 JST）の実質的な投稿11件から、検証可能な主張を監査した。
+- キャリアの経緯（EmberConf 登壇→DockYard、Netflix は登壇経由、Facebook は Dan Abramov 経由、独学・非CS）（x-career-owed-to-x-direct）: 骨格（登壇歴と在籍歴）は既存の記録と整合するが、誘われ方や面接を辞退しかけた等の個別の経緯は本人申告のみ。長文投稿の全文は転記せず要旨のみ記録した。
+- 重要なものは bot の VM の外に保管すべきで、bot のファイルの大半は使い捨て（x-store-outside-bot-vm-direct）: 設計の見解の表明であり、主張の検証対象ではない。同種の前提は Grok Bot の公式 FAQ（ユーザーごとの持続的コンピュータ）とも関わるため、製品仕様としての裏付けは今後の確認対象に残す。
+- coordinator には大きなモデル、作業馬には Auto や Grok の非 fast 版（x-setup-pstack-coordinator-models-direct）、既定モデルは高く Grok 4.6 がトークン効率が良い（x-setup-pstack-token-efficient-direct）: 本人の運用案内。2026-08-25 の Fable／Grok の使い分け、2026-08-26 の「Grok 4.6 non fast が鍵」と整合する。
+- リクエスト対応は自分一人でしている（x-requests-just-me-direct）: 本人申告のみ。「返信は本人が書く」という2026-09-01 の発言と同方向。
+- Grok Bot の多言語対応（x-grok-bot-multilingual-direct、x-language-support-japanese-direct）: 製品側の自己申告。2026-08-27 の5言語追加予告と合わせ、対応拡大の流れとして記録する。
+- Ultra プランがあり1か月無料で提供できる（x-ultra-plan-free-month-direct）: 本人申告のみ（提供の申し出を含む）。プラン体系の一次資料での裏付けは未確認。
