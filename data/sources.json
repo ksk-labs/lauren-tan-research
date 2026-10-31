@@ -4185,6 +4185,105 @@
       "grade": 1,
       "note": "本人の返信を個別ページで直接確認。モデル使い分けの自己申告",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-force-stop-agent-direct",
+      "title": "X 返信（2026-08-24 16:28 JST）: エージェントの停止ボタン",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091789803608293502",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。製品の使い方の案内",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-career-owed-to-x-direct",
+      "title": "X 投稿（2026-08-24 15:05 JST）: キャリアは X に負っている（長文の総括）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091768756687258052",
+      "grade": 1,
+      "note": "本人の投稿を個別ページで直接確認。経歴の自己申告。長文のため要旨のみ記録",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-setup-pstack-coordinator-models-direct",
+      "title": "X 返信（2026-08-24 14:31 JST）: coordinator と作業馬のモデル使い分け",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091760248570994715",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。モデル使い分けの自己申告",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-store-outside-bot-vm-direct",
+      "title": "X 返信（2026-08-24 09:51 JST）: 重要なものは bot の VM の外に保管",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091689867608809633",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。データの置き場所の見解",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-requests-just-me-direct",
+      "title": "X 返信（2026-08-24 09:32 JST）: リクエスト対応は一人でしている",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091685145007067517",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。運用の自己申告",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-bot-unsubscribe-refunds-direct",
+      "title": "X 返信（2026-08-24 05:07 JST）: bot で配信停止と未請求返金の発見",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091618379471966505",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。使い方の提案",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-setup-pstack-token-efficient-direct",
+      "title": "X 返信（2026-08-24 04:29 JST）: トークン効率の良いモデルを選ぶ",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091608749882622216",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。モデル選択の案内",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-clipboard-bot-plugin-direct",
+      "title": "X 返信（2026-08-24 02:15 JST）: クリップボードを @bot プラグインに",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091575006132388160",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。使い方の提案",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-grok-bot-multilingual-direct",
+      "title": "X 引用投稿（2026-08-24 01:47 JST）: Grok Bot の多言語対応",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091567946481164651",
+      "grade": 1,
+      "note": "本人の引用投稿を個別ページで直接確認。製品機能の告知",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-language-support-japanese-direct",
+      "title": "X 返信（2026-08-24 01:28 JST）: 言語対応を足した理由と日本語翻訳",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091563268615831898",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-ultra-plan-free-month-direct",
+      "title": "X 返信（2026-08-24 01:17 JST）: Ultra プランと1か月無料の申し出",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091560383853351372",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。プランの自己申告",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
