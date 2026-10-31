@@ -403,3 +403,11 @@
 
 - 2026年8月6日分（ブラウザ実行はランタイム実測 2026-10-31 18:01〜18:03 JST）の実質的な投稿2件を監査した。
 - SDK と subagents の案内（x-mattpocock-cursor-sdk-direct）: 製品機能の自己申告。本調査の対象期間では独立した裏付けは取っていない。
+
+
+## 2026-10-31 追記40（X 調査・第35チャンク：2026年8月5日分）
+
+- 2026年8月5日分（ブラウザ実行はランタイム実測 2026-10-31 18:03〜18:12 JST）の実質的な投稿13件を監査した。
+- coordinator ワークフロー（x-coordinator-workflow-direct）: 運用の自己申告。swarm スキルの存在はリポジトリのファイルで裏付けあり。
+- verification skill と CDP（x-verification-skill-cdp-direct）: 方法論の自己申告。
+- cloud agents はローカル subagents をまだ spawn できない（x-cloud-cant-spawn-local-direct ほか）: 当時の製品制約の表明。後の状態とは別に、この時点の主張として記録する。
