@@ -7128,6 +7128,51 @@
       "grade": 1,
       "note": "2026-02-28の返信。brainmaxxing 側の原則文書「Encode Lessons in Structure」へのリンク付き（リンク先は開いて確認。現在の main の内容で対象日時点の版とは限らない）。第189チャンクで確認した noodle 側の同名原則ファイルとは別リポジトリ。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-brainmaxxing-launch-feb27-direct",
+      "title": "brainmaxxing をオープンソース化したという公開投稿（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2027278274037207191",
+      "grade": 1,
+      "note": "2026-02-27の引用投稿。より大きなプロジェクトから抽出したもので、エージェントのスキルを継続的に改善し学びを記録する、単純で効果的なスキルの集まりだという位置づけ。知識源評価で確認したリポジトリの公開日（2026-02-27）と日付が一致する。リポジトリの要点は本文表示とカード表示で確認。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-agent-factory-presence-feb27-direct",
+      "title": "エージェント工場を回す利点は自分がその場に居なくてよいことだという返信（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2027175493683102058",
+      "grade": 1,
+      "note": "2026-02-27の返信。「エージェント工場の利点は何か」という質問への一言の回答。味覚や取捨選択（curation）を複製される工場でどう保つかという問いも同日に投げている。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-skill-interview-feb27-direct",
+      "title": "LeetCode の代わりにスキルを手で書かせて計算量を議論させるべきだという投稿（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2027170454105182586",
+      "grade": 1,
+      "note": "2026-02-27の投稿。採用の場面で、ステップ数とコンテキスト量の計算量（O(steps) と O(context)）を議論させるという提案。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-principle-outcome-execution-feb27-direct",
+      "title": "エージェントが抽出した原則の1つ（Outcome-Oriented Execution）を画像で提示した引用投稿（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2027157494158827974",
+      "grade": 1,
+      "note": "2026-02-27の引用投稿。原則は自分のコードベースと過去の会話・介入からエージェントが抽出したものだという説明付き。画像から原則文書の大要（意図した検証可能な最終状態へ直接収束し、中間の安定の保持より最終状態の完全性を優先する）が読めたが、細部の小さい文字は読み取り未完。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-opus-driver-codex-check-feb27-direct",
+      "title": "Opus を主の運転手にし Codex にその仕事を確認させ、Codex とは自分で話さないという返信（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2027138517437137226",
+      "grade": 1,
+      "note": "2026-02-27の返信。同日、一行の設定変更を Codex に頼んだらライブラリ全体をリファクタリングされたという経験も投稿している。3月3日の Codex 評価の表明と通底する。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"
