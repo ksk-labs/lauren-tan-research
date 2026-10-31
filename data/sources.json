@@ -5427,6 +5427,15 @@
       "grade": 1,
       "note": "本人の引用投稿を個別ページで直接確認（要旨）。引用元 @bot 投稿の ID は未取得、動画は未視聴",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-cloud-subagents-recommend-direct",
+      "title": "X 返信（2026-08-11 06:38 JST）: クラウドのサブエージェントを推奨",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2086930188651332061",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。運用方針の表明",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
