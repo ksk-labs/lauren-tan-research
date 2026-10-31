@@ -6219,6 +6219,24 @@
       "grade": 1,
       "note": "2026-06-19 01:28 JST の引用投稿をブラウザで直接確認した。@leerob の投稿（Cursor の Slack でボットが顧客課題を解き、別のボットが再現と確認を行う）に対し、「writing a post on how i built benny!」と Benny の作り方についての投稿を執筆中だと告知した。引用元投稿の添付画像（Slack 会話のスクリーンショット）は全文までは読み取れていない。この投稿への6月24日の自己返信「will post tomorrow」が第77チャンクで確認済みで、6月25日のエッセイ「Loops You Can Trust」との対応が考えられるが、同一視はしない。",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-year-in-code-jun17-direct",
+      "title": "X投稿（Year in code の利用実績画像）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2067056221769843130",
+      "grade": 1,
+      "note": "2026-06-17 10:26 JST の本人投稿の画像（Cursor の「Year in code」サマリー）をブラウザで直接確認した。表示内容：Lauren Tan、2026年3月22日以来、928人中でトークン使用量トップ1%、86 Days with Cursor（86 active days、86日連続）、177.34B トークン使用、最も活発なのは月曜15時、1〜5月のヒートマップ。画像右上の小さなバッジの細部までは読み取れていない。数値はプラットフォーム生成の集計表示だが、裏付けは本人の投稿のみで、独立した測定はない。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-automations-token-majority-jun17-direct",
+      "title": "X投稿（トークン消費の大半は automations 経由という肯定）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2067070698401792145",
+      "grade": 1,
+      "note": "2026-06-17 11:23 JST の返信をブラウザで直接確認した。@Kannav02 の「Is a majority of token consumption via automations?」という問いに対し、「yup」と肯定した。質問文の命題を肯定する形の表明であり、彼女のトークン消費の大半が automations 経由だという利用実態の主張として記録する。本人申告のみ。",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"

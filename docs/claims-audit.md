@@ -562,3 +562,10 @@
 2. **Benny はチケットを起票するようプロンプトされ、自動で再現・修正されるのはバグと性能問題だけ**（2026-06-19、x-benny-ticket-autofix-jun19-direct）。返信2件の表明で、自動化の範囲の線引きを示す。
 3. **Opus が管理者として Composer のサブエージェントを起動する**（2026-06-19、x-opus-manager-composer-jun19-direct）。モデルの役割分担の表明。2026-06-26 の表明（中間とサブエージェントには composer、曖昧な推論には opus）とは方向が整合する。
 なお、引用投稿「writing a post on how i built benny!」（x-building-benny-post-jun19-direct）は執筆の告知であり、検証可能な主張は含まない。
+
+## 2026-10-31 追記65（第84チャンク・6月17日分）
+
+第84チャンク（2026年6月17日分、詳細8件・実質的2件）で確認した検証可能な主張は次の2件。いずれも分類は **本人申告のみ**。
+
+1. **トークン消費の大半は automations 経由**（2026-06-17、x-automations-token-majority-jun17-direct）。「Is a majority of token consumption via automations?」という問いへの「yup」という肯定による表明。2026-06-19 の Automations 中心の説明と整合する。
+2. **「Year in code」の利用実績（2026年3月22日以来86日で 177.34B トークン、928人中トップ1%）**（2026-06-17、x-year-in-code-jun17-direct）。プラットフォーム生成の集計画像の表示だが、裏付けは本人の投稿のみで、従来の数字系の主張（PR 件数など）と同じく独立した測定はない。
