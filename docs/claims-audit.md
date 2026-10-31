@@ -285,3 +285,11 @@
 - dmmulroy/anti-slop が自分の投稿の大きな着想源だった（x-anti-slop-inspiration-direct）: 着想源の本人申告。どの投稿を指すかは文脈上 anti-slop 紹介の連投内であり、特定の記事との対応は未確認。
 - 「Lauren Bot を CTO として雇える」（x-hire-lauren-bot-cto-direct）: 第三者 @RayFernando1337 の実践を彼女が共有したもので、彼女自身の主張ではない。引用動画の内容は未確認。
 - リポジトリプラグインとしてインストールする必要がある（x-repo-plugin-install-direct）: 製品仕様の本人申告。対象が pstack かは文脈からの推定であり、断定しない。
+
+
+## 2026-10-31 追記25（X 調査・第20チャンク：2026年8月20日分）
+
+- 2026年8月20日分（ブラウザ実行はランタイム実測 2026-10-31 15:24〜15:38 JST）の実質的な投稿18件を監査した。件数サマリと列挙の実質的件数は一致した。
+- PR 件数の一連の自己申告の起点がこの日に揃った: 先月1,000件の PR を出荷し今月はその倍のペース（x-1000prs-autopilot-direct）、2026-07-20 以降の PR は 2,174 件で変更行数の中央値 +177/−29・平均 +746/−394（x-read-merged-fix-factory-2174-direct）、コントリビューション・グラフの 3,593 commits（x-you-can-just-ship-3593-direct）。いずれも本人申告のみで、独立した測定はない。ただし相互の整合は取れている（8月26日の「4,042 commits」「2,000 PRs への挑戦」、8月27日の「1,000 PR は月単位」という訂正と矛盾しない）。
+- 「the factory is the product」（x-factory-is-product-direct）: 彼女の仕事の自己定義の表明。検証可能な主張ではないが、方法論の中核として記録する。
+- webhook 対応の予告（x-webhook-support-coming-direct）、未リリース機能が多数あること（x-focusing-grok-bot-direct）: 製品ロードマップの自己申告。実現したかどうかは今後の投稿で追う。
