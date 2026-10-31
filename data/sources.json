@@ -7200,6 +7200,24 @@
       "grade": 1,
       "note": "2026-02-25の自己スレッド（5段）。Markdown 用の型システムを考えたが曖昧さこそが機能かもしれない、とも記した。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-skills-lock-direction-feb24-direct",
+      "title": "skills-lock.json は意図は良いが方向が違うという表明：スキルは静的であるべきでなく常に改善し自分の作業に適応させるべきで、自分は導入したスキルをすべて大きく改変した（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2026029854832136206",
+      "grade": 1,
+      "note": "2026-02-24の投稿。スキルを締める道具（skill-creator）を使っていない人が多いことにも触れた。翌25日の版管理の切り分け表明へ続く議論の起点。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-skills-lock-synced-distinction-feb24-direct",
+      "title": "同期したいスキルもあるという歩み寄り：MCP 型のスキルはベンダーの API 更新に遅れないよう同期したい人がいるかもしれず、ロックファイルは同期するスキルとしないスキルを区別すべきかもしれない（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2026054639163199983",
+      "grade": 1,
+      "note": "2026-02-24の返信。skills-lock.json の意図を説明する相手への返答で、自分の反対論を一部留保した。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"

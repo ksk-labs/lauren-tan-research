@@ -3295,3 +3295,5 @@
 {"id": "2026566825161765021", "date": "2026-02-25", "kind": "reply", "substantive": true, "source_id": "x-markdown-last-language-feb25-direct", "gist": "パラダイムの次の進化は BCI のようなものかもしれない、という思索の自己返信。", "links": []}
 {"id": "2026566854832173258", "date": "2026-02-25", "kind": "reply", "substantive": false, "source_id": null, "gist": "自分の思索スレッドへの短い感嘆の自己返信のみ。", "links": []}
 {"id": "2026350016701607943", "date": "2026-02-25", "kind": "reply", "substantive": false, "source_id": null, "gist": "祝いの短い返信のみ（返信先は削除済みで確認できず）。", "links": []}
+{"id": "2026054639163199983", "date": "2026-02-24", "kind": "reply", "substantive": true, "source_id": "x-skills-lock-synced-distinction-feb24-direct", "gist": "同期したいスキルもあるという歩み寄り：MCP 型のスキルはベンダーの API 更新に遅れないよう同期したい人がいるかもしれず、ロックファイルは同期するスキルとしないスキルを区別すべきかもしれない。", "links": []}
+{"id": "2026029854832136206", "date": "2026-02-24", "kind": "post", "substantive": true, "source_id": "x-skills-lock-direction-feb24-direct", "gist": "skills-lock.json は意図は良いが方向が違うという表明：スキルは静的であるべきでなく常に改善し自分の作業に適応させるべきで、自分は導入したスキルをすべて大きく改変した。スキルを締める道具を使っていない人が多いとも述べた。", "links": []}
