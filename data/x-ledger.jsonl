@@ -2742,3 +2742,8 @@
 {"id": "2087229384587628997", "date": "2026-08-12", "kind": "reply", "substantive": true, "source_id": "x-brand-new-app-direct", "gist": "返信。「it's a brand new app!」（Cursor 内ではなく新規アプリだという製品情報）", "links": []}
 {"id": "2087227636590465030", "date": "2026-08-12", "kind": "post", "substantive": true, "source_id": "x-grok-bot-launch-direct", "gist": "引用投稿（要旨）。Grok Bot のローンチ告知。bot は会議中・昼食中・睡眠中も自分のコンピュータで作業し、彼女はカレンダー管理とコード出荷に使い、bot チームは私生活の手伝い（チケット探し、昼食の注文、Slack 用絵文字探しなど）もする。クライアントは、素早いプロトタイプから「Dune」（仮称）という新しいエージェント向けフレームワークの上に全面的に作り直され、Dune は文脈の少ないエージェントでも既定で高品質なコードを書けるよう設計されている", "links": [], "link_note": "引用元 @bot 投稿の status ID は未取得。引用動画（1分46秒）は未視聴"}
 {"id": "2087223063385678059", "date": "2026-08-12", "kind": "reply", "substantive": false, "source_id": null, "gist": "「big potato stuff」", "links": []}
+{"id": "2087053494570361136", "date": "2026-08-11", "kind": "post", "substantive": false, "source_id": null, "gist": "「it's a good day to ship」", "links": []}
+{"id": "2086941609686655105", "date": "2026-08-11", "kind": "reply", "substantive": false, "source_id": null, "gist": "「welcome!」", "links": []}
+{"id": "2086930446177501652", "date": "2026-08-11", "kind": "reply", "substantive": false, "source_id": null, "gist": "「legendary run! we'll miss you!」", "links": []}
+{"id": "2086930188651332061", "date": "2026-08-11", "kind": "reply", "substantive": true, "source_id": "x-cloud-subagents-recommend-direct", "gist": "返信。クラウド環境が整っている場合はクラウドのサブエージェントを推奨する。自分のマシンでしかできないタスクの場合にのみローカルを使うが、それはごくまれだ、という運用方針", "links": []}
+{"id": "2086927332972118485", "date": "2026-08-11", "kind": "post", "substantive": false, "source_id": null, "gist": "「poteto mode activated」という画像付きの投稿", "links": [], "link_note": "画像の細部は未確認"}
