@@ -6750,6 +6750,15 @@
       "grade": 1,
       "note": "2026-05-06 04:43 JST の、@cursor_ai の投稿（CI の失敗を自動修正する常時稼働エージェントの発表）への引用投稿をブラウザで直接確認した。本人コメントは「give an agent a fish and you feed him for a day / teach an agent to fix ci and you feed him for a lifetime」という格言の形で、一度きりの作業ではなくエージェントにやり方を教えること（仕組み化）の価値を述べた。裏付けは本人申告のみ（方法論の表明）。5月25日の「teach agents how to do it!」や、繰り返す修正は機構に符号化するという彼女の原則と同方向。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-sdk-set-agents-free-apr30-direct",
+      "title": "Cursor SDK 発表への引用投稿：エージェントを自由にし、最高のハーネスの上に構築せよ（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2049558929949278713",
+      "grade": 1,
+      "note": "2026-04-30の引用投稿。@cursor_ai の Cursor SDK 発表を引用し、「set your agents free」と切り出し、最高のハーネスの上に構築すること、任意の frontier モデルを選べること、クラウドで本物のコンピュータをエージェントに使わせられることを自分の言葉で位置づけた。「will share a cool example i've been cooking up soon」と予告した。引用元の発表文自体は彼女の主張に数えない。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"
