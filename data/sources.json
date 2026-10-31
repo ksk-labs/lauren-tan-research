@@ -6048,6 +6048,15 @@
       "grade": 1,
       "note": "X 遡行調査の第57チャンクで直接確認した。一人で大きな移行とリファクタリングに取り組む方法について新しい記事（post）を書くと告知した。リンクは無かった（確認済み）。告知された記事そのものは本チャンク時点では未特定。",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-pstack-getting-started-direct",
+      "title": "pstack の始め方を説明する返信2件（2026-07-12）",
+      "type": "X返信（直接確認）",
+      "url": "https://x.com/poteto/status/2076078129916039410",
+      "grade": 1,
+      "note": "X 遡行調査の第59チャンクで直接確認した。@mweinbach への一連の返信。pstack を推薦し（ID 2076076544573964786、リンク先は https://github.com/cursor/plugins/tree/main/pstack ）、始め方として /setup-pstack でモデルを選ぶこと、厳密さが要る作業では /poteto-mode を使うこと、他のスキルは状況依存で mode スキルが必要に応じて使うことを説明した。",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
