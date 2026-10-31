@@ -6174,6 +6174,15 @@
       "grade": 1,
       "note": "2026-06-24 14:13 JST の返信をブラウザで直接確認した。gstack を日常的に使う人に会ったことがないという投稿に対し、「they use pstack」と述べた。「they」の範囲は返信本文だけでは特定できない。利用実態についての本人申告のみ。",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-culture-moat-jun20-direct",
+      "title": "X投稿（文化こそが唯一の堀）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2068114470564770224",
+      "grade": 1,
+      "note": "2026-06-20 08:31 JST の本人投稿をブラウザで直接確認した。「culture is truly the only moat left」と、文化こそが唯一残された堀（競争優位）だという見方を示した。意見の表明であり、検証可能な事実の主張は含まれない。",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
