@@ -2634,3 +2634,41 @@
 {"id": "2089082921097343032", "date": "2026-08-17", "kind": "reply", "substantive": false, "source_id": null, "gist": "「fixed」", "links": []}
 {"id": "2089082848770756683", "date": "2026-08-17", "kind": "reply", "substantive": false, "source_id": null, "gist": "「fixed」", "links": []}
 {"id": "2089082776658055325", "date": "2026-08-17", "kind": "reply", "substantive": false, "source_id": null, "gist": "「fixed」", "links": []}
+{"id": "2088894733817200640", "date": "2026-08-16", "kind": "reply", "substantive": true, "source_id": "x-pstack-guide-start-direct", "gist": "返信。「start here」として pstack のガイドへ案内", "links": ["https://github.com/cursor/plugins/blob/main/pstack/docs/guide/README.md"]}
+{"id": "2088881820238741682", "date": "2026-08-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "「👀 u have a lot of bots」", "links": []}
+{"id": "2088881338518786165", "date": "2026-08-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "「will fix!」", "links": []}
+{"id": "2088881238363058605", "date": "2026-08-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "「looking」", "links": []}
+{"id": "2088880968497348984", "date": "2026-08-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "「will fix!」", "links": []}
+{"id": "2088879783878787568", "date": "2026-08-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "「team is looking into it」", "links": []}
+{"id": "2088879695018217735", "date": "2026-08-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "「team is looking into it」", "links": []}
+{"id": "2088804096296059284", "date": "2026-08-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "「we just love to ship」", "links": []}
+{"id": "2088801025893503474", "date": "2026-08-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "「sicko mode is a song??」", "links": []}
+{"id": "2088785757188288701", "date": "2026-08-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "フィードバック送信の依頼（ログが含まれると案内）", "links": []}
+{"id": "2088784448758423903", "date": "2026-08-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "フィードバック送信の依頼", "links": []}
+{"id": "2088784063536710124", "date": "2026-08-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "フィードバック送信の依頼（クリック手順つき）", "links": []}
+{"id": "2088783946305921409", "date": "2026-08-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "「you can already do this!」", "links": []}
+{"id": "2088783734405517329", "date": "2026-08-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "メールアドレスの DM 依頼（記録のみ）", "links": []}
+{"id": "2088783470411780170", "date": "2026-08-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "「looking!」", "links": []}
+{"id": "2088759646605693306", "date": "2026-08-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "「we are cooking」", "links": []}
+{"id": "2088749051944882566", "date": "2026-08-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "「Glad you could get some rest!」", "links": []}
+{"id": "2088748011384082940", "date": "2026-08-16", "kind": "post", "substantive": true, "source_id": "x-bot-sections-direct", "gist": "投稿。bot をセクションで整理できる機能の紹介（右クリックで新しいセクションへ移動）。会話一覧の右クリックメニューの画像付き", "links": [], "link_note": "画像内の細かい会話文言は未確認"}
+{"id": "2088744304751894886", "date": "2026-08-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "「looking」", "links": []}
+{"id": "2088744066448265660", "date": "2026-08-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "「looking」", "links": []}
+{"id": "2088744012111069284", "date": "2026-08-16", "kind": "reply", "substantive": true, "source_id": "x-already-have-this-direct", "gist": "返信。「we already have this, you might need to update」（実装済みの機能であり、更新が必要かもしれないという製品情報）", "links": []}
+{"id": "2088742723113332825", "date": "2026-08-16", "kind": "reply", "substantive": true, "source_id": "x-setup-pstack-budget-aug16-direct", "gist": "返信。月額約200ドルの予算に合わせ、/setup-pstack で推論の強さを下げることや、高価な Fable のようなモデルを外すことを勧める助言（投稿内容の記録のみ）", "links": []}
+{"id": "2088736763430981993", "date": "2026-08-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "「looking」", "links": []}
+{"id": "2088736634691072336", "date": "2026-08-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "修正済みかもしれないので、bot を開いたままフィードバックを送ってほしい、という依頼（文末は一覧表示で切れており全文未確認）", "links": [], "link_note": "全文未確認（一覧で途中まで）"}
+{"id": "2088736553904533905", "date": "2026-08-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "フィードバック送信の依頼", "links": []}
+{"id": "2088736451303555428", "date": "2026-08-16", "kind": "reply", "substantive": true, "source_id": "x-ipad-support-cooking-direct", "gist": "返信。フィードバック送信の依頼に添えて、@lingxi が iPad 対応を開発中だという製品情報", "links": []}
+{"id": "2088736166862585982", "date": "2026-08-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "クレジット提供とメールアドレスの DM 依頼（記録のみ）", "links": []}
+{"id": "2088736006703100200", "date": "2026-08-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "フィードバック送信の依頼", "links": []}
+{"id": "2088735957021585666", "date": "2026-08-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "フィードバック送信の依頼", "links": []}
+{"id": "2088725400428097541", "date": "2026-08-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "フィードバック送信の依頼", "links": []}
+{"id": "2088725268185907539", "date": "2026-08-16", "kind": "reply", "substantive": true, "source_id": "x-feedback-bot-id-direct", "gist": "返信。フィードバックを送れば bot ID が取得され、調査に使える、という運用情報", "links": []}
+{"id": "2088724846217961651", "date": "2026-08-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "「will fix!」", "links": []}
+{"id": "2088724792006648205", "date": "2026-08-16", "kind": "reply", "substantive": true, "source_id": "x-ask-cloud-agents-direct", "gist": "返信。「Ask it to make cloud agents!」という、クラウドエージェントの作り方の案内", "links": []}
+{"id": "2088724571822436400", "date": "2026-08-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "フィードバック送信の依頼", "links": []}
+{"id": "2088724449399128549", "date": "2026-08-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "フィードバック送信の依頼", "links": []}
+{"id": "2088723871264550963", "date": "2026-08-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "フィードバック送信の依頼", "links": []}
+{"id": "2088718464760553525", "date": "2026-08-16", "kind": "post", "substantive": true, "source_id": "x-what-bugs-direct", "gist": "投稿。「What bugs have you seen in @bot? We will fix them!」というバグ報告の募集", "links": []}
+{"id": "2088695219051274389", "date": "2026-08-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "「Let us know how we can make it better!」", "links": []}
