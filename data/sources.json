@@ -6390,6 +6390,24 @@
       "grade": 1,
       "note": "2026-06-07 01:40 JST の返信をブラウザで直接確認した。彼女の投稿を読んで試したという @salzerandrew への助言で、自分がループに留まりたいときは「fix this」ではなく「investigate this」と、「build this」ではなく「sketch this out」とプロンプトすると述べた。プロンプトの具体的な方法の表明であり、裏付けは本人申告のみ。「stay in the loop」はこの時期の彼女の反復する主題（2026-06-08 の親投稿の信頼の話、2026-06-09 の利用者への返信にも同語が見える）。",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-pstack-read-code-jun06-direct",
+      "title": "X投稿（pstack が時間を空けるのでエージェントの書いたコードを読めるという表明）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2063034222571585595",
+      "grade": 1,
+      "note": "2026-06-06 08:04 JST の返信をブラウザで直接確認した。@nthpaul のコードレビューへの取り組みと信頼のためのガードレールを問う投稿への回答で、「pstack frees up my time to actually read code my agents write」と述べた。自動化で生まれた時間を生成コードを読むことに充てるという働き方の表明で、裏付けは本人申告のみ。「律速は検証」という方法論と同方向。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-setup-pstack-v080-jun06-direct",
+      "title": "X投稿（/setup-pstack（v0.8.0）でモデルを選べるようになったという告知）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2063187547564745039",
+      "grade": 1,
+      "note": "2026-06-06 18:13 JST の本人投稿をブラウザで直接確認した。pstack v0.8.0 の新スキル /setup-pstack を告知し、ロールごとに使うモデルを選べることと、プラグインの自動更新を述べた。リンク先は cursor/plugins リポジトリの当該 SKILL.md（公開ページ）で、スキルの存在と説明（ロールごとの使用モデルと推論バジェットの設定）はその一次資料で確認できる。",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
