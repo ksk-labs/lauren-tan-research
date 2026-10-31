@@ -5769,6 +5769,42 @@
       "grade": 1,
       "note": "本人の返信を個別ページで直接確認。リンク先を確認済み。AI に関する主張ではない",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-verification-skill-per-product-direct",
+      "title": "X 返信（2026-07-31 09:17 JST）: 検証スキルはプロダクトごとに1つ、参照はオンデマンド",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2082983927137157168",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。設計の説明",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-verification-skill-example-jul31-direct",
+      "title": "X 返信（2026-07-31 05:09 JST）: 検証スキルの具体例リポジトリ",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2082921536605012125",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。リンク先を確認済み",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-commit-control-skill-direct",
+      "title": "X 返信（2026-07-31 04:18 JST）: スキルはリポジトリにコミットできる",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2082908778727673876",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。運用",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-verification-skills-launch-direct",
+      "title": "X 投稿（2026-07-31 02:00 JST）: verification skill 2件の追加発表",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2082874054483255805",
+      "grade": 1,
+      "note": "本人の投稿を個別ページで直接確認。リンク先を確認済み。方法論の核",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
