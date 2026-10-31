@@ -3141,3 +3141,16 @@
 {"id": "2044849074491609591", "date": "2026-04-17", "kind": "reply", "substantive": true, "source_id": "x-model-natures-apr17-direct", "gist": "@ProEvilz への返信。異なるモデルは人のチームのように異なるタスクに長けており、タスクとワークロードを合わせるのがよいと述べた。Opus は人間を理解し、GPT はシステムを理解し、Composer は中間にいて速い、という性質の割り当てを示した。", "links": []}
 {"id": "2044866234987196579", "date": "2026-04-17", "kind": "reply", "substantive": false, "source_id": null, "gist": "@ishaansehgal への返信。「Looking」のみ。", "links": []}
 {"id": "2044884880308502778", "date": "2026-04-17", "kind": "post", "substantive": false, "source_id": null, "gist": "@embirico の「everyone should be cursormaxxing」への引用投稿。「yeah you should」という同意のみ。", "links": []}
+{"id": "2044441676392042838", "date": "2026-04-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "@agustin_prod への返信。自動化のプロンプトを共有してほしいと頼んだのみ。", "links": []}
+{"id": "2044477231645569539", "date": "2026-04-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "@jack_pertschuk への返信。「how でなく why を問う」という趣旨の投稿に「次のスキルの良いアイデアだ」と応じた。", "links": []}
+{"id": "2044487818609889742", "date": "2026-04-16", "kind": "post", "substantive": false, "source_id": null, "gist": "@cursor_ai の Canvas 発表への引用投稿。「/canvas は千のトークンに値する」という言い回しで可視化機能を紹介した（製品案内の体裁のため台帳のみ）。", "links": []}
+{"id": "2044490739795829073", "date": "2026-04-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "自分の Canvas の投稿への自己返信。エージェントの作業中に遊べるクリッカーゲーム「Idle Dev」を作ったと画像付きで述べた。", "links": []}
+{"id": "2044491679416324594", "date": "2026-04-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "自分の4月15日の /how 公開投稿への自己返信。「why スキルを作るべきか」と問いかけたのみ（上記2の流れ）。", "links": []}
+{"id": "2044523148733993394", "date": "2026-04-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "@nayshins への返信。「hey」のみ。", "links": []}
+{"id": "2044541619010179156", "date": "2026-04-16", "kind": "post", "substantive": false, "source_id": null, "gist": "@leerob のコーディングエージェント入門コースへの引用投稿。「役立つヒントがたくさんある」と紹介したのみ。", "links": []}
+{"id": "2044572688807850322", "date": "2026-04-16", "kind": "post", "substantive": true, "source_id": "x-potetostack-question-apr16-direct", "gist": "本人投稿。「should i make potetostack?」と問いかけた。後に pstack となるスキル集の名前の原型が現れた初期の記録。", "links": []}
+{"id": "2044607045828223450", "date": "2026-04-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "@nayshins への返信。「500kloc の Ruby なら」という条件の冗談に「i can do more」と応じたのみ。", "links": []}
+{"id": "2044616263662788866", "date": "2026-04-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "@b_ez_man への返信。potetostack がペプチドのことかコーディングのことかという冗談に「maybe both?」と応じたのみ。", "links": []}
+{"id": "2044634052259680609", "date": "2026-04-16", "kind": "post", "substantive": false, "source_id": null, "gist": "本人投稿。「Cursor 3 の最良の隠れた機能の一つ」という一文に、エディタとゲーム（Subway Surfers 風）の2画面の画像を添えた冗談の投稿。4月18日の返信で引用カードとして再提示された原投稿。", "links": []}
+{"id": "2044635728697860265", "date": "2026-04-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "@thsottiaux への返信。自分の上記の投稿を引用し「Subway Surfers をいつ追加するのか」と冗談を述べたのみ。", "links": []}
+{"id": "2044685154942419283", "date": "2026-04-16", "kind": "reply", "substantive": false, "source_id": null, "gist": "@jacobgold への返信。@thdxr 宛てに「Subway Surfers をいつ追加するのか」と同じ冗談を述べたのみ。", "links": []}
