@@ -6426,6 +6426,15 @@
       "grade": 1,
       "note": "2026-06-05 06:05 JST の本人投稿をブラウザで直接確認した。「when you can trust your agents, you can ship so much more with confidence!」と述べ、pstack の Cursor マーケットプレイスページ（公開ページ）へリンクした。画像は本人のコントリビューションのグラフ（708 commits、1位、2026年3月〜6月）で、数値は本人が共有した画像の表示に基づく。",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-stylex-migration-solo-jun04-direct",
+      "title": "X投稿（巨大な SCSS から StyleX への移行を一人で取り組んでいるという表明）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2062438121552384033",
+      "grade": 1,
+      "note": "2026-06-04 16:35 JST の返信をブラウザで直接確認した。@ThePrimeagen の「AI で出力が100倍になるという人は嘘つきか狂人だ」という趣旨の投稿への返信として、巨大な SCSS から StyleX への移行を一人で取り組んでおり、エージェントがなければ試みもしなかったと述べた。リンク・画像なし。裏付けは本人申告のみ。2026-06-11 の StyleX への UI 移行 PR の提示や 2026-06-12 のスタイリング移行の経験の表明に先立つ、移行作業の最中時点の表明である（同一の移行作業かどうかは、この返信だけからは断定しない）。",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
