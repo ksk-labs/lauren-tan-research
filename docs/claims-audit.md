@@ -237,3 +237,14 @@
 - Dune を readme 駆動設計で作った（x-still-read-code-dune-direct）: 手法の自己申告。裏付けは未確認。
 - 効率的なモデルとして Grok 4.6 の非 fast 版を推す（x-grok46-efficient-model-direct）: 本人の見解表明（主張というより推奨）。
 - Meta 時代に燃え尽きたと思っていた（x-meta-burnout-leaving-direct）: 経歴と心境の自己申告。検証不能の分類に置く。
+
+
+## 2026-10-31 追記20（X 調査・第15チャンク：2026年8月25日分）
+
+- 2026年8月25日分（ブラウザ実行はランタイム実測 2026-10-31 13:56〜14:20 JST）の実質的な投稿37件から、検証可能な主張を監査した。
+- 計画・統括には Fable、コード記述には Grok を使う傾向（x-fable-planning-grok-coding-direct）: 本人申告のみ。2026-09-12 の使い分けの記録（Composer＝自明・単純、Grok＝それ以外全般、Fable＝最難タスク）と整合する先行例として扱う。Fable の実体は未特定のまま。
+- Cursor と Grok Bot は 100% StyleX（x-stylex-100-percent-direct）、StyleX には Rust コンパイラが必要（x-stylex-rust-compiler-direct）: 本人申告のみ。内部実装の事実であり、外部からの検証は不能。
+- OpenClaw との比較での Grok Bot の利点（x-openclaw-mac-mini-direct）: 本人の見解表明。OpenClaw の実在自体は当方が一次情報で確認済みだが、優位性の主張は検証不能の分類に置く。
+- routines は高くつくことがある（x-routines-expensive-direct、x-routines-conversation-ids-direct）: 使用量についての本人申告のみ。具体的な金額や消費量の提示はない。
+- プランに関する製品情報（「pro+ になった」x-grok-pro-plus-direct、「Ultra ではないが open」x-not-ultra-still-open-direct、「SuperGrok Plus で Grok Bot を使える」x-supergrok-plus-grok-bot-direct）: いずれも本人申告のみ。製品側の一次発表での裏付けは未確認。
+- ツールコールの表示は意図的な設計判断（x-tool-calls-design-choice-direct）、現時点の挙動は意図どおり（x-intended-for-now-direct）: 主張というより設計判断の表明として記録する。
