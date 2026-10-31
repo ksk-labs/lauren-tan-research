@@ -4383,6 +4383,51 @@
       "grade": 1,
       "note": "本人の引用投稿を個別ページで直接確認（要旨）。@bcherny の投稿を引用",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-virtualization-pretext-direct",
+      "title": "X 返信（2026-08-22 12:34 JST）: 仮想化は pretext 上の自前 virtualizer",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091006122597789876",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。製品実装の自己申告",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-products-actually-good-direct",
+      "title": "X 返信（2026-08-22 05:08 JST）: 投稿する気になることが製品の良さの証し",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2090893826059796669",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。主張の表明",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-dms-open-again-direct",
+      "title": "X 引用投稿（2026-08-22 02:56 JST）: 「DMs are open」企画の再実施",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2090860488108454168",
+      "grade": 1,
+      "note": "本人の引用投稿を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-dm-rerun-proplus-direct",
+      "title": "X 引用投稿（2026-08-22 02:28 JST）: DM 企画と無料 Pro+ 配布の告知",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2090853599517794763",
+      "grade": 1,
+      "note": "本人の引用投稿を個別ページで直接確認。自身の2026-08-18の投稿を引用",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-compile-on-the-road-direct",
+      "title": "X 投稿（2026-08-22 00:23 JST）: Compile On The Road 登壇告知",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2090821979851173957",
+      "grade": 1,
+      "note": "本人の投稿を個別ページで直接確認。カードの最終 URL を確認",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
