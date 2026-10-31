@@ -2709,3 +2709,36 @@
 {"id": "2087632453641114082", "date": "2026-08-13", "kind": "post", "substantive": true, "source_id": "x-mtslive-appearance-direct", "gist": "引用投稿。@roshan_s とともに @MTSlive で後ほどライブ出演する旨の告知", "links": [], "link_note": "引用元の動画（7:35:31）は未確認"}
 {"id": "2087595275515019584", "date": "2026-08-13", "kind": "reply", "substantive": false, "source_id": null, "gist": "フィードバック送信の依頼", "links": []}
 {"id": "2087567251503550585", "date": "2026-08-13", "kind": "post", "substantive": true, "source_id": "x-grok-46-is-here-direct", "gist": "引用投稿。「4.6 is here! a big leap forward in intelligence per $」。@SpaceXSI の Grok 4.6 発表を引用", "links": [], "link_note": "引用投稿のベンチマーク表画像の数値は未読み取り"}
+{"id": "2087552522265506234", "date": "2026-08-12", "kind": "reply", "substantive": false, "source_id": null, "gist": "「welcome!」", "links": []}
+{"id": "2087542791211819240", "date": "2026-08-12", "kind": "reply", "substantive": true, "source_id": "x-bots-share-one-vm-direct", "gist": "返信。bot は1つの VM を共有するが、それぞれ自分の画面を持つ、という製品機能情報", "links": []}
+{"id": "2087436169370108121", "date": "2026-08-12", "kind": "reply", "substantive": true, "source_id": "x-check-downloads-xai-direct", "gist": "返信。x.ai のダウンロード節を確認するよう案内", "links": ["https://x.ai/bot"]}
+{"id": "2087435863995379801", "date": "2026-08-12", "kind": "reply", "substantive": true, "source_id": "x-works-windows-ubuntu-direct", "gist": "返信。Windows と Ubuntu にも対応する、という製品情報", "links": [], "link_note": "個別ページのタイトルでは返信先の表記が揺れた"}
+{"id": "2087429058326126825", "date": "2026-08-12", "kind": "post", "substantive": false, "source_id": null, "gist": "「don't forget to say good night to grok @bot」", "links": []}
+{"id": "2087316343859351974", "date": "2026-08-12", "kind": "post", "substantive": true, "source_id": "x-maven-tomorrow-announce-direct", "gist": "投稿。明日、pstack を作った歩み、月2,000 PR の出荷、@bot を動かすクライアントフレームワークについて話すという告知", "links": ["https://maven.com/p/e23d9c/how-cursor-turned-ai-agents-into-better-engineers"]}
+{"id": "2087315663161536917", "date": "2026-08-12", "kind": "reply", "substantive": true, "source_id": "x-talking-tomorrow-workshop-direct", "gist": "返信。「明日話す」と述べ、自身の2026年8月9日のワークショップ告知投稿を引用", "links": ["https://x.com/poteto/status/2086258720779215290"]}
+{"id": "2087312730990792778", "date": "2026-08-12", "kind": "reply", "substantive": false, "source_id": null, "gist": "「that's a good thing」", "links": []}
+{"id": "2087311081433964965", "date": "2026-08-12", "kind": "post", "substantive": true, "source_id": "x-2000-prs-this-month-direct", "gist": "投稿。@bot と @cursor_ai のおかげで今月約2,000 PR の出荷見込みだという実績。コントリビューション・グラフの画像付き（3,164 commits の表示）", "links": [], "link_note": "画像の詳細な文字起こしはしていない"}
+{"id": "2087300904135647722", "date": "2026-08-12", "kind": "reply", "substantive": true, "source_id": "x-built-pstack-this-way-direct", "gist": "返信。「yup, i built pstack this way」（pstack をこの方法で構築したという方法論的発言）", "links": []}
+{"id": "2087294610490138978", "date": "2026-08-12", "kind": "reply", "substantive": false, "source_id": null, "gist": "絵文字のみの返信", "links": []}
+{"id": "2087293180610044389", "date": "2026-08-12", "kind": "reply", "substantive": false, "source_id": null, "gist": "フィードバック送信の依頼", "links": []}
+{"id": "2087291732514034027", "date": "2026-08-12", "kind": "reply", "substantive": false, "source_id": null, "gist": "絵文字のみの返信", "links": []}
+{"id": "2087263098470342818", "date": "2026-08-12", "kind": "reply", "substantive": true, "source_id": "x-grok-bot-minecraft-direct", "gist": "返信。Grok Bot に Minecraft をプレイさせられる、という製品機能情報", "links": []}
+{"id": "2087256149968199918", "date": "2026-08-12", "kind": "reply", "substantive": true, "source_id": "x-talking-tomorrow-2-direct", "gist": "返信。「明日話す」と述べ、自身の2026年8月9日のワークショップ告知投稿を引用", "links": ["https://x.com/poteto/status/2086258720779215290"]}
+{"id": "2087247866867937706", "date": "2026-08-12", "kind": "reply", "substantive": false, "source_id": null, "gist": "「of course」（画像付き）", "links": [], "link_note": "画像の詳細は未確認"}
+{"id": "2087245531852759213", "date": "2026-08-12", "kind": "reply", "substantive": false, "source_id": null, "gist": "返信。本文はメンションとリンクのみで、@elonmusk の投稿（Grok Bot ベータ拡大の予告）を引用したのみ", "links": ["https://x.com/elonmusk/status/2087233507370147920"]}
+{"id": "2087245325199405298", "date": "2026-08-12", "kind": "reply", "substantive": false, "source_id": null, "gist": "「its so good!!」", "links": []}
+{"id": "2087244771849089270", "date": "2026-08-12", "kind": "reply", "substantive": true, "source_id": "x-agents-merge-own-prs-aug12-direct", "gist": "返信（自身のローンチ投稿への自己返信）。Dune のおかげでエージェントが自分の PR を自己マージするようになり、本人は不在時・睡眠中に main へ取り込まれた内容を見る形でコードレビューをする、という運用方針", "links": []}
+{"id": "2087238454161907990", "date": "2026-08-12", "kind": "reply", "substantive": false, "source_id": null, "gist": "「coming soon」", "links": []}
+{"id": "2087238197717950500", "date": "2026-08-12", "kind": "reply", "substantive": false, "source_id": null, "gist": "「definitely」", "links": []}
+{"id": "2087236638275780797", "date": "2026-08-12", "kind": "reply", "substantive": false, "source_id": null, "gist": "返信。本文はメンションとリンクのみ", "links": ["https://x.com/elonmusk/status/2087233507370147920"]}
+{"id": "2087236585893052576", "date": "2026-08-12", "kind": "reply", "substantive": false, "source_id": null, "gist": "返信。本文はメンションとリンクのみで、@elonmusk の投稿を引用表示", "links": ["https://x.com/elonmusk/status/2087233507370147920"]}
+{"id": "2087235755764756635", "date": "2026-08-12", "kind": "reply", "substantive": true, "source_id": "x-586-prs-stats-direct", "gist": "返信。「586 PRs, +653,041 / −578,815」という PR 数と加除行数の実績数値", "links": [], "link_note": "586 PRs の対象期間は文脈からは未確認"}
+{"id": "2087235387911799215", "date": "2026-08-12", "kind": "reply", "substantive": false, "source_id": null, "gist": "フィードバック送信の依頼", "links": []}
+{"id": "2087235294613696529", "date": "2026-08-12", "kind": "reply", "substantive": false, "source_id": null, "gist": "フィードバック送信の依頼", "links": []}
+{"id": "2087235172060332340", "date": "2026-08-12", "kind": "reply", "substantive": true, "source_id": "x-grokbot-vs-cursor-split-direct", "gist": "返信。Grok Bot は多くのクイックフィックスに使い、調整を多く要する大きなプロジェクトには依然 Cursor を使う、という使い分けの方法論", "links": []}
+{"id": "2087232396701933846", "date": "2026-08-12", "kind": "reply", "substantive": false, "source_id": null, "gist": "「it's gonna be a good week」", "links": []}
+{"id": "2087232253755875569", "date": "2026-08-12", "kind": "reply", "substantive": false, "source_id": null, "gist": "フィードバック送信の依頼", "links": []}
+{"id": "2087232031352885257", "date": "2026-08-12", "kind": "reply", "substantive": false, "source_id": null, "gist": "「thanks!!」", "links": []}
+{"id": "2087229384587628997", "date": "2026-08-12", "kind": "reply", "substantive": true, "source_id": "x-brand-new-app-direct", "gist": "返信。「it's a brand new app!」（Cursor 内ではなく新規アプリだという製品情報）", "links": []}
+{"id": "2087227636590465030", "date": "2026-08-12", "kind": "post", "substantive": true, "source_id": "x-grok-bot-launch-direct", "gist": "引用投稿（要旨）。Grok Bot のローンチ告知。bot は会議中・昼食中・睡眠中も自分のコンピュータで作業し、彼女はカレンダー管理とコード出荷に使い、bot チームは私生活の手伝い（チケット探し、昼食の注文、Slack 用絵文字探しなど）もする。クライアントは、素早いプロトタイプから「Dune」（仮称）という新しいエージェント向けフレームワークの上に全面的に作り直され、Dune は文脈の少ないエージェントでも既定で高品質なコードを書けるよう設計されている", "links": [], "link_note": "引用元 @bot 投稿の status ID は未取得。引用動画（1分46秒）は未視聴"}
+{"id": "2087223063385678059", "date": "2026-08-12", "kind": "reply", "substantive": false, "source_id": null, "gist": "「big potato stuff」", "links": []}
