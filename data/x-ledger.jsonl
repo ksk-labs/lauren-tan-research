@@ -892,14 +892,14 @@
 {"id": "2115664844863201667", "date": "2026-10-29", "kind": "reply", "substantive": true, "source_id": "x-comments-exceptions-direct", "gist": "コメント禁止の例外を説明", "links": []}
 {"id": "2115691907259253073", "date": "2026-10-29", "kind": "reply", "substantive": false, "source_id": null, "gist": "Grok Bot の課金・クレジット確認問題へ「looking」", "links": null}
 {"id": "2115714174026436832", "date": "2026-10-29", "kind": "post", "substantive": false, "source_id": null, "gist": "自身の投稿を引用して「day 28」", "links": null}
-{"id": "2115864481691763112", "date": "2026-10-30", "kind": "reply", "substantive": false, "source_id": null, "gist": "@thesobercoder へ返信", "links": null}
+{"id": "2115864481691763112", "date": "2026-10-30", "kind": "reply", "substantive": false, "source_id": null, "gist": "@thesobercoder へ返信", "links": []}
 {"id": "2115880102601101414", "date": "2026-10-30", "kind": "post", "substantive": true, "source_id": "x-statechart-direct", "gist": "/statechart スキル安定版の告知（pstack v0.15.36）", "links": ["https://pele.run/"], "link_note": "リンク先は Pele（Mermaid図をテーマ可能なSVGにレンダリングするOSS、by kepano）。本文リンク要素のhrefのt.coを正とした（2026-10-30、バックフィルで確認）。"}
-{"id": "2115882883999232229", "date": "2026-10-30", "kind": "reply", "substantive": false, "source_id": null, "gist": "@bot へスレッドの時間単位ループ監視を指示", "links": null}
-{"id": "2115902733761105948", "date": "2026-10-30", "kind": "reply", "substantive": false, "source_id": null, "gist": "@DavidKPiano へ返信", "links": null}
-{"id": "2115904912899088675", "date": "2026-10-30", "kind": "reply", "substantive": false, "source_id": null, "gist": "@thecsguy / @SuddenlyJon へ返信", "links": null}
-{"id": "2115926914531819595", "date": "2026-10-30", "kind": "reply", "substantive": false, "source_id": null, "gist": "@aidenybai へ返信。tla-ts への対応を検討", "links": null}
-{"id": "2115927216366506354", "date": "2026-10-30", "kind": "reply", "substantive": false, "source_id": null, "gist": "@danglybowls へ返信。エージェントにデバッグと詳細共有を依頼してほしい", "links": null}
-{"id": "2115927811131310346", "date": "2026-10-30", "kind": "reply", "substantive": false, "source_id": null, "gist": "@aidenybai へ返信。pstack のソースは cursor/plugins と案内", "links": null}
+{"id": "2115882883999232229", "date": "2026-10-30", "kind": "reply", "substantive": false, "source_id": null, "gist": "@bot へスレッドの時間単位ループ監視を指示", "links": []}
+{"id": "2115902733761105948", "date": "2026-10-30", "kind": "reply", "substantive": false, "source_id": null, "gist": "@DavidKPiano へ返信", "links": []}
+{"id": "2115904912899088675", "date": "2026-10-30", "kind": "reply", "substantive": false, "source_id": null, "gist": "@thecsguy / @SuddenlyJon へ返信", "links": []}
+{"id": "2115926914531819595", "date": "2026-10-30", "kind": "reply", "substantive": true, "source_id": "x-tla-ts-consideration-direct", "gist": "@aidenybai へ返信。tla-ts への対応を検討", "links": []}
+{"id": "2115927216366506354", "date": "2026-10-30", "kind": "reply", "substantive": false, "source_id": null, "gist": "@danglybowls へ返信。エージェントにデバッグと詳細共有を依頼してほしい", "links": []}
+{"id": "2115927811131310346", "date": "2026-10-30", "kind": "reply", "substantive": false, "source_id": null, "gist": "@aidenybai へ返信。pstack のソースは cursor/plugins と案内", "links": ["https://github.com/cursor/plugins/tree/main/pstack/skills/statechart/scripts"]}
 {"id": "2108168671420182770", "date": "2026-10-08", "kind": "reply", "substantive": false, "source_id": null, "gist": "「let us know how it goes!」", "links": []}
 {"id": "2108167374797156490", "date": "2026-10-08", "kind": "reply", "substantive": false, "source_id": null, "gist": "OmarchyをMacBookにインストールしたと返信", "links": []}
 {"id": "2108164314012205396", "date": "2026-10-08", "kind": "reply", "substantive": false, "source_id": null, "gist": "自己返信。本文はGrok Bot新機能ワークショップのLumaページへのリンクのみ", "links": ["https://luma.com/i8kb4e79"]}
@@ -1712,3 +1712,12 @@
 {"id": "2094865086993293597", "date": "2026-09-02", "kind": "reply", "substantive": true, "source_id": "x-new-bot-migration-direct", "gist": "@jmporchet、@jonbeckman へ返信。新しい bot への移行手順の助言（旧 bot は削除できる。残したいものは新しい bot に旧 eggbot へ聞いてコピーさせる）", "links": []}
 {"id": "2094834094421221515", "date": "2026-09-02", "kind": "reply", "substantive": false, "source_id": null, "gist": "@yunta_tsai、@jacobgold へ返信「lfg!!」のみ", "links": []}
 {"id": "2094833982592672231", "date": "2026-09-02", "kind": "post", "substantive": false, "source_id": null, "gist": "単独投稿。ファンアートへの短い感謝＋画像2枚", "links": [], "link_note": "外部リンクなし。画像の X 内部メディアリンクのみ"}
+{"id": "2115996933072601574", "date": "2026-10-30", "kind": "reply", "substantive": false, "source_id": null, "gist": "@rsms へ返信。例示チャートの出来は自分のプロンプティングが拙いためだと述べる", "links": []}
+{"id": "2116324251666100544", "date": "2026-10-31", "kind": "reply", "substantive": false, "source_id": null, "gist": "@donniecornwell へ返信。ロケットゲームを作っているのかと尋ねる", "links": []}
+{"id": "2116303009575748087", "date": "2026-10-31", "kind": "reply", "substantive": false, "source_id": null, "gist": "@Zen_with_AI へ返信。今日はコンタクトを着けたと報告", "links": []}
+{"id": "2116302165702783320", "date": "2026-10-31", "kind": "post", "substantive": true, "source_id": "x-statechart-share-call-direct", "gist": "Kevin Ngo 氏の /statechart 利用例を引用し、/statechart のチャートと /create-formal-verification スキルで見つけたバグの共有を呼びかけ", "links": ["https://github.com/cursor/plugins/tree/main/pstack"]}
+{"id": "2116290178239340756", "date": "2026-10-31", "kind": "reply", "substantive": false, "source_id": null, "gist": "「💀」のみ（@ericjingyang、@garrytan、@romanugarte_ 宛）", "links": []}
+{"id": "2116289998622486734", "date": "2026-10-31", "kind": "reply", "substantive": false, "source_id": null, "gist": "@kevin_t_ngo へ返信。「love it!」", "links": []}
+{"id": "2116264260804452374", "date": "2026-10-31", "kind": "reply", "substantive": false, "source_id": null, "gist": "@garrytan、@romanugarte_ へ返信。招待に感謝し、とても楽しかったと述べる", "links": []}
+{"id": "2116217625554698569", "date": "2026-10-31", "kind": "reply", "substantive": true, "source_id": "x-software-always-changes-direct", "gist": "@bryan_king へ返信。人間向けソフトウェアは（ユーティリティとライブラリ以外）常に変化するという見解", "links": []}
+{"id": "2116191971714953262", "date": "2026-10-31", "kind": "post", "substantive": true, "source_id": "x-coding-dead-torrent-direct", "gist": "Joseph Cox 氏の投稿を引用。コードは激しい流れのように連続して書かれるようになり、コードベースは有機的なアーキテクチャになる、エージェントのための制約とガードレールを設計すべきだと主張", "links": [], "link_note": "本人本文にリンクなし。引用元ポスト内のリンク: https://www.404media.co/manifestos-fear-and-loser-thinking-inside-protons-ai-reckoning/"}
