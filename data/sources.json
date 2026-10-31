@@ -6381,6 +6381,15 @@
       "grade": 1,
       "note": "2026-06-08 11:54 JST の自己返信をブラウザで直接確認した。「pstack also works great with /loop」と述べ、Cursor の変更履歴「Shared Canvases and /loop Skill」（2026-05-20）へリンクした。親投稿（自己投稿）はスレッド表示では「the thing about loops is that you need to build trust first. a low trust loop is just a waste of tok…」までで途切れており、親投稿そのものは今回の走査の行には現れず行として捕捉できていない。親投稿の全文の捕捉は今後の再走査の対象とする。",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-stay-in-loop-prompts-jun07-direct",
+      "title": "X投稿（ループに留まるためのプロンプトの工夫）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2063299915640676735",
+      "grade": 1,
+      "note": "2026-06-07 01:40 JST の返信をブラウザで直接確認した。彼女の投稿を読んで試したという @salzerandrew への助言で、自分がループに留まりたいときは「fix this」ではなく「investigate this」と、「build this」ではなく「sketch this out」とプロンプトすると述べた。プロンプトの具体的な方法の表明であり、裏付けは本人申告のみ。「stay in the loop」はこの時期の彼女の反復する主題（2026-06-08 の親投稿の信頼の話、2026-06-09 の利用者への返信にも同語が見える）。",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
