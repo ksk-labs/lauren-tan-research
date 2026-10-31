@@ -4725,6 +4725,258 @@
       "grade": 1,
       "note": "本人の引用投稿を個別ページで直接確認",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-stylex-at-scale-direct",
+      "title": "X 返信（2026-08-18 14:57 JST）: StyleX を選んだ理由は大規模対応",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089592600856821895",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。リンク先を確認済み",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-solid-stores-react-framework-direct",
+      "title": "X 返信（2026-08-18 14:55 JST）: Solid の store と React フレームワーク",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089592031043879011",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。技術情報の自己申告",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-origin-mirror-easy-direct",
+      "title": "X 引用投稿（2026-08-18 11:43 JST）: Origin へのミラーは簡単",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089543631262945577",
+      "grade": 1,
+      "note": "本人の引用投稿を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-its-not-down-direct",
+      "title": "X 返信（2026-08-18 11:14 JST）: 「it's not down」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089536261912715622",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-not-here-to-sell-react-direct",
+      "title": "X 返信（2026-08-18 09:49 JST）: React を売り込むためにいるのではない",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089514879447416988",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。立場表明",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-pretty-good-big-codebase-direct",
+      "title": "X 返信（2026-08-18 09:07 JST）: 大きさを考えればかなり良い状態",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089504342722462125",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-not-even-oss-direct",
+      "title": "X 返信（2026-08-18 09:05 JST）: 売り込みではなく OSS でもない",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089503809093726219",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-underestimate-slop-direct",
+      "title": "X 返信（2026-08-18 08:45 JST）: slop を過小評価している",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089498807340003718",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-try-bot-all-react-direct",
+      "title": "X 返信（2026-08-18 08:32 JST）: 「try @bot!」はすべて React の新アプリ",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089495734240645423",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-cursor-did-not-leave-solid-direct",
+      "title": "X 返信（2026-08-18 08:20 JST）: 「Cursor did not leave Solid」という言い方への訂正",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089492503515033912",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-lossless-transformations-share-direct",
+      "title": "X 返信（2026-08-18 07:59 JST）: sophiebits の記事の共有",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089487363135406235",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。リンク先を確認済み",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-why-state-confidently-direct",
+      "title": "X 返信（2026-08-18 07:52 JST）: なぜ自信を持って述べるのか",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089485638727057409",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。画像は一部のみ確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-only-to-correct-claims-direct",
+      "title": "X 返信（2026-08-18 07:50 JST）: 訂正するためだけに投稿した",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089485076577001943",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-not-a-dunk-on-solid-direct",
+      "title": "X 返信（2026-08-18 07:49 JST）: Solid への当てこすりではない",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089484694668873763",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-where-did-i-insult-solid-direct",
+      "title": "X 返信（2026-08-18 07:39 JST）: どこで Solid を侮辱したのか",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089482290544119827",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-sharing-our-experience-direct",
+      "title": "X 返信（2026-08-18 07:38 JST）: 経験を共有しているだけ",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089482035052388773",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-correct-devagrawal09-direct",
+      "title": "X 返信（2026-08-18 07:36 JST）: 誤った主張を訂正するために書いた",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089481430095278477",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-stylex-vs-scss-direct",
+      "title": "X 返信（2026-08-18 07:29 JST）: StyleX は scss より保守しやすい",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089479767611617669",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-install-react-compiler-direct",
+      "title": "X 返信（2026-08-18 07:28 JST）: React Compiler を入れるだけ",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089479631556821465",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。リンク先を確認済み",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-react-powers-meta-direct",
+      "title": "X 返信（2026-08-18 07:28 JST）: React が Meta の製品群を動かす",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089479430746124759",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-came-down-to-familiarity-direct",
+      "title": "X 返信（2026-08-18 07:25 JST）: 結局は馴染みのなさとエージェントの技能の問題",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089478691235799536",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-origin-mirror-no-gh-change-direct",
+      "title": "X 返信（2026-08-18 04:05 JST）: GitHub に変更なく Origin で使える",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089428536952242302",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。リンク先を確認済み",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-github-down-origin-direct",
+      "title": "X 引用投稿（2026-08-18 02:12 JST）: 「github is down, time to switch to Origin!」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089400096740032808",
+      "grade": 1,
+      "note": "本人の引用投稿を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-more-than-enough-people-direct",
+      "title": "X 返信（2026-08-18 02:03 JST）: もう十分すぎるほど集まった",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089397696482431204",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-little-bot-factory-direct",
+      "title": "X 返信（2026-08-18 01:31 JST）: 「小さな bot factory ができてきた」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089389727988449611",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-one-bot-struggling-direct",
+      "title": "X 返信（2026-08-18 01:12 JST）: 1台の @bot が苦戦、チームが必要かも",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089384783499678061",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-free-month-ultra-dm-direct",
+      "title": "X 投稿（2026-08-18 00:12 JST）: Ultra 1か月無料の DM 募集",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089369732554404153",
+      "grade": 1,
+      "note": "本人の投稿を個別ページで直接確認（記録のみ）",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-first-day-spacexai-direct",
+      "title": "X 投稿（2026-08-18 00:07 JST）: 「First day at @spacexai!」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089368535369982044",
+      "grade": 1,
+      "note": "本人の投稿を個別ページで直接確認。経歴の告知",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
