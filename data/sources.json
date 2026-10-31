@@ -5112,6 +5112,42 @@
       "grade": 1,
       "note": "本人の投稿を個別ページで直接確認",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-bot-attends-meeting-direct",
+      "title": "X 引用投稿（2026-08-15 09:17 JST）: @bot が会議に出席する事例",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2088419798879502847",
+      "grade": 1,
+      "note": "本人の引用投稿を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-autopilot-stack-playbook-direct",
+      "title": "X 返信（2026-08-15 05:25 JST）: autopilot stack playbook の案内",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2088361407666659653",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。リンク先を確認済み",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-maven-video-up-direct",
+      "title": "X 投稿（2026-08-15 04:45 JST）: Maven 動画の公開告知",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2088351273628430387",
+      "grade": 1,
+      "note": "本人の投稿を個別ページで直接確認。リンク先を確認済み",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-cursor-part-of-spacex-direct",
+      "title": "X 引用投稿（2026-08-15 02:22 JST）: Cursor が SpaceX の一部になったことへの所感",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2088315374509203932",
+      "grade": 1,
+      "note": "本人の引用投稿を個別ページで直接確認。引用先は @cursor_ai の公式発表",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
