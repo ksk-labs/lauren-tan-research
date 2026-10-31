@@ -4977,6 +4977,69 @@
       "grade": 1,
       "note": "本人の投稿を個別ページで直接確認。経歴の告知",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-humans-not-reading-code-direct",
+      "title": "X 返信（2026-08-17 16:19 JST）: 人間がコードを読まなくなっていた",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089250780083859715",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。技術的な回想",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-expo-dune-not-oss-direct",
+      "title": "X 返信（2026-08-17 16:02 JST）: モバイルは Expo、Dune の OSS 化はまだ",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089246497061937282",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。製品情報の自己申告",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-happy-to-send-credits-direct",
+      "title": "X 返信（2026-08-17 14:57 JST）: クレジット提供の申し出",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089230058087153949",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認（記録のみ）",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-much-love-solid-migration-direct",
+      "title": "X 引用投稿（2026-08-17 14:48 JST・編集済み）: Solid から React への移行の総括",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089227731305464150",
+      "grade": 1,
+      "note": "本人の引用投稿を個別ページで直接確認（要旨）。@devagrawal09 の記事を引用",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-install-x-plugin-direct",
+      "title": "X 返信（2026-08-17 13:37 JST）: 「install the X plugin!」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089210006558449985",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認（記録のみ）。画像の詳細は未確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-most-agi-pilled-direct",
+      "title": "X 引用投稿（2026-08-17 13:31 JST）: 「the most agi pilled agent yet」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089208377511751733",
+      "grade": 1,
+      "note": "本人の引用投稿を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-codebase-is-memory-direct",
+      "title": "X 返信（2026-08-17 10:45 JST）: 「コードベースも記憶の一形態」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089166694719922483",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。方法論の表明",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
