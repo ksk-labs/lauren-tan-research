@@ -207,6 +207,16 @@
 - 主張の状態: 新規
 - メモ: 作成日時は 2026-04-14T19:37:58Z で、JST では 2026-04-15 にあたるため見出し日付は JST 基準とした。
 
+### 2026-05-08: /orchestrate スキルを自分が作ったことと、モデル割り当て・swarm の使い分けの説明
+
+- 要約: @cursor_ai の /orchestrate 発表への引用投稿で、このスキルは自分が作ったと述べた。特徴はタスクの種類に frontier モデルを対応させることで、スキルの書き直しでは文章と評価に Opus、バックエンドのコールドスタート改善では Opus をサブプランナーに、GPT に性能の hillclimb を行わせた。別の返信では、大規模な swarm は高くつくため最も野心的なタスクのために取っておくとし、コードベース全体のリファクタで各変更がアプリを壊さないことを確認する場合を例に挙げた。
+- 原文引用: “i would reserve massive swarms for the most ambitious tasks, because yeah it does get expensive”
+- 情報源: x-orchestrate-skill-may08-direct、x-swarms-ambitious-may08-direct（いずれも2026-05-08）
+- 出所の確かさ: 高（本人の X 投稿・返信を直接確認）
+- 内容の裏付け: 本人申告のみ（作者性と方法論）。引用元の数値（トークン20%削減等）は @cursor_ai の発表文であり、彼女の主張として数えていない
+- 主張の状態: 新規（オーケストレーションの深さとコストの使い分けは、5月28日の「オーケストレーションは深さに適用すると良い」という表明へつながる）
+- メモ: 同日に Cursor SDK はローカルエージェントも spawn できること、マルチルートワークスペース対応済みであることも短い返信で表明している（x-sdk-local-agents-may08-direct、x-multiroot-support-may08-direct）。
+
 ### 2026-05-10: 次のモデルでは後方互換を無くしてほしいという選好の表明
 
 - 要約: @sama（Sam Altman）の「次のモデルで最も改善してほしいことは何か」という問いへの返信で、「no more backwards compatibility」と答え、次のモデルでは後方互換を無くしてほしいという選好を表明した。
