@@ -221,11 +221,31 @@
 
 - 要約: X 長文。良いコードベースは常に強い基盤と制約で保たれてきたが、レビューで強制するスタイルガイド方式は「キーボードを持った無限の猿」の到来で陳腐化した。エージェント向けに設計されたコードベースには、最も愚かなエージェント（と操縦者）でも意味のある貢献ができる硬い制約が要る。コードベースのリファクタリングと、強い型システム／コンパイラ診断を持つ技術選定は、AGENTS.md やスキルの調整よりはるかに大きな影響を持つ。「最良のルールはコードの中にある」。
 - 原文引用: "the best rules are in your code." / "codebases designed for agents need hard constraints so that even the dumbest agent (and pilot) can contribute meaningfully"
-- 情報源: x-organic-architecture-user-copy
+- 情報源: x-organic-architecture-user-copy、x-organic-architecture-direct
 - 出所の確かさ: 高（本人の文章。ユーザー提供の写し。status ID の復元日時 2026-07-19 02:10 JST がスクリーンショットの最終更新表示と分単位で一致し、翌月の gardener 投稿が本記事を引用している）
 - 内容の裏付け: なし（本人の見解の表明）
 - 主張の状態: 新規（後の信頼の階層の土台になる主張）
-- メモ: 第三者の一覧では 2026-07-18 とされるが、status ID の復元では JST 2026-07-19 02:10（UTC では 07-18）であり、時差による表記の差と判断する。
+- メモ: 第三者の一覧では 2026-07-18 とされるが、status ID の復元では JST 2026-07-19 02:10（UTC では 07-18）であり、時差による表記の差と判断する。 2026-10-31 の X 遡行調査（第52チャンク）で X の原投稿そのものも直接確認した（同じ status ID で、表示は編集後の最終更新 02:10）。
+
+### 2026-07-19: 原則スキルは直接使わず、/poteto-mode に任せる
+
+- 要約: @mohvmedyvssine への返信で、原則（principle）スキルは通常は直接使わず、たいてい /poteto-mode だけで済ませ、あとはエージェントが判断すると述べた。スキルを細かく使い分けるのではなく、統合されたモード1つに寄せる運用である。
+- 原文引用: "i usually don't use the principle skills directly! to be honest i mostly just use /poteto-mode for everything and the agent figures it out"
+- 情報源: x-poteto-mode-everything-direct
+- 出所の確かさ: 高（本人の返信を個別ページで直接確認）
+- 内容の裏付け: スキルの実在と所在は cursor/plugins で確認済み（7月27日分）。常用しているかどうかは本人の申告のみ。
+- 主張の状態: 新規（7月27日の所在案内では、この時点で既に /poteto-mode の名で常用していたことが分かる）
+- メモ: 特になし。
+
+### 2026-07-19: pstack の導入を勧める引用投稿
+
+- 要約: @VictorTaelin の「AI を大規模に使う方法が分かった」という投稿を引用し、「pstack を入れて github.com/cursor/plugins を使え。後で感謝することになる」と導入を勧めた。自分の道具立てを他者へ広げる発信である。
+- 原文引用: "install pstack and use github.com/cursor/plugins"
+- 情報源: x-pstack-install-quote-direct
+- 出所の確かさ: 高（本人の引用投稿を個別ページで直接確認）
+- 内容の裏付け: リンク先の https://github.com/cursor/plugins は実在し、pstack が置かれていることを確認済み。
+- 主張の状態: 新規
+- メモ: 引用元の全文は未取得（冒頭のみ記録）。
 
 ### 2026-07-23: Cursor Router の発表への反応（コストと、選択の自由）
 
