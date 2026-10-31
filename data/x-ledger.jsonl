@@ -3058,3 +3058,8 @@
 {"id": "2054106800887414789", "date": "2026-05-12", "kind": "reply", "substantive": false, "source_id": null, "gist": "@infinterenders への返信。絵文字1つのみ（テキストなし）。", "links": []}
 {"id": "2053136397280944275", "date": "2026-05-10", "kind": "reply", "substantive": false, "source_id": null, "gist": "@oriSomething への返信。本人の5月9日の投稿「i am on team markdown」への「MDX はどうか」という問いに対する「sure」という相づちのみ。", "links": []}
 {"id": "2053179748839538745", "date": "2026-05-10", "kind": "reply", "substantive": true, "source_id": "x-no-backwards-compat-may10-direct", "gist": "@sama（Sam Altman）の「次のモデルで最も改善してほしいことは何か」という問いへの返信。「no more backwards compatibility」と述べ、次のモデルでは後方互換を無くしてほしいという選好を表明した。", "links": []}
+{"id": "2052874306070458659", "date": "2026-05-09", "kind": "reply", "substantive": false, "source_id": null, "gist": "@erikras への返信。Cursor が使えなくなっているという批判に対し「どんな問題を見ているのか、直します」と応じた、サポート対応の返信。", "links": []}
+{"id": "2052980792100610090", "date": "2026-05-09", "kind": "reply", "substantive": false, "source_id": null, "gist": "@JamesRLandrum への返信。React を水痘に例えた投稿への反論の応酬で、主張として扱わない。", "links": []}
+{"id": "2053013551028306414", "date": "2026-05-09", "kind": "post", "substantive": false, "source_id": null, "gist": "本人投稿。「i am on team markdown」という一文のみ（翌日の MDX への相づちの上流）。", "links": []}
+{"id": "2053014137190613132", "date": "2026-05-09", "kind": "reply", "substantive": false, "source_id": null, "gist": "上記投稿への自己返信。本人コメントは無く、自分の2月25日の投稿（「markdown が最後のプログラミング言語だったら面白い」という内容）の引用カードのみ。引用先は2月分の走査で確認する。", "links": []}
+{"id": "2053014462718988560", "date": "2026-05-09", "kind": "post", "substantive": false, "source_id": null, "gist": "本人投稿。「my rube goldberg machine is finally in place. only time will tell if the tokens were well spent」という一文のみ。何の仕組みを指すかは特定できない。", "links": []}
