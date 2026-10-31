@@ -5265,6 +5265,42 @@
       "grade": 1,
       "note": "本人の引用投稿を個別ページで直接確認。引用内動画は未確認",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-stack-size-direct",
+      "title": "X 返信（2026-08-13 10:14 JST）: stack の規模は約50行から数百行",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2087709343462600863",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。方法論の自己申告",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-grok-bot-mobile-cooking-direct",
+      "title": "X 引用投稿（2026-08-13 06:21 JST）: 「grok bot mobile is cooking hard」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2087650641900691687",
+      "grade": 1,
+      "note": "本人の引用投稿を個別ページで直接確認。画像の詳細は未確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-mtslive-appearance-direct",
+      "title": "X 引用投稿（2026-08-13 05:08 JST）: MTSlive 出演の告知",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2087632453641114082",
+      "grade": 1,
+      "note": "本人の引用投稿を個別ページで直接確認。動画は未確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-grok-46-is-here-direct",
+      "title": "X 引用投稿（2026-08-13 00:49 JST）: 「4.6 is here!」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2087567251503550585",
+      "grade": 1,
+      "note": "本人の引用投稿を個別ページで直接確認。引用先は SpaceX の公式発表",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
