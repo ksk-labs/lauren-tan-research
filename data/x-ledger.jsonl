@@ -3215,3 +3215,4 @@
 {"id": "2036552139884077228", "date": "2026-03-25", "kind": "reply", "substantive": false, "source_id": null, "gist": "@nettofarah への返信。「yes!!」という応答のみ。", "links": []}
 {"id": "2036545859312296291", "date": "2026-03-25", "kind": "post", "substantive": false, "source_id": null, "gist": "Composer 2 の React Native 評価の投稿への引用投稿。「it's also really fast!」という短い是認のみ。", "links": []}
 {"id": "2036536104468488654", "date": "2026-03-25", "kind": "post", "substantive": true, "source_id": "x-joined-cursor-mar25-direct", "gist": "今週 Cursor に入社したという投稿。過去6年 React に携わり、React Conf で React Compiler を出荷したことがキャリアのハイライトだと述べた。", "links": []}
+{"id": "2034024625014022211", "date": "2026-03-18", "kind": "post", "substantive": true, "source_id": "x-claude-oss-acceptance-mar18-direct", "gist": "Claude for Open Source Program への採択を伝える投稿。添付画像は Anthropic からの採択メール（Claude Max 20x を6か月無料）のスクリーンショット。", "links": []}

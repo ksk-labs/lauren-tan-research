@@ -6966,6 +6966,15 @@
       "grade": 1,
       "note": "2026-03-25の自己返信。入社直後の担当（クライアント性能）の表明。リンクは cursor.com/glass（当時）。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-claude-oss-acceptance-mar18-direct",
+      "title": "Claude for Open Source Program への採択メール（Claude Max 20x を6か月無料）のスクリーンショットを添えた投稿（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2034024625014022211",
+      "grade": 1,
+      "note": "2026-03-18の投稿。Anthropic からの採択メールの文面が画像で確認できる。2026-04-22 の「承認されたのに請求された」という投稿の前提となる採択。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"
