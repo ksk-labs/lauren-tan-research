@@ -6993,6 +6993,42 @@
       "grade": 1,
       "note": "2026-03-09の返信。ソフトウェア工学の原則をエージェントスキルの形にする方法を問う投稿への回答。brainmaxxing の実践の初期の表明。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-encode-lessons-structure-mar04-direct",
+      "title": "教訓は構造に符号化する。エージェントに覚えさせても確実には動かないという原則の投稿（Noodle の原則文書へのリンク付き）（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2028924706305524131",
+      "grade": 1,
+      "note": "2026-03-04の投稿。繰り返す修正はテキストの指示ではなく仕組みに組み込むという原則。リンク先の原則文書の内容は閲覧時点の main のもの。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-noodle-prompt-install-mar04-direct",
+      "title": "次版の Noodle はプロンプトを貼るだけで導入でき、過去の会話から学んでワークフローを作るという投稿（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2028961906900549768",
+      "grade": 1,
+      "note": "2026-03-04の投稿。INSTALL.md へのリンク付き。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-noodle-meditate-weekly-mar04-direct",
+      "title": "Noodle の meditate を週に1回ほど回して全体を引き締めているという返信（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2028926690861433196",
+      "grade": 1,
+      "note": "2026-03-04の返信。meditate スキルの定義書へのリンク付き（内容は閲覧時点の main）。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-noodle-plans-committed-mar04-direct",
+      "title": "計画とバックログはすべてコミットして公開しているという自己返信（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2028925357404168565",
+      "grade": 1,
+      "note": "2026-03-04の自己返信。完了した計画のアーカイブへのリンク付き。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"
