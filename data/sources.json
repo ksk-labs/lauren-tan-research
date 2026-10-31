@@ -6642,6 +6642,24 @@
       "grade": 1,
       "note": "2026-05-20 07:30 JST の、@boshen_c の「公式の React Compiler Rust 移植の進捗は止まっているように見える。独自の Oxc 移植を試みるべきか」という投稿への引用投稿をブラウザで直接確認した。本文は、Rust 移植は健在であり、@mvitousek と @zmofei が Meta のモノレポでテストして問題を直しており、自分も Cursor の TypeScript モノレポでテストして見つけたものを直す、続報を共有する、という内容。リンクなし（メンションのみ）。同スレッドではこれに先立ち、まず Meta の内部でテストされているという短い返信もある。裏付けは本人申告のみ（進行状況の表明）。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-all-three-composer25-may19-direct",
+      "title": "X投稿（Composer 2.5 は速い・安い・良いの3つを同時に得られるという是認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2056422775334850783",
+      "grade": 1,
+      "note": "2026-05-19 02:12 JST の、@cursor_ai の Composer 2.5 発表投稿への引用投稿をブラウザで直接確認した。本人コメントは「you can have all three」で、Fast・Cheap・Good の3円ベン図の交点に Composer 2.5 と表示した画像（「AIで生成」表示あり）を添えた。引用元のベンチマーク表の数値は検索表示では読み取れず断定しない。裏付けは本人申告のみ（モデルへの評価の表明）。2026-05-26 の自己返信で述べた将来の Composer への期待（速く・安く・優れたもの）と響き合う。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-no-plan-unlimited-may19-direct",
+      "title": "X投稿（どのプランも無制限ではなく、Cursor のプランでは他の frontier モデルも併用できるという表明）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2056444054473433422",
+      "grade": 1,
+      "note": "2026-05-19 03:37 JST の @promptacisi への返信をブラウザで直接確認した。$20 の Codex プラン（無制限とされる）との比較の文脈で、どのプランも無制限ではないこと、Cursor のプランでは Composer 2.5 と並行して他の frontier モデルも使えることを述べた。リンク・画像なし。裏付けは本人申告のみ（料金プランについての事実の表明）。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"

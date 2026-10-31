@@ -207,6 +207,26 @@
 - 主張の状態: 新規
 - メモ: 作成日時は 2026-04-14T19:37:58Z で、JST では 2026-04-15 にあたるため見出し日付は JST 基準とした。
 
+### 2026-05-19: Composer 2.5 は速い・安い・良いの3つを同時に得られるという是認（発表当日）
+
+- 要約: @cursor_ai の Composer 2.5 発表投稿への引用投稿で「you can have all three」と述べ、Fast・Cheap・Good の3つが交わる中心に Composer 2.5 と表示したベン図の画像を添えた。
+- 原文引用: “you can have all three”
+- 情報源: x-all-three-composer25-may19-direct（2026-05-19）
+- 出所の確かさ: 高（本人の X 投稿を直接確認）
+- 内容の裏付け: 本人申告のみ（モデルへの評価の表明。引用元のベンチマーク数値は未読取）
+- 主張の状態: 新規（発表当日の評価。5月26日のコスト注意の自己返信と併せて読む）
+- メモ: 特になし。
+
+### 2026-05-19: どのプランも無制限ではなく、Cursor のプランでは他の frontier モデルも併用できるという料金の表明
+
+- 要約: @promptacisi への返信で、$20 の Codex プランとの比較の文脈で、どのプランも無制限ではないこと、Cursor のプランでは Composer 2.5 と並行して他の frontier モデルも使えることを述べた。
+- 原文引用: “no plan is unlimited! and cursor plans do let you use other frontier models alongside composer 2.5”
+- 情報源: x-no-plan-unlimited-may19-direct（2026-05-19）
+- 出所の確かさ: 高（本人の X 投稿を直接確認）
+- 内容の裏付け: 本人申告のみ（料金プランについての事実の表明）
+- 主張の状態: 新規
+- メモ: 特になし。
+
 ### 2026-05-20: React Compiler の Rust 移植は健在で、Meta と Cursor のモノレポでテスト中だという進行状況
 
 - 要約: @boshen_c の「公式の Rust 移植の進捗は止まっているように見える」という投稿への引用投稿と同スレッドの返信で、Rust 移植は健在であり、@mvitousek と @zmofei が Meta のモノレポでテストして問題を直しており、自分も Cursor の TypeScript モノレポでテストして見つけたものを直すと述べた。外部コントリビューションについては、React Foundation の調整が終わっていないため受け方は固まっていないとしつつ、移植 PR からビルドして試し、問題があれば issue や失敗するテスト付きの PR を歓迎すると述べた。
