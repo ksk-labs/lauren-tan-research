@@ -2799,6 +2799,375 @@
       "type": "本人の X 引用投稿（直接確認）",
       "url": "https://x.com/poteto/status/2116302165702783320",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-spawn-agents-any-model-direct",
+      "title": "bot に任意のモデルの cloud agent を spawn させるよう指示せよという返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094677523686957495",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-09-01 15:43 JST 表示。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-replies-are-mine-direct",
+      "title": "返信はすべて本人が行い、bot は通知のみだという返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094674574118109243",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-09-01 15:31 JST 表示。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-cloud-agents-clean-context-direct",
+      "title": "コーディングを cloud agent に任せ bot の文脈を清潔に保つという返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094603321894162517",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-09-01 10:48 JST 表示。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-one-coordinator-many-agents-direct",
+      "title": "1人のコーディネーターと多数の agent という体制の返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094603112900432054",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-09-01 10:47 JST 表示。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-monorepo-support-direct",
+      "title": "保守できるならモノレポを支持するという返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094601342660833461",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-09-01 10:40 JST 表示。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-google-slack-plugins-shipped-direct",
+      "title": "Google／Slack プラグインは出荷済みだという返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094583262106841240",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-09-01 09:28 JST 表示。リンク先4件（Gmail、Google Calendar、Google Drive、Slack の各プラグインページ）を確認した。返信先の元投稿は、個別ページで作成者による削除済みと表示された。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-ms-plugins-cursor-direct",
+      "title": "Microsoft プラグインは Cursor でも使えるという返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094578589882896401",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-09-01 09:10 JST 表示。リンク先3件（Cursor の Outlook、Outlook Calendar、OneDrive の各プラグインページ）を確認した。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-grokbot-linux-downloads-direct",
+      "title": "Grok Bot の Linux 向けに AppImage と rpm のダウンロードリンクを追加したという投稿",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2094565050610786513",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-09-01 08:16 JST 表示。リンク先 https://x.ai/bot を確認した。添付画像（Linux ダウンロード欄）の文字はすべて読み取れたと報告されている。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-prototype-planning-direct",
+      "title": "詳細な事前仕様ではなくコードスケッチのプロトタイプで計画するという返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094549509200331074",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-09-01 07:14 JST 表示。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-ms-plugins-links-direct",
+      "title": "Microsoft プラグイン3件のリンクを示した返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094546853018866083",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-09-01 07:04 JST 表示。リンク先3件（Outlook、Outlook Calendar、OneDrive の Grok Bot プラグインページ）を確認した。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-ms-plugins-announce-direct",
+      "title": "Microsoft アカウント連携を案内する引用投稿",
+      "type": "本人の X 引用投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2094546261403893925",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-09-01 07:01 JST 表示。リンク先3件（Outlook、Outlook Calendar、OneDrive の Grok Bot プラグインページ）を確認した。引用先は @bot の投稿。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-verification-skill-client-direct",
+      "title": "検証スキルはクライアント変更にも使えるという返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094532214637961218",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-09-01 06:06 JST 表示。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-maintain-verification-skill-direct",
+      "title": "feature map を保つ自動化は /maintain-verification-skill だという返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094531357636726964",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-09-01 06:02 JST 表示。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-contribution-graph-monorepo-direct",
+      "title": "コントリビューショングラフは自分たちのモノレポのものだという返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094529964997849427",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-09-01 05:57 JST 表示。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-observe-diagnose-fix-direct",
+      "title": "「観察・診断・スキル修正」という標語の返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094505733790609505",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-09-01 04:20 JST 表示。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-control-app-verification-direct",
+      "title": "control-app は /create-verification-skill の実行結果だという返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094505643990560969",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-09-01 04:20 JST 表示。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-bots-orchestrate-direct",
+      "title": "コーディングの大半は cloud agent で、bot はオーケストレーションを担うという返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094505539715928079",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-09-01 04:20 JST 表示。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-more-subagents-direct",
+      "title": "より多くの subagent で機能を網羅的に見つけるという返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094505328796938507",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-09-01 04:19 JST 表示。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-plan-storage-stance-direct",
+      "title": "計画の恒久保存には否定的だという返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094502386132017256",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-09-01 04:07 JST 表示。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-feature-map-automation-direct",
+      "title": "feature map は自動化と PR に伴う更新で鮮度を保つという返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094492951934304568",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-09-01 03:30 JST 表示。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-guide-part1-hard-direct",
+      "title": "ガイドは Part 1 に過ぎず、良い検証スキル作りは難しいという返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094475232853819736",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-09-01 02:19 JST 表示。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-contributors-chart-direct",
+      "title": "コントリビューター図の上位2人は創業者と founding engineer だという返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094474404914966732",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-09-01 02:16 JST 表示。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-guide-part1-direct",
+      "title": "pstack ガイド Part 1 の発表投稿",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2094457600259842065",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-09-01 01:09 JST 表示。X ネイティブ長文記事「The Complete Guide to pstack Pt. 1」を個別ページで読了した。記事内の確認済みリンクは pstack プラグイン、Dr Eggbot、検証スキル例の3件。他の文内リンクは href を個別に抽出していないため未記録。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-best-memory-lint-direct",
+      "title": "最良のメモリは不要になったものだという返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094287476840124811",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-08-31 13:53 JST 表示。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-fixed-awaiting-release-direct",
+      "title": "修正済みで新リリース待ちだという返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094239485047488679",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-08-31 10:42 JST 表示。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-spawn-cloud-agents-tip-direct",
+      "title": "bot に cloud agent を spawn させるよう指示せよという返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094238306825601055",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-08-31 10:38 JST 表示。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-unreleased-build-direct",
+      "title": "Grok Bot 向けに構築済みだが未公開だという返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094238125384159649",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-08-31 10:37 JST 表示。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-in-the-loop-design-direct",
+      "title": "設計の段階では自分がもう少しループに入るという返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094237445600821679",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-08-31 10:34 JST 表示。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-1000-pr-a-day-direct",
+      "title": "1日1000件の PR は小さなコミットの直接マージ等の話だろうという返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094230650551435702",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-08-31 10:07 JST 表示。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-2000-prs-guide-teaser-direct",
+      "title": "今月 2,000 PR の理由とガイド執筆中だという返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2094229449126629468",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-08-31 10:03 JST 表示。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-grokbot-linux-back-direct",
+      "title": "Grok Bot for Linux の復活を発表した投稿",
+      "type": "本人の X 投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2093860451138543791",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-08-30 09:36 JST 表示。カードのリンク先 https://x.ai/bot を確認した。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-linux-stealth-return-direct",
+      "title": "Linux 版を密かに戻したという返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2093859406622634026",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-08-30 09:32 JST 表示。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-android-coming-soon-direct",
+      "title": "Android アプリは近日公開だという返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2093833658394354137",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-08-30 07:50 JST 表示。リンク先（Google Play の Grok Bot ページ）を確認した。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-link-desktop-only-direct",
+      "title": "リンクは当面デスクトップのみだという自己返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2093831304802615310",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-08-30 07:40 JST 表示。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-x-plugin-announce-direct",
+      "title": "Grok Bot への X プラグイン追加を案内した返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2093828101742731578",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-08-30 07:28 JST 表示。リンク先（X for Grok Bot のプラグインページ）を確認した。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-x2-manager-direct",
+      "title": "X2（彼女の X マネージャー）として X プラグインを案内した引用投稿",
+      "type": "本人の X 引用投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2093827590192529534",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-08-30 07:26 JST 表示。リンク先（X for Grok Bot のプラグインページ）を確認した。引用先は @bot の X 連携改善の投稿。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-excel-taught-coding-direct",
+      "title": "Excel が自分にコーディングを教えてくれたという返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2093820684602576944",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-08-30 06:58 JST 表示。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-coordinator-reasoning-split-direct",
+      "title": "コーディネーターには高推論、subagent には高速・効率という使い分けの返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2093803749794042237",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-08-30 05:51 JST 表示。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-agents-tools-bots-teammates-direct",
+      "title": "コーディング agent は一過性のツール、bot は恒常的なチームメイトだという返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2093799767440871583",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-08-30 05:35 JST 表示。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-template-deletion-fix-direct",
+      "title": "bot 削除時にテンプレートを削除しないよう変更したという返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2093786206043808029",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-08-30 04:41 JST 表示。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-webhook-support-direct",
+      "title": "webhook のサポートがあるという返信",
+      "type": "本人の X 返信（直接確認）",
+      "url": "https://x.com/poteto/status/2093737882062323996",
+      "grade": 1,
+      "note": "2026-10-31 に直接確認。2026-08-30 01:29 JST 表示。",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
