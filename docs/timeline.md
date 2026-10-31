@@ -207,6 +207,56 @@
 - 主張の状態: 新規
 - メモ: 作成日時は 2026-04-14T19:37:58Z で、JST では 2026-04-15 にあたるため見出し日付は JST 基準とした。
 
+### 2026-05-26: X長文記事「How I Use Cursor」を公開（pstack の公開を含む）
+
+- 要約: X 長文記事「How I Use Cursor」の原投稿を直接確認した。面接まで Cursor を実際に使ったことがなかったという告白と面接時の体験（モデル切替、高速な compaction、GUI の利点）から始まり、「Building Cursor with Cursor」（エージェントを新人エンジニアになぞらえた信頼構築の考え方）、「If you want to go fast, go deep first」（pstack の公開）、「Zen and the Art of Software Maintenance」（自動化ボット Benny によるトリアージ〜再現〜修正〜PR作成）を述べる。後の多数の投稿が引用してきた記事の原投稿である。
+- 原文引用: “Before my interview, I had never actually used Cursor”
+- 情報源: x-how-i-use-cursor-article-may26-direct（2026-05-26）
+- 出所の確かさ: 高（本人の X 記事の原投稿を直接確認）
+- 内容の裏付け: 本人申告のみ（記事内の主張はすべて本人の自己申告・考え方の表明）
+- 主張の状態: 新規（彼女の方法論をまとまった形で述べた基礎資料。以後の表明群の起点）
+- メモ: 記事本文内のリンクは pstack のマーケットプレイスページ。記事内に埋め込まれた本人の4月26日投稿と @cursor_ai の5月8日投稿は、別投稿として計上しない。
+
+### 2026-05-26: Composer 2.5 は価値が高く、難しいことには Opus/GPT、それ以外は C2.5 という使い分け
+
+- 要約: @bikbrar、@davidgomes への返信で、Cursor の価格への疑問の文脈で、Composer 2.5 はとても価値が高い、本当に難しいことには Opus/GPT を使い、それ以外は C2.5 に任せると述べた。
+- 原文引用: “have you tried composer 2.5? it's really good value. you can still use Opus/GPT for really hard things while letting C2.5 take care of everything else”
+- 情報源: x-composer25-value-may26-direct（2026-05-26）
+- 出所の確かさ: 高（本人の X 投稿を直接確認）
+- 内容の裏付け: 本人申告のみ（モデル評価と使い分けの表明）
+- 主張の状態: 新規（翌5月27日の同趣旨の返信で再確認される）
+- メモ: 特になし。
+
+### 2026-05-26: Opus をメインエージェントとし、C2.5 や GPT のサブエージェントにコードを書かせるという役割分担
+
+- 要約: @Kannav02 への返信で、Composer 2.5 の日常利用の割合を聞かれ、自分は Opus をメインエージェントとして使うのが好きだが、コードを書くために C2.5 や GPT のサブエージェントを spawn させると述べた。
+- 原文引用: “i still really like using Opus as my main agent, but i make it spawn C2.5 or GPT subagents for writing code”
+- 情報源: x-opus-main-agent-subagents-may26-direct（2026-05-26）
+- 出所の確かさ: 高（本人の X 投稿を直接確認）
+- 内容の裏付け: 本人申告のみ（役割軸の表明）
+- 主張の状態: 新規（役割軸の初期の明示。5月27日のメインエージェントの表明、5月28日の「Opus が管理者」の表明と地続き）
+- メモ: 特になし。
+
+### 2026-05-26: 複数のエージェント、特に frontier のものは高価なトークンを大量に使うという注意
+
+- 要約: 自分の記事投稿への自己返信で、価格を気にする人への注意として、複数のエージェント、特に frontier のものは高価なトークンを大量に使うと述べた。将来の Composer が速く・安く・優れたものになってそれを変えることへの期待も示した。
+- 原文引用: “using multiple agents, especially frontier ones, use a lot of expensive tokens”
+- 情報源: x-token-cost-caution-may26-direct（2026-05-26）
+- 出所の確かさ: 高（本人の X 投稿を直接確認）
+- 内容の裏付け: 本人申告のみ（コストについての見解）
+- 主張の状態: 新規（マルチエージェント運用のコスト面の留保）
+- メモ: 特になし。
+
+### 2026-05-26: TypeScript の型システムは芸術作品だという表明
+
+- 要約: @teej_dv への返信で、プログラミング言語の好きな型システムの機能を聞かれ、TypeScript の型システムは芸術作品だと述べた。
+- 原文引用: “typescript's type system is a work of art”
+- 情報源: x-typescript-type-system-may26-direct（2026-05-26）
+- 出所の確かさ: 高（本人の X 投稿を直接確認）
+- 内容の裏付け: 本人申告のみ（好みの表明）
+- 主張の状態: 新規
+- メモ: 特になし。
+
 ### 2026-05-27: Composer 2.5 は価値が高く、複雑なことには frontier モデルを使うという使い分け
 
 - 要約: @jleechan2015 への返信で、課金枠への懸念の文脈で、Composer 2.5 は違いを生みとても価値が高い、複雑なことには frontier モデルを使い、速度と効率のために Composer を使うのが両方の良いとこ取りだと述べた。
