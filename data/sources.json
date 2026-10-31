@@ -6948,6 +6948,24 @@
       "grade": 1,
       "note": "2026-04-03の自己返信。Cursor 3 発表スレッドで、情熱的なチームと一緒に出荷できて幸せであり、出荷が自分の燃え尽きの治療になったと述べた。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-joined-cursor-mar25-direct",
+      "title": "今週 Cursor に入社したという投稿（React での6年と React Compiler への言及を含む）（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2036536104468488654",
+      "grade": 1,
+      "note": "2026-03-25の投稿。Cursor 入社の表明。過去6年 React に携わり、React Conf で React Compiler を出荷したことがキャリアのハイライトだと述べた。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-client-perf-role-mar25-direct",
+      "title": "今週はクライアントの性能問題を見ているのでフィードバックをDMしてほしいという自己返信（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2036566437385609409",
+      "grade": 1,
+      "note": "2026-03-25の自己返信。入社直後の担当（クライアント性能）の表明。リンクは cursor.com/glass（当時）。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"
