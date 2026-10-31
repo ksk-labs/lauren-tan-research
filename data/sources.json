@@ -6912,6 +6912,15 @@
       "grade": 1,
       "note": "2026-04-13の投稿。brainmaxxing の利用者がいるか、自分のコードベースでどれだけ規模に耐えたか、感想はあるかを募った。あわせて、これは Karpathy の「LLM Knowledge Bases」への自分の試みだが、その投稿より前からあったものだと述べた。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-flight-agents-apr05-direct",
+      "title": "搭乗前に異なるモデルのクラウドエージェント3件を同じ計画で起動し、飛行中はゲームをしていたという投稿（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2040567406058479878",
+      "grade": 1,
+      "note": "2026-04-05の投稿。本人の利用実態の表明。リンク先 cursor.com/agents は閲覧時点でサインイン画面へ転送され内容未確認。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"

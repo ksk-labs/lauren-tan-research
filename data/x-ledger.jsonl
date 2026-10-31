@@ -3179,3 +3179,8 @@
 {"id": "2042312165835915504", "date": "2026-04-10", "kind": "post", "substantive": false, "source_id": null, "gist": "@cursor_ai の PR へのデモ添付機能の発表への引用投稿。クラウドエージェントを放ち、外に出て、動画付きの完成した PR に戻る、という使い方の要約を添えた（発表に即した紹介のため台帳のみ）。", "links": []}
 {"id": "2041762233064288547", "date": "2026-04-08", "kind": "reply", "substantive": false, "source_id": null, "gist": "@DanHollick の「first day」への返信。「welcome!!」という歓迎のみ。", "links": []}
 {"id": "2041583242495848497", "date": "2026-04-08", "kind": "post", "substantive": false, "source_id": null, "gist": "@cursor_ai の Design Mode 発表への引用投稿。「what will you build today」という一言と Cursor アプリ画面のスクリーンショット添付。", "links": []}
+{"id": "2040620918347858308", "date": "2026-04-05", "kind": "reply", "substantive": false, "source_id": null, "gist": "クラウドエージェント実行中に外に出ているという @daradoescode の投稿への返信。「this is the way」という是認のみ。", "links": []}
+{"id": "2040572433867096127", "date": "2026-04-05", "kind": "reply", "substantive": false, "source_id": null, "gist": "「自分で作る方が良い」という @nayshins への返信。目の絵文字のみ。", "links": []}
+{"id": "2040567406058479878", "date": "2026-04-05", "kind": "post", "substantive": true, "source_id": "x-flight-agents-apr05-direct", "gist": "搭乗前に、異なるモデルを使うクラウドエージェント3件を同じ計画で走らせ、飛行中はゲーム（pokopia）をしていたという利用実態の表明。", "links": ["https://cursor.com/agents"]}
+{"id": "2040553953100997085", "date": "2026-04-05", "kind": "reply", "substantive": false, "source_id": null, "gist": "ノートPCの熱対策を求める @garrytan への返信。cursor.com/agents へのリンクのみを提示。", "links": ["https://cursor.com/agents"]}
+{"id": "2040477421229773104", "date": "2026-04-05", "kind": "reply", "substantive": false, "source_id": null, "gist": "@jordienr への返信。問題が起きたら知らせてほしいという対応の申し出のみ。", "links": []}
