@@ -3189,3 +3189,22 @@
 {"id": "2040170016256258157", "date": "2026-04-04", "kind": "reply", "substantive": false, "source_id": null, "gist": "@thekitze への返信。性能の問題があれば知らせてほしい、Cursor を高速にし資源を食わないものにしたいという対応の表明（サポート的な返信として台帳のみ）。", "links": []}
 {"id": "2040185200932766047", "date": "2026-04-04", "kind": "reply", "substantive": false, "source_id": null, "gist": "@_hiteshbandhu への返信。使っている Cursor のバージョンの確認を求めたのみ。", "links": []}
 {"id": "2040237097332949421", "date": "2026-04-04", "kind": "reply", "substantive": false, "source_id": null, "gist": "@johanguse への返信。Composer 2 の全プランの上限が週末は2倍になることを確認したのみ（製品情報の伝達）。", "links": []}
+{"id": "2039989820261539897", "date": "2026-04-03", "kind": "reply", "substantive": false, "source_id": null, "gist": "「ひどい」という @matisanengineer への返信。フィードバックを求めたのみ。", "links": []}
+{"id": "2039892885894791636", "date": "2026-04-03", "kind": "reply", "substantive": false, "source_id": null, "gist": "フリーズの報告への返信。会話IDをDMで送るよう求めたのみ（サポート対応）。", "links": []}
+{"id": "2039842137110651082", "date": "2026-04-03", "kind": "reply", "substantive": false, "source_id": null, "gist": "スレッド切替でメッセージが消える問題への返信。修正が次回リリースに入ると伝えたのみ（サポート対応）。", "links": []}
+{"id": "2039821486354247768", "date": "2026-04-03", "kind": "reply", "substantive": false, "source_id": null, "gist": "@Tyriar の入社1週目への返信。「so excited!」という反応のみ。", "links": []}
+{"id": "2039801564827951154", "date": "2026-04-03", "kind": "reply", "substantive": false, "source_id": null, "gist": "Glass との違いを尋ねる @einsworthe への返信。「cursor 3 is the new name!」と製品名の変更を伝えたのみ。", "links": []}
+{"id": "2039800635227513278", "date": "2026-04-03", "kind": "reply", "substantive": false, "source_id": null, "gist": "@DanSchoonmaker への返信。worktrees と best of N がスラッシュコマンドになり、クラウドエージェントは IDE から外れたが新しいUI等から起動できる、という Cursor 3 の仕様変更の説明（製品情報の伝達として台帳のみ）。", "links": ["https://cursor.com/changelog/3-0", "https://cursor.com/agents"]}
+{"id": "2039798192796246457", "date": "2026-04-03", "kind": "reply", "substantive": false, "source_id": null, "gist": "メモリリークの指摘への返信。過去1週間半で複数のリークを直したと伝えたのみ（サポート対応）。", "links": []}
+{"id": "2039797752788562349", "date": "2026-04-03", "kind": "reply", "substantive": false, "source_id": null, "gist": "@DanSchoonmaker への返信。同じ問題を確認し直すと伝えたのみ。", "links": []}
+{"id": "2039796899126169921", "date": "2026-04-03", "kind": "reply", "substantive": false, "source_id": null, "gist": "性能改善を尋ねる @Neesh774 への返信。過去1週間半は性能問題に取り組んできたと伝えたのみ（サポート対応）。", "links": []}
+{"id": "2039796650378715497", "date": "2026-04-03", "kind": "reply", "substantive": false, "source_id": null, "gist": "@trevorlasn への返信。サイドバーでエージェントの変更を見られ、ファイルも閲覧できるという使い方の案内のみ。", "links": []}
+{"id": "2039796532095189064", "date": "2026-04-03", "kind": "reply", "substantive": false, "source_id": null, "gist": "フリーズの報告への返信。問題があれば知らせてほしいと伝えたのみ。", "links": []}
+{"id": "2039796397118284110", "date": "2026-04-03", "kind": "reply", "substantive": false, "source_id": null, "gist": "「生煮えでバグが多い」という @A_Pasevin への返信。見ているバグを教えてほしいと求めたのみ。", "links": []}
+{"id": "2039796309121732879", "date": "2026-04-03", "kind": "reply", "substantive": false, "source_id": null, "gist": "@assembleRelease への返信。AUR パッケージの互換性の問題を説明し、公式 AppImage の利用を勧めた（サポート対応）。", "links": ["https://cursor.com/download", "https://aur.archlinux.org/packages/cursor-nightly-bin"]}
+{"id": "2039789639469556164", "date": "2026-04-03", "kind": "reply", "substantive": false, "source_id": null, "gist": "画像アップロード後のクリック不能の報告への返信。修正済みでパッチが近いと伝えたのみ。", "links": []}
+{"id": "2039785927862837548", "date": "2026-04-03", "kind": "reply", "substantive": false, "source_id": null, "gist": "アップデートが見えないという @realdrewcarson への返信。調査中であり当面はダウンロードページから取得するよう案内したのみ。", "links": ["https://cursor.com/download"]}
+{"id": "2039773037835477168", "date": "2026-04-03", "kind": "reply", "substantive": false, "source_id": null, "gist": "@leerob への返信。性能に取り組む同僚（@mshwery、@lukasmoellerd1）を挙げたのみ。", "links": []}
+{"id": "2039772345422983519", "date": "2026-04-03", "kind": "reply", "substantive": false, "source_id": null, "gist": "自分の Cursor 3 スレッドへの自己返信。高コントラストテーマと等幅フォントの組み合わせを勧める見た目のコツのみ。", "links": []}
+{"id": "2039771085726728577", "date": "2026-04-03", "kind": "reply", "substantive": true, "source_id": "x-shipping-burnout-apr03-direct", "gist": "自分の Cursor 3 スレッドへの自己返信。情熱的なチームと一緒に出荷できて幸せであり、出荷することが自分の燃え尽きの治療になったと述べた。", "links": []}
+{"id": "2039771083583508852", "date": "2026-04-03", "kind": "post", "substantive": true, "source_id": "x-cursor3-launch-apr03-direct", "gist": "Cursor 3 発表への引用投稿。入社2日目から性能問題に取り組んできたこと、Cursor 3 が日常の道具であり TUI よりはるかに強力なこと、眠っている間にクラウドで複数のエージェントを走らせることでストレスなく生産性が大きく上がったことを述べた。", "links": []}

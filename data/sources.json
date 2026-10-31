@@ -6930,6 +6930,24 @@
       "grade": 1,
       "note": "2026-04-04の引用投稿。@thekitze の Cursor 復帰の投稿へ、週末の利用量2倍に触れつつ Composer 2 の評価を自分の言葉で添えた。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-cursor3-launch-apr03-direct",
+      "title": "Cursor 3 発表への引用投稿（入社2日目から性能に取り組み、日常の道具として複数クラウドエージェントで生産性が上がったという表明）（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2039771083583508852",
+      "grade": 1,
+      "note": "2026-04-03の引用投稿。Cursor 3 は TUI よりはるかに強力で、眠っている間にクラウドで複数のエージェントを走らせることで、ストレスなく生産性が大きく上がったと述べた。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-shipping-burnout-apr03-direct",
+      "title": "出荷すること（shipping）が燃え尽きの治療になったという自己返信（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2039771085726728577",
+      "grade": 1,
+      "note": "2026-04-03の自己返信。Cursor 3 発表スレッドで、情熱的なチームと一緒に出荷できて幸せであり、出荷が自分の燃え尽きの治療になったと述べた。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"
