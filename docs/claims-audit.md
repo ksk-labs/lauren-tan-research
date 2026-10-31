@@ -368,3 +368,11 @@
 
 - 2026年8月11日分（ブラウザ実行はランタイム実測 2026-10-31 17:26〜17:31 JST）の実質的な投稿1件を監査した。
 - クラウドのサブエージェントの推奨とローカルの例外扱い（x-cloud-subagents-recommend-direct）: 運用方針の表明であり、裏付けの対象ではない。翌日の cloud agents の主張と一貫する。
+
+
+## 2026-10-31 追記35（X 調査・第30チャンク：2026年8月10日分）
+
+- 2026年8月10日分（ブラウザ実行はランタイム実測 2026-10-31 17:32〜17:39 JST）の実質的な投稿5件を監査した。
+- Benny Reviews Your PR の運用（Slack 接続、依頼でレビュー）（x-benny-reviews-pr-direct）: 本人申告のみ。共有の実績は未確認。
+- pstack は使用量が大きい（x-pstack-usage-hungry-direct）: 特性の自己申告。後のコスト管理の発言（8月16日の予算助言、8月23日の routines のコスト管理）と整合する。
+- pstack の公開とガイド（x-good-news-plugins-direct、x-pstack-guide-now-direct）: リポジトリの実在で裏付けあり。
