@@ -3131,3 +3131,7 @@
 {"id": "2046068173292851684", "date": "2026-04-20", "kind": "reply", "substantive": false, "source_id": null, "gist": "@yagiznizipli への返信。「sure!」のみ（コンソールエラーの共有を求められたことへの承諾）。", "links": []}
 {"id": "2045551863114895838", "date": "2026-04-19", "kind": "reply", "substantive": false, "source_id": null, "gist": "@CharGrnmn への返信。「cc @msfeldstein」と、CLI が使えないという指摘を担当者へ取り次いだのみ。", "links": []}
 {"id": "2045552054639456678", "date": "2026-04-19", "kind": "reply", "substantive": false, "source_id": null, "gist": "@reedcode への返信。CLI のちらつき問題について「@msfeldstein is working on this!」と対応中であることを伝えたのみ。", "links": []}
+{"id": "2045160676554097030", "date": "2026-04-18", "kind": "reply", "substantive": false, "source_id": null, "gist": "@sethwebster への返信。「congrats!!」という祝意のみ（Expo への就任に対して）。", "links": []}
+{"id": "2045228874821435506", "date": "2026-04-18", "kind": "reply", "substantive": true, "source_id": "x-factory-is-product-apr18-direct", "gist": "@_bgiori への返信。「the factory is the product」と、自動化の仕組みそのものが製品だという格言的な表明をした（「Stop coding, start automating」という投稿への応答）。", "links": []}
+{"id": "2045230254063808984", "date": "2026-04-18", "kind": "post", "substantive": false, "source_id": null, "gist": "@n2parko の Amplitude 訪問投稿への引用投稿。Cursor のエージェントでより遠くへ、より野心的になれると添えた（顧客事例の紹介の体裁のため台帳のみ）。", "links": ["https://cursor.com/blog/amplitude"]}
+{"id": "2045343602147217556", "date": "2026-04-18", "kind": "reply", "substantive": false, "source_id": null, "gist": "@jesse_vermeulen への返信。本文は無く、自分の4月16日の投稿（Cursor 3 の隠れた機能について）の引用カードのみで指し示した。引用元の原投稿は4月16日分の走査で確認する。", "links": []}

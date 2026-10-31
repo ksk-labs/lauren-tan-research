@@ -6822,6 +6822,15 @@
       "grade": 1,
       "note": "2026-04-22の投稿。Claude for Open Source Program に承認されたにもかかわらず請求されたと述べ、サポート（Fin AI Agent）の返信のスクリーンショットを添付した。画像から読めた範囲では、3月17日に6か月無料で承認されたのに4月8日に請求されたこと、返金は通常は請求から14日以内に限られ「13 days past that window」とされたこと、最終的に返金対象外と判断されたことが読み取れた。画像の細部の小さい文字までは読み取れていない。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-factory-is-product-apr18-direct",
+      "title": "「the factory is the product」という返信（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2045228874821435506",
+      "grade": 1,
+      "note": "2026-04-18の返信。「Stop coding, start automating」という投稿への応答で、工場（自動化の仕組み）そのものが製品だという彼女の格言的な表明。後の software factory をめぐる発言と同方向の初期の形。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"
