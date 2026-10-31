@@ -3284,3 +3284,6 @@
 {"id": "2027123879924428930", "date": "2026-02-27", "kind": "post", "substantive": false, "source_id": null, "gist": "コンテキスト向けの GC を誰が作っているかという問いかけの投稿のみ。", "links": []}
 {"id": "2027119983722221676", "date": "2026-02-27", "kind": "post", "substantive": true, "source_id": "x-opus-driver-codex-check-feb27-direct", "gist": "一行の設定変更を Codex に頼んだら、ライブラリ全体をそれが既定になるようリファクタリングされたという経験の投稿。", "links": []}
 {"id": "2027090063541354857", "date": "2026-02-27", "kind": "post", "substantive": false, "source_id": null, "gist": "クラウドエージェントへの冗談めいた機能要望の投稿のみ。", "links": []}
+{"id": "2026690773568434426", "date": "2026-02-26", "kind": "reply", "substantive": false, "source_id": null, "gist": "自分の投稿への冗談の自己返信のみ。", "links": []}
+{"id": "2026689237526229276", "date": "2026-02-26", "kind": "post", "substantive": true, "source_id": "x-software-new-meta-feb26-direct", "gist": "ソフトウェアエンジニアリングは死んでおらず、新しい技術は前と同じものを速く出すためではなく、以前は不可能だったものを作るためのもので、ソフトウェアは一段上のレイヤーへ移っていくという見解の投稿。", "links": []}
+{"id": "2026687697176432776", "date": "2026-02-26", "kind": "reply", "substantive": false, "source_id": null, "gist": "ソフトウェアエンジニアリングの先行きを案じる投稿への冗談の短い返信のみ。", "links": []}
