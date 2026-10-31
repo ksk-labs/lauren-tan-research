@@ -6102,6 +6102,15 @@
       "grade": 1,
       "note": "X 遡行調査の第62チャンクで直接確認した。@jessethanley への返信2件。「自動で更新されるはず」「もうすぐ、これを楽にするものが出る」。返信先の投稿内容は未確認のため、対象が何かは特定できない。",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-pstack-explained-quote-direct",
+      "title": "pstack の非公式解説を是認する引用投稿（2026-07-04）",
+      "type": "X引用投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2073217593725407559",
+      "grade": 1,
+      "note": "X 遡行調査の第67チャンクで直接確認した。@florin_dev が作った pstack の解説ページ（hustlecoding.github.io/pstack-explained/、タイトル「pstack explained」）への投稿を引用し、「良い説明だ」と短く是認した。解説の内容は第三者の作成であり、彼女自身の表明は是認のみ。",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
