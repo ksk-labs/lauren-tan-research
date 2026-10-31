@@ -4284,6 +4284,105 @@
       "grade": 1,
       "note": "本人の返信を個別ページで直接確認。プランの自己申告",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-poteto-signal-direct",
+      "title": "X 投稿（2026-08-23 18:22 JST）: 「poteto signal」の告知",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091455919242768457",
+      "grade": 1,
+      "note": "本人の投稿を個別ページで直接確認。呼び出しの仕組みの告知",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-will-improve-it-direct",
+      "title": "X 返信（2026-08-23 13:52 JST）: 「we will improve it!」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091388102942282100",
+      "grade": 1,
+      "note": "本人の返信を直接確認。同日の routines 投稿のスレッド内",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-routines-cost-guide-direct",
+      "title": "X 投稿（2026-08-23 12:34 JST）: routines のコスト管理の方法論",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091368467060662497",
+      "grade": 1,
+      "note": "本人の投稿を個別ページで直接確認。利用量コントロールの原投稿",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-financial-modeling-college-direct",
+      "title": "X 返信（2026-08-23 06:26 JST）: 大学で financial modeling",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091275820572803203",
+      "grade": 1,
+      "note": "本人の返信を直接確認。経歴の自己申告",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-came-with-cursor-folks-direct",
+      "title": "X 返信（2026-08-23 05:57 JST）: Cursor の人々と一緒に移ってきた",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091268594546204771",
+      "grade": 1,
+      "note": "本人の返信を直接確認。経歴の自己申告",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-em-skills-transfer-agents-direct",
+      "title": "X 返信（2026-08-23 05:01 JST）: EM のスキルはエージェントにも転用できる",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091254432436818225",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。主張の表明",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-reply-guys-nothing-direct",
+      "title": "X 投稿（2026-08-23 04:50 JST）: 「the answer ... is: nothing」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091251747188867231",
+      "grade": 1,
+      "note": "本人の投稿を個別ページで直接確認。画像の内容は未確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-humans-still-needed-direct",
+      "title": "X 返信（2026-08-23 04:27 JST）: 人間はまだ必要だ",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091245988346527790",
+      "grade": 1,
+      "note": "本人の返信を直接確認（一覧表示で全文）。主張の表明",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-beware-fear-sellers-direct",
+      "title": "X 返信（2026-08-23 03:52 JST）: 恐れを説く者への注意",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091237241540739485",
+      "grade": 1,
+      "note": "本人の返信を直接確認（一覧表示で全文）。主張の表明",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-gatekeepers-hell-yes-direct",
+      "title": "X 返信（2026-08-23 03:51 JST）: 「the gatekeepers will say no, but i say hell yes」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091236882013446237",
+      "grade": 1,
+      "note": "本人の返信を直接確認（一覧表示で全文）",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-coding-solved-gardens-direct",
+      "title": "X 引用投稿（2026-08-23 03:23 JST）: 「coding is solved」への応答と園芸の比喩",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091229896907595821",
+      "grade": 1,
+      "note": "本人の引用投稿を個別ページで直接確認（要旨）。@bcherny の投稿を引用",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
