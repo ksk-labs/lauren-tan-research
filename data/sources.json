@@ -4428,6 +4428,87 @@
       "grade": 1,
       "note": "本人の投稿を個別ページで直接確認。カードの最終 URL を確認",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-pstack-guide-share-0821-direct",
+      "title": "X 返信（2026-08-21 16:25 JST）: pstack ガイドへのリンク共有",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2090701910949163163",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。カードの最終 URL を確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-bot-directory-intro-direct",
+      "title": "X 返信（2026-08-21 13:47 JST）: Bot Directory 紹介投稿の引用",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2090662016688304394",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。引用先の URL と遷移先は未確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-hire-lauren-bot-cto-direct",
+      "title": "X 引用投稿（2026-08-21 09:00 JST）: 「Lauren Bot を CTO として雇える」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2090589832401891490",
+      "grade": 1,
+      "note": "本人の引用投稿を個別ページで直接確認（第三者の実践の共有）。引用動画の内容は未確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-skills-in-plugins-direct",
+      "title": "X 返信（2026-08-21 08:32 JST）: 自分のスキルは cursor/plugins にある",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2090582845056336270",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。リンクの最終 URL を確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-repo-plugin-install-direct",
+      "title": "X 返信（2026-08-21 08:03 JST）: リポジトリプラグインとして入れる必要がある",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2090575496690213267",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。製品情報の自己申告",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-anti-slop-check-direct",
+      "title": "X 返信（2026-08-21 07:02 JST）: dmmulroy/anti-slop の紹介",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2090560211698458703",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。カードの最終 URL を確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-anti-slop-inspiration-direct",
+      "title": "X 返信（2026-08-21 06:57 JST）: anti-slop が自分の投稿の着想源",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2090558755150999714",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-gardener-post-direct",
+      "title": "X 引用投稿（2026-08-21 06:08 JST）: 「every team needs a gardener」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2090546476464451907",
+      "grade": 1,
+      "note": "本人の投稿を X で直接確認（これまではユーザー提供の写し x-gardener-user-copy が根拠だった）",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-love-shipping-dogfood-direct",
+      "title": "X 投稿（2026-08-21 04:28 JST）: 「出荷が好き」なチームの自己定義",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2090521338452844807",
+      "grade": 1,
+      "note": "本人の投稿を個別ページで直接確認。運用方針の表明",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
