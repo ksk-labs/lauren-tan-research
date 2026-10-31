@@ -5580,6 +5580,123 @@
       "grade": 1,
       "note": "本人の返信を個別ページで直接確認。製品機能情報",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-cloud-cant-spawn-local-direct",
+      "title": "X 返信（2026-08-05 17:12 JST）: cloud はローカル subagents をまだ spawn できない",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2084915412572234185",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。制約と方針",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-cloud-subagents-easier-direct",
+      "title": "X 返信（2026-08-05 17:11 JST）: cloud subagents の方が管理が楽",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2084915154526060602",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-send-them-to-space-direct",
+      "title": "X 投稿（2026-08-05 15:21 JST）: 「we send them to space」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2084887542110015506",
+      "grade": 1,
+      "note": "本人の投稿を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-cloud-subagents-own-pc-direct",
+      "title": "X 返信（2026-08-05 14:21 JST）: cloud subagents の定義",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2084872311606550649",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-just-click-button-direct",
+      "title": "X 返信（2026-08-05 14:20 JST）: ボタン一押しでセットアップできるはず",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2084872029287940375",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-coming-soon-goal-loop-direct",
+      "title": "X 返信（2026-08-05 14:19 JST）: 「coming soon」（/goal、/loop への反応）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2084871802900389999",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。文脈は個別ページの会話から",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-cloud-cant-spawn-local2-direct",
+      "title": "X 返信（2026-08-05 13:49 JST）: cloud はローカル subagents をまだ spawn できない（再掲）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2084864271348097152",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-verification-skill-cdp-direct",
+      "title": "X 返信（2026-08-05 13:48 JST）: verification skill が dev build の操作を教える",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2084864096525234470",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。方法論",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-better-choice-direct",
+      "title": "X 返信（2026-08-05 13:46 JST）: 「probably the better choice」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2084863702227157488",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。対象は未確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-in-cloud-rule-skill-direct",
+      "title": "X 返信（2026-08-05 13:04 JST）: /in-cloud の指示はルールやスキルにできる",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2084853127204000187",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。方法論",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-its-the-same-thing-direct",
+      "title": "X 返信（2026-08-05 13:04 JST）: 「it's the same thing!」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2084852925336355233",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。対象は未確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-coordinator-workflow-direct",
+      "title": "X 投稿（2026-08-05 12:29 JST）: coordinator が cloud subagents を spawn する標準ワークフロー",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2084844251100438890",
+      "grade": 1,
+      "note": "本人の投稿を個別ページで直接確認。リンク先を確認済み。方法論の核",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-factorio-agents-direct",
+      "title": "X 投稿（2026-08-05 12:20 JST）: エージェント管理は Factorio で学んだ",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2084841831393788356",
+      "grade": 1,
+      "note": "本人の投稿を個別ページで直接確認",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
