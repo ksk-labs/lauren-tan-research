@@ -6453,6 +6453,24 @@
       "grade": 1,
       "note": "2026-05-30 14:12 JST の @nathanclement への返信をブラウザで直接確認した。pstack のモデルルーティングの更新に関するスレッドで、/setup-pstack スキルを実行してタスクの種別（frontend code、backend code、systems code、prose、judgment 等）ごとに使いたいモデルを選び、.cursor ファイルへ書き込んでスキル側がそれを読む、という同様の考えを持っていたと述べた。ただしスキル単体でも同じくらい機能するとも付け加えた。リンク・画像なし。返信先投稿の全文は表示範囲で途切れており断定しない。裏付けは本人申告のみ（構想の表明）。2026-06-06 の /setup-pstack（v0.8.0）の告知に先立つ構想段階の表明である。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-opus48-main-agent-may29-direct",
+      "title": "X投稿（Claude Opus 4.8 を Cursor のメインエージェントとして pstack と併用するよう勧める表明）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2060048480945775061",
+      "grade": 1,
+      "note": "2026-05-29 02:20 JST の引用投稿をブラウザで直接確認した。@cursor_ai の「Claude Opus 4.8 is now available in Cursor」という投稿を引用し、このモデルが気に入っているとし、Cursor のメインエージェントとして pstack スキルと一緒に試すよう勧めた。モデル名は引用元の投稿が示すもので、性能に関する記述（CursorBench 等）は引用元の主張であり彼女の主張として数えない。リンクなし。裏付けは本人申告のみ（モデルへの評価と推奨の表明）。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-stylex-migration-affirm-may29-direct",
+      "title": "X投稿（進行中の作業が StyleX 移行であることの肯定）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2060178747425505594",
+      "grade": 1,
+      "note": "2026-05-29 10:57 JST の @henryqdineen への返信をブラウザで直接確認した。返信先は「返信群は StyleX 移行を示唆しているようだ。どう進むか、教訓があれば聞きたい」という趣旨で、彼女は肯定し、終わったらもっと共有すると述べた。リンク・画像なし。裏付けは本人申告のみ。質問文の命題を肯定する短い返信を実質的に数える前例（第84チャンク）に従う。2026-06-04 の「巨大な SCSS から StyleX への移行に取り組んでいる」という表明に先立つ肯定であり、同一の作業かどうかは断定しない。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"
