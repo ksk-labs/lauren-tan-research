@@ -6183,6 +6183,42 @@
       "grade": 1,
       "note": "2026-06-20 08:31 JST の本人投稿をブラウザで直接確認した。「culture is truly the only moat left」と、文化こそが唯一残された堀（競争優位）だという見方を示した。意見の表明であり、検証可能な事実の主張は含まれない。",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-automations-orchestration-jun19-direct",
+      "title": "X投稿（Benny の統括は Automations という返信群）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2067837400886509942",
+      "grade": 1,
+      "note": "2026-06-19 の返信3件をブラウザで直接確認した。debug と Benny の連携についての問いへの「it's actually very simple, just automations」（14:10、ID 2067837400886509942）、「automations have their own computer」（14:09、ID 2067837244627632254）、「this one is all just automations!」（14:07、ID 2067836637258846625）。前2件のリンク先は Cursor Docs の Automations のページ（https://cursor.com/docs/cloud-agent/automations）で、スケジュールやイベントに応じてバックグラウンドでクラウドエージェントを動かす仕組みの公式説明を確認した。彼女の運用実態そのものは本人申告のみ。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-benny-ticket-autofix-jun19-direct",
+      "title": "X投稿（Benny のチケット起票と自動修正の範囲）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2067837043028418826",
+      "grade": 1,
+      "note": "2026-06-19 の返信2件をブラウザで直接確認した。「we prompt it to file a ticket, and only bugs or perf issues get auto reproduced and fixed」（14:09、ID 2067837043028418826）と、「this part's already automated」（14:06、ID 2067836274795520275）。Benny の運用設計についての本人申告のみ。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-opus-manager-composer-jun19-direct",
+      "title": "X投稿（Opus が管理者、Composer がサブエージェント）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2067836441485549991",
+      "grade": 1,
+      "note": "2026-06-19 14:06 JST の返信をブラウザで直接確認した。「opus as the manager and it spawns composer subagents」と、Opus が管理者として Composer のサブエージェントを起動する構成だと述べた。モデルの使い分けについての本人申告のみ。2026-06-26 の表明（中間とサブエージェントには composer）とは方向が整合する。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-building-benny-post-jun19-direct",
+      "title": "X投稿（Benny の作り方を書いているという告知）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2067645697919430776",
+      "grade": 1,
+      "note": "2026-06-19 01:28 JST の引用投稿をブラウザで直接確認した。@leerob の投稿（Cursor の Slack でボットが顧客課題を解き、別のボットが再現と確認を行う）に対し、「writing a post on how i built benny!」と Benny の作り方についての投稿を執筆中だと告知した。引用元投稿の添付画像（Slack 会話のスクリーンショット）は全文までは読み取れていない。この投稿への6月24日の自己返信「will post tomorrow」が第77チャンクで確認済みで、6月25日のエッセイ「Loops You Can Trust」との対応が考えられるが、同一視はしない。",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"

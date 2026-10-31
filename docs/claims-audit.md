@@ -553,3 +553,12 @@
 ## 2026-10-31 追記63（第81チャンク・6月20日分）
 
 - 2026年6月20日分（ブラウザ実行はランタイム実測 2026-10-31 21:38〜21:44 JST）の実質的な投稿は1件のみで、「culture is truly the only moat left」という意見の表明（x-culture-moat-jun20-direct）。文化が唯一の堀（競争優位）だという見方であり、検証可能な事実の主張は含まれないため、監査の分類対象外として時系列へ意見表明として記録した。
+
+## 2026-10-31 追記64（第82チャンク・6月19日分）
+
+第82チャンク（2026年6月19日分、詳細7件・実質的7件）で確認した検証可能な主張は次の3件。いずれも分類は **本人申告のみ**。
+
+1. **Benny の統括は Cursor Automations で、各 automation は独自のコンピュータを持つ**（2026-06-19、x-automations-orchestration-jun19-direct）。返信3件の表明。Automations という仕組み自体は返信のリンク先（Cursor Docs の公式ページ）で存在と概要を確認したが、彼女の運用実態は本人申告のみ。
+2. **Benny はチケットを起票するようプロンプトされ、自動で再現・修正されるのはバグと性能問題だけ**（2026-06-19、x-benny-ticket-autofix-jun19-direct）。返信2件の表明で、自動化の範囲の線引きを示す。
+3. **Opus が管理者として Composer のサブエージェントを起動する**（2026-06-19、x-opus-manager-composer-jun19-direct）。モデルの役割分担の表明。2026-06-26 の表明（中間とサブエージェントには composer、曖昧な推論には opus）とは方向が整合する。
+なお、引用投稿「writing a post on how i built benny!」（x-building-benny-post-jun19-direct）は執筆の告知であり、検証可能な主張は含まない。

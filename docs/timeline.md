@@ -207,6 +207,16 @@
 - 主張の状態: 新規
 - メモ: 作成日時は 2026-04-14T19:37:58Z で、JST では 2026-04-15 にあたるため見出し日付は JST 基準とした。
 
+### 2026-06-19: Benny の仕組みを連続返信で説明（統括は Automations、管理者は Opus）
+
+- 要約: @leerob の投稿（Cursor の Slack でボットが顧客課題を解き、別のボットが修正を再現・確認している）への引用投稿で、Benny の作り方についての投稿を書いていると告知した。同日午後の連続返信では、問い合わせに対して Benny の仕組みを説明した：統括は Cursor Automations で行い、automations はそれぞれ独自のコンピュータを持ち、Benny にはチケットを起票するようプロンプトしていて、自動で再現・修正されるのはバグと性能問題だけであり、Opus が管理者として Composer のサブエージェントを起動する構成だという。
+- 原文引用: “it's actually very simple, just automations”／“automations have their own computer”／“we prompt it to file a ticket, and only bugs or perf issues get auto reproduced and fixed”／“opus as the manager and it spawns composer subagents”／“writing a post on how i built benny!”
+- 情報源: x-automations-orchestration-jun19-direct、x-benny-ticket-autofix-jun19-direct、x-opus-manager-composer-jun19-direct、x-building-benny-post-jun19-direct（いずれも 2026-06-19）
+- 出所の確かさ: 高（本人の X 投稿を直接確認）
+- 内容の裏付け: 本人申告のみ（Benny の運用実態）。Automations という仕組み自体の存在と概要は、返信のリンク先である Cursor Docs の公式ページで確認した。
+- 主張の状態: 新規（モデルの使い分けについては、2026-06-26 の表明（中間とサブエージェントには composer）と方向が整合する）
+- メモ: この引用投稿への6月24日の自己返信「will post tomorrow」（第77チャンク）が、6月25日のエッセイ「Loops You Can Trust」の公開予告だった可能性が時系列上考えられるが、同一視はしない。引用元投稿の添付画像（Slack 会話のスクリーンショット）は全文までは読み取れていない。
+
 ### 2026-06-20: 「文化こそが唯一の堀」という表明
 
 - 要約: 本人投稿で「culture is truly the only moat left」と述べ、文化こそが唯一残された堀（競争優位）だという見方を一文で示した。
