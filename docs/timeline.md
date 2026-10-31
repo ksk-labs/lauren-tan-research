@@ -237,6 +237,16 @@
 - 主張の状態: 新規
 - メモ: 作成日時は 2026-07-30T20:07:47Z で、JST では 2026-07-31。pstack の検証スキル群（/create-verification-skill 等）に対応する公開実例とみられるが、対応関係は README では明言されていない。
 
+### 2026-08-08: 「計画は Fable、実行は Grok」と、2日間で221 PR
+
+- 要約: モデルの使い分けについて「計画は Fable、実行は Grok」という簡潔な方針を示した（後の9月12日の使い分け表明と同系列）。同日、「2日間で221件の PR をマージ・出荷した」という実績を発表した（本人申告）。運用面では、Bugbot と agentic review によりエージェントが本物のバグに自動的に対処し、自分でマージすること、小さい PR の方がマージしやすいこと、エージェントが origin でスタックして作業することを述べ、すべてのデスクトップアプリを自ら構築中の新しいエージェントフレンドリーなフレームワークへ書き換え中であることも明かした。仕事観として、Cursor はこれまでで最も楽しい職場であり、仕事の楽しさは自己実現だ、とも述べた。
+- 原文引用: "fable for planning grok for execution"
+- 情報源: x-fable-plan-grok-exec-direct、x-221-prs-2days-direct、x-agentic-review-automerge-direct、x-smaller-prs-easier-direct、x-rewriting-desktop-apps-direct、x-cursor-most-fun-direct
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで直接確認）
+- 内容の裏付け: なし（投稿件数などの数値は本人申告のみ。運用の記述は本人の自己申告）
+- 主張の状態: 新規
+- メモ: デスクトップアプリの書き換えは、後の Dune（Grok Bot のクライアント）につながる作業とみられる。
+
 ### 2026-08-09: Cursor ワークショップの告知と、「前提条件」としての organic architecture
 
 - 要約: Colin Matthews と共に、Cursor を使って @cursor_ai を作る方法を扱うワークショップ（Maven）を翌週水曜日に開くと告知した（この教材が8月15日に動画として公開された）。同日、他者のアプローチへの懸念に対して、自身の2026年7月19日の「organic architecture」論（良いコードベースには常に強い基盤と制約があったという主張）を「前提条件だ」と位置づける返信もしている。
