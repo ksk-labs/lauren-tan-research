@@ -6363,6 +6363,24 @@
       "grade": 1,
       "note": "2026-06-09 09:43 JST の返信をブラウザで直接確認した。@adamthedev の「これには Noodle を勧めるか」という問いへの回答で、Noodle は副業プロジェクトでしばらく作業しておらず、Cursor を使う方が良い体験が得られると思うと述べた。Noodle の現在の状態（休止）についての明示であり、裏付けは本人申告のみ。翌2026-06-10 の投稿では Noodle を「時代に先んじていた」と回顧しており、現行の推奨は Cursor という位置づけと整合する。",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-pstack-cloud-agents-jun08-direct",
+      "title": "X投稿（pstack をクラウドエージェントと使うという肯定）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2063804426759078320",
+      "grade": 1,
+      "note": "2026-06-08 11:04 JST の返信をブラウザで直接確認した。@andrewjsalzer の「pstack をクラウドエージェントと使っているか」という問いへの「Yeah!」という返信。質問文の命題（彼女自身の利用実態）を肯定する形のため、第84チャンクの前例により実質的に数える。裏付けは本人申告のみ。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-pstack-loop-skill-jun08-direct",
+      "title": "X投稿（pstack は /loop スキルともよく合うという表明）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2063816859817013555",
+      "grade": 1,
+      "note": "2026-06-08 11:54 JST の自己返信をブラウザで直接確認した。「pstack also works great with /loop」と述べ、Cursor の変更履歴「Shared Canvases and /loop Skill」（2026-05-20）へリンクした。親投稿（自己投稿）はスレッド表示では「the thing about loops is that you need to build trust first. a low trust loop is just a waste of tok…」までで途切れており、親投稿そのものは今回の走査の行には現れず行として捕捉できていない。親投稿の全文の捕捉は今後の再走査の対象とする。",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
