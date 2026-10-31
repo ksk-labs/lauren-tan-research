@@ -5697,6 +5697,24 @@
       "grade": 1,
       "note": "本人の投稿を個別ページで直接確認",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-use-cloud-agents-a-lot-direct",
+      "title": "X 返信（2026-08-04 03:30 JST）: cloud agents をかなり多く使う",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2084346165840302398",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。利用実態",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-cloud-agents-pretty-good-direct",
+      "title": "X 引用投稿（2026-08-04 03:11 JST）: 「cloud agents are pretty good」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2084341428512272475",
+      "grade": 1,
+      "note": "本人の投稿を個別ページで直接確認",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
