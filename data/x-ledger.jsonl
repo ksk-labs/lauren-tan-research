@@ -3218,3 +3218,4 @@
 {"id": "2034024625014022211", "date": "2026-03-18", "kind": "post", "substantive": true, "source_id": "x-claude-oss-acceptance-mar18-direct", "gist": "Claude for Open Source Program への採択を伝える投稿。添付画像は Anthropic からの採択メール（Claude Max 20x を6か月無料）のスクリーンショット。", "links": []}
 {"id": "2032709476227379514", "date": "2026-03-14", "kind": "post", "substantive": true, "source_id": "x-culture-top-mar14-direct", "gist": "文化はトップから流れるもので、買収やレイオフでは直らないという見解の投稿（同日の Meta の大規模レイオフ報道への反応とみられる文脈）。2026-06-15 に本人が引用再提示した原投稿。", "links": []}
 {"id": "2032647784361505223", "date": "2026-03-14", "kind": "reply", "substantive": false, "source_id": null, "gist": "Meta の大規模レイオフ報道への @unusual_whales の投稿への返信。「lmao」という反応のみ。", "links": []}
+{"id": "2032466739171360935", "date": "2026-03-13", "kind": "reply", "substantive": false, "source_id": null, "gist": "Void のローンチへの @evanyou への返信。「congrats on the launch!!」という祝福のみ。", "links": []}
