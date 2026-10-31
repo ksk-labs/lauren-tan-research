@@ -7101,6 +7101,33 @@
       "grade": 1,
       "note": "2026-03-01の自己スレッド。「monitoring the situation」の投稿が起点。添付画像から、当時すでにスケジューラが process と sprites のランタイムでオーダーを作成していた様子が読み取れた（細部は読み取り未完）。Noodle 公開（3月3日）の2日前の前提表明。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-brainmaxxing-usage-feb28-direct",
+      "title": "brainmaxxing の運用（プロジェクトごとに導入、原則は他の brain から移せる、/reflect・/ruminate・/meditate の回し方）を述べた返信群（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2027489010550247465",
+      "grade": 1,
+      "note": "2026-02-28の返信群。Claude を直したら /reflect、過去の会話から学びを入れたいときは /ruminate、原則をスキルへ戻すには /meditate という使い分け。この上に何かを構築中だという表明も含む。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-brainmaxxing-skills-feb28-direct",
+      "title": "brainmaxxing に /plan と /review の2スキルを追加したという投稿（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2027470154486190342",
+      "grade": 1,
+      "note": "2026-02-28の投稿。/plan は原則を適用して brain に計画を作るスキル、/review は行った作業を原則に照らしてレビューするスキル。リンク先リポジトリの要点はカード表示で確認。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-encode-lessons-origin-feb28-direct",
+      "title": "構造的な強制（lint・静的解析・フック）が大きく効くことと、その経験から原則を抽出したという返信（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2027478957172658626",
+      "grade": 1,
+      "note": "2026-02-28の返信。brainmaxxing 側の原則文書「Encode Lessons in Structure」へのリンク付き（リンク先は開いて確認。現在の main の内容で対象日時点の版とは限らない）。第189チャンクで確認した noodle 側の同名原則ファイルとは別リポジトリ。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"
