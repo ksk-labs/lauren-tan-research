@@ -5553,6 +5553,15 @@
       "grade": 1,
       "note": "本人の投稿を個別ページで直接確認。仕事観",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-give-pstack-try-direct",
+      "title": "X 返信（2026-08-07 16:44 JST）: 「give pstack a try!」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2085633077464936609",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。リンクは表示ドメインから特定",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
