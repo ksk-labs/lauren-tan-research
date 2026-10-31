@@ -207,6 +207,16 @@
 - 主張の状態: 新規
 - メモ: 作成日時は 2026-04-14T19:37:58Z で、JST では 2026-04-15 にあたるため見出し日付は JST 基準とした。
 
+### 2026-05-30: /setup-pstack の原型となる、タスク種別ごとにモデルを選ぶスキル構想
+
+- 要約: @nathanclement への返信で、pstack のモデルルーティングに関して、/setup-pstack スキルを実行してタスクの種別（frontend code、backend code、systems code、prose、judgment 等）ごとに使いたいモデルを選び、.cursor ファイルへ書き込んでスキル側がそれを読む、という同様の考えを持っていたと述べた。スキル単体でも同じくらい機能するとも付け加えた。
+- 原文引用: “a /setup-pstack skill you can run that lets you pick which models you want for specific types of tasks”
+- 情報源: x-setup-pstack-idea-may30-direct（2026-05-30）
+- 出所の確かさ: 高（本人の X 投稿を直接確認）
+- 内容の裏付け: 本人申告のみ（構想の表明）
+- 主張の状態: 新規（2026-06-06 の /setup-pstack（v0.8.0）の告知に先立つ、構想段階の表明）
+- メモ: 同じスレッドで先立つ返信（12:45）では「考えがある」とだけ述べていた。返信先投稿の全文は表示範囲で途切れており断定しない。
+
 ### 2026-06-02: 全スキルに disable-model-invocation を付け、スラッシュコマンドで手動で呼び出すという運用
 
 - 要約: @kentcdodds への返信で、自分の全スキルに disable-model-invocation: true を付け、スラッシュコマンドで手動で呼び出すのが自分のやり方だと説明した。
