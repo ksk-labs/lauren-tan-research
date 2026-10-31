@@ -6858,6 +6858,15 @@
       "grade": 1,
       "note": "2026-04-16の投稿。「should i make potetostack?」と問いかけた。後に pstack となるスキル集の名前の原型が、本人の問いかけとして現れた初期の記録。返信では 500kloc の Ruby という冗談に「もっとできる」と応じている。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-how-opensource-apr15-direct",
+      "title": "/how スキルを公開したという投稿（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2044142264298156289",
+      "grade": 1,
+      "note": "2026-04-15の投稿。いつも使っているスキルをオープンソース化したと述べ、アーキテクチャの理解を助け、エージェントにも役立つこと、エージェントに「use /how to understand how X works」と指示すると症状でなく根本原因の修正やリファクタ提案に役立つことを説明した。リンク先は github.com/poteto/how。リポジトリ側の記録（github-poteto-how）と内容が一致する。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"
