@@ -3129,3 +3129,5 @@
 {"id": "2046326361913233631", "date": "2026-04-21", "kind": "reply", "substantive": false, "source_id": null, "gist": "自分の直前の引用投稿への自己返信。「@msfeldstein @luis18 are cooking!!」と担当者への賛辞のみ。", "links": []}
 {"id": "2045986791996674312", "date": "2026-04-20", "kind": "post", "substantive": false, "source_id": null, "gist": "「uhh」という一言に、X の新規ユーザー向けホーム画面（Welcome to X! の表示）のスクリーンショットを添えた投稿。何への反応かは投稿からは特定できない。", "links": []}
 {"id": "2046068173292851684", "date": "2026-04-20", "kind": "reply", "substantive": false, "source_id": null, "gist": "@yagiznizipli への返信。「sure!」のみ（コンソールエラーの共有を求められたことへの承諾）。", "links": []}
+{"id": "2045551863114895838", "date": "2026-04-19", "kind": "reply", "substantive": false, "source_id": null, "gist": "@CharGrnmn への返信。「cc @msfeldstein」と、CLI が使えないという指摘を担当者へ取り次いだのみ。", "links": []}
+{"id": "2045552054639456678", "date": "2026-04-19", "kind": "reply", "substantive": false, "source_id": null, "gist": "@reedcode への返信。CLI のちらつき問題について「@msfeldstein is working on this!」と対応中であることを伝えたのみ。", "links": []}
