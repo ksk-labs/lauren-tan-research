@@ -7245,6 +7245,33 @@
       "grade": 1,
       "note": "2026-02-23の返信。同日の「最適な道具・言語を使える」という投稿のスレッド上の具体例。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-continuous-adversarial-review-feb22-direct",
+      "title": "継続的な敵対的コードレビューが正道だという投稿（画像付き。計画と差分を突き合わせて計画への適合を検証する作業の画面）（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2025303062307635643",
+      "grade": 1,
+      "note": "2026-02-22の投稿。添付画像は計画の再読と要件ごとの照合をしているエージェント画面の一部で、細部は読み取り未完。後の adversarial-review スキル（3月3日の Noodle 公開時）へつながる考え方の初期の表明。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-principles-encode-enforce-feb22-direct",
+      "title": "是正のたびに原則を抽出し、エージェントに全スキルを更新させて原則を符号化させている。さらに良いのは静的解析による構造的な強制だという返信（原則フォルダのファイル一覧の画像付き）（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2025326613714604158",
+      "grade": 1,
+      "note": "2026-02-22の返信。添付画像で読めた原則ファイル名には encode-lessons-in-structure、fix-root-causes、guard-the-context-window、never-block-on-the-human、verify-runtime 等がある（一部は右端で途切れて読み取り未完）。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-ai-coding-framework-oss-feb22-direct",
+      "title": "AI コーディングのためのフレームワークのようなものを開発中で、近くオープンソースにするという返信（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2025333676045930811",
+      "grade": 1,
+      "note": "2026-02-22の返信。原則群を含むものだという位置づけ。後に公開される pstack／brainmaxxing 系の作業の予告にあたる（対応関係は本人の明示ではない）。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"
