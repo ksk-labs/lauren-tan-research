@@ -6147,6 +6147,33 @@
       "grade": 1,
       "note": "2026-06-25 01:46 JST 公開の X 記事をブラウザで直接確認した。信頼できる自律ループの作り方を説く方法論の記事で、検証・成果物の証拠・各段階での停止が軸。記事内のリンク（pstack、Benny の自動化例、/show-me-your-work、Build the Lever、Cursor Automations のドキュメント等12件）の href は記事ページで確認したが、リンク先の個別の開封要約は未実施。記事内画像の細部も未読取。",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-multirepo-environment-jun24-direct",
+      "title": "X投稿（@peter58587 への返信、複数リポジトリ環境は対応済み）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2069598602524274824",
+      "grade": 1,
+      "note": "2026-06-24 10:48 JST の返信をブラウザで直接確認した。複数リポジトリが動かないという投稿に対し、対応済みであり「add environment」から複数のリポジトリを選べると説明した。添付画像は環境追加の画面で、「Multi-Repo Environments」「Add Environment」等の表示は読めたが、リポジトリ名の部分はぼかしのため読めなかった。製品仕様についての表明であり、内容の裏付けは本人申告のみ。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-ui-library-migration-jun24-direct",
+      "title": "X投稿（@armaanagwl への返信、UI ライブラリの移行）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2069598865003835513",
+      "grade": 1,
+      "note": "2026-06-24 10:49 JST の返信をブラウザで直接確認した。Cursor でそれを使っているかという問い（返信先は 2026-06-22 の投稿）に対し、UI ライブラリをそれへ移行済みで、残りのコンポーネントも自動化で徐々に移行中だと述べた。「それ」が何を指すかは返信本文と確認範囲だけでは特定できないため、特定の技術名とは結びつけない。移行の事実は本人申告のみ。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-pstack-use-jun24-direct",
+      "title": "X投稿（@adamsilverman への返信、pstack の利用）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2069650211652485130",
+      "grade": 1,
+      "note": "2026-06-24 14:13 JST の返信をブラウザで直接確認した。gstack を日常的に使う人に会ったことがないという投稿に対し、「they use pstack」と述べた。「they」の範囲は返信本文だけでは特定できない。利用実態についての本人申告のみ。",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"

@@ -207,6 +207,16 @@
 - 主張の状態: 新規
 - メモ: 作成日時は 2026-04-14T19:37:58Z で、JST では 2026-04-15 にあたるため見出し日付は JST 基準とした。
 
+### 2026-06-24: Cursor の利用実態への短い返信3件（複数リポジトリ環境、UI ライブラリ移行、pstack）
+
+- 要約: 返信3件で Cursor の利用実態に触れた。(1) 複数リポジトリが動かないという投稿に対し、対応済みであり「add environment」から複数のリポジトリを選べると製品の仕様を説明した。(2) Cursor で「それ」を使っているかという問いに対し、UI ライブラリをそれへ移行済みで、残りのコンポーネントも自動化で徐々に移行中だと述べた。(3) gstack を日常的に使う人に会ったことがないという投稿に対し、「they use pstack」と述べた。
+- 原文引用: “this is supported!”／“just migrated our ui library to it, and slowly migrating the rest of our components as well via an automation”／“they use pstack”
+- 情報源: x-multirepo-environment-jun24-direct、x-ui-library-migration-jun24-direct、x-pstack-use-jun24-direct（いずれも返信、2026-06-24）
+- 出所の確かさ: 高（本人の X 投稿を直接確認。ただし UI ライブラリ移行の対象（「それ」）と、pstack の利用者（「they」）の範囲は、返信本文だけでは特定できない）
+- 内容の裏付け: 本人申告のみ（製品仕様と移行・利用の実態についての表明）
+- 主張の状態: 未言及（新規の短い表明。既存の表明を改訂するものではない。UI ライブラリ移行の話は、2026-06-25 のエッセイで述べられた StyleX 移行を自動化で進めた話と響き合うが、対象の同一性は未確認のため同一視しない）
+- メモ: 同日の自己返信「will post tomorrow」（Benny についての投稿の予告）は台帳のみ。移行対象が今後の走査で特定できれば本項目を更新する。
+
 ### 2026-06-25: エッセイ「Loops You Can Trust」を公開（検証が律速、pstack の由来、自律ループ）
 
 - 要約: X 長文エッセイ。Andy Grove『High Output Management』の「3分卵」の朝食工場を枠組みに、エージェントの管理は人間のマネジメントと似ていると論じる。前稿の主張「律速は検証である」を引き、Cursor 入社2日目にマネージャーから Agents Window（glass）の性能問題を任された経緯、エージェントに Chrome DevTools Protocol 経由で実アプリを操作・計測させる /control-glass スキル、繰り返す失敗モードをスキル化していった結果として pstack が生まれたこと、Cursor Automations（3月）で Slack を制御室とする triage→再現→修正の自律ループ（各段階が「ラインを止められる」）、「信頼せよ、しかし検証せよ」（成果物が尤もらしい説明に勝る）、/show-me-your-work の決定ログと別モデル系統のレビュー、StyleX 移行（約400K行の PR、生成 CSS が3万行超から約6千行へ）の教訓から1コンポーネント単位の自動化へ移ったことを述べる。2025年4月に React Compiler 用の試作 MCP を作り、「エージェントは人間と同じシグナル（コンパイラ診断、lint、静的解析）を見るべきだ」という仮説を持っていたことも明かす。
