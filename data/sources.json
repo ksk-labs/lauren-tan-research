@@ -6867,6 +6867,33 @@
       "grade": 1,
       "note": "2026-04-15の投稿。いつも使っているスキルをオープンソース化したと述べ、アーキテクチャの理解を助け、エージェントにも役立つこと、エージェントに「use /how to understand how X works」と指示すると症状でなく根本原因の修正やリファクタ提案に役立つことを説明した。リンク先は github.com/poteto/how。リポジトリ側の記録（github-poteto-how）と内容が一致する。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-slack-polling-automation-apr14-direct",
+      "title": "Slack スレッドをポーリングする自動化の仕組みを明かした返信（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2043915213091811358",
+      "grade": 1,
+      "note": "2026-04-14の返信。ユーザー入力を聞いて追随する自動化について、開始時にバックグラウンドのシェルコマンドでスレッドを10秒ごとにポーリングし、新しいメッセージを定期的に確認するプロンプトを使ったことと、Slack MCP の有効化が必要なことを明かした。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-bug-triage-gist-apr14-direct",
+      "title": "バグ報告トリアージ自動化のプロンプト全文を gist で共有した投稿（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2043918249600135520",
+      "grade": 1,
+      "note": "2026-04-14の自己返信。Cursor と Slack の自動化による課題トリアージとして、内部情報を除いた自動化プロンプト全文の gist（cursor-slack-issue-triage-automation.md、Secret gist）を共有した。同日に複数の相手へ同じ gist を案内している。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-brainmaxxing-obsidian-apr14-direct",
+      "title": "brainmaxxing の狙いを述べた返信（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2043926779161915589",
+      "grade": 1,
+      "note": "2026-04-14の返信。すべての規則を成文化しようとする話題への応答で、brainmaxxing で Obsidian の保管庫とスキルを使い、過去の会話から学び、エンジニアリング原則をスキルへ符号化しようとしていたと述べた。リポジトリへのリンク付き。リポジトリページ自体の内容はこの確認ではカードのタイトル以上には直接確認できていない。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"
