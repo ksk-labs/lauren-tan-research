@@ -6003,6 +6003,33 @@
       "grade": 1,
       "note": "X 遡行調査の第54チャンクで直接確認した。@rauchg の同文の投稿（猫の画像付き）を同じ文句で引用した冗談。引用先は https://x.com/rauchg/status/2077898031115178476 。",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-pstack-usage-reset-direct",
+      "title": "pstack の週次利用上限をリセットしたという投稿（2026-07-16）",
+      "type": "X投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2077615119912329600",
+      "grade": 1,
+      "note": "X 遡行調査の第55チャンクで直接確認した。Cursor Marketplace の pstack 掲載の週次利用上限を彼女自身がリセットしたと告知しており、掲載を運用する立場であることが分かる。リンク先は https://cursor.com/marketplace/cursor/pstack 。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-leaving-meta-quote-direct",
+      "title": "Meta を辞めた経緯を語る引用投稿（2026-07-16）",
+      "type": "X引用投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2077644468615106995",
+      "grade": 1,
+      "note": "X 遡行調査の第55チャンクで直接確認した。@handotdev の記事投稿（https://x.com/handotdev/status/2077075378859020690 ）への引用として、Meta を辞めたくなった時期、1か月のリチャージ期間、Cursor での働き方を長文で語った。GitHub の「8,659 contributions in the last year」と表示された画像が添付されていた。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-meta-culture-reply-direct",
+      "title": "Meta の会社文化への言及（2026-07-16 の返信）",
+      "type": "X返信（直接確認）",
+      "url": "https://x.com/poteto/status/2077651603486921132",
+      "grade": 1,
+      "note": "X 遡行調査の第55チャンクで直接確認した。@infinterenders への返信で、会社文化が他のすべて（楽しい部分さえ）を覆い隠したと述べた。リンクは無かった（確認済み）。",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
