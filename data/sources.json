@@ -5760,6 +5760,15 @@
       "grade": 1,
       "note": "本人の投稿を個別ページで直接確認。運用報告",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-zombo-reply-direct",
+      "title": "X 返信（2026-08-01 14:57 JST）: html5zombo.com へのリンク",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2083431897359958478",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。リンク先を確認済み。AI に関する主張ではない",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
