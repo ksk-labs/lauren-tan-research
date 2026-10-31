@@ -3078,3 +3078,5 @@
 {"id": "2051710312551006368", "date": "2026-05-06", "kind": "reply", "substantive": false, "source_id": null, "gist": "@jaredpalmer への返信。Xbox への移籍の発表に対する「congrats!!」という祝福のみ。", "links": []}
 {"id": "2051749708826321060", "date": "2026-05-06", "kind": "post", "substantive": true, "source_id": "x-teach-agent-fix-ci-may06-direct", "gist": "@cursor_ai の投稿（Cursor が CI の失敗を自動で修正できるようになったという発表）への引用投稿。「エージェントに魚を与えれば一日食えるが、CI の直し方を教えれば一生食える」という格言の形で、エージェントにやり方を教えることの価値を述べた。", "links": []}
 {"id": "2050646673949704360", "date": "2026-05-03", "kind": "post", "substantive": false, "source_id": null, "gist": "本人投稿。「everyone is cooking but who is eating」という修辞的な一文のみ。", "links": []}
+{"id": "2050262260074057780", "date": "2026-05-02", "kind": "post", "substantive": false, "source_id": null, "gist": "本人投稿。「my twitter name finally matches my github」と述べ、@poteto のハンドルと認証バッジの画像を添えた。X のハンドルが GitHub と同じ @poteto になったことの告知。", "links": []}
+{"id": "2050270095545606168", "date": "2026-05-02", "kind": "reply", "substantive": false, "source_id": null, "gist": "@brianchew への返信。poteto の発音を尋ねられ「potato with a japanese accent」と答えた冗談。", "links": []}
