@@ -7074,6 +7074,33 @@
       "grade": 1,
       "note": "2026-03-03の投稿と返信。モデル評価は本人の使用感の表明。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-brainmaxxing-learnings-mar01-direct",
+      "title": "会話から学びと原則を抽出して保存するスキルとフックを brainmaxxing として作ったという返信群（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2028040284509249884",
+      "grade": 1,
+      "note": "2026-03-01の返信群。Obsidian の保管庫（vault）に原則と学びを置く点が自分のやり方の差分だという表明を含む。リンク先リポジトリの要点はカード表示で確認。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-brainmaxxing-framework-mar01-direct",
+      "title": "構築中のフレームワークは学びの保存方法に意見を持たず柔軟に作っているという返信（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2027925325481709895",
+      "grade": 1,
+      "note": "2026-03-01の返信。brain は自分のリポジトリ向けの単純なやり方であり、近々オープンソース化したいという表明を含む（これは Noodle 公開の2日前）。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-noodle-premise-thread-mar01-direct",
+      "title": "「エージェントの管理はスケジューラ役に任せる」「他人のコンピュータも使う」「仕事ごとに最適なモデルを使う」という前提を連投した自己スレッド（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2027832563923034161",
+      "grade": 1,
+      "note": "2026-03-01の自己スレッド。「monitoring the situation」の投稿が起点。添付画像から、当時すでにスケジューラが process と sprites のランタイムでオーダーを作成していた様子が読み取れた（細部は読み取り未完）。Noodle 公開（3月3日）の2日前の前提表明。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"
