@@ -6921,6 +6921,15 @@
       "grade": 1,
       "note": "2026-04-05の投稿。本人の利用実態の表明。リンク先 cursor.com/agents は閲覧時点でサインイン画面へ転送され内容未確認。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-composer2-endorsement-apr04-direct",
+      "title": "Composer 2 は UI に強く速度は比類ないという評価を添えた引用投稿（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2040165530779492800",
+      "grade": 1,
+      "note": "2026-04-04の引用投稿。@thekitze の Cursor 復帰の投稿へ、週末の利用量2倍に触れつつ Composer 2 の評価を自分の言葉で添えた。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"
