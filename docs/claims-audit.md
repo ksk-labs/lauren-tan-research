@@ -411,3 +411,8 @@
 - coordinator ワークフロー（x-coordinator-workflow-direct）: 運用の自己申告。swarm スキルの存在はリポジトリのファイルで裏付けあり。
 - verification skill と CDP（x-verification-skill-cdp-direct）: 方法論の自己申告。
 - cloud agents はローカル subagents をまだ spawn できない（x-cloud-cant-spawn-local-direct ほか）: 当時の製品制約の表明。後の状態とは別に、この時点の主張として記録する。
+
+
+## 2026-10-31 追記41（X 調査・第36チャンク：2026年8月4日分）
+
+- 2026年8月4日分（ブラウザ実行はランタイム実測 2026-10-31 18:13〜18:15 JST）の実質的な投稿2件を監査した。利用実態の自己申告であり、監査対象の新規の主張はない。
