@@ -2797,3 +2797,4 @@
 {"id": "2084406497149440508", "date": "2026-08-04", "kind": "reply", "substantive": false, "source_id": null, "gist": "「welcome!」", "links": []}
 {"id": "2084346165840302398", "date": "2026-08-04", "kind": "reply", "substantive": true, "source_id": "x-use-cloud-agents-a-lot-direct", "gist": "返信。「100k cloud agents」の文脈で、cloud agents をかなり多く使っていると述べた利用実態の表明", "links": []}
 {"id": "2084341428512272475", "date": "2026-08-04", "kind": "post", "substantive": true, "source_id": "x-cloud-agents-pretty-good-direct", "gist": "引用投稿。「cloud agents are pretty good」。@cursor_ai の cloud agents のトークン効率改善の発表を引用", "links": ["https://x.com/cursor_ai/status/2084317547608911986"], "link_note": "引用表示のグラフ画像の詳細は未確認"}
+{"id": "2116416854193308052", "date": "2026-10-31", "kind": "reply", "substantive": false, "source_id": null, "gist": "@thsottiaux、@ajambrosino へ返信。テキストなし、1分2秒の動画のみ", "links": [], "link_note": "動画の音声・詳細内容は未確認（テキストなしのため主張の有無は判定できない）"}
