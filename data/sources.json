@@ -6120,6 +6120,15 @@
       "grade": 1,
       "note": "本人の投稿を X で直接確認（2026-10-31、第70チャンク）。引用元のリンク先 https://docs.x.com/tools/mcp は X API の MCP サーバーに関する公式ドキュメント。彼女の投稿自体に外部リンクはない。",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-cursor-ios-quote-direct",
+      "title": "X: Cursor for iOS の立ち上げに少し関わったという引用投稿（2026-06-30、@cursor_ai の発表への引用）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2071642714085724329",
+      "grade": 1,
+      "note": "本人の投稿を X で直接確認（2026-10-31、第71チャンク）。引用元（@cursor_ai の Cursor for iOS 発表）の status ID は、表示上クリックが動画再生となり抽出できなかった。彼女の投稿自体に外部リンクはない。",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"

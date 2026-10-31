@@ -2887,3 +2887,5 @@
 {"id": "2071993461578813477", "date": "2026-07-01", "kind": "post", "substantive": true, "source_id": "x-benny-feedback-automation-direct", "gist": "Cursor への主要フィードバックを見つけて課題チャンネルへ投稿し、Benny が自動で仕分けと修正を行う自動化を組んだと述べた（@XDevelopers のホスト型 X MCP 告知への引用投稿）", "links": []}
 {"id": "2072056709300858952", "date": "2026-07-01", "kind": "post", "substantive": false, "source_id": null, "gist": "「new npm worm just dropped」（@Polymarket の寄生虫ニュースへの引用投稿。冗談であり、検証可能な主張はないため台帳のみ）", "links": []}
 {"id": "2072056896752619699", "date": "2026-07-01", "kind": "reply", "substantive": false, "source_id": null, "gist": "@geoffreylitt への返信「i like to call it my michelin kitchen」（比喩の冗談であり、主張としては数えないため台帳のみ）", "links": []}
+{"id": "2071648342229102697", "date": "2026-06-30", "kind": "post", "substantive": false, "source_id": null, "gist": "AIE に今週行けない（家族に会いに行く）という個人的な投稿。検証可能な主張はないため台帳のみ", "links": []}
+{"id": "2071642714085724329", "date": "2026-06-30", "kind": "post", "substantive": true, "source_id": "x-cursor-ios-quote-direct", "gist": "@cursor_ai の Cursor for iOS 発表への引用投稿で、プロジェクトの立ち上げに少し関わったと述べた", "links": [], "link_note": "引用元（@cursor_ai の Cursor for iOS 発表）の status ID は表示上の制約で抽出できなかった"}
