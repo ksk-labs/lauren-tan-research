@@ -6741,6 +6741,15 @@
       "grade": 1,
       "note": "2026-05-07 12:40 JST の本人投稿をブラウザで直接確認した。本文は「just a casual wednesday」のみで、添付画像は「Top Committers」という棒グラフで、中央に「9980 commits authored by poteto」と表示され、彼女の棒が他を大きく上回っていた。裏付けは本人申告のみ（画像による自己提示で、集計の対象期間や出所のツールは画像からは特定できない）。数字系の自己申告として、6月17日の「Year in code」画像（追記65）と同列に扱う。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-teach-agent-fix-ci-may06-direct",
+      "title": "X投稿（エージェントに CI の直し方を教えれば一生役に立つという格言）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2051749708826321060",
+      "grade": 1,
+      "note": "2026-05-06 04:43 JST の、@cursor_ai の投稿（CI の失敗を自動修正する常時稼働エージェントの発表）への引用投稿をブラウザで直接確認した。本人コメントは「give an agent a fish and you feed him for a day / teach an agent to fix ci and you feed him for a lifetime」という格言の形で、一度きりの作業ではなくエージェントにやり方を教えること（仕組み化）の価値を述べた。裏付けは本人申告のみ（方法論の表明）。5月25日の「teach agents how to do it!」や、繰り返す修正は機構に符号化するという彼女の原則と同方向。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"
