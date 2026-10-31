@@ -5499,6 +5499,60 @@
       "grade": 1,
       "note": "本人の返信を個別ページで直接確認。方法論",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-fable-plan-grok-exec-direct",
+      "title": "X 返信（2026-08-08 11:07 JST）: 「fable for planning grok for execution」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2085910622907359617",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。使い分けの表明",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-smaller-prs-easier-direct",
+      "title": "X 返信（2026-08-08 11:06 JST）: 小さい PR の方がマージしやすい",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2085910453692346737",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。運用方針",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-agentic-review-automerge-direct",
+      "title": "X 返信（2026-08-08 09:26 JST）: Bugbot と agentic review、エージェントが自動でマージ",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2085885450468909083",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。運用の自己申告",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-rewriting-desktop-apps-direct",
+      "title": "X 返信（2026-08-08 09:25 JST）: デスクトップアプリを新しいフレームワークへ書き換え中",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2085885166040596890",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。自己申告",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-221-prs-2days-direct",
+      "title": "X 投稿（2026-08-08 08:40 JST）: 「Merged and shipped 221 PRs in 2 days」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2085873757017751805",
+      "grade": 1,
+      "note": "本人の投稿を個別ページで直接確認。数値は自己申告",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-cursor-most-fun-direct",
+      "title": "X 引用投稿（2026-08-08 03:39 JST）: Cursor は最も楽しい職場",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2085797970495385784",
+      "grade": 1,
+      "note": "本人の投稿を個別ページで直接確認。仕事観",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
