@@ -3219,3 +3219,4 @@
 {"id": "2032709476227379514", "date": "2026-03-14", "kind": "post", "substantive": true, "source_id": "x-culture-top-mar14-direct", "gist": "文化はトップから流れるもので、買収やレイオフでは直らないという見解の投稿（同日の Meta の大規模レイオフ報道への反応とみられる文脈）。2026-06-15 に本人が引用再提示した原投稿。", "links": []}
 {"id": "2032647784361505223", "date": "2026-03-14", "kind": "reply", "substantive": false, "source_id": null, "gist": "Meta の大規模レイオフ報道への @unusual_whales の投稿への返信。「lmao」という反応のみ。", "links": []}
 {"id": "2032466739171360935", "date": "2026-03-13", "kind": "reply", "substantive": false, "source_id": null, "gist": "Void のローンチへの @evanyou への返信。「congrats on the launch!!」という祝福のみ。", "links": []}
+{"id": "2030934669235998762", "date": "2026-03-09", "kind": "reply", "substantive": true, "source_id": "x-brainmaxxing-principles-mar09-direct", "gist": "原則をエージェントとの過去の会話から抽出し、それをスキルに符号化する必要があるという返信。brainmaxxing のリポジトリへのリンク付き。", "links": ["https://github.com/poteto/brainmaxxing"]}
