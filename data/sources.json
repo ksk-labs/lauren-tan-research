@@ -6138,6 +6138,15 @@
       "grade": 1,
       "note": "2026-06-26 01:19 JST の返信をブラウザで直接確認した。ループを駆動するモデルについて、正確に実行したいときは gpt、曖昧な事柄の推論には opus、中間とサブエージェントには composer が良いと述べた。モデル名の版（gpt の世代、opus の世代）はこの返信では特定されていない。自分の実践についての表明であり、内容の裏付けは本人申告のみ。",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-loops-you-can-trust-direct",
+      "title": "X記事「Loops You Can Trust」",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2069824386283319343",
+      "grade": 1,
+      "note": "2026-06-25 01:46 JST 公開の X 記事をブラウザで直接確認した。信頼できる自律ループの作り方を説く方法論の記事で、検証・成果物の証拠・各段階での停止が軸。記事内のリンク（pstack、Benny の自動化例、/show-me-your-work、Build the Lever、Cursor Automations のドキュメント等12件）の href は記事ページで確認したが、リンク先の個別の開封要約は未実施。記事内画像の細部も未読取。",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
