@@ -3852,6 +3852,339 @@
       "grade": 1,
       "note": "本人の返信を個別ページで直接確認",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-routines-conversation-ids-direct",
+      "title": "X 返信（2026-08-25 15:35 JST）: routines と使用量の調査",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092138711442194522",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。本人の2026-08-23の投稿を引用",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-grok-pro-plus-direct",
+      "title": "X 返信（2026-08-25 15:32 JST）: 「it's pro+ now」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092138088327946483",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。プランの自己申告",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-skills-path-bot-description-direct",
+      "title": "X 返信（2026-08-25 15:32 JST）: スキルのパスを bot の説明に書く",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092137997114499358",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。運用の案内",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-personal-rules-cloud-agents-direct",
+      "title": "X 返信（2026-08-25 15:26 JST）: 個人ルールをクラウドエージェントにも適用",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092136493766811768",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-download-xai-bot-direct",
+      "title": "X 返信（2026-08-25 15:21 JST）: x.ai/bot への誘導",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092135289359839673",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。カードの最終 URL を確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-type-into-input-box-direct",
+      "title": "X 返信（2026-08-25 13:10 JST）: 入力欄に普通に打つ",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092102191972753752",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。運用の変化の自己申告",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-slack-triage-automation-direct",
+      "title": "X 返信（2026-08-25 12:26 JST）: Slack の triage 自動化の例",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092091184563011630",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。カードの最終 URL を確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-teach-skill-direct",
+      "title": "X 返信（2026-08-25 11:11 JST）: コードを読み、teach スキルで学ぶ",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092072311004569752",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。カードの最終 URL を確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-cursor-mobile-sources-direct",
+      "title": "X 返信（2026-08-25 10:41 JST）: Cursor モバイルの sources 設定",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092064788461604939",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-stylex-rust-compiler-direct",
+      "title": "X 返信（2026-08-25 09:58 JST）: StyleX には Rust コンパイラが必要",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092053853147627883",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-learn-knowledge-frontier-direct",
+      "title": "X 返信＋引用（2026-08-25 09:38 JST）: 知識のフロンティアで学ぶ",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092048951759548458",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。@justinskycak の投稿を引用",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-settings-agents-conversation-direct",
+      "title": "X 返信（2026-08-25 09:25 JST）: 設定画面の案内",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092045677815796055",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。画像付き",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-grok-bot-more-efficient-direct",
+      "title": "X 引用投稿（2026-08-25 08:08 JST）: 「grok @bot is getting more efficient!」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092026335439081545",
+      "grade": 1,
+      "note": "本人の引用投稿を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-not-ultra-still-open-direct",
+      "title": "X 返信（2026-08-25 08:04 JST）: 「not ultra anymore but yes still open!」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092025224418279876",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。プランの自己申告",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-no-plans-discussed-direct",
+      "title": "X 返信（2026-08-25 08:03 JST）: 「no plans yet but it's being discussed」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092024931563577460",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-whole-plugin-guide-direct",
+      "title": "X 返信（2026-08-25 08:02 JST）: プラグイン全体への案内",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092024658354938114",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。カードの最終 URL を確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-openclaw-mac-mini-direct",
+      "title": "X 返信（2026-08-25 07:17 JST）: OpenClaw への言及と Grok Bot の利点",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092013377614983180",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。他製品への言及を含む",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-tool-calls-design-choice-direct",
+      "title": "X 返信（2026-08-25 07:12 JST）: ツールコール表示は意図的な設計",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092012203692150924",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-tell-agent-change-it-direct",
+      "title": "X 返信（2026-08-25 05:47 JST）: 「you can tell your agent to change it!」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091990881968751100",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-setup-pstack-not-difficult-direct",
+      "title": "X 返信（2026-08-25 05:28 JST）: 「we have /setup-pstack」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091986043558117885",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-show-me-your-work-direct",
+      "title": "X 返信（2026-08-25 04:39 JST）: show-me-your-work スキルの案内",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091973762258473359",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。カードの最終 URL を確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-pstack-open-source-direct",
+      "title": "X 返信（2026-08-25 04:26 JST）: pstack はオープンソース",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091970414218203437",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。リンクの最終 URL を確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-ios-app-filter-grok-bot-direct",
+      "title": "X 返信（2026-08-25 03:46 JST）: iOS アプリのフィルタ設定",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091960232956313913",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-needs-controller-support-direct",
+      "title": "X 返信（2026-08-25 03:21 JST）: 「needs controller support」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091954133679157424",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-intended-for-now-direct",
+      "title": "X 返信（2026-08-25 03:16 JST）: 「yeah this is intended for now」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091952924301930591",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-panel-models-reasoning-direct",
+      "title": "X 返信（2026-08-25 02:41 JST）: パネルごとのモデルと推論レベル",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091943969441931305",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-bot-spins-cloud-agents-direct",
+      "title": "X 返信（2026-08-25 02:13 JST）: Grok Bot からクラウドエージェントを起動できる",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091936854191100012",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。製品機能の自己申告",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-skills-vs-agents-md-direct",
+      "title": "X 返信（2026-08-25 02:11 JST）: スキルと AGENTS.md の違い",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091936535751110759",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。設計判断の表明",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-supergrok-plus-grok-bot-direct",
+      "title": "X 返信（2026-08-25 02:09 JST）: SuperGrok Plus で Grok Bot を使える",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091935865073500397",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。プランの自己申告",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-stylex-100-percent-direct",
+      "title": "X 返信（2026-08-25 01:27 JST）: Cursor と Grok Bot は 100% StyleX",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091925411580232187",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。内部実装の自己申告",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-routines-expensive-direct",
+      "title": "X 返信（2026-08-25 01:21 JST）: routines は高くつくことがある",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091923989019210232",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-automate-things-you-dislike-direct",
+      "title": "X 返信（2026-08-25 01:19 JST）: 「automate things you don't like doing!」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091923414227595624",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-cursor-harness-changelog-direct",
+      "title": "X 返信（2026-08-25 01:18 JST）: Cursor チャンジログへの案内",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091923056147190225",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。カードの最終 URL を確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-build-one-thing-thousand-times-direct",
+      "title": "X 返信（2026-08-25 01:17 JST）: 「build one thing a thousand times」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091922806074462531",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-make-it-yours-guide-direct",
+      "title": "X 返信（2026-08-25 01:13 JST）: ガイド 09-make-it-yours への案内",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091921887035269146",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。カードの最終 URL（アンカー付き）を確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-cursor-automations-added-direct",
+      "title": "X 返信（2026-08-25 01:00 JST）: 「cursor automations? we just added it!」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091918668552978566",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。カードの最終 URL を確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-fable-planning-grok-coding-direct",
+      "title": "X 返信（2026-08-25 00:55 JST）: Fable は計画・統括、Grok はコード記述",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2091917427055661364",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。モデル使い分けの自己申告",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
