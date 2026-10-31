@@ -277,6 +277,26 @@
 - 主張の状態: 新規
 - メモ: 第三者解説が「コメント禁止」として伝えていた内容の原文が、一次資料で確認できた。
 
+### 2026-08-28: キャリア AMA で助言を連投し、botvillage を公開
+
+- 要約: 若手エンジニア向けに AMA を開き、多数の助言を返信した。核は ownership（利用者の体験から逆算し全体に責任を持つ。AI 時代には agent の「meat proxy」になることへの警告）、反復と苦労による専門性の形成（同じものを何度も作る、harness を千回作る）、基礎の広さと「何を頼むべきか知る」ことの重要性で、就職・採用（インターン中心）への見解も含む。仕事面では、今もコードは読むが agent に全コミットを走査させて匂いを lint ルール化し、ガードレールを積めば PR はほぼ自動マージできるという運用、リファクタ用 swarm のスキルを語った。Cursor 入社前、orchestrator の試作（noodle）を6回書き直した経歴も明かした。同日、bot の活動を可視化する島（botvillage）と /Make Bot UI スキルを公開し、Android アプリの事前登録も告知した。
+- 原文引用: なし（要旨のみ）
+- 情報源: x-career-ama-offer-direct、x-ownership-mindset-direct、x-still-read-the-code-direct、x-swarm-refactoring-direct、x-noodle-six-rewrites-direct、x-botvillage-island-direct、x-make-bot-ui-skill-direct、x-android-preregister-direct ほか同日の返信群
+- 出所の確かさ: 高（本人の投稿・返信を直接確認）
+- 内容の裏付け: noodle リポジトリの実在はリンク先で確認。助言と運用の記述は本人の意見・自己申告で、第三者の測定はない
+- 主張の状態: 新規（キャリア観・教育観のまとまった表明）／再確認（是正の仕組み化、反復による熟達は2026-08-26の投稿とも同系統）
+- メモ: AMA の起点投稿から同日中に多数の返信が連なった。コメント禁止の返信については、ユーザー提供の写しで既に単独項目がある（この日の前項目）ためここでは触れない。botvillage のプロンプト本文は指示文の形を含むため、主題のみを記録し逐語的には扱っていない
+
+### 2026-08-29: Dr Eggbot v0.1.0 を公開し、検証スキルの具体策を示す
+
+- 要約: bot を作る bot「Dr Eggbot（v0.1.0）」を発表した（コーディング用 bot は pstack を使い、非コーディング用も同様の厳密さで作る）。同日、困りごとを教えてくれれば Dr Eggbot に bot を作らせるという呼びかけ、検証スキルの実例リポジトリの提示、/create-verification-skill の実行と /maintain-verification-skill の毎日の実行の推奨、/setup-pstack でのモデル選択、pstack の全スキルへの disable-model-invocation: true の付与など、pstack 運用の具体策を相次いで示した。PR 運用については、agentic review で大半の PR が自動レビュー・承認され、重要な領域のみ人間が見るという体制を明かした。Grok Bot の仮想クレジットカード（全リクエストを本人が承認）の @bot 投稿を引用して広め、自分のマシンで cloud agent を worker として動かす使い方（iOS シミュレータでの検証）も紹介した。個別の利用者向けに作った bot のカードも多数配っている。
+- 原文引用: なし（要旨のみ）
+- 情報源: x-dr-eggbot-v010-direct、x-dr-eggbot-offer-direct、x-verification-skill-example-direct、x-create-verification-reminder-direct、x-maintain-skill-regularly-direct、x-setup-pstack-guide-card-direct、x-disable-model-invocation-direct、x-agentic-review-direct、x-virtual-credit-card-direct、x-cloud-agents-own-machines-direct ほか同日の投稿・返信群
+- 出所の確かさ: 高（本人の投稿・返信を直接確認）
+- 内容の裏付け: verification-skill-example と cursor/plugins の実在はリンク先で確認。Dr Eggbot の記載リンク（短縮形）は現在開けないが、完全な URL は同日のカードで確認できた。agentic review の運用実態は本人の自己申告
+- 主張の状態: 新規（Dr Eggbot の公開、agentic review の体制）／再確認（検証スキルの生成と鮮度維持）
+- メモ: 彼女が個別に作って配る bot の多さが、この日の返信の大半を占める
+
 ### 2026-08-30: X プラグインと Linux 版の復活、agent と bot の区別を表明
 
 - 要約: Grok Bot の X プラグインの追加を案内し、自身を「X2（彼女の X マネージャー）」と称する引用投稿を行った。同日、Grok Bot for Linux の復活を発表し、密かに戻したとも返信した。返信では、コーディング agent は一過性のツールであり、bot は identity と自分のコンピューターを持つ恒常的なチームメイトだという区別と、コーディネーターには高い推論を、コードを書く subagent には高速で効率的なものを使うという使い分けを表明した。bot 削除時にテンプレートを削除しない変更とテンプレート管理 UI の追加予定、webhook サポート、Android アプリの近日公開予告、Excel がコーディングを教えてくれたという経歴への言及もあった。
