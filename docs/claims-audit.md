@@ -226,3 +226,14 @@
 - 大規模プロジェクトは Cursor、小〜中は @bot という使い分け（x-big-projects-cursor-direct）: 本人申告のみ（本人の運用）。
 - /lauren-mode をリポジトリにインストールして使う（x-lauren-mode-installed-direct）: 部分的に裏付けあり（/poteto-mode の実在は cursor/plugins で確認済み。内部名と運用は自己申告）。
 - @bot には無料トライアルがあり「cursor for work/life」という位置付け（x-bot-free-trial-life-direct）: 製品側の発言。本人申告のみ。
+
+
+## 2026-10-31 追記19（X 調査・第14チャンク：2026年8月26日分）
+
+- 2026年8月26日分（ブラウザ実行はランタイム実測 2026-10-31 13:33〜13:55 JST）の実質的な投稿19件から、検証可能な主張を監査した。
+- 2,000 PR の世界記録まであと6日、歴代4位、4,042 commits（x-2k-prs-record-chase-direct）: 本人申告のみ。画像のランキング表示は本人の投稿内のスクリーンショットで、順位の算定主体は未確認。8月31日の「今月2,000 PR」や「8月末時点で2,462件」と同系列の自己申告として扱う。
+- 先月1,000 PR を出し、今月は倍の見込み（2026-08-20 の自身の投稿を2026-08-26 の返信で引用、x-ledger の status 2092321999175725507 のリンク先）: 本人申告のみ。引用先の投稿自体は8月20日分の走査で改めて確認する。
+- Cursor での Grok モデルの使用量が2倍になった（x-usage-doubled-quote-direct）: 製品側の人間（@leerob）の発表を本人が引用したもの。公式発表での裏付けは未確認。
+- Dune を readme 駆動設計で作った（x-still-read-code-dune-direct）: 手法の自己申告。裏付けは未確認。
+- 効率的なモデルとして Grok 4.6 の非 fast 版を推す（x-grok46-efficient-model-direct）: 本人の見解表明（主張というより推奨）。
+- Meta 時代に燃え尽きたと思っていた（x-meta-burnout-leaving-direct）: 経歴と心境の自己申告。検証不能の分類に置く。
