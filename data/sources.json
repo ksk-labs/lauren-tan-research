@@ -4671,6 +4671,60 @@
       "grade": 1,
       "note": "本人の返信を個別ページで直接確認。方法論の表明",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-dune-tickets-bot-direct",
+      "title": "X 引用投稿（2026-08-19 14:08 JST）: 「got my tickets with @bot!」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089942463477846261",
+      "grade": 1,
+      "note": "本人の引用投稿を個別ページで直接確認。生活の断片",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-three-virtues-direct",
+      "title": "X 投稿（2026-08-19 12:31 JST）: Grok @Bot をうまく使う三つの美徳",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089918081762238973",
+      "grade": 1,
+      "note": "本人の投稿を個別ページで直接確認。方法論の表明",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-lingxi-working-on-it-direct",
+      "title": "X 返信（2026-08-19 11:59 JST）: 「@lingxi is working on it」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089909982817112516",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。開発状況の自己申告",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-dockyard-move-to-us-direct",
+      "title": "X 返信（2026-08-19 11:36 JST）: DockYard の人々が渡米を助けた",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089904392048885815",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。経歴の自己申告",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-thanks-for-investment-direct",
+      "title": "X 返信（2026-08-19 10:48 JST）: 「thanks for the investment!」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089892159029968942",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。投資の対象は未確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-shipping-hard-qol-direct",
+      "title": "X 引用投稿（2026-08-19 04:56 JST）: 「we've been shipping hard!」と QoL 改善の引用",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2089803535848542696",
+      "grade": 1,
+      "note": "本人の引用投稿を個別ページで直接確認",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
