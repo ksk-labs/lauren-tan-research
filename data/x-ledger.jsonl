@@ -3208,3 +3208,4 @@
 {"id": "2039772345422983519", "date": "2026-04-03", "kind": "reply", "substantive": false, "source_id": null, "gist": "自分の Cursor 3 スレッドへの自己返信。高コントラストテーマと等幅フォントの組み合わせを勧める見た目のコツのみ。", "links": []}
 {"id": "2039771085726728577", "date": "2026-04-03", "kind": "reply", "substantive": true, "source_id": "x-shipping-burnout-apr03-direct", "gist": "自分の Cursor 3 スレッドへの自己返信。情熱的なチームと一緒に出荷できて幸せであり、出荷することが自分の燃え尽きの治療になったと述べた。", "links": []}
 {"id": "2039771083583508852", "date": "2026-04-03", "kind": "post", "substantive": true, "source_id": "x-cursor3-launch-apr03-direct", "gist": "Cursor 3 発表への引用投稿。入社2日目から性能問題に取り組んできたこと、Cursor 3 が日常の道具であり TUI よりはるかに強力なこと、眠っている間にクラウドで複数のエージェントを走らせることでストレスなく生産性が大きく上がったことを述べた。", "links": []}
+{"id": "2037942765963882924", "date": "2026-03-29", "kind": "reply", "substantive": false, "source_id": null, "gist": "React Compiler と ESLint ルールに関する @oriSomething への返信。「why not both」という短い応答のみ。", "links": []}
