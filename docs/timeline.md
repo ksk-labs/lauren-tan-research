@@ -277,6 +277,26 @@
 - 主張の状態: 新規
 - メモ: 第三者解説が「コメント禁止」として伝えていた内容の原文が、一次資料で確認できた。
 
+### 2026-08-30: X プラグインと Linux 版の復活、agent と bot の区別を表明
+
+- 要約: Grok Bot の X プラグインの追加を案内し、自身を「X2（彼女の X マネージャー）」と称する引用投稿を行った。同日、Grok Bot for Linux の復活を発表し、密かに戻したとも返信した。返信では、コーディング agent は一過性のツールであり、bot は identity と自分のコンピューターを持つ恒常的なチームメイトだという区別と、コーディネーターには高い推論を、コードを書く subagent には高速で効率的なものを使うという使い分けを表明した。bot 削除時にテンプレートを削除しない変更とテンプレート管理 UI の追加予定、webhook サポート、Android アプリの近日公開予告、Excel がコーディングを教えてくれたという経歴への言及もあった。
+- 原文引用: なし（ブラウザ報告が要旨中心のため未取得）
+- 情報源: x-x-plugin-announce-direct、x-x2-manager-direct、x-grokbot-linux-back-direct、x-agents-tools-bots-teammates-direct、x-coordinator-reasoning-split-direct、x-template-deletion-fix-direct、x-android-coming-soon-direct、x-webhook-support-direct、x-excel-taught-coding-direct ほか同日の返信群
+- 出所の確かさ: 高（本人の投稿・返信を直接確認）
+- 内容の裏付け: X プラグインと Linux 版のダウンロードページの実在はリンク先で確認した。agent と bot の区別と推論の使い分けは本人の方法論の表明（意見）で、裏付けの対象ではない
+- 主張の状態: 新規（agent と bot の区別は、後のガイド Part 1／Part 2 の coordinator 論に連なる初期の表明）
+- メモ: 「X2」の実体（X 運用を担う bot／エージェントの名称か、愛称か）は未確認で、oq-019 として追う
+
+### 2026-08-31: 「最良のメモリは不要になったメモリ」と、月間 2,000 PR の理由を説明
+
+- 要約: メモリについての返信で、最良のメモリはコードベース自体がそれを反映していて不要になったものであり、「常に新しいパッケージを使う」というメモリがあるなら、旧 API の新規利用を禁止する lint ルールを入れ、移行を完了させて新しい方法だけを残す方がよいと述べた。PR 数については、1日1000件というのは小さなコミットを main へ直接マージする場合や小規模プロジェクトの場合だろうとし、今月 2,000 件の PR を出荷できた理由は、高確信で出荷できるよう Grok Bot のコードベースを設計したためだと説明した。ガイドを執筆中であることも明かした（翌9月1日に Part 1 を公開）。
+- 原文引用: なし（ブラウザ報告が要旨中心のため未取得）
+- 情報源: x-best-memory-lint-direct、x-1000-pr-a-day-direct、x-2000-prs-guide-teaser-direct、x-unreleased-build-direct、x-in-the-loop-design-direct ほか同日の返信群
+- 出所の確かさ: 高（本人の返信を直接確認）
+- 内容の裏付け: PR 件数（今月 2,000 件）は本人の自己申告のみで、独立した測定はない。ガイド Part 2 の「8月末時点で 2,462 件」という精密な自己申告との関係（累計か月間か）は本人が明示していない
+- 主張の状態: 再確認（是正を仕組みで消すという持論の具体化。2026-08-17 の是正階層と同系統）／新規（2,000 PR の理由付け）
+- メモ: 設計の段階では自分がもう少しループに入るという返信（x-in-the-loop-design-direct）もあり、全面委任ではなく段階に応じた関与の調整がうかがえる
+
 ### 2026-09-01: pstack ガイド Part 1 を X 長文で公開（検証は基幹インフラ、Grok Bot の gardener）
 
 - 要約: X 長文記事「The Complete Guide to pstack, Part 1 – Verification is all you need」の全文を、第三者アーカイブ経由で精読した。pstack を「月に2,000件の PR を本番へ送る」ための自分のスキル集と位置づけ、検証スキルを「基幹インフラ（critical infrastructure）」と呼ぶ。Grok Bot には約2か月前から関わり、自らをその gardener and maintainer と称し、チームが1日に数百件の PR を land するコードベースの品質維持を担うと述べる。設計思想として、Feature Map を「materialized memory（具体化された記憶）」とし、コードベースこそが究極の記憶だという考え方、ボットは作業者ではなく cloud agent を spawn する coordinator として扱う運用（ボット自身の文脈ウィンドウを汚さないため）を明示している。
@@ -287,6 +307,16 @@
 - 主張の状態: 新規
 - 設計思想（ガイド全10章の精読による裏付け）: 付随するガイド文書（cursor/plugins の pstack/docs/guide/、全10章＋索引）を精読した。設計の中核は次のとおり。(1) /poteto-mode は目標と完了条件を受けて23種のプレイブックへ振り分けるルーターで、手順の列挙ではなく目標と「pass/fail できる完了条件」を渡すのが使い方。(2) 24件の原則スキルが判断の語彙になり、原則名の一言で作業を操舵する。(3) 検証が中心で、「コンパイルできた」は証拠ではない（原則 Prove It Works）。数値は /benchmark-checklist の7問で吟味し（原則 Explain the Number）、プロジェクトには検証スキルと形式的検証スキル（順序問題には TLA+ が既定）を生成して基盤として維持する。「失敗するのを見たことのない検査は何も証明しない」。(4) 夜間の自律実行は信頼を先に稼ぐことが前提で、完了条件・作業分離（worktree／cloud）・決定ログが契約になり、朝の監査では別モデル系統のレビュアーが記録を読む。coordinator はコードを書かず、変更の判定者は作成者と分ける。(5) 同じ失敗の是正は /correct で「アーキテクチャで不可能にする→型・lint・CI で止める→テスト→文書・ルール」の順に環境側へ埋め込み、人間のレビューはその一覧に入らない。
 - メモ: 投稿日は status ID から復元した 2026-09-01（JST）。Part 2 の status ID（2097732320606507506、2026-09-10 JST）も判明しているが、全文は未取得。2,000 件という表記は oq-001（数字の使い分け）の実例になる。ガイド文書の内容は Part 1／Part 2 の投稿と対になる本人の著述として、この項目に集約した。
+
+### 2026-09-01: ガイド公開日の返信群で運用の実像を詳述（返信は本人が行い、計画は恒久保存しない）
+
+- 要約: ガイド Part 1 の公開（別項）と同日の返信群で、運用の実像が具体化した。返信はすべて本人が行い、bot は通知のみだという。コーディングの大半は bot が spawn する Cursor cloud agent で行い、bot はオーケストレーション専任で、その文脈ウィンドウを清潔に保つ。feature map は /maintain-verification-skill による自動化と、PR に伴って agent が更新することで鮮度を保つ。計画については、大きく長期・段階的に着手するものだけ docs/plan にコミットし、恒久保存は陳腐化して文脈を汚すため否定的だとした。計画とブレインストーミングは、詳細な事前仕様ではなくコードスケッチによるプロトタイプで進める。保守できるならモノレポを支持する。コントリビューショングラフは自分たちのモノレポの通算図で、自分より多い2人は創業者と初期からの founding engineer だと説明した。製品面では、Microsoft プラグイン3件と Google／Slack プラグインの出荷、Linux 版への AppImage／rpm の追加が案内された。
+- 原文引用: なし（ブラウザ報告が要旨中心のため未取得）
+- 情報源: x-replies-are-mine-direct、x-bots-orchestrate-direct、x-one-coordinator-many-agents-direct、x-cloud-agents-clean-context-direct、x-feature-map-automation-direct、x-maintain-verification-skill-direct、x-plan-storage-stance-direct、x-prototype-planning-direct、x-monorepo-support-direct、x-contribution-graph-monorepo-direct、x-contributors-chart-direct、x-google-slack-plugins-shipped-direct、x-ms-plugins-announce-direct ほか同日の投稿・返信群
+- 出所の確かさ: 高（本人の投稿・返信を直接確認）
+- 内容の裏付け: プラグイン各ページの実在はリンク先で確認した。運用と方法論は本人の表明（意見・自己申告）で、第三者の測定はない
+- 主張の状態: 再確認（coordinator 体制、検証スキルの鮮度維持）／新規（計画の保存方針、プロトタイプ先行の計画法）
+- メモ: 「返信はすべて本人が行う」という表明は、彼女の X 上の大量の返信が自動化されていないという自己申告として記録する（検証不能、本人申告のみ）
 
 ### 2026-09-02: Dr Eggbot v0.2.0 と tinkabot の公開（作る bot と、直し続ける仕組み）
 
