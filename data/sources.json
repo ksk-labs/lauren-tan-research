@@ -6300,6 +6300,60 @@
       "grade": 1,
       "note": "2026-06-11 15:34 JST の引用投稿をブラウザで直接確認した。@sebastienlorber の「100k行の PR を書かなければ本物の開発者ではない」という趣旨の投稿を引用し、「phew im still a real developer」と述べて、@anysphere/ui のプリミティブとコンポーネントを StyleX へ移行する PR（見出し「ui: migrate all @anysphere/ui primitives & components to StyleX #125416」、Merged 表示、450 commits、Files changed 2077）のスクリーンショットを添えた。数値は PR 画面の表示に基づくが、裏付けは本人の投稿のみで、対象は非公開とみられるため外部からは検証できない。画像の細部の文字までは読み取れていない。6月24日の「UI ライブラリを移行済み」という表明（x-ui-library-migration-jun24-direct、移行先は未特定）の移行先が StyleX である可能性を示すが、同一の移行かどうかは断定しない。",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-noodle-loops-jun10-direct",
+      "title": "X投稿（副業プロジェクト Noodle の回顧と「良いループ」の難しさ）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2064378717955400077",
+      "grade": 1,
+      "note": "2026-06-10 01:06 JST の本人投稿をブラウザで直接確認した。Meta を辞めた後の自作の副業プロジェクト Noodle は時代に先んじていたと振り返り、「良いループを作るのは難しいが、難しくあるべきではない」と述べた。意見・回顧の表明。リンク先は本人のプロジェクトページ（poteto.github.io/noodle、「Skills that run themselves | Noodle」。スキルを用いてエージェントを編成するツール）で、Noodle の存在自体はこの一次資料で確認できる。「ループ」観は2026-06-25 のエッセイ「Loops You Can Trust」に具体化していく。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-fable-commits-help-jun10-direct",
+      "title": "X投稿（自分のコミットには Fable の助けが大きかったという利用表明）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2064491565146624392",
+      "grade": 1,
+      "note": "2026-06-10 08:35 JST の返信をブラウザで直接確認した。@kieranklaassen の問いかけへの返信で、「yeah, lots of help from Fable for my commits」と述べた。Fable の利用実態の表明であり、裏付けは本人申告のみ。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-faster-compilation-jun10-direct",
+      "title": "X投稿（コンパイルの高速化が消費者の利益だという肯定）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2064511585432039506",
+      "grade": 1,
+      "note": "2026-06-10 09:54 JST の返信をブラウザで直接確認した。@gosukiwi の「私たち消費者の利益は何か。コンパイルが速くなることか」という問いへの「yup」という一語の返信。質問文の命題を肯定する形のため、第84チャンクの前例により実質的に数える。高速化の実測値は示されていない。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-oxc-support-jun10-direct",
+      "title": "X投稿（@boshen_c が Oxc へ対応を追加中だという表明）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2064520109700620706",
+      "grade": 1,
+      "note": "2026-06-10 10:28 JST の返信をブラウザで直接確認した。@Plague_FPS の問いへの返信で、@boshen_c が Oxc へ「this」の対応を追加する作業をしていると述べた。「this」が指す対象はスレッドの文脈に依存し特定しきれない。他者の作業についての表明で、外部検証はしていない。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-oxc-swc-support-jun10-direct",
+      "title": "X投稿（@magic_akari が swc 対応に取り組んでいるという表明）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2064521588008202416",
+      "grade": 1,
+      "note": "2026-06-10 10:34 JST の返信をブラウザで直接確認した。Oxc に関するスレッドで、@magic_akari が swc 対応に取り組んでいると述べた。他者の作業についての表明で、外部検証はしていない。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-fable-compiler-issues-jun10-direct",
+      "title": "X投稿（Fable を使ったコンパイラの issues と PR の精査）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2064527293096280269",
+      "grade": 1,
+      "note": "2026-06-10 10:57 JST の自己返信をブラウザで直接確認した。Fable を使いながら、TS と Rust 両方のコンパイラの未解決の issues と PR をすべて見て、さらに修正を landed できるか試している最中だという作業の表明。実績の数値の主張は含まない。同スレッドで「fable fast mode when」と高速モードへの希望も添えている（台帳のみ）。",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
