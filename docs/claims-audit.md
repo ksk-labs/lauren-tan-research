@@ -1,5 +1,16 @@
 # 主張の監査：ローレン・タン調査
 
+## 2026-10-31 追記17（X 遡行調査 第13チャンクa：2026年8月29〜28日分を統合。詳細164件・実質的37件・純粋なリポスト19件。台帳は累計2,009件・実質的348件、情報源は累計389件、時系列は111項目）
+
+- 本人申告のみ（運用の実態）: 「agentic review があり、大半の PR は自動でレビュー・承認される。重要な領域は人間がレビューする」（2026-08-29、x-agentic-review-direct）と、「ガードレールを積み上げれば agent が既定で正しく振る舞い、PR はほぼ自動マージできる」（2026-08-28、x-still-read-the-code-direct）は、チーム内部の運用の自己申告で、外部から検証する手段はない。出力の規模の主張（PR の多さ）と合わせて、自己申告の系列に置く。
+- 主張の再確認: 是正の仕組み化がこの2日間でも繰り返し現れた。agent に全コミットを走査させて匂いと近道を lint ルール化する（x-still-read-the-code-direct、x-swarm-refactoring-direct）、検証スキルの生成と毎日の鮮度維持（x-create-verification-reminder-direct、x-maintain-skill-regularly-direct）。反復による熟達の主張（同じものを何度も作る、harness を千回作る。x-repetition-builds-expertise-direct、x-harness-thousand-times-direct）は、2026-08-26の投稿と同系統で再確認に当たる。
+- 既存記録との照合（裏付けの強化）: 8月28日のコメント禁止の返信は、ユーザー提供の写し（x-comments-ban-user-copy）で既に記録済みだったものと同一投稿であることを、今回の直接確認（x-no-comments-skill-direct、status ID と表示時刻が一致）で確認した。主張の分類は変わらないが、出所が「ユーザーの写し」から「本人の投稿の直接確認」に格上げされた。
+- 新規（意見・経歴の表明）: ownership の重要性と「meat proxy」への警告（x-ownership-mindset-direct）、インターン・見習いへの投資は文化の問題だという見解（x-internships-culture-direct）、移転可能な技能の列挙（x-transferable-skills-direct）など、キャリア AMA（x-career-ama-offer-direct）への返信群で教育・キャリア観がまとまって表明された。意見の表明として記録し、事実主張とは分ける。経歴面では、Cursor 入社前に orchestrator の試作を6回書き直したという自己申告（x-noodle-six-rewrites-direct）があり、対象リポジトリ noodle の実在自体はリンク先で確認した（書き直し回数は自己申告のみ）。
+- 製品・成果物の実在（リンク先で確認）: Dr Eggbot（完全な URL で確認。投稿記載の短縮 URL は現在開けない）、検証スキルの実例リポジトリ verification-skill-example、/Make Bot UI のスキルファイル、Android アプリの事前登録ページ、botvillage の島の発表。いずれも「存在する」ことの確認であり、品質や利用実態の裏付けではない。
+- 留保: botvillage の作成プロンプト（2026-08-28のスレッド返信）は指示文の形を含むため、プロジェクトの安全な扱いの方針により主題のみを記録し、逐語引用・要約は行っていない。個別に作って配る bot のカード群（foreman、koala、loom 等）は実在を確認したが、各 bot の中身までは検証していない。この2日間の時刻は、個別ページ表示で照合したものとスノーフレーク復号（±1分）を含む。
+- 集計の差異（記録）: ブラウザ報告の集計では8月28日の実質的は24件とされたが、★印の列挙は23件だった。列挙を正として統合した（第8チャンクと同じ扱い）。また初回試行（ID 未取得で統合不可）では8月29日の詳細は96件だったが、再実行では98件が列挙された。走査ごとの集合差の範囲として記録する。情報源 ID の衝突も1件あった（/setup-pstack 関係の既存 ID が2026-09-26の別投稿に使われていたため、この投稿側は x-setup-pstack-guide-card-direct として分けた。新規登録は37件）。
+
+
 作成日: 2026-10-29（材料は `docs/timeline.md` と `data/sources.json`。この監査では新規の裏付け取得は行っていない。材料が増えたら再分類する）
 
 ## 目的
