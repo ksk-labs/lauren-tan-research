@@ -6066,6 +6066,42 @@
       "grade": 1,
       "note": "X 遡行調査の第61チャンクで直接確認した。今週登場した多数のモデルが Cursor で使えること、pstack の /arena で fable、sol、grok 4.5 を横断して最も難しいタスクに取り組めることを紹介した。自己返信で pstack のマーケットプレイス掲載とプラグイン本体へのリンクを付け、@dagostpro への返信で /arena を「いつも使っている」と述べた。",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-pstack-grok45-update-direct",
+      "title": "pstack を Grok 4.5 対応に更新する告知投稿（2026-07-09）",
+      "type": "X投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2074969878277333216",
+      "grade": 1,
+      "note": "X 遡行調査の第62チャンクで直接確認した。pstack を Grok 4.5 対応に更新したと告知し、cursor/plugins の Pull Request #142 へのリンクを付けた（カード表示からの記録であり、t.co の遷移先への直接遷移確認はしていない）。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-grok45-fast-cheap-quote-direct",
+      "title": "Grok 4.5 を評価する引用投稿（2026-07-09）",
+      "type": "X引用投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2074962481605472263",
+      "grade": 1,
+      "note": "X 遡行調査の第62チャンクで直接確認した。@ArtificialAnlys の Grok 4.5 評価投稿（GDPval-AA v2 で4位、Elo 1543 等）を引用し、Grok 4.5 を「速く、安く、良い。これからもっと出てくる最初のもの」と評した。順位や数値は引用元の評価であり彼女自身の測定ではない。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-setup-pstack-own-models-jul09-direct",
+      "title": "/setup-pstack で選んだモデルは上書きされないという返信（2026-07-09）",
+      "type": "X返信（直接確認）",
+      "url": "https://x.com/poteto/status/2075049397554127234",
+      "grade": 1,
+      "note": "X 遡行調査の第62チャンクで直接確認した。@stanzilla への返信。/setup-pstack を自分のモデルで実行すればその選択は変更されず、EU で Grok 4.5 が利用可能になったら再実行できると説明した。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-pstack-easier-soon-direct",
+      "title": "pstack の更新と使いやすさに関する返信2件（2026-07-09）",
+      "type": "X返信（直接確認）",
+      "url": "https://x.com/poteto/status/2075032880150085709",
+      "grade": 1,
+      "note": "X 遡行調査の第62チャンクで直接確認した。@jessethanley への返信2件。「自動で更新されるはず」「もうすぐ、これを楽にするものが出る」。返信先の投稿内容は未確認のため、対象が何かは特定できない。",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
