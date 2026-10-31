@@ -4509,6 +4509,168 @@
       "grade": 1,
       "note": "本人の投稿を個別ページで直接確認。運用方針の表明",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-refactoring-depgraph-direct",
+      "title": "X 返信（2026-08-20 07:23 JST）: 最も効果的な戦略はリファクタリング",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2090203111243817108",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。方法論の表明",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-start-with-intervene-post-direct",
+      "title": "X 返信（2026-08-20 07:08 JST）: 「i would start with this:」と8月17日投稿を引用",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2090199328816332868",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。引用先の全文は8月17日分の走査で取得する",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-webhook-support-coming-direct",
+      "title": "X 返信（2026-08-20 06:43 JST）: webhook 対応の予告",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2090192869336514669",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。製品情報の自己申告",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-pstack-inert-feature-direct",
+      "title": "X 返信（2026-08-20 05:57 JST）: pstack には以前からあったが不活性だった",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2090181297041993730",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。製品情報の自己申告",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-plugins-just-different-name-direct",
+      "title": "X 返信（2026-08-20 05:56 JST）: 「just a different name」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2090181172932526204",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。リンクの最終 URL は未確定",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-best-review-enforced-direct",
+      "title": "X 返信（2026-08-20 05:56 JST）: 最良のレビューはコードベースと lint で強制されるもの",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2090181049754206370",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。方法論の表明",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-plan-through-prototyping-direct",
+      "title": "X 返信（2026-08-20 05:54 JST）: 計画はプロトタイピングで行う",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2090180519766192437",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。カードで1件のリンク先を確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-let-worktrees-go-direct",
+      "title": "X 引用投稿（2026-08-20 04:58 JST）: 「cloud agents are the future」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2090166484219953463",
+      "grade": 1,
+      "note": "本人の引用投稿を個別ページで直接確認。@rohan__sanjay の投稿を引用",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-observe-constraints-loop-direct",
+      "title": "X 返信（2026-08-20 04:15 JST）: 観察・制約・ループ改善への執着",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2090155775205441752",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。方法論の表明",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-encode-feedback-redundant-direct",
+      "title": "X 返信（2026-08-20 04:11 JST）: フィードバックを制約に符号化して自分を不要にする",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2090154675756847217",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。方法論の表明",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-focusing-grok-bot-direct",
+      "title": "X 返信（2026-08-20 04:00 JST）: 現在は Grok @Bot に注力中",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2090152055122038925",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。製品情報の自己申告",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-factory-is-product-direct",
+      "title": "X 返信（2026-08-20 03:46 JST）: 「the factory is the product」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2090148474079818214",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。主張の表明",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-room-for-power-users-direct",
+      "title": "X 返信（2026-08-20 03:45 JST）: パワーユーザーに余地を、IC 主導であるべき",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2090148228633399570",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。方法論の表明",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-design-system-figma-direct",
+      "title": "X 返信（2026-08-20 03:43 JST）: デザインシステムと Figma モック",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2090147655876042880",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。方法論の表明",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-read-merged-fix-factory-2174-direct",
+      "title": "X 返信（2026-08-20 03:41 JST）: マージ後に読み factory を直す、2,174件の PR の統計",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2090147276434112518",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。統計は自己申告",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-you-can-just-ship-3593-direct",
+      "title": "X 返信（2026-08-20 03:21 JST）: 「you can just ship things」と 3,593 commits のグラフ",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2090142209979171132",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。画像は見えた範囲のみ",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-1000prs-autopilot-direct",
+      "title": "X 引用投稿（2026-08-20 03:20 JST）: 先月1,000件の PR と Full Autopilot の運用像",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2090141955695198633",
+      "grade": 1,
+      "note": "本人の引用投稿を個別ページで直接確認（要旨）。@cursor_ai の投稿を引用",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-review-commits-after-merge-direct",
+      "title": "X 返信（2026-08-20 00:57 JST）: マージ後にコミットをレビューする",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2090105948430020818",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。方法論の表明",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
