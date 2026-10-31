@@ -2007,3 +2007,118 @@
 {"id": "2093023536558555531", "date": "2026-08-28", "kind": "reply", "substantive": false, "source_id": null, "gist": "自己返信（スレッド）。botvillage の作成プロンプト（長文）。内容は主題のみ記録する", "links": null, "link_note": "個別ページの内容が指示文の形を含むため、逐語引用・要約は行わず主題のみ記録した（プロジェクトの安全な扱いの方針による）。文中リンクは webhook URL の表示が省略されており全形は未確認"}
 {"id": "2093023533123400135", "date": "2026-08-28", "kind": "reply", "substantive": true, "source_id": "x-make-bot-ui-skill-direct", "gist": "自己返信。pstack に新スキル /Make Bot UI を作ったと発表。bot が bot と対話できるカスタム UI を作れるよう教えるスキルで、受信箱をめくるような UI から bot へ指示を返す例を挙げる", "links": [], "link_note": "アプリ内ディープリンク grokbot://app/v1/plugin/add?id=9717366 が示された（pstack プラグインの追加リンク）"}
 {"id": "2093023531642863686", "date": "2026-08-28", "kind": "post", "substantive": true, "source_id": "x-botvillage-island-direct", "gist": "投稿。自分の bot たちが働く様子を可視化する島を作ったと発表し、作成プロンプトはスレッド内にあるとする（動画付き）", "links": [], "link_note": "45秒動画の内容はサムネイル以上に確認していない"}
+{"id": "2092909550475321834", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「how special are we talking」", "links": null}
+{"id": "2092906831643640274", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「legends r true」", "links": null}
+{"id": "2092906574507544634", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「oops fixing」", "links": null}
+{"id": "2092901245824671801", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「it's a bit embarrassing tbh」", "links": null}
+{"id": "2092900529668284665", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「no」", "links": null}
+{"id": "2092896278128803865", "date": "2026-08-27", "kind": "reply", "substantive": true, "source_id": "x-agent-era-learning-direct", "gist": "返信。エージェント時代は生産性が求められ仕事で学ぶ時間が失われた（自分はそうやってコードを学んだ）。助言として side projects で深く理解し、興味のあるソフトを再現すること、エージェントを使う場合も hello world（例：コンパイラ）から段階的に進めること", "links": []}
+{"id": "2092895460822261950", "date": "2026-08-27", "kind": "reply", "substantive": true, "source_id": "x-mastery-steer-code-direct", "gist": "返信。熟達はエージェント運用に役立つ（料理の喩え：上手い人ほどロボットの作業の問題点に気づける）。「code is not going away, it's just the typing that is solved」、うまく操縦するにはコードを知る必要がある", "links": []}
+{"id": "2092890750786973852", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「are you looking at your grok usage or grok bot usage?」", "links": null}
+{"id": "2092890603449467064", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「noted!」", "links": null}
+{"id": "2092890233499246972", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「is this a trick question?」", "links": null}
+{"id": "2092889719730470961", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「im working on it!」", "links": null}
+{"id": "2092887164413702239", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「possible」", "links": null}
+{"id": "2092887013515223211", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「yes yes」", "links": null}
+{"id": "2092886958632788235", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「we are working on it」", "links": null}
+{"id": "2092886915590783232", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「first is cooking, windows you have to setup yourself」。カードは Cursor の Team Pools ドキュメント", "links": ["https://cursor.com/docs/cloud-agent/self-hosted/pool"], "link_note": "カードの遷移先は同一カードを持つ別の返信（status 2092754471139053580）で確認した"}
+{"id": "2092886114944307539", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「猫宁」", "links": null}
+{"id": "2092885135071027209", "date": "2026-08-27", "kind": "reply", "substantive": true, "source_id": "x-bot-free-trial-life-direct", "gist": "返信。「we have a free trial! @bot is good for a lot of things, i find it helps to think of it as cursor for work/life. anything that you do on a computer that is tedious can be automated」", "links": []}
+{"id": "2092884662838550803", "date": "2026-08-27", "kind": "reply", "substantive": true, "source_id": "x-grok-cursor-ultra-usage-direct", "gist": "返信。「you do get very generous usage out of grok in the cursor ultra plan! other models are a little bit more expensive but included」", "links": []}
+{"id": "2092884428381212896", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「thank you!! let me know what you think」", "links": null}
+{"id": "2092884325419430366", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「dm me」", "links": null}
+{"id": "2092884264581013952", "date": "2026-08-27", "kind": "reply", "substantive": true, "source_id": "x-15b-tokens-per-day-direct", "gist": "返信。「haha not a day, a month! i probably average about 15b tokens / day」。1000PR は月単位との訂正と、トークンは1日平均約15Bという自己申告。カードは本人の Cursor プロフィール", "links": ["https://cursor.com/@lauren"], "link_note": "カード先のプロフィール表示は閲覧時点（2026-10-31）のもので、8月27日時点のものではない"}
+{"id": "2092882059794808955", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「looking into this」", "links": null}
+{"id": "2092867945928290455", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「grok bot mentioned」", "links": null}
+{"id": "2092867743313965479", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「hmm that should work, what version do you have installed?」", "links": null}
+{"id": "2092867576720400481", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「it just works without you needing to worry about it」", "links": null}
+{"id": "2092866268538020264", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "返信＋引用。本人の文章なし（メンションと @leerob の返信の引用のみ。引用内容は Cloudflare を使用し、新規IPの位置情報反映には3〜4週間かかる旨）", "links": []}
+{"id": "2092864291355721951", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「these are equal!」", "links": null}
+{"id": "2092864247139320236", "date": "2026-08-27", "kind": "reply", "substantive": true, "source_id": "x-pool-higher-of-two-direct", "gist": "返信。「we use the higher of the two pools between plans so we would use the Pro+ here」。Cursor Pro+ と X Premium+ の併用時は上限は合算でなく高い方のプールを使う", "links": []}
+{"id": "2092860105020891325", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「can you send me a conversation id? right click the sidebar」", "links": null}
+{"id": "2092859942076370956", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「can you right click the sidebar and copy the conversation id for this bot?」", "links": null}
+{"id": "2092859759296913703", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「hmm dm me」", "links": null}
+{"id": "2092856828573134852", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「lol someone's forked it i think. it works better in cursor!」。カードは pstack の Copilot 移植フォーク", "links": ["https://github.com/doublexmax/pstack-copilot"]}
+{"id": "2092856295309365563", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「naur way」", "links": null}
+{"id": "2092856117424701725", "date": "2026-08-27", "kind": "reply", "substantive": true, "source_id": "x-hiring-loss-direct", "gist": "返信。「it was their loss! we are hiring though:)」（採用言及）", "links": []}
+{"id": "2092852837764239460", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「what the helly」", "links": null}
+{"id": "2092852775231336956", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「how did it go?」", "links": null}
+{"id": "2092852684751781905", "date": "2026-08-27", "kind": "reply", "substantive": true, "source_id": "x-big-projects-cursor-direct", "gist": "返信。「for my really big projects i use cursor, i find it easier to manage a lot of subagents (like hundreds) that way. in @bot i tend to do smaller - medium tasks!」", "links": []}
+{"id": "2092852487716065681", "date": "2026-08-27", "kind": "reply", "substantive": true, "source_id": "x-pocock-pstack-complementary-direct", "gist": "返信。Matt Pocock の skills と pstack は補完関係。前者は理解構築と思考の明確化に強く、pstack はコード指向で、大きな事前計画よりスケッチとプロトタイピングで計画する。両方使える", "links": []}
+{"id": "2092851882503131352", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「p good u」", "links": null}
+{"id": "2092851243555422229", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "コマンド文字列を含む返信（本文テキストとして記録した）", "links": null, "link_note": "本文中のコマンド文字列は記録のみで、実行はしていない"}
+{"id": "2092850569564270826", "date": "2026-08-27", "kind": "reply", "substantive": true, "source_id": "x-lauren-mode-installed-direct", "gist": "返信。「i have it installed in the repo (it's called /lauren-mode internally) so i just say something like \"get a cloud agent to use /lauren-mode to do <xyz>\"」", "links": []}
+{"id": "2092806917894906251", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「it's poteto mode engineering」", "links": null}
+{"id": "2092805867137847807", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「👀」", "links": null}
+{"id": "2092778899361178108", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「we will never know」", "links": null}
+{"id": "2092777807885873165", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「can you try updating your bots' computer?」", "links": null, "link_note": "アプリ内ディープリンク grokbot://app/v1/settings?id=update-computer の文字列が含まれていた"}
+{"id": "2092768887599481007", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「would be so fun!」", "links": null}
+{"id": "2092754471139053580", "date": "2026-08-27", "kind": "reply", "substantive": true, "source_id": "x-cloud-agents-own-machines-aug27-direct", "gist": "返信。「it takes a bit of setup, but you can run cloud agents on your own machines」。カードは Cursor の Team Pools ドキュメント", "links": ["https://cursor.com/docs/cloud-agent/self-hosted/pool"]}
+{"id": "2092754191026655620", "date": "2026-08-27", "kind": "reply", "substantive": true, "source_id": "x-unifying-plans-direct", "gist": "返信。「yeah we're working on unifying! i would pick whichever gives you the most options you'd actually use」（SuperGrok／Cursor プランの統合について）", "links": []}
+{"id": "2092753998923358314", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「cc @lingxi @7cezmusic」（言語追加スレッド文脈の可能性あり）", "links": null}
+{"id": "2092745706264256717", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「install @bot or @cursor_ai」", "links": null}
+{"id": "2092730737678303660", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「welcome!!」", "links": null}
+{"id": "2092730506597306501", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「will dm you! thanks Rhys!」", "links": null}
+{"id": "2092727605715968429", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「no worries」", "links": null}
+{"id": "2092726760525988257", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「you should already be able to do this! just ask your bot to spin up cloud agents」", "links": null}
+{"id": "2092724390412812653", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「correct」", "links": null}
+{"id": "2092724343117947196", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「tell your bot to make other bots!」", "links": null}
+{"id": "2092722936692297797", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「you can get your bot to create cloud agents that can use any model!」", "links": null}
+{"id": "2092721429561426106", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「already added」（言語追加文脈の可能性あり）", "links": null}
+{"id": "2092721105673052655", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「will add!」（言語追加スレッドで Dutch & Afrikaans への返信）", "links": null}
+{"id": "2092720305118814614", "date": "2026-08-27", "kind": "reply", "substantive": true, "source_id": "x-webhooks-exist-direct", "gist": "返信。「noted, we already have webhooks! ask your bot」（webhooks 機能の存在）", "links": []}
+{"id": "2092720111748829665", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「yes will add!」（言語追加スレッドで Hebrew 追加希望への返信）", "links": null}
+{"id": "2092716593268801926", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「work in progress!」（Android アプリについて）", "links": null}
+{"id": "2092716530727596325", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「mogged」", "links": null}
+{"id": "2092714420296433935", "date": "2026-08-27", "kind": "post", "substantive": true, "source_id": "x-bot-smoothest-app-direct", "gist": "投稿。Grok @Bot は最も滑らかなエージェント用デスクトップ／モバイルアプリで CPU・メモリ効率が高く常に滑らか、チームは極めて速く動き1日あたり数百の PR をランドしている、と述べる", "links": []}
+{"id": "2092705795964305533", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「you know what to do」", "links": null}
+{"id": "2092705402555445605", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「will add!」（言語追加スレッドでギリシャ語への返信）", "links": null}
+{"id": "2092705372943614286", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「it’s there」（日本語は既にある旨）", "links": null}
+{"id": "2092703975548268569", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「we have webhook routines if that works for you?」", "links": null}
+{"id": "2092703840646885448", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「we already have it」（中国語について）", "links": null}
+{"id": "2092703747411726575", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「added to my list!」（ウクライナ語）", "links": null}
+{"id": "2092703657620082776", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「might sneak this one in」", "links": null}
+{"id": "2092703400240837059", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「will add that to my list!」（オランダ語）", "links": null}
+{"id": "2092703310633697286", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「do you have super grok?」", "links": null}
+{"id": "2092703236696453626", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「soon」（Android アプリ）", "links": null}
+{"id": "2092702828800414192", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「will fix!」", "links": null}
+{"id": "2092700749730140284", "date": "2026-08-27", "kind": "post", "substantive": true, "source_id": "x-five-languages-direct", "gist": "投稿。「5 new languages are coming to Grok @Bot in a future release! Arabic, Italian, Swedish, Russian, Turkish. also, if you chat with your bot in a right to left language, it should be much less broken now. lmk what we should add next!」", "links": [], "link_note": "添付画像の内容は未確認"}
+{"id": "2092695464781185303", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「love it!」", "links": null}
+{"id": "2092693969008460283", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「if you look closely it's a potato」（画像のみの投稿への自己コメント的返信）", "links": null}
+{"id": "2092693902281359871", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「cool username」", "links": null}
+{"id": "2092692070674923811", "date": "2026-08-27", "kind": "reply", "substantive": true, "source_id": "x-usage-tip-self-link-direct", "gist": "返信。「try this!」と自身の8月23日投稿（使用量管理の tip）へのリンクを提示し、不調な会話があれば ID を送るよう案内する文言を含む（投稿内容の記録であり、送信はしていない）", "links": ["https://x.com/poteto/status/2091368467060662497"], "link_note": "リンク先の8月23日投稿は内容を確認済み（使用量管理の tip：頻繁すぎる定期ルーチンを避ける等）"}
+{"id": "2092684779762385182", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「welcome back!」", "links": null}
+{"id": "2092680628215108000", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "本文テキストは実質なし。カードは pstack ガイド（cursor/plugins）", "links": ["https://github.com/cursor/plugins/blob/main/pstack/docs/guide/README.md"], "link_note": "検索表示では返信先が @rudraxx13、個別ページのタイトル表示では @decodewithrudra と表記が揺れた"}
+{"id": "2092680549605466497", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「when we feel like it (soon)」", "links": null}
+{"id": "2092680139859697719", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「just use cursor!」", "links": null}
+{"id": "2092679892987166981", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「i see you have good taste」", "links": null}
+{"id": "2092679416556196330", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「i am working on it!」", "links": null}
+{"id": "2092679266081345947", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「b」", "links": null}
+{"id": "2092679161345400887", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「hi yes」", "links": null}
+{"id": "2092676864980742637", "date": "2026-08-27", "kind": "post", "substantive": false, "source_id": null, "gist": "投稿（画像のみ）。本文テキストなし。画像はアニメ風の少女が「RESET」と書かれた扉／ボタンに手を伸ばすもの（使用量リセットが文脈）", "links": [], "link_note": "画像内の文字の完全な読み取りではない"}
+{"id": "2092674584340488487", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「thank u!!:goat-huuuge:」", "links": null}
+{"id": "2092673028648030704", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「banger」", "links": null}
+{"id": "2092672855221965054", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「check this guide out」。カードは pstack ガイド（cursor/plugins）", "links": ["https://github.com/cursor/plugins/blob/main/pstack/docs/guide/README.md"]}
+{"id": "2092666279102710024", "date": "2026-08-27", "kind": "post", "substantive": true, "source_id": "x-try-bot-reset-quote-direct", "gist": "引用投稿。「try grok @bot! and enjoy the reset」。@bot の同日投稿（全 SuperGrok・Cursor Pro 購読者が Grok Bot を利用可能に、全ユーザーの週間使用量上限をリセット）を引用", "links": []}
+{"id": "2092660371840798800", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「depends on your goals」", "links": null}
+{"id": "2092660195352818098", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「only for real questions」", "links": null}
+{"id": "2092660113278738518", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「but why」", "links": null}
+{"id": "2092651424383746289", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「what’s the story behind it」", "links": null}
+{"id": "2092651239301595360", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「🫪」", "links": null}
+{"id": "2092650858723131849", "date": "2026-08-27", "kind": "reply", "substantive": true, "source_id": "x-verify-infra-tla-direct", "gist": "返信。「hmm it all hinges on how well the agent can verify its own work. maybe you need to look into TLA+ or something because yeah infra work is harder to verify」", "links": []}
+{"id": "2092650419218751914", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「yes」", "links": null}
+{"id": "2092650354853003749", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「it’s cooking」", "links": null}
+{"id": "2092650093484949540", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「ヤッホー」", "links": null}
+{"id": "2092649851884585041", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「thank you!!」", "links": null}
+{"id": "2092649772528414863", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「you’re describing pstack」", "links": null}
+{"id": "2092649651849904464", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「/poteto-mode」", "links": null}
+{"id": "2092649539757044178", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「stay tuned」", "links": null}
+{"id": "2092649466667073888", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「@grok is this true」", "links": null}
+{"id": "2092649167143502110", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「you should try the real thing」", "links": null}
+{"id": "2092649095269957895", "date": "2026-08-27", "kind": "reply", "substantive": true, "source_id": "x-cursor-team-pr-not-prd-direct", "gist": "返信。「pretty loose i would say. people just do things and we don’t have long planning sessions open a PR not a PRD」（Cursor チームの運用方針。文脈はチーム構造への質問）", "links": []}
+{"id": "2092648796224475243", "date": "2026-08-27", "kind": "reply", "substantive": true, "source_id": "x-learn-with-agent-direct", "gist": "返信。「don’t think there’s a shortcut really but i would start with asking your agent to explain things at a level you can understand and with one new concept at a time that is slightly harder than what you already know」", "links": []}
+{"id": "2092647873456619861", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「wdym by cursor model allowances」", "links": null}
+{"id": "2092647296383303888", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「make lots of bots」", "links": null}
+{"id": "2092647200308564389", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「spin*」", "links": null}
+{"id": "2092646343986880904", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「if you wanna use pstack just dm me and ill hook you up with the real deal」", "links": null}
+{"id": "2092645953279050218", "date": "2026-08-27", "kind": "reply", "substantive": false, "source_id": null, "gist": "「lmaooo」", "links": null}
