@@ -237,6 +237,16 @@
 - 主張の状態: 新規
 - メモ: 作成日時は 2026-07-30T20:07:47Z で、JST では 2026-07-31。pstack の検証スキル群（/create-verification-skill 等）に対応する公開実例とみられるが、対応関係は README では明言されていない。
 
+### 2026-08-09: Cursor ワークショップの告知と、「前提条件」としての organic architecture
+
+- 要約: Colin Matthews と共に、Cursor を使って @cursor_ai を作る方法を扱うワークショップ（Maven）を翌週水曜日に開くと告知した（この教材が8月15日に動画として公開された）。同日、他者のアプローチへの懸念に対して、自身の2026年7月19日の「organic architecture」論（良いコードベースには常に強い基盤と制約があったという主張）を「前提条件だ」と位置づける返信もしている。
+- 原文引用: "yea this is a prerequisite"
+- 情報源: x-workshop-announcement-direct、x-prerequisite-organic-arch-direct
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで直接確認）
+- 内容の裏付け: なし（告知と方法論の表明）
+- 主張の状態: 新規
+- メモ: この日は投稿が3件のみだった。
+
 ### 2026-08-10: pstack の公開と、レビュー運用（Benny と bugbot.md）
 
 - 要約: pstack が cursor/plugins リポジトリで公開され、ガイドもできたことを案内した。レビューについては、エージェント型レビュアー「Benny Reviews Your PR」を Slack チャンネルに接続し、依頼に応じて PR をレビューする運用があり、担当者を付けて準備でき次第共有するという。一方で、良い bugbot.md があれば通常は bugbot で十分であり、bugbot.md からレビューに使うスキルを指し示せる、とも述べた。pstack は複数モデルとサブエージェントに依存するため使用量が大きい、という特性も説明している。
