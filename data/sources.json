@@ -5040,6 +5040,78 @@
       "grade": 1,
       "note": "本人の返信を個別ページで直接確認。方法論の表明",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-pstack-guide-start-direct",
+      "title": "X 返信（2026-08-16 16:44 JST）: pstack ガイドへの案内",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2088894733817200640",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。リンク先を確認済み",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-bot-sections-direct",
+      "title": "X 投稿（2026-08-16 07:01 JST）: bot をセクションで整理する機能",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2088748011384082940",
+      "grade": 1,
+      "note": "本人の投稿を個別ページで直接確認。画像の細部は未確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-already-have-this-direct",
+      "title": "X 返信（2026-08-16 06:45 JST）: 「we already have this, you might need to update」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2088744012111069284",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。製品情報",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-setup-pstack-budget-aug16-direct",
+      "title": "X 返信（2026-08-16 06:40 JST）: pstack のモデル設定と予算の助言",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2088742723113332825",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認（記録のみ）",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-ipad-support-cooking-direct",
+      "title": "X 返信（2026-08-16 06:15 JST）: iPad 対応は開発中",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2088736451303555428",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。製品情報の自己申告",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-feedback-bot-id-direct",
+      "title": "X 返信（2026-08-16 05:31 JST）: フィードバックには bot ID が付く",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2088725268185907539",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。運用情報",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-ask-cloud-agents-direct",
+      "title": "X 返信（2026-08-16 05:29 JST）: 「Ask it to make cloud agents!」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2088724792006648205",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-what-bugs-direct",
+      "title": "X 投稿（2026-08-16 05:04 JST）: 「What bugs have you seen in @bot?」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2088718464760553525",
+      "grade": 1,
+      "note": "本人の投稿を個別ページで直接確認",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
