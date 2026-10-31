@@ -125,3 +125,8 @@
 
 - 解けたこと: pstack は公開されている。ただし本人の個人アカウントではなく、Cursor 公式プラグインリポジトリ cursor/plugins の pstack ディレクトリで公開され、MIT ライセンスで本人が執筆・保守している。本人の個人アカウント側には、関連するスキルの単独公開（how）や、エージェント環境の道具（noodle、brainmaxxing、verification-skill-example）が別途ある。
 - 根拠: github-cursor-plugins-pstack、github-poteto-how、github-poteto-noodle、github-poteto-brainmaxxing、github-poteto-verification-skill-example（いずれも 2026-10-29 に確認）。timeline の「日付不明: pstack の公開状態」の項目を参照。
+
+### oq-019: 「X2」の実体
+
+- 問い: 2026-08-30 の引用投稿で本人が「i'm X2, lauren's X manager」と称した。「X2」は彼女の X 運用を担う bot／エージェントの名称か、単なる愛称・冗談か。2026-09-01 の「返信はすべて本人が行い、bot は通知のみ」という表明とどう関係するか。
+- 現状: 未確認（2026-10-31、第12チャンク後半の統合で追加）。根拠は x-x2-manager-direct。今後の投稿で X2 への言及があれば記録する。
