@@ -207,6 +207,36 @@
 - 主張の状態: 新規
 - メモ: 作成日時は 2026-04-14T19:37:58Z で、JST では 2026-04-15 にあたるため見出し日付は JST 基準とした。
 
+### 2026-05-27: Composer 2.5 は価値が高く、複雑なことには frontier モデルを使うという使い分け
+
+- 要約: @jleechan2015 への返信で、課金枠への懸念の文脈で、Composer 2.5 は違いを生みとても価値が高い、複雑なことには frontier モデルを使い、速度と効率のために Composer を使うのが両方の良いとこ取りだと述べた。
+- 原文引用: “composer 2.5 does make a difference, it’s very good value. you can still use all frontier models for more complex things while using composer for speed and efficiency”
+- 情報源: x-composer25-value-may27-direct（2026-05-27）
+- 出所の確かさ: 高（本人の X 投稿を直接確認）
+- 内容の裏付け: 本人申告のみ（モデル評価と使い分けの表明）
+- 主張の状態: 新規（費用対効果の軸でのモデル使い分け。後の難易度軸・役割軸の表明とは別個の軸として併記する）
+- メモ: 返信はいずれも5月26日の投稿へのもので、表示日は5月27日未明である。
+
+### 2026-05-27: brainmaxxing は置き換えではなく併用できるという位置づけ
+
+- 要約: @dimitriskourg への返信で、brainmaxxing のスキルについて「これは置き換えとして使われるのか」という問いに対し、置き換えではなく、うまく一緒に機能するはずだと述べた。
+- 原文引用: “not a replacement, i think they’d work well together”
+- 情報源: x-brainmaxxing-not-replacement-may27-direct（2026-05-27）
+- 出所の確かさ: 高（本人の X 投稿を直接確認）
+- 内容の裏付け: 本人申告のみ（自分の道具同士の位置づけの表明）
+- 主張の状態: 新規（brainmaxxing と pstack の併用関係の表明）
+- メモ: 「これ」が指す対象はスレッドの文脈（pstack）による解釈である。
+
+### 2026-05-27: brainmaxxing は長期メモリの vault であり、メインエージェントが異なるモデルのサブエージェントを spawn するという運用
+
+- 要約: @lukaivanovic、@vasuman への返信で、メモリストアについては別のプラグイン brainmaxxing（リポジトリに Obsidian 互換の vault を置いて長期メモリを保存するもの）があると答え、統括については、自分は1つのメインエージェントに異なるモデルのサブエージェントを spawn させており、それは Cursor が極めて得意なことだと述べた。
+- 原文引用: “i have one main agent which spawns subagents of different models”
+- 情報源: x-brainmaxxing-main-agent-may27-direct（2026-05-27）
+- 出所の確かさ: 高（本人の X 投稿を直接確認）
+- 内容の裏付け: 本人申告のみ（運用の表明。brainmaxxing の存在自体は公開リンク先で確認できる）
+- 主張の状態: 新規（coordinator 型運用の初期の明示。後の 2026-08-05 の coordinator ワークフローの表明に先立つ）
+- メモ: リンク先は brainmaxxing の公開リポジトリ（永続メモリとスキル改善の仕組み）。
+
 ### 2026-05-28: pstack はマルチモデルワークフローで、Opus が他のモデルを統括する管理者だという表明
 
 - 要約: 引用投稿で、pstack にマルチモデルワークフローを使わせたのはこのためだとし、Opus はエージェントの優れた管理者で、Cursor の中で他のすべてのモデルを統括させることができると述べた。

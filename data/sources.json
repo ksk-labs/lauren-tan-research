@@ -6516,6 +6516,33 @@
       "grade": 1,
       "note": "2026-05-28 15:24 JST の @JustJerry121、@stylexjs への返信をブラウザで直接確認した。生成された codemod が実行後も再利用可能かという問いに対し、使い捨てだが、大規模な PR なのでブランチの rebase と変更の再移行のために使っていると述べた。リンク・画像なし。裏付けは本人申告のみ（作業のやり方の表明）。同じ日の新原則「Build the Lever」の投稿が述べる codemod の文脈と地続きである。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-composer25-value-may27-direct",
+      "title": "X投稿（Composer 2.5 は価値が高く、複雑なことには frontier モデルを使うという表明）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2059300246648463645",
+      "grade": 1,
+      "note": "2026-05-27 00:46 JST の @jleechan2015 への返信をブラウザで直接確認した。課金枠（クォータ）への懸念に対する文脈で、Composer 2.5 は違いを生みとても価値が高い、複雑なことには frontier モデルをすべて使い、速度と効率のために Composer を使うのが両方の良いとこ取りだ、と述べた。リンク・画像なし。裏付けは本人申告のみ（モデル評価と使い分けの表明）。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-brainmaxxing-not-replacement-may27-direct",
+      "title": "X投稿（brainmaxxing は置き換えではなく併用できるという表明）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2059300443864621401",
+      "grade": 1,
+      "note": "2026-05-27 00:47 JST の @dimitriskourg への返信をブラウザで直接確認した。brainmaxxing のスキルをよく使っているという相手の「これは置き換えとして使われるのか」という問いに対し、置き換えではなく、うまく一緒に機能するはずだと述べた。「これ」が何を指すかはスレッドの文脈（pstack）による解釈であり、その旨を記録する。リンク・画像なし。裏付けは本人申告のみ（自分の道具同士の位置づけの表明）。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-brainmaxxing-main-agent-may27-direct",
+      "title": "X投稿（brainmaxxing は長期メモリの vault、メインエージェントが異なるモデルのサブエージェントを spawn するという表明）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2059300981930934366",
+      "grade": 1,
+      "note": "2026-05-27 00:49 JST の @lukaivanovic、@vasuman への返信をブラウザで直接確認した。プロジェクトでメモリストアを使うかという問いには、別のプラグイン brainmaxxing（リポジトリに Obsidian 互換の vault を置き長期メモリを保存するもの。リンク先は公開リポジトリで、永続メモリとスキル改善の仕組みと説明されている）があると答えた。1つのエージェントから全エージェントを統括するかの問いには肯定し、それは Cursor が極めて得意なことであり、自分は1つのメインエージェントに異なるモデルのサブエージェントを spawn させていると述べた。裏付けは本人申告のみ（プラグインの存在自体は公開リンク先で確認できる）。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"
