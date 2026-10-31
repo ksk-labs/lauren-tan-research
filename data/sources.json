@@ -3168,6 +3168,339 @@
       "grade": 1,
       "note": "2026-10-31 に直接確認。2026-08-30 01:29 JST 表示。",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-figma-skill-opensource-direct",
+      "title": "X 返信：build figma スキルのオープンソース化を検討（2026-08-29 18:28 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093631881149571169",
+      "grade": 1,
+      "note": "2026-08-29 18:28 JSTに個別ページで全文を確認。チームメイトが作った build figma スキルを Cursor プラグインとして公開できるか確認すると述べる。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-cloud-agents-own-machines-direct",
+      "title": "X 引用投稿：cloud agent を自分のマシンで worker として動かす（2026-08-29 18:01 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093625075119632399",
+      "grade": 1,
+      "note": "2026-08-29 18:01 JSTに個別ページで全文を確認。Mac mini を worker にすれば iOS アプリをシミュレータで検証できるという例。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-agentic-review-direct",
+      "title": "X 返信：agentic review の体制（2026-08-29 17:57 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093624029504745541",
+      "grade": 1,
+      "note": "2026-08-29 17:57 JSTに個別ページで全文を確認。大半の PR は自動レビュー・承認、重要な領域のみ人間がレビューするという運用の自己申告。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-poteto-mode-joy-direct",
+      "title": "X 投稿：poteto mode が語られる喜びと tips 共有の予告（2026-08-29 17:47 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093621487039287411",
+      "grade": 1,
+      "note": "2026-08-29 17:47 JSTに個別ページで全文を確認。pstack で大規模プロジェクトを進め多くの PR を出す具体的な tips を今後共有する予定だとする。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-college-australia-advice-direct",
+      "title": "X 返信：オーストラリアの大学と学習の助言（2026-08-29 12:43 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093545099884110006",
+      "grade": 1,
+      "note": "2026-08-29 12:43 JSTに個別ページで全文を確認。大学はオーストラリア。面白いサイドプロジェクトと、AI で高品質なものを作る学習を勧める。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-disable-model-invocation-direct",
+      "title": "X 返信：pstack の全スキルに disable-model-invocation: true（2026-08-29 12:05 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093535543028269215",
+      "grade": 1,
+      "note": "2026-08-29 12:05 JSTに個別ページで全文を確認。スキルの自動発動を抑える設計判断の表明。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-dr-eggbot-offer-direct",
+      "title": "X 投稿：Dr Eggbot に bot を作らせる呼びかけ（2026-08-29 10:34 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093512560297558490",
+      "grade": 1,
+      "note": "2026-08-29 10:34 JSTに個別ページで全文を確認。困りごとを送れば Dr Eggbot に Grok Bot を作らせるという募集。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-verification-skill-example-direct",
+      "title": "X 返信：検証スキルの実例リポジトリ（2026-08-29 10:29 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093511423842492632",
+      "grade": 1,
+      "note": "2026-08-29 10:29 JSTに個別ページで全文を確認。検証スキルがどのようなものか、実例リポジトリを示す。リンク先の実在は確認済み。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-virtual-credit-card-direct",
+      "title": "X 引用投稿：Grok Bot の仮想クレジットカード（2026-08-29 04:32 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093421500217147557",
+      "grade": 1,
+      "note": "2026-08-29 04:32 JSTに個別ページで全文を確認。@bot の発表（Grok Bot が買い物できるようになる機能）を引用し、すべてのリクエストを本人が承認する形を紹介。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-maintain-skill-regularly-direct",
+      "title": "X 返信：/maintain-verification-skill の定期実行（2026-08-29 04:21 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093418654461497481",
+      "grade": 1,
+      "note": "2026-08-29 04:21 JSTに個別ページで全文を確認。定期実行でスキルが自動で改善され鮮度が保たれるという運用。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-setup-pstack-guide-card-direct",
+      "title": "X 返信：/setup-pstack の紹介（ガイドのカード付き）（2026-08-29 04:06 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093414966326096310",
+      "grade": 1,
+      "note": "2026-08-29 04:06 JSTに個別ページで全文を確認。使われるモデルを選べる /setup-pstack の紹介。カード先のガイドパスは現在の main ブランチでは 404。同名に近い既存の情報源（2026-09-26の返信）とは別投稿のため ID を分けた。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-create-verification-reminder-direct",
+      "title": "X 引用投稿：/create-verification-skill の実行を促す（2026-08-29 04:04 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093414407196012990",
+      "grade": 1,
+      "note": "2026-08-29 04:04 JSTに個別ページで全文を確認。自身の7月31日の投稿を引用。検証スキルの生成が信頼できる agent ループの最も重要な部分だとし、/maintain-verification-skill の毎日の実行にも触れる。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-dr-eggbot-v010-direct",
+      "title": "X 投稿：Dr Eggbot v0.1.0 の発表（2026-08-29 02:38 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093392701005946931",
+      "grade": 1,
+      "note": "2026-08-29 02:38 JSTに個別ページで全文を確認。bot を作る bot の公開。記載の短縮 URL は現在開けないが、完全な URL は同日のカードで確認できた。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-lint-and-skill-direct",
+      "title": "X 返信：lint とスキルの併用（2026-08-29 00:10 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093355552730718408",
+      "grade": 1,
+      "note": "2026-08-29 00:10 JSTに個別ページで全文を確認。lint もスキルもあることと、lint のオープンソース化の検討。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-mother-bot-direct",
+      "title": "X 返信：mother bot の考え方（2026-08-28 16:39 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093242112255103391",
+      "grade": 1,
+      "note": "2026-08-28 16:39 JSTに個別ページで全文を確認。bot に bot を作らせるのが好きで、chief of staff を作る mother bot も作れるという例。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-no-comments-skill-direct",
+      "title": "X 返信：コメント禁止とその理由、スキル化（2026-08-28 10:38 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093151162333880463",
+      "grade": 1,
+      "note": "2026-08-28 10:38 JSTに個別ページで全文を確認。agent はコメントを回避策の正当化に使うため禁止し、スキルも作った。リンク先のスキルファイルの現存を確認。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-ownership-mindset-direct",
+      "title": "X 返信：ownership の重要性と meat proxy への警告（2026-08-28 09:22 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093131976048022001",
+      "grade": 1,
+      "note": "2026-08-28 09:22 JSTに個別ページで全文を確認。プロダクトの仕事では owner として全体を捉え、利用者の体験から逆算すべきだという主張。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-x-made-career-direct",
+      "title": "X 返信：X への投稿がキャリアを作った（2026-08-28 09:16 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093130581450367458",
+      "grade": 1,
+      "note": "2026-08-28 09:16 JSTに個別ページで全文を確認。自身の8月24日の投稿を引用。X に投稿し始めていなければ今ここにいないとする。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-still-read-the-code-direct",
+      "title": "X 返信：今もコードは読む、ガードレールと自動マージ（2026-08-28 07:49 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093108757299638301",
+      "grade": 1,
+      "note": "2026-08-28 07:49 JSTに個別ページで全文を確認。agent に全コミットを走査させ匂いを lint 化し、ガードレールを積めば PR はほぼ自動マージできるという運用の自己申告。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-handwriting-code-learning-direct",
+      "title": "X 返信：手でコードを書く学習の価値（2026-08-28 06:39 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093090946384797852",
+      "grade": 1,
+      "note": "2026-08-28 06:39 JSTに個別ページで全文を確認。Thorsten Ball の2冊を勧め、agent を教師に使えるが時間と反復が必要だとする。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-repetition-builds-expertise-direct",
+      "title": "X 返信：反復と苦労が専門性を作る（2026-08-28 06:13 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093084424481206714",
+      "grade": 1,
+      "note": "2026-08-28 06:13 JSTに個別ページで全文を確認。同じものを何度も作り、そのたびに考えを磨くという学習観。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-internships-culture-direct",
+      "title": "X 返信：インターン投資と文化の問題（2026-08-28 06:08 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093083147852521967",
+      "grade": 1,
+      "note": "2026-08-28 06:08 JSTに個別ページで全文を確認。次世代が meat proxy にならないためには見習い制度への投資が要るが、文化の問題で答えは簡単でないとする。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-transferable-skills-direct",
+      "title": "X 返信：agent 時代にも移転可能な技能（2026-08-28 05:55 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093080065651470822",
+      "grade": 1,
+      "note": "2026-08-28 05:55 JSTに個別ページで全文を確認。明晰さ、学習姿勢、好奇心、共有を挙げ、若い頃のリスクテイクも勧める。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-never-good-at-math-direct",
+      "title": "X 返信：数学は得意ではなかった（2026-08-28 05:22 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093071596907102566",
+      "grade": 1,
+      "note": "2026-08-28 05:22 JSTに個別ページで全文を確認。数学は得意でなかったと明かし、迷うなら多くのことに触れるよう助言。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-swarm-refactoring-direct",
+      "title": "X 返信：swarm によるリファクタと仕事の優先付け（2026-08-28 05:19 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093070988074508763",
+      "grade": 1,
+      "note": "2026-08-28 05:19 JSTに個別ページで全文を確認。全コミットを調べ slop や性能劣化を lint で防ぐスキルと、影響と精神的帯域の比で優先度を考える運用。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-android-preregister-direct",
+      "title": "X 投稿：Android アプリの事前登録を開始（2026-08-28 04:48 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093063044062650744",
+      "grade": 1,
+      "note": "2026-08-28 04:48 JSTに個別ページで全文を確認。Grok Bot の Android アプリがほぼ準備でき、Google Play で事前登録を開始したという告知。リンク先を確認。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-noodle-six-rewrites-direct",
+      "title": "X 返信：noodle を6回書き直した経歴（2026-08-28 04:20 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093056048055906509",
+      "grade": 1,
+      "note": "2026-08-28 04:20 JSTに個別ページで全文を確認。Cursor 入社前の1か月で orchestrator の試作を6回書き直し単純化した。カード先リポジトリの実在を確認。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-harness-thousand-times-direct",
+      "title": "X 返信：harness を千回作れば専門家になる（2026-08-28 04:09 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093053266213114283",
+      "grade": 1,
+      "note": "2026-08-28 04:09 JSTに個別ページで全文を確認。反復による熟達の助言。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-explain-with-clarity-direct",
+      "title": "X 返信：明晰な説明と内発的な動機（2026-08-28 04:08 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093052950243692840",
+      "grade": 1,
+      "note": "2026-08-28 04:08 JSTに個別ページで全文を確認。AI は教師にもなるが、苦労が消える分だけ動機は内発的でなければならないとする。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-output-volume-matters-direct",
+      "title": "X 返信：出力の量と質は習熟の証拠（2026-08-28 04:05 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093052299979739618",
+      "grade": 1,
+      "note": "2026-08-28 04:05 JSTに個別ページで全文を確認。agent 時代の評価観。人間同士の協働の部分は消えていないとする。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-start-fresh-harness-direct",
+      "title": "X 返信：harness は移らないので新しく始める（2026-08-28 03:57 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093050277561827414",
+      "grade": 1,
+      "note": "2026-08-28 03:57 JSTに個別ページで全文を確認。スキルやルールは他へそのまま移らないため、新規開始を勧める。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-breadth-in-fundamentals-direct",
+      "title": "X 返信：基礎の広さと power user 化（2026-08-28 03:50 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093048615220793583",
+      "grade": 1,
+      "note": "2026-08-28 03:50 JSTに個別ページで全文を確認。基礎は広く押さえ、学ぶなら AI 以前のコードを。agent の習熟には費用がかかるとも述べる。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-bigtech-hiring-direct",
+      "title": "X 返信：大企業の採用事情への見解（2026-08-28 03:32 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093043869709664450",
+      "grade": 1,
+      "note": "2026-08-28 03:32 JSTに個別ページで全文を確認。新卒はインターン中心、面接過程は定型で後からは入りやすい面もあるという見解。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-if-in-college-again-direct",
+      "title": "X 返信：大学生に戻ったら（2026-08-28 03:24 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093041922097234222",
+      "grade": 1,
+      "note": "2026-08-28 03:24 JSTに個別ページで全文を確認。意欲の合う友人を作ることと、OS・コンパイラ等の知識が「何を頼むべきか」を助けるという助言。自身の8月26日の投稿を引用。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-career-ama-offer-direct",
+      "title": "X 投稿：キャリア AMA の申し出（2026-08-28 03:02 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093036427047227703",
+      "grade": 1,
+      "note": "2026-08-28 03:02 JSTに個別ページで全文を確認。若手エンジニアの AI コーディングへの疑問に答える AMA の起点投稿。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-make-bot-ui-skill-direct",
+      "title": "X 返信：新スキル /Make Bot UI（2026-08-28 02:10 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093023533123400135",
+      "grade": 1,
+      "note": "2026-08-28 02:10 JSTに個別ページで全文を確認。bot が bot と対話できるカスタム UI を作れるよう教えるスキル。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-botvillage-island-direct",
+      "title": "X 投稿：botvillage（bot の島の可視化）（2026-08-28 02:10 JST）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2093023531642863686",
+      "grade": 1,
+      "note": "2026-08-28 02:10 JSTに個別ページで全文を確認。bot たちの活動を可視化する島を作ったという発表。作成プロンプトはスレッド内（指示文の形を含むため主題のみ記録）。",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
