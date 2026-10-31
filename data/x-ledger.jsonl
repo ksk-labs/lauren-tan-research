@@ -3056,3 +3056,5 @@
 {"id": "2053939931031220583", "date": "2026-05-12", "kind": "post", "substantive": false, "source_id": null, "gist": "本人投稿。「. @drawitpoorly me」という肖像画の依頼のみ。", "links": []}
 {"id": "2053965252610724257", "date": "2026-05-12", "kind": "reply", "substantive": false, "source_id": null, "gist": "@dagostpro への返信。Grok が描いた自分の油絵風画像について「似ていないけれど良い絵だ」という感想のみ。", "links": []}
 {"id": "2054106800887414789", "date": "2026-05-12", "kind": "reply", "substantive": false, "source_id": null, "gist": "@infinterenders への返信。絵文字1つのみ（テキストなし）。", "links": []}
+{"id": "2053136397280944275", "date": "2026-05-10", "kind": "reply", "substantive": false, "source_id": null, "gist": "@oriSomething への返信。本人の5月9日の投稿「i am on team markdown」への「MDX はどうか」という問いに対する「sure」という相づちのみ。", "links": []}
+{"id": "2053179748839538745", "date": "2026-05-10", "kind": "reply", "substantive": true, "source_id": "x-no-backwards-compat-may10-direct", "gist": "@sama（Sam Altman）の「次のモデルで最も改善してほしいことは何か」という問いへの返信。「no more backwards compatibility」と述べ、次のモデルでは後方互換を無くしてほしいという選好を表明した。", "links": []}
