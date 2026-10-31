@@ -241,11 +241,21 @@
 
 - 要約: Grok Bot のローンチを告知した（公式 @bot の告知を引用）。自分は Grok Bot をカレンダー管理とコードの出荷に使い、ボットのチームが私生活（『The Odyssey』の IMAX 70mm チケット探し、毎日の昼食の注文、Slack 用の絵文字探し）も助けていると述べる。クライアントのアーキテクチャについては、素早い緩いプロトタイプとして始まったものを、数週間かけて自作のエージェント向けフレームワーク「Dune」（コードネーム、仮称）の上に全面リファクタリングしたと明かす。Dune は、文脈の少ないエージェントでも既定で高品質なコードが書けるよう設計されているという。
 - 原文引用: "I've completely refactored it to be built on top of a new agent friendly framework I've been building that I'm currently codenaming \"Dune\"" / "It's a claw that Just Works."
-- 情報源: x-grok-bot-launch-user-copy
-- 出所の確かさ: 高（本人の投稿。ユーザー提供の写しで本文とスクリーンショットが一致）
+- 情報源: x-grok-bot-launch-user-copy、x-grok-bot-launch-direct、x-agents-merge-own-prs-aug12-direct、x-bots-share-one-vm-direct、x-brand-new-app-direct
+- 出所の確かさ: 高（本人の投稿。ユーザー提供の写しで本文とスクリーンショットが一致。2026-10-31 の X 遡行調査で本人の投稿を直接確認済み）
 - 内容の裏付け: ローンチ自体は @bot の公式告知と一致する。Dune の性質とリファクタリングの範囲は本人の自己申告
 - 主張の状態: 新規
-- メモ: ガイド Part 2 では /technical-writing を「Dune の文書のために作った」と述べており、Dune が文書面でも実在の開発対象であることがうかがえる。Dune の公開範囲は未確認。
+- メモ: ガイド Part 2 では /technical-writing を「Dune の文書のために作った」と述べており、Dune が文書面でも実在の開発対象であることがうかがえる。Dune の公開範囲は未確認。 ローンチ当日の自己返信では、Dune のおかげでエージェントが自分の PR を自己マージするようになり、本人は不在時・睡眠中に main へ取り込まれた内容を見る形でレビューすると述べている。同日、bot は1つの VM を共有し画面は個別だという仕様も明らかにした。
+
+### 2026-08-12: 今月約2,000 PR の見込みと、Grok Bot と Cursor の使い分け
+
+- 要約: @bot と @cursor_ai のおかげで今月約2,000 PR の出荷見込みだと投稿し（グラフ画像では 3,164 commits）、別の返信では「586 PRs, +653,041 / −578,815」という数値も示した（対象期間は未確認）。使い分けとしては、Grok Bot は多くのクイックフィックスに使い、調整を多く要する大きなプロジェクトには依然 Cursor を使うと述べた。翌日の Maven 登壇（pstack の歩みと月2,000 PR）も予告している。
+- 原文引用: "on track to shipping ~2000 PRs this month"
+- 情報源: x-2000-prs-this-month-direct、x-586-prs-stats-direct、x-grokbot-vs-cursor-split-direct、x-maven-tomorrow-announce-direct
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで直接確認）
+- 内容の裏付け: なし（数値はすべて自己申告）
+- 主張の状態: 新規（PR 件数の主張系列の早い時点のもの。後に「1000PR は月単位」と本人が単位感覚を補足している）
+- メモ: 数値の扱いは claims-audit の分類に従う。
 
 ### 2026-08-13: Grok 4.6 の登場と、MTSlive への出演
 
