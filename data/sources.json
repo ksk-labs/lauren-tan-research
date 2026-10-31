@@ -7029,6 +7029,51 @@
       "grade": 1,
       "note": "2026-03-04の自己返信。完了した計画のアーカイブへのリンク付き。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-noodle-launch-mar03-direct",
+      "title": "サイドプロジェクト Noodle（エージェントのスキルが自分で動く OSS フレームワーク）の公開投稿（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2028608916129767582",
+      "grade": 1,
+      "note": "2026-03-03の投稿。リンク先の GitHub リリース v0.1.0（同日公開）も開いて確認済み。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-noodle-cool-thread-mar03-direct",
+      "title": "Noodle の特徴を番号付きで連投した自己スレッド（3.〜7.：拡張性、ランタイム、外部イベント、バックログ連携、自己回復）（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2028622535114526926",
+      "grade": 1,
+      "note": "2026-03-03の自己スレッド。リンク先ドキュメントの内容は閲覧時点の版（v0.1.5）で投稿時点とは異なる可能性あり。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-noodle-scheduler-mar03-direct",
+      "title": "スキルの発火はスケジューラ・エージェントが schedule フィールドと説明文で判断するという返信群（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2028630130944548945",
+      "grade": 1,
+      "note": "2026-03-03の返信群。クラウド／ローカルやモデルへの振り分けもスケジューラ側で高度化できるという表明を含む。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-adversarial-review-skill-mar03-direct",
+      "title": "最もよく使うスキルとして adversarial-review を挙げた投稿と、その運用（原則で統制、別モデルで文脈枠を分散）を述べた返信群（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2028645625525596349",
+      "grade": 1,
+      "note": "2026-03-03の投稿・返信群。skills.sh のスキルページの存在は開いて確認済み。Claude の週間利用枠を100%使い切るという利用実態の表明を含む。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-codex-bugfixes-mar03-direct",
+      "title": "Codex はバグ修正が速く優れておりスキル起動も安定しているという投稿と、Codex への対応は几帳面なエージェントに任せるという返信（X原投稿を直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2028553148303032757",
+      "grade": 1,
+      "note": "2026-03-03の投稿と返信。モデル評価は本人の使用感の表明。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"
