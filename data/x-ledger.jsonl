@@ -2884,3 +2884,6 @@
 {"id": "2116382598713024795", "date": "2026-10-31", "kind": "reply", "substantive": false, "source_id": null, "gist": "@Aprilzz423 へ返信。「so cool!」", "links": []}
 {"id": "2116402970581426567", "date": "2026-10-31", "kind": "reply", "substantive": false, "source_id": null, "gist": "@kevin_t_ngo、@bot へ返信。「diy starship rocket kit」", "links": []}
 {"id": "2116416854193308052", "date": "2026-10-31", "kind": "reply", "substantive": false, "source_id": null, "gist": "@thsottiaux、@ajambrosino へ返信。テキストなし、1分2秒の動画のみ", "links": [], "link_note": "動画の音声・詳細内容は未確認（テキストなしのため主張の有無は判定できない）"}
+{"id": "2071993461578813477", "date": "2026-07-01", "kind": "post", "substantive": true, "source_id": "x-benny-feedback-automation-direct", "gist": "Cursor への主要フィードバックを見つけて課題チャンネルへ投稿し、Benny が自動で仕分けと修正を行う自動化を組んだと述べた（@XDevelopers のホスト型 X MCP 告知への引用投稿）", "links": []}
+{"id": "2072056709300858952", "date": "2026-07-01", "kind": "post", "substantive": false, "source_id": null, "gist": "「new npm worm just dropped」（@Polymarket の寄生虫ニュースへの引用投稿。冗談であり、検証可能な主張はないため台帳のみ）", "links": []}
+{"id": "2072056896752619699", "date": "2026-07-01", "kind": "reply", "substantive": false, "source_id": null, "gist": "@geoffreylitt への返信「i like to call it my michelin kitchen」（比喩の冗談であり、主張としては数えないため台帳のみ）", "links": []}

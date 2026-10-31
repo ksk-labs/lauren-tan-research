@@ -6111,6 +6111,15 @@
       "grade": 1,
       "note": "X 遡行調査の第67チャンクで直接確認した。@florin_dev が作った pstack の解説ページ（hustlecoding.github.io/pstack-explained/、タイトル「pstack explained」）への投稿を引用し、「良い説明だ」と短く是認した。解説の内容は第三者の作成であり、彼女自身の表明は是認のみ。",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-benny-feedback-automation-direct",
+      "title": "X: Cursor フィードバックの自動仕分けと Benny による自動修正の自動化を組んだという引用投稿（2026-07-01、@XDevelopers のホスト型 X MCP 告知への引用）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2071993461578813477",
+      "grade": 1,
+      "note": "本人の投稿を X で直接確認（2026-10-31、第70チャンク）。引用元のリンク先 https://docs.x.com/tools/mcp は X API の MCP サーバーに関する公式ドキュメント。彼女の投稿自体に外部リンクはない。",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
