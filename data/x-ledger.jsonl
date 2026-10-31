@@ -3287,3 +3287,11 @@
 {"id": "2026690773568434426", "date": "2026-02-26", "kind": "reply", "substantive": false, "source_id": null, "gist": "自分の投稿への冗談の自己返信のみ。", "links": []}
 {"id": "2026689237526229276", "date": "2026-02-26", "kind": "post", "substantive": true, "source_id": "x-software-new-meta-feb26-direct", "gist": "ソフトウェアエンジニアリングは死んでおらず、新しい技術は前と同じものを速く出すためではなく、以前は不可能だったものを作るためのもので、ソフトウェアは一段上のレイヤーへ移っていくという見解の投稿。", "links": []}
 {"id": "2026687697176432776", "date": "2026-02-26", "kind": "reply", "substantive": false, "source_id": null, "gist": "ソフトウェアエンジニアリングの先行きを案じる投稿への冗談の短い返信のみ。", "links": []}
+{"id": "2026574730225127777", "date": "2026-02-25", "kind": "reply", "substantive": true, "source_id": "x-skills-versioning-distinction-feb25-direct", "gist": "スキルは対象で版管理の要否が違うという表明：独自APIの抽象化スキルは版管理したいが、Reactのベストプラクティスのようなスキルは自分の制御下に置きたい。前日の skills-lock.json 議論の続き。", "links": []}
+{"id": "2026560557365735520", "date": "2026-02-25", "kind": "post", "substantive": true, "source_id": "x-markdown-last-language-feb25-direct", "gist": "Markdown が最後のプログラミング言語だったら面白い、という自己スレッドの起点。", "links": []}
+{"id": "2026564746565267829", "date": "2026-02-25", "kind": "reply", "substantive": true, "source_id": "x-markdown-last-language-feb25-direct", "gist": "過去のプログラミングパラダイムは精度と表現力を交換してきた。高水準言語は表現力が高く、Markdown はこれまでで最も高水準な言語かもしれないという自己返信。", "links": []}
+{"id": "2026565565054140803", "date": "2026-02-25", "kind": "reply", "substantive": true, "source_id": "x-markdown-last-language-feb25-direct", "gist": "表現力の獲得には簡潔さ（同じことを少ない記号で言う）と委任（少なく言ってランタイムに補わせる）の2種類があり、過去の変化は主に簡潔さ側で、エージェントは委任側を担う新しい普遍的ランタイムかもしれないという自己返信。", "links": []}
+{"id": "2026566101497413771", "date": "2026-02-25", "kind": "reply", "substantive": true, "source_id": "x-markdown-last-language-feb25-direct", "gist": "Markdown 用の型システムを考えていたが、曖昧さこそが機能であり、型システムは意味のある追加にならないかもしれないという自己返信。", "links": []}
+{"id": "2026566825161765021", "date": "2026-02-25", "kind": "reply", "substantive": true, "source_id": "x-markdown-last-language-feb25-direct", "gist": "パラダイムの次の進化は BCI のようなものかもしれない、という思索の自己返信。", "links": []}
+{"id": "2026566854832173258", "date": "2026-02-25", "kind": "reply", "substantive": false, "source_id": null, "gist": "自分の思索スレッドへの短い感嘆の自己返信のみ。", "links": []}
+{"id": "2026350016701607943", "date": "2026-02-25", "kind": "reply", "substantive": false, "source_id": null, "gist": "祝いの短い返信のみ（返信先は削除済みで確認できず）。", "links": []}
