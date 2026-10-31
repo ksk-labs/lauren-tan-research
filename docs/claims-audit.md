@@ -376,3 +376,10 @@
 - Benny Reviews Your PR の運用（Slack 接続、依頼でレビュー）（x-benny-reviews-pr-direct）: 本人申告のみ。共有の実績は未確認。
 - pstack は使用量が大きい（x-pstack-usage-hungry-direct）: 特性の自己申告。後のコスト管理の発言（8月16日の予算助言、8月23日の routines のコスト管理）と整合する。
 - pstack の公開とガイド（x-good-news-plugins-direct、x-pstack-guide-now-direct）: リポジトリの実在で裏付けあり。
+
+
+## 2026-10-31 追記36（X 調査・第31チャンク：2026年8月9日分）
+
+- 2026年8月9日分（ブラウザ実行はランタイム実測 2026-10-31 17:40〜17:44 JST）の実質的な投稿2件を監査した。
+- ワークショップ告知（x-workshop-announcement-direct）: Maven のページへのリンクで裏付けあり。実施自体は8月15日の動画公開で傍証される。
+- organic architecture 論の前提条件としての位置づけ（x-prerequisite-organic-arch-direct）: 方法論の表明。引用元の2026年7月19日投稿の全文は、冒頭部分のみ確認しており、7月分の走査で全文を確認する対象として残る。
