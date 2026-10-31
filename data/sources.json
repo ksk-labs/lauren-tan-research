@@ -5436,6 +5436,51 @@
       "grade": 1,
       "note": "本人の返信を個別ページで直接確認。運用方針の表明",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-workshop-next-wed-direct",
+      "title": "X 返信（2026-08-10 10:36 JST）: ワークショップで話すという告知",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2086627841534464127",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-benny-reviews-pr-direct",
+      "title": "X 返信（2026-08-10 09:38 JST）: Benny Reviews Your PR の運用",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2086613029752602989",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。方法論",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-pstack-usage-hungry-direct",
+      "title": "X 返信（2026-08-10 09:35 JST）: pstack は使用量が大きい",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2086612288015052859",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。特性の自己申告",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-good-news-plugins-direct",
+      "title": "X 返信（2026-08-10 04:59 JST）: 「good news: github.com/cursor/plugins」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2086542832257646993",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。リンク先を確認済み",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-pstack-guide-now-direct",
+      "title": "X 返信（2026-08-10 04:58 JST）: pstack のガイドができた",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2086542659158687938",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。リンク先を確認済み",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
