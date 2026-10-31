@@ -268,3 +268,11 @@
 - 「返信はすべて本人が行う」という2026-09-01 の主張と、2026-08-23 の🥔絵文字返信の集中との関係: 同日18時台、🥔絵文字のみの返信が数十件、数秒間隔で集中し、多くに「AIで生成」の表示があった。本人は「bot going crazy」「i immediately regret this」と反応している。返信の書き手（本人か bot か）は観察の範囲では断定できないため、矛盾と断定はせず、「矛盾・揺れあり」の材料として記録するに留める（分類は保留し、追加の観察があれば見直す）。
 - 経歴の断片（大学で financial modeling＝x-financial-modeling-college-direct、Excel マクロからコードを学んだ＝x-coding-solved-gardens-direct、Cursor の人々と一緒に移ってきた＝x-came-with-cursor-folks-direct）: いずれも本人申告のみだが、相互に整合し、2026-08-24 のキャリア総括投稿とも矛盾しない。
 - EM のスキルはエージェントにも転用できる（x-em-skills-transfer-agents-direct）、人間はまだ必要だ（x-humans-still-needed-direct）: いずれも見解の表明であり、検証可能な主張ではない。
+
+
+## 2026-10-31 追記23（X 調査・第18チャンク：2026年8月22日分）
+
+- 2026年8月22日分（ブラウザ実行はランタイム実測 2026-10-31 15:00〜15:06 JST）の実質的な投稿5件を監査した。なお、ブラウザ報告の件数サマリは実質的6件と記したが、詳細の列挙では5件だったため、既存の規約どおり列挙を正として統合した（差異は網羅表に記録）。
+- Compile On The Road への登壇（ロンドン 9月16日、アムステルダム 9月22日）（x-compile-on-the-road-direct）: 告知としては一次情報。イベントページ（cursor.com/compile）の存在はリンク先として確認したが、登壇者としての掲載までは未確認。
+- Grok Bot の仮想化は pretext の上に自前の virtualizer を書いた（x-virtualization-pretext-direct）: 製品実装の本人申告のみ。外部からの検証は不能。
+- 無料 Pro+ を24時間配布する企画の再実施（x-dm-rerun-proplus-direct）: 告知は一次情報。配布の実績は未確認。
