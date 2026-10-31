@@ -3501,6 +3501,186 @@
       "grade": 1,
       "note": "2026-08-28 02:10 JSTに個別ページで全文を確認。bot たちの活動を可視化する島を作ったという発表。作成プロンプトはスレッド内（指示文の形を含むため主題のみ記録）。",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-agent-era-learning-direct",
+      "title": "X 返信（2026-08-27 17:45 JST）: エージェント時代の学習の助言",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092896278128803865",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。エージェント時代は仕事で学ぶ時間が失われ、side projects と段階的な学習を勧める",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-mastery-steer-code-direct",
+      "title": "X 返信（2026-08-27 17:42 JST）: 熟達とコードの知識",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092895460822261950",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。「code is not going away, it's just the typing that is solved」",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-bot-free-trial-life-direct",
+      "title": "X 返信（2026-08-27 17:01 JST）: @bot の無料トライアルと位置付け",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092885135071027209",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。「cursor for work/life」という位置付け",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-grok-cursor-ultra-usage-direct",
+      "title": "X 返信（2026-08-27 16:59 JST）: Cursor Ultra での Grok の使用量",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092884662838550803",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-15b-tokens-per-day-direct",
+      "title": "X 返信（2026-08-27 16:57 JST）: 1日平均約15Bトークンの自己申告",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092884264581013952",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。1000PR は月単位との訂正を含む。カードは本人の Cursor プロフィール",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-pool-higher-of-two-direct",
+      "title": "X 返信（2026-08-27 15:38 JST）: プールは高い方を使う",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092864247139320236",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。Cursor Pro+ と X Premium+ の併用時",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-hiring-loss-direct",
+      "title": "X 返信（2026-08-27 15:05 JST）: 採用言及",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092856117424701725",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。「it was their loss! we are hiring though:)」",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-big-projects-cursor-direct",
+      "title": "X 返信（2026-08-27 14:52 JST）: 大規模は Cursor、小〜中は @bot",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092852684751781905",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。使い分けの自己申告",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-pocock-pstack-complementary-direct",
+      "title": "X 返信（2026-08-27 14:51 JST）: Pocock の skills と pstack は補完関係",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092852487716065681",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認（要旨）",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-lauren-mode-installed-direct",
+      "title": "X 返信（2026-08-27 14:43 JST）: /lauren-mode をリポジトリにインストール",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092850569564270826",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-cloud-agents-own-machines-aug27-direct",
+      "title": "X 返信（2026-08-27 08:22 JST）: クラウドエージェントを自分のマシンで",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092754471139053580",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。カードは Cursor の Team Pools ドキュメント",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-unifying-plans-direct",
+      "title": "X 返信（2026-08-27 08:20 JST）: プランの統合を進めている",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092754191026655620",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-webhooks-exist-direct",
+      "title": "X 返信（2026-08-27 06:06 JST）: webhooks の存在",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092720305118814614",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-bot-smoothest-app-direct",
+      "title": "X 投稿（2026-08-27 05:42 JST）: Grok @Bot の滑らかさとチームの PR 数",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092714420296433935",
+      "grade": 1,
+      "note": "本人の投稿を個別ページで直接確認（要旨）。チームは1日あたり数百の PR をランドしているという自己申告を含む",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-five-languages-direct",
+      "title": "X 投稿（2026-08-27 04:48 JST）: Grok @Bot への5言語追加予告",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092700749730140284",
+      "grade": 1,
+      "note": "本人の投稿を個別ページで直接確認。アラビア語、イタリア語、スウェーデン語、ロシア語、トルコ語。添付画像の内容は未確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-usage-tip-self-link-direct",
+      "title": "X 返信（2026-08-27 04:14 JST）: 自身の使用量 tip 投稿へのリンク",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092692070674923811",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。リンク先は自身の2026-08-23の投稿（使用量管理の tip）で内容確認済み",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-try-bot-reset-quote-direct",
+      "title": "X 引用投稿（2026-08-27 02:31 JST）: 使用量リセットの告知を引用",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092666279102710024",
+      "grade": 1,
+      "note": "本人の引用投稿を個別ページで直接確認。@bot の同日投稿を引用",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-verify-infra-tla-direct",
+      "title": "X 返信（2026-08-27 01:30 JST）: 検証と TLA+",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092650858723131849",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。インフラ作業は検証が難しいという文脈",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-cursor-team-pr-not-prd-direct",
+      "title": "X 返信（2026-08-27 01:23 JST）: Cursor チームの運用方針",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092649095269957895",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。「open a PR not a PRD」",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-learn-with-agent-direct",
+      "title": "X 返信（2026-08-27 01:22 JST）: エージェントに説明させる学習法",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2092648796224475243",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
