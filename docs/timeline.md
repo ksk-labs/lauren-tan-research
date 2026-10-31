@@ -237,6 +237,16 @@
 - 主張の状態: 新規
 - メモ: 作成日時は 2026-07-30T20:07:47Z で、JST では 2026-07-31。pstack の検証スキル群（/create-verification-skill 等）に対応する公開実例とみられるが、対応関係は README では明言されていない。
 
+### 2026-08-03: dark factory と、full autopilot への3段階
+
+- 要約: 「dark factory を数日間オンにしていて、かなりすごい」と運用を報告し、full autopilot への3段階の方法論を示した。(1) エージェントが既定で良いコードを書くようコードベースを書き換える、(2) 高品質な verification skill と PR ごとの cloud agents の swarm を与える、(3) pstack の full autopilot playbook を使う。同日、エージェントに強い制約を課し「楽な道を最良の道にする」社内フレームワークを開発中で、自分の PR をレビューなしで自動マージし始めたことも明かしている。遊びで作った /no-comments スキル（無用なコメントを消すエージェント「Comment Sicko」を spawn する）の発表もあった。
+- 原文引用: "i've had my dark factory on for a few days now and it's pretty wild"
+- 情報源: x-dark-factory-on-direct、x-three-steps-autopilot-direct、x-internal-framework-automerge-direct、x-no-comments-skill-aug03-direct、x-skills-compound-ship-direct
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで直接確認し、スキルファイルへのリンクも確認）
+- 内容の裏付け: 部分的にあり（スキルの実在はリポジトリで確認できる。自動マージの運用実態は本人申告）
+- 主張の状態: 新規
+- メモ: 「強い制約で楽な道を最良の道にする」は、彼女の制約の符号化の考え方の中核表現。
+
 ### 2026-08-04: cloud agents の利用実態
 
 - 要約: 「100k cloud agents」の話題への返信で、自分は cloud agents をかなり多く使っていると述べた。@cursor_ai の cloud agents のトークン効率改善（20〜30%改善等）の発表を引用し、「cloud agents are pretty good」と評価している。
