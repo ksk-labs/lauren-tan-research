@@ -5562,6 +5562,24 @@
       "grade": 1,
       "note": "本人の返信を個別ページで直接確認。リンクは表示ドメインから特定",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-swarm-things-direct",
+      "title": "X 返信（2026-08-06 07:54 JST）: 「you can just swarm things」",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2085137487715045592",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。利用法",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-mattpocock-cursor-sdk-direct",
+      "title": "X 返信（2026-08-06 01:28 JST）: Cursor の SDK と subagents の案内",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2085040280777199859",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。製品機能情報",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
