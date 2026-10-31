@@ -237,6 +237,16 @@
 - 主張の状態: 新規
 - メモ: 作成日時は 2026-07-30T20:07:47Z で、JST では 2026-07-31。pstack の検証スキル群（/create-verification-skill 等）に対応する公開実例とみられるが、対応関係は README では明言されていない。
 
+### 2026-08-05: coordinator ワークフローの表明と、Factorio
+
+- 要約: 標準ワークフローとして、1つのローカルな coordinator agent が cloud subagents を spawn して全作業を行い、coordinator が全体を管理し subagents の動作を確認する運用を表明した（各 subagent は独自の VM を持ち、安価で高速な subagents を多数 spawn する swarm スキルにも言及）。cloud agents はまだローカル subagents を spawn できないという当時の制約と、できるようになれば cloud へ全面移行するという方針も示している。加えて、検証については verification skill がエージェントに dev build の実行と操作を教え、CDP 経由で操作できるようにしていること、「エージェントの管理について知っていることはすべて Factorio で学んだ」という発言もあった。
+- 原文引用: "everything i know about managing agents i learned from playing Factorio"
+- 情報源: x-coordinator-workflow-direct、x-cloud-cant-spawn-local-direct、x-verification-skill-cdp-direct、x-factorio-agents-direct、x-in-cloud-rule-skill-direct
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで直接確認し、リンク先も確認）
+- 内容の裏付け: 部分的にあり（swarm スキルのファイルはリポジトリで確認できる。運用の実態は本人申告）
+- 主張の状態: 新規
+- メモ: coordinator がコードを書かず管理に徹するという彼女の方法論の、X 上での早期の表明（この時点では Cursor の文脈）。
+
 ### 2026-08-06: SDK と subagents の案内（Matt Pocock への返信）と /swarm
 
 - 要約: エージェントが他のエージェントを生成する方法を論じていた Matt Pocock への返信で、Cursor を試すよう勧め、SDK を使えば容易に実現できること、subagents は任意のモデルを使えることを案内した。同日、/swarm を使って物事を処理できるという利用法の示唆もある。
