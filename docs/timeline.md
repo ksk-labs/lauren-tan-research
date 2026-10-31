@@ -237,6 +237,15 @@
 - 主張の状態: 新規
 - メモ: 作成日時は 2026-07-30T20:07:47Z で、JST では 2026-07-31。pstack の検証スキル群（/create-verification-skill 等）に対応する公開実例とみられるが、対応関係は README では明言されていない。
 
+### 2026-08-06: SDK と subagents の案内（Matt Pocock への返信）と /swarm
+
+- 要約: エージェントが他のエージェントを生成する方法を論じていた Matt Pocock への返信で、Cursor を試すよう勧め、SDK を使えば容易に実現できること、subagents は任意のモデルを使えることを案内した。同日、/swarm を使って物事を処理できるという利用法の示唆もある。
+- 原文引用: "you can do this easily with our sdk. or use our subagents, which can be any model"
+- 情報源: x-mattpocock-cursor-sdk-direct、x-swarm-things-direct
+- 出所の確かさ: 高（本人の返信を個別ページで直接確認）
+- 内容の裏付け: なし（製品機能の自己申告）
+- 主張の状態: 新規
+
 ### 2026-08-07: pstack の利用を勧める
 
 - 要約: 他者のサブエージェント機能の投稿への返信で、「pstack を試してみて」と cursor/plugins のリンクを提示した。この日の走査で得られた実質的な投稿はこの1件のみだった。
