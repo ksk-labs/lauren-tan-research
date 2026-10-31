@@ -5985,6 +5985,24 @@
       "grade": 1,
       "note": "X 遡行調査の第52チャンクで直接確認した。@VictorTaelin の投稿への引用。本文中のリンク先は https://github.com/cursor/plugins（実在を確認済み）。",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-just-do-things-direct",
+      "title": "「you can just do things」（2026-07-17 の投稿）",
+      "type": "X投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2077874001637151159",
+      "grade": 1,
+      "note": "X 遡行調査の第54チャンクで直接確認した。「we should」「can we」を語彙から消し、代わりに作って PR かプロトタイプを共有せよ、という働き方の表明。リンクは無かった（確認済み）。",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-who-runs-account-direct",
+      "title": "「this is who runs this account」の引用（2026-07-17）",
+      "type": "X引用投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2077975909131579618",
+      "grade": 1,
+      "note": "X 遡行調査の第54チャンクで直接確認した。@rauchg の同文の投稿（猫の画像付き）を同じ文句で引用した冗談。引用先は https://x.com/rauchg/status/2077898031115178476 。",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
