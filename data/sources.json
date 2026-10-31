@@ -5805,6 +5805,159 @@
       "grade": 1,
       "note": "本人の投稿を個別ページで直接確認。リンク先を確認済み。方法論の核",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-users-no-unlimited-tokens-direct",
+      "title": "X 返信（2026-07-30 12:27 JST）: 利用者に無制限のトークンはない",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2082669344975466826",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。制約の指摘",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-agent-friendly-architecture-direct",
+      "title": "X 返信（2026-07-30 10:21 JST）: エージェントフレンドリーなアーキテクチャへの投資",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2082637702101651462",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。方法論",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-1000prs-explainer-direct",
+      "title": "X 投稿（2026-07-30 08:23 JST）: 1,000件の PR の経緯を書いた記事への案内",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2082607895934611844",
+      "grade": 1,
+      "note": "本人の投稿を個別ページで直接確認。数字の主張の出所の案内",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-fast-mode-toggle-direct",
+      "title": "X 返信（2026-07-30 06:01 JST）: fast mode の切替方法と消費",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2082572369139495120",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。製品機能情報",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-arena-multiple-models-direct",
+      "title": "X 返信（2026-07-30 05:22 JST）: 複数モデルでの実行と arena スキル",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2082562350239166764",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。リンク先を確認済み",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-main-agent-prompt-runs-direct",
+      "title": "X 返信（2026-07-30 05:14 JST）: メインエージェントのプロンプトの運用",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2082560323714998428",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。方法論",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-verification-swarms-economics-direct",
+      "title": "X 投稿（2026-07-30 05:00 JST）: verification swarms の経済学",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2082556871358251345",
+      "grade": 1,
+      "note": "本人の投稿を個別ページで直接確認。方法論の核",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-trust-exponential-direct",
+      "title": "X 返信（2026-07-30 04:55 JST）: 信頼できると指数関数的に進められる",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2082555523958976848",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。仕事観",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-refactor-agent-friendly-jul29-direct",
+      "title": "X 返信（2026-07-29 16:57 JST）: 工場と手作業の併用、エージェント向けリファクタリング",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2082374947444572334",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。方法論",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-1000prs-jul29-direct",
+      "title": "X 投稿（2026-07-29 16:45 JST）: 今月ほぼ1,000件の PR（自己申告）",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2082371906309849354",
+      "grade": 1,
+      "note": "本人の投稿を個別ページで直接確認。数字の主張の原投稿",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-one-harness-direct",
+      "title": "X 引用投稿（2026-07-28 06:16 JST）: one harness to rule them all",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2081851166468804749",
+      "grade": 1,
+      "note": "本人の投稿を個別ページで直接確認。位置づけの表明",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-pstack-plugin-location-direct",
+      "title": "X 返信（2026-07-27 02:44 JST）: スキルの所在は cursor/plugins の pstack",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2081435423419809931",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。リンク先を確認済み",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-lstack-name-direct",
+      "title": "X 返信（2026-07-27 02:42 JST）: 旧名 lstack からの改名の由来",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2081435057693319550",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。名称の履歴",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-never-ask-weights-direct",
+      "title": "X 投稿（2026-07-25 08:38 JST）: never ask a model her weights",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2080799932211237058",
+      "grade": 1,
+      "note": "本人の投稿を個別ページで直接確認。一言",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-cursor-router-cost-direct",
+      "title": "X 引用投稿（2026-07-23 08:16 JST）: Cursor Router で費用を諦めなくてよい",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2080069561848889831",
+      "grade": 1,
+      "note": "本人の投稿を個別ページで直接確認。価格面の主張",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-router-still-choose-direct",
+      "title": "X 返信（2026-07-23 07:27 JST）: Router でもモデルは選べる",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2080057121115414824",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。製品機能情報",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-cursor-router-launch-direct",
+      "title": "X 引用投稿（2026-07-23 05:53 JST）: Cursor Router 発表への引用と用途例",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2080033600054145125",
+      "grade": 1,
+      "note": "本人の投稿を個別ページで直接確認。発表への反応",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
