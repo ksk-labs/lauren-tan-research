@@ -237,6 +237,15 @@
 - 主張の状態: 新規
 - メモ: 作成日時は 2026-07-30T20:07:47Z で、JST では 2026-07-31。pstack の検証スキル群（/create-verification-skill 等）に対応する公開実例とみられるが、対応関係は README では明言されていない。
 
+### 2026-08-04: cloud agents の利用実態
+
+- 要約: 「100k cloud agents」の話題への返信で、自分は cloud agents をかなり多く使っていると述べた。@cursor_ai の cloud agents のトークン効率改善（20〜30%改善等）の発表を引用し、「cloud agents are pretty good」と評価している。
+- 原文引用: "i do use cloud agents quite a lot also"
+- 情報源: x-use-cloud-agents-a-lot-direct、x-cloud-agents-pretty-good-direct
+- 出所の確かさ: 高（本人の返信・引用投稿を個別ページで直接確認）
+- 内容の裏付け: なし（利用実態の自己申告。トークン効率の数値は @cursor_ai の発表であり本人の主張ではない）
+- 主張の状態: 新規
+
 ### 2026-08-05: coordinator ワークフローの表明と、Factorio
 
 - 要約: 標準ワークフローとして、1つのローカルな coordinator agent が cloud subagents を spawn して全作業を行い、coordinator が全体を管理し subagents の動作を確認する運用を表明した（各 subagent は独自の VM を持ち、安価で高速な subagents を多数 spawn する swarm スキルにも言及）。cloud agents はまだローカル subagents を spawn できないという当時の制約と、できるようになれば cloud へ全面移行するという方針も示している。加えて、検証については verification skill がエージェントに dev build の実行と操作を教え、CDP 経由で操作できるようにしていること、「エージェントの管理について知っていることはすべて Factorio で学んだ」という発言もあった。
