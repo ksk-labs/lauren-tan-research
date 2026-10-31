@@ -259,3 +259,12 @@
 - リクエスト対応は自分一人でしている（x-requests-just-me-direct）: 本人申告のみ。「返信は本人が書く」という2026-09-01 の発言と同方向。
 - Grok Bot の多言語対応（x-grok-bot-multilingual-direct、x-language-support-japanese-direct）: 製品側の自己申告。2026-08-27 の5言語追加予告と合わせ、対応拡大の流れとして記録する。
 - Ultra プランがあり1か月無料で提供できる（x-ultra-plan-free-month-direct）: 本人申告のみ（提供の申し出を含む）。プラン体系の一次資料での裏付けは未確認。
+
+
+## 2026-10-31 追記22（X 調査・第17チャンク：2026年8月23日分）
+
+- 2026年8月23日分（ブラウザ実行はランタイム実測 2026-10-31 14:44〜14:58 JST）の実質的な投稿11件と、絵文字返信の集中という観察を監査した。
+- 15分間隔のルーチンは1日約100回走る（x-routines-cost-guide-direct）: 本人の概算。算数としては15分間隔は1日96回で、桁は妥当。ただし各回のトークン消費量は未提示であり、金額換算は検証不能。
+- 「返信はすべて本人が行う」という2026-09-01 の主張と、2026-08-23 の🥔絵文字返信の集中との関係: 同日18時台、🥔絵文字のみの返信が数十件、数秒間隔で集中し、多くに「AIで生成」の表示があった。本人は「bot going crazy」「i immediately regret this」と反応している。返信の書き手（本人か bot か）は観察の範囲では断定できないため、矛盾と断定はせず、「矛盾・揺れあり」の材料として記録するに留める（分類は保留し、追加の観察があれば見直す）。
+- 経歴の断片（大学で financial modeling＝x-financial-modeling-college-direct、Excel マクロからコードを学んだ＝x-coding-solved-gardens-direct、Cursor の人々と一緒に移ってきた＝x-came-with-cursor-folks-direct）: いずれも本人申告のみだが、相互に整合し、2026-08-24 のキャリア総括投稿とも矛盾しない。
+- EM のスキルはエージェントにも転用できる（x-em-skills-transfer-agents-direct）、人間はまだ必要だ（x-humans-still-needed-direct）: いずれも見解の表明であり、検証可能な主張ではない。
