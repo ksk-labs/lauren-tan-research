@@ -267,6 +267,36 @@
 - 主張の状態: 再確認（ガイド Part 1 が言及する gardener 像の原型であり、Part 1 は本投稿を指している）
 - メモ: 第三者の一覧では 2026-08-20 とされるが、status ID の復元では JST 2026-08-21 06:08（UTC では 08-20）であり、時差による表記の差と判断する。2026-10-31 に X 上で原文を直接確認した（第19チャンク）。
 
+### 2026-08-18: SpaceXAI での初日と、その夜の「bot factory」
+
+- 要約: 00:07 に「First day at @spacexai!」と投稿し、SpaceXAI での勤務初日がこの日であることを告知した。その12分後には、Cursor + @bot への乗り換えを考えている人へ、他のサブスクリプションの解約スクリーンショットを DM で送れば Ultra を1か月無料で送る、という募集を出した。応募が殺到し、自分の1台の bot が苦戦したためチームを作り、「小さな bot factory ができてきた」「もう十分すぎるほど集まった」とスレッドで実況している。
+- 原文引用: "First day at @spacexai!"
+- 情報源: x-first-day-spacexai-direct、x-free-month-ultra-dm-direct、x-one-bot-struggling-direct、x-little-bot-factory-direct、x-more-than-enough-people-direct
+- 出所の確かさ: 高（いずれも本人の投稿・返信を個別ページで直接確認）
+- 内容の裏付け: なし（配布の実績は未確認）
+- 主張の状態: 新規（経歴の区切り。Cursor から SpaceXAI への移籍日が確定した）
+- メモ: 初日の深夜から、複数 bot のチーム運用（bot factory）が始まっている。後のマルチ bot・coordinator 運用の起点として読める。
+
+### 2026-08-18: Origin の開始（GitHub 障害の日に「switch to Origin」）
+
+- 要約: Cursor のコードホスティング Origin の開始日に、GitHub の障害を指して「github is down, time to switch to Origin!」と告知を引用した。仕組みとしては、GitHub 側に何の変更もなく使えるようリポジトリをミラーしており、ミラーは @bot に頼んでもできる、と説明している。
+- 原文引用: "time to switch to Origin"
+- 情報源: x-github-down-origin-direct、x-origin-mirror-no-gh-change-direct、x-origin-mirror-easy-direct
+- 出所の確かさ: 高（本人の投稿・返信を個別ページで直接確認し、Cursor 公式 changelog へのリンクも確認）
+- 内容の裏付け: 部分的にあり（Origin の提供自体は Cursor 公式ページで確認できる範囲）
+- 主張の状態: 新規
+- メモ: 彼女の所属は SpaceXAI に移ったが、Cursor の製品（Origin）の告知にも同日関与している点は、移籍の形態（Cursor の人々と一緒に、という8月23日の発言）と合わせて記録する。
+
+### 2026-08-18: 「Cursor は Solid をまだ使っている」という主張への訂正の応酬
+
+- 要約: 第三者（@devagrawal09）が「Cursor はまだ Solid を使っている」と主張したことへの訂正として、一連の応酬があった。彼女の説明は、結局はチームに良い Solid コードを書く馴染みがなかったことと、エージェント側の技能の問題が大きかったことであり、React の方が馴染みがあり、React Compiler と少数の lint ルールが助けた、というもの。あわせて「公には『Solid を離れた』とは言っていない」「投稿は Solid への当てこすりではない」と、言い分の範囲も明確にした。技術面では、React 上に残る Solid の store が性能問題の一因であること、StyleX の選定理由は大規模対応（数千人のエンジニア、転じて数千のエージェント）であること、scss と比べて StyleX の保守性が高いことも述べた。
+- 原文引用: "a lot of skill issues on our agents' part"
+- 情報源: x-correct-devagrawal09-direct、x-cursor-did-not-leave-solid-direct、x-came-down-to-familiarity-direct、x-solid-stores-react-framework-direct、x-stylex-at-scale-direct、x-stylex-vs-scss-direct、x-install-react-compiler-direct
+- 出所の確かさ: 高（いずれも本人の返信を個別ページで直接確認）
+- 内容の裏付け: なし（技術的な経緯は本人と関係者の言い分の範囲）
+- 主張の状態: 新規（2026-10-03 の Matt Pocock 対談等で語られた Cursor での技術選択の、X 上の一次資料）
+- メモ: 「エージェントの技能の問題」という自己批評的な説明は、彼女の「モデルのせいにせず factory を直す」姿勢と一貫する。
+
 ### 2026-08-19: Grok @Bot をうまく使う「三つの美徳」
 
 - 要約: 「The three virtues of using Grok @Bot well」として3つを挙げた。Laziness（全体のエネルギー支出を減らすため大きな努力を払う性質で、「自分ではなく bot にやらせられないか」と問う）、Impatience（「すべきか」と問う代わりに @bot を使って自分で作り、PR やフィーチャーフラグを共有する）、Hubris（自分の手で作っていなくても成果に責任を持つ性質）。プログラマの三大美徳の言い換えとして、bot との働き方を定式化した投稿。
