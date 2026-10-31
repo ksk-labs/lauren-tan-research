@@ -5715,6 +5715,51 @@
       "grade": 1,
       "note": "本人の投稿を個別ページで直接確認",
       "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-no-comments-skill-aug03-direct",
+      "title": "X 投稿（2026-08-03 14:36 JST）: /no-comments スキルの発表",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2084151518169895147",
+      "grade": 1,
+      "note": "本人の投稿を個別ページで直接確認。リンク先を確認済み",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-skills-compound-ship-direct",
+      "title": "X 返信（2026-08-03 14:33 JST）: スキルが複合し、エージェントが PR を出荷できる",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2084150730571837632",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-internal-framework-automerge-direct",
+      "title": "X 返信（2026-08-03 06:45 JST）: 社内フレームワークとレビューなしの自動マージ",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2084032989135315288",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。自己申告",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-three-steps-autopilot-direct",
+      "title": "X 返信（2026-08-03 06:23 JST）: full autopilot への3段階",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2084027318113386698",
+      "grade": 1,
+      "note": "本人の返信を個別ページで直接確認。方法論",
+      "verified_on": "2026-10-31"
+    },
+    {
+      "id": "x-dark-factory-on-direct",
+      "title": "X 投稿（2026-08-03 06:01 JST）: dark factory をオンにしている",
+      "type": "本人のX投稿（直接確認）",
+      "url": "https://x.com/poteto/status/2084021680901603809",
+      "grade": 1,
+      "note": "本人の投稿を個別ページで直接確認。運用報告",
+      "verified_on": "2026-10-31"
     }
   ],
   "updated": "2026-10-31"
