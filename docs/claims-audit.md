@@ -1026,3 +1026,17 @@
 - React で Unreal Engine と Unity の UI を構築できる（Coherent Labs の仕組み） — 分類: 本人申告のみ（本人の紹介）。
 - あるサプリメント（文脈上クレアチン）は最も研究されているサプリメントで、特に睡眠不足時に助けになるという研究があり、自分も活力が増す感じはある（確信はない） — 分類: 本人申告のみ（留保つきの個人的見解）。
 - 果物と野菜のマグネシウム含有量は過去50年で低下し、食品加工で約80%が失われる — 分類: 第三者の研究の引用紹介（本人が PMC 論文を引いて紹介したもの）。
+
+## 2026-11-01 追記131（第317チャンク、2025-10-28 の投稿・返信10件）
+
+対象: `x-compiler-wrong-opt-reply-oct28-direct`、`x-magnesium-product-reply-oct28-direct`、`x-brain-fog-cured-post-oct28-direct`、`x-eslint-v701-reply-oct28-direct`、`x-innovation-syntax-reply-oct28-direct`、`x-directives-stepping-stone-reply-oct28-direct`、`x-directives-focus-capabilities-reply-oct28-direct`、`x-desire-paths-reply-oct28-direct`、`x-complexity-beauty-reply-oct28-direct`、`x-forget-codename-reply-oct28-direct`
+
+- React Compiler が誤って最適化するのは稀だが起こり得る。条件は、JS が型なしでコンパイラが型情報を使わないこと、コンパイラが局所最適化のみで他のコンポーネントや hooks を知らないこと。その場合は "use no memo" で一時的にオプトアウトできる — 分類: 本人申告のみ（本人の仕組み説明）。
+- eslint-plugin-react-hooks の検出を見るには v7.0.1 の recommended プリセットが必要である — 分類: 本人申告のみ（版に紐づく説明）。
+- ある directive の元の名前は、React Compiler の開発コードネーム「Forget」に由来する — 分類: 本人申告のみ（開発史の内部情報の表明）。
+- プロジェクトは成長すれば複雑さが避けられず、現実の複雑さを御しながら育つシステムにも美しさがある — 分類: 本人申告のみ（見解）。
+- string directives は言語組み込み（デコレータ等）への踏み台であり、TS が将来型安全にし得る — 分類: 本人申告のみ（見解と予測）。
+- JS の新機能と TS の設計は desire paths に強く影響され、後方互換ゆえにコミュニティの意志が設計を定義する — 分類: 本人申告のみ（見解）。
+- 構文より革新が大事であり、構文は後から codemod で変えられ、法律のように革新に後追いする — 分類: 本人申告のみ（見解。Meta のモノレポでの経験は自己申告）。
+- brain fog は、微粉化クレアチン一水和物、オメガ3、就寝前のグリシン酸マグネシウムで治したと思う。特にマグネシウムが睡眠に効いた — 分類: 本人申告のみ（健康に関する本人の実感。独立した検証はない）。
+- グリシン酸マグネシウムはメラトニンと違い翌日に眠気が残らず、休めた感じで目覚められる — 分類: 本人申告のみ（本人の実感）。

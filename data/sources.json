@@ -7497,6 +7497,96 @@
       "grade": 1,
       "note": "本人の X 返信を検索経由で直接確認。食品中のマグネシウム低下に関する研究（PMC 論文）の引用紹介。カードの遷移先 URL は t.co のまま未確定。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-compiler-wrong-opt-reply-oct28-direct",
+      "title": "X投稿・返信（2025-10、直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1982957227905274150",
+      "grade": 1,
+      "note": "本人の X 返信を検索経由で直接確認。React Compiler が誤って最適化する条件（型情報を使わないこと、局所最適化しか行わないこと）と \"use no memo\" による一時的なオプトアウトの説明。カードは react.dev の Debugging and Troubleshooting（遷移先 URL は t.co のまま未確定）。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-magnesium-product-reply-oct28-direct",
+      "title": "X投稿・返信（2025-10、直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1982953614823027082",
+      "grade": 1,
+      "note": "本人の X 返信を検索経由で直接確認。使用しているグリシン酸マグネシウム製品（NOW Foods、Amazon リンク）と、メラトニンとの対比での効果の実感（翌日の眠気のなさ、休めた感じの目覚め、メラトニン不要化）。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-brain-fog-cured-post-oct28-direct",
+      "title": "X投稿・返信（2025-10、直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1982951164372025645",
+      "grade": 1,
+      "note": "本人の X 投稿を検索経由で直接確認。brain fog を治したと思うという表明と、レジメン（微粉化クレアチン一水和物、オメガ3、就寝前のグリシン酸マグネシウム）の内訳、特にマグネシウムの睡眠への効果。後の brainmaxxing 公開につながる初期の表明。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-eslint-v701-reply-oct28-direct",
+      "title": "X投稿・返信（2025-10、直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1982938999950844066",
+      "grade": 1,
+      "note": "本人の X 返信を検索経由で直接確認。eslint-plugin-react-hooks の検出を見るには v7.0.1 の recommended プリセットが必要だという版に紐づく説明。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-innovation-syntax-reply-oct28-direct",
+      "title": "X投稿・返信（2025-10、直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1982863989072609698",
+      "grade": 1,
+      "note": "本人の X 返信（自己返信）を検索経由で直接確認。「innovation > syntax」、Meta のモノレポでの経験、構文は後から codemod で変えられる、構文は法律のようにイノベーションに後追いするという見解。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-directives-stepping-stone-reply-oct28-direct",
+      "title": "X投稿・返信（2025-10、直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1982847137466470865",
+      "grade": 1,
+      "note": "本人の X 返信（自己返信）を検索経由で直接確認。string directives は言語組み込み（デコレータ等）への踏み台であり、TS が将来型安全にし得るという見解。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-directives-focus-capabilities-reply-oct28-direct",
+      "title": "X投稿・返信（2025-10、直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1982847138942853483",
+      "grade": 1,
+      "note": "本人の X 返信（自己返信）を検索経由で直接確認。string directives への受け止めと、新しい能力がもたらすものに注目すべきだという見解。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-desire-paths-reply-oct28-direct",
+      "title": "X投稿・返信（2025-10、直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1982847134757179408",
+      "grade": 1,
+      "note": "本人の X 返信（自己返信）を検索経由で直接確認。JS の新機能と TS の設計は desire paths に強く影響されてきたこと、永遠の後方互換ゆえにコミュニティの意志が設計を定義するという見解。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-complexity-beauty-reply-oct28-direct",
+      "title": "X投稿・返信（2025-10、直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1982844322681950334",
+      "grade": 1,
+      "note": "本人の X 返信を検索経由で直接確認。プロジェクトの成長と複雑さの不可避性、現実の複雑さを御しながら一緒に育つシステムの美しさについての見解。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-forget-codename-reply-oct28-direct",
+      "title": "X投稿・返信（2025-10、直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1982842671489249515",
+      "grade": 1,
+      "note": "本人の X 返信を検索経由で直接確認。directive の元の名前が React Compiler の開発コードネーム「Forget」に由来するという開発史の表明。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"
