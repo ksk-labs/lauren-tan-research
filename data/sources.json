@@ -7389,6 +7389,60 @@
       "grade": 1,
       "note": "本人の X 返信を検索経由で直接確認。「React Compiler が hooks を巻き戻し、場合によっては完全に除去する」という表現が「すべての hooks」の意に誤解されかねないことへの明確化で、コンパイラの実際の働きを読者に説明する意図を述べた。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-eslint-standalone-reply-oct30-direct",
+      "title": "X返信（2025-10-30、直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1983683861981897020",
+      "grade": 1,
+      "note": "本人の X 返信を検索経由で直接確認。eslint-plugin-react-hooks は React Compiler を導入していなくても単独で使えるという説明。カードは react.dev の React Compiler v1.0 のページ（遷移先 URL は t.co のまま未確定）。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-compiler-bundle-size-reply-oct30-direct",
+      "title": "X返信（2025-10-30、直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1983680752266178679",
+      "grade": 1,
+      "note": "本人の X 返信を検索経由で直接確認。React Compiler を使った React Native アプリで JS APK サイズが約10%増えた（以前に公開済みの数字という本人の言及）としつつ、起動時の複数回レンダリングがメモ化の恩恵を受けるため初期読み込みは改善することが多く、純結果は性能改善になる傾向があると述べた。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-only-two-hooks-reply-oct30-direct",
+      "title": "X返信（2025-10-30、直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1983680148710027655",
+      "grade": 1,
+      "note": "本人の X 返信（本人の別の返信を引用）を検索経由で直接確認。除去され得る hooks は useMemo と useCallback の2つだけで、他の hooks は除去されないという明確化。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-compiler-deps-match-reply-oct30-direct",
+      "title": "X返信（2025-10-30、直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1983678216817799445",
+      "grade": 1,
+      "note": "本人の X 返信を検索経由で直接確認。コンパイラは推論した依存が利用者の書いた依存と一致する場合にのみ useMemo/useCallback を除去し、一致しなければ手書きメモをヒントとして使うという仕組みの説明。カードは react.dev の Introduction（遷移先 URL は t.co のまま未確定）。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-compiler-infinite-loops-reply-oct30-direct",
+      "title": "X返信（2025-10-30、直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1983557150254535130",
+      "grade": 1,
+      "note": "本人の X 返信を検索経由で直接確認。コンパイラと無限ループの関係のニュアンス（新規に作らないが検出できない違反を悪化させ得る）、本番での安定性、Meta の大規模アプリ（FB、IG 等）での本番運用と無限ループ SEV の稀少さの主張。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-compiler-preserve-memos-reply-oct30-direct",
+      "title": "X返信（2025-10-30、直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1983555448705024268",
+      "grade": 1,
+      "note": "本人の X 返信を検索経由で直接確認。コンパイラ 1.0.0 以降、既存の手書きメモ化を保持するようになった（無限ループのケースを避けるため）という版に紐づく挙動の主張。カードは react.dev の Debugging and Troubleshooting（遷移先 URL は t.co のまま未確定）。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"

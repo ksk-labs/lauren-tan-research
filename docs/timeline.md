@@ -187,6 +187,16 @@
 - 主張の状態: 新規
 - メモ: 投稿ID 1983700200456908893、1983699075829744022（いずれも snowflake 復元で JST 2025-10-30 と確認）。React Compiler は本人の Meta 在籍時の専門領域であり、Cursor 在籍中（当時）もその知見で公開の質疑に応じていた例。
 
+### 2025-10-30: React Compiler の本番運用・バンドルサイズ・無限ループをめぐる返信
+
+- 要約: 同日の @mjackson らとの応答の続き（検索枠の都合で10月29日の枠から見つかった分）。バンドルサイズについては、React Compiler を使った React Native アプリで JS APK サイズが約10%増えた（以前に公開済みの数字）としつつ、起動時の複数回レンダリングがメモ化の恩恵を受けるため初期読み込みは改善することが多く、純結果は性能改善になる傾向があると述べた。除去される hooks は useMemo と useCallback のみで、コンパイラは推論した依存が利用者の書いた依存と一致する場合にだけ除去し、一致しなければ手書きメモをヒントとして使う。無限ループについては、コンパイラは新規に作らないが静的に検出できない Rules of React 違反を悪化させ得ること、Meta の大規模アプリ（FB、IG 等）で本番運用しこの種の SEV は極めて稀だったこと、1.0.0 以降は既存の手書きメモ化を保持するようになったことを述べた。eslint-plugin-react-hooks はコンパイラ未導入でも単独で使える。
+- 原文引用: "the compiler only removes useMemo/useCallback if the deps we infer match the ones that you wrote"
+- 情報源: x-compiler-bundle-size-reply-oct30-direct、x-only-two-hooks-reply-oct30-direct、x-compiler-deps-match-reply-oct30-direct、x-compiler-infinite-loops-reply-oct30-direct、x-compiler-preserve-memos-reply-oct30-direct、x-eslint-standalone-reply-oct30-direct
+- 出所の確かさ: 高（本人の X 返信を直接確認）
+- 内容の裏付け: 本人申告のみ（数値・本番実績はいずれも本人の自己申告に帰着し、独立した測定はない）
+- 主張の状態: 新規
+- メモ: 投稿ID は台帳（2025-10-30 の行）を参照。X の検索枠は UTC 基準のため、これらの投稿（JST 10月30日未明〜朝）は10月30日の検索枠では拾えず、10月29日の検索枠で見つかった。帰属は snowflake 復元の JST 日付で判定した。
+
 ### 2025-11-01: 品質へのこだわりとシニアエンジニアの責務（引用投稿）
 
 - 要約: @rakyll（Jaana Dogan）の「低品質なソフトウェア工学が新しい常態になり、数十年の努力が消えたように感じる」という投稿を引用し、そう生きる必要はないと応じた。シニアエンジニアにはガードレールを築き、次世代に高品質なソフトウェアへつながる実践を教える責務がある。AI がコードの大半を書く時代でも、何を出荷するかは人間が決めるのであり、品質への味覚を失うべきではない。料理の比喩（誰もが家で料理できてもレストランは存在し続ける）で、下限も上限も上がり、最良のソフトウェアは常に気にかける者によって作られるとした。
