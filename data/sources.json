@@ -7866,6 +7866,24 @@
       "grade": 1,
       "note": "本人のX返信を直接確認（第557チャンク、2025年3月1日の検索枠。第556チャンクの裏付け検索でも先に目撃）。画面表示は UTC の2月28日20:04で、snowflake 復元では JST 2025-03-01 05:04。@doji_com の試着画像生成サービスの紹介への返信で、それが大学を出て最初のスタートアップの案だったと明かした返信。",
       "verified_on": "2026-11-02"
+    },
+    {
+      "id": "x-eslint-hooks-520rc1-post-feb28-direct",
+      "title": "X投稿: eslint-plugin-react-hooks 5.2.0-rc.1 を公開（2025-02-28）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1895218930224112127",
+      "grade": 1,
+      "note": "本人のX投稿を直接確認（第558チャンク、2025年2月28日の検索枠。第557チャンクの裏付け検索でも先に目撃）。画面表示は UTC の2月27日21:06で、snowflake 復元では JST 2025-02-28 06:06。eslint-plugin-react-hooks@5.2.0-rc.1 の公開告知で、ESLint の flat config 対応と、プラグインが完全に TypeScript で書かれたことを述べた。",
+      "verified_on": "2026-11-02"
+    },
+    {
+      "id": "x-flat-config-recently-reply-feb28-direct",
+      "title": "X投稿（返信）: flat config 対応は 5.0 にはなく最近追加された（2025-02-28）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1895224129089061054",
+      "grade": 1,
+      "note": "本人のX返信を直接確認（第558チャンク、2025年2月28日の検索枠）。画面表示は UTC の2月27日21:26で、snowflake 復元では JST 2025-02-28 06:26。自身の 5.2.0-rc.1 公開告知への質問（flat config は 5.0 で既に入っていたのでは）に対し、最近追加されたものだと答え、react/react PR #30774 へのリンクを添えた返信。PR は第558チャンクで直接確認済み（michaelfaith 作成、2025年1月16日に poteto がマージ）。",
+      "verified_on": "2026-11-02"
     }
   ],
   "updated": "2026-11-02"
