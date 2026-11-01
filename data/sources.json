@@ -7353,6 +7353,15 @@
       "grade": 1,
       "note": "表示日2026年1月24日の自己返信を個別ページで直接確認。@Madisonkanna の喪失感の投稿を引用した自己スレッドの中で、なるべき姿は工場を成長させる側だという記事の中核の標語。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-deepcoding-article-jan22-direct",
+      "title": "X長文記事「deepcoding」（2026-01-22、直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2014257661035094246",
+      "grade": 1,
+      "note": "本人の X 長文記事を個別ページで直接確認（全文を確認したが、記録には要約と短い引用のみを残す）。vibecoding の定義と「Agony Pyramid」の問題、文脈とガイダンスを前倒しで与える deepcoding の提唱、文脈ウィンドウ管理の重要性、自作の Claude Code プラグイン（仕様駆動のワークフローを対話的に組む仕組み）の存在。記事内の図版の細部の文字は未読。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"
