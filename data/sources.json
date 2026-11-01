@@ -7335,6 +7335,24 @@
       "grade": 1,
       "note": "表示日2026年1月29日の返信を個別ページで直接確認。比喩の不完全さを認めた上で、モデルの年次改善と文脈エンジニアリングの効果という2点が成り立つという本人の観察と、品質と自動化の両立への希望。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-coding-is-dead-article-jan24-direct",
+      "title": "X長文記事「Coding is Dead, Long Live Engineering」（2026-01-24、直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2014823103239749881",
+      "grade": 1,
+      "note": "本人の X 長文記事を個別ページで直接確認。十分に賢いエージェントを構築できる前提では手書きコードの時代は終わり、律速はモデルではなく人間側の文脈エンジニアリング（ルール・スキル・文脈・プロンプト）にあるという主張。Factorio の比喩で手作業の採掘から機械を作る機械への移行として説明。記事内の引用リンク1件を確認（本文中のリンク表示3件は遷移先未確認、記事内の画像の細部は未読）。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-factory-must-grow-jan24-direct",
+      "title": "X自己返信「this is what we must become. the factory must grow」（2026-01-24、直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2014798443924140393",
+      "grade": 1,
+      "note": "表示日2026年1月24日の自己返信を個別ページで直接確認。@Madisonkanna の喪失感の投稿を引用した自己スレッドの中で、なるべき姿は工場を成長させる側だという記事の中核の標語。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"
