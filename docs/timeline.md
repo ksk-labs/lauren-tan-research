@@ -197,6 +197,17 @@
 - 主張の状態: 新規
 - メモ: 作成日時は 2026-02-27T06:34:07Z（JST でも同日）。本人の AI 環境構築（メモリと自己改善のループ）の一次資料。
 
+### 2026-02-03: 道具は目的のための手段／「GUIs are so back」
+
+- 要約: @RhysSullivan の投稿（道具の是非を断言する言説への注意喚起）への返信で、道具を自分のアイデンティティにして合理的に関われなくなる傾向はテック界に常にあるもので、AI でも変わらないと述べた。本物はインパクトに集中し、道具は目的のための手段にすぎない、という立場を示した。同日、@OpenAIDevs の Codex アプリ発表（複数のエージェントを管理するコマンドセンター）を引用し、「GUIs are so back」と投稿した。
+- 原文: "@RhysSullivan true. i feel like it's always been this way in tech though. people want to make something their identity and they no longer engage with it rationally. ai has been no different. real ones focus on impact, tools are just means to an end"
+- 原文: "GUIs are so back"（引用投稿）
+- 情報源: x-tools-means-to-end-reply-feb3-direct、x-guis-are-so-back-quote-feb3-direct
+- 出所の確かさ: 本人の X 投稿を直接確認（一次情報）。
+- 内容の裏付け: 本人申告のみ（見解・立場の表明）。
+- 主張の状態: 新出（道具への態度と、エージェント管理 GUI への肯定的な受け止め）。
+- メモ: 返信は 2026-02-03 04:35 JST（ID 2018407901313012199）、引用投稿は同日 04:01 JST（ID 2018399287982633126）。いずれもリンク・メディアなし（引用元の投稿は https://openai.com/codex へのリンクを含む）。3日後の 2026-02-06 の UI についての返信（UI は人間のために残り続ける）と並ぶ、道具とインターフェースについての初期の表明。
+
 ### 2026-02-06: UIは人間のために残り続け、求められる品質の水準は上がるのみだ
 
 - 要約: @aidenybai の記事「AI will not eat UI」（AI は UI を食いつぶさず、UI はますます重要になるという趣旨）への返信で、同意の見解を述べた。UI は人間がソフトウェアと関わるために常に必要であり、品質の水準は上がるのみだが、エージェント経由でタスクを行う方が好まれて消える UI のカテゴリはあるかもしれない、という留保も添えた。
