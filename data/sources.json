@@ -7713,6 +7713,42 @@
       "grade": 1,
       "note": "本人のX投稿を直接確認（第414チャンク、2025年7月22日の検索枠。第413チャンクの裏付け検索で先に目撃）。snowflake 復元では JST 2025-07-22 10:25。Compiler は現在 Release Candidate で、今ダウンロードできるものは安定版に可能な限り近く、1.0.0 のリリースを間もなく出せるよう作業していると述べた。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-compiler-docs-landed-quote-jul22-direct",
+      "title": "X投稿（自身の7月16日の投稿を引用）: React Compiler の新しいドキュメントが公開されたという告知と詳細スレッド（2025-07-22）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1947339454940590558",
+      "grade": 1,
+      "note": "本人のX投稿を直接確認（第415チャンク、2025年7月21日の検索枠。画面表示は UTC の7月21日午後で、snowflake 復元では JST 2025-07-22 未明）。自身の2025年7月16日の投稿（Compiler ドキュメントの全面書き直し中という告知。リンク先は react.dev の PR #7868）を引用し、新しいドキュメントが公開されたと告知した。続く自己返信のスレッドで、Learn ページの再編（段階的導入とデバッグの節）、設定の文書化（既定設定が最適という設計）、use memo／use no memo ディレクティブの文書化、ライブラリ作者向けの節を案内し、フィードバックを募った。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-manual-memo-reply-jul22-direct",
+      "title": "X投稿（@DorShinar への返信）: 手動の memo は性能最適化であるべきで、memo なしで動かないコードは安全でないという見解（2025-07-22）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1947360122402943340",
+      "grade": 1,
+      "note": "本人のX投稿を直接確認（第415チャンク、2025年7月21日の検索枠。画面表示は UTC の7月21日午後で、snowflake 復元では JST 2025-07-22 未明）。手動の memo は単なる性能最適化であるべきで、memo がないと動かないコードは安全ではなく、書き直すべきだと述べた。コード例を React Playground で共有すれば説明するとも申し出た。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-mobx-incompatible-reply-jul22-direct",
+      "title": "X投稿（返信）: MobX と React Compiler の非互換は現在もその通りで、議論は MobX の Issue にあるという回答（2025-07-22）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1947377426335731933",
+      "grade": 1,
+      "note": "本人のX投稿を直接確認（第415チャンク、2025年7月21日の検索枠。画面表示は UTC の7月21日午後で、snowflake 復元では JST 2025-07-22 未明）。返信先の表示に揺れがある（検索結果では @tod_or_not、詳細ページのタイトルでは @andonov_t）。MobX と React Forget（Compiler）の非互換についての問いに対し、現在もその通りだと肯定し、最後の議論として mobxjs/mobx の Issue #3874 へのリンクを示した。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-compiler-docs-rewrite-start-jul17-direct",
+      "title": "X投稿: React Compiler ドキュメントの全面書き直し中という告知と、コミュニティへのフィードバック募集（2025-07-17）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1945554155055034748",
+      "grade": 1,
+      "note": "本人のX投稿を直接確認（第419チャンク、2025年7月17日の検索枠。複数の裏付け検索で先に目撃）。画面表示は UTC の7月16日18:40で、snowflake 復元では JST 2025-07-17 03:40。Compiler ドキュメントのすべてを書き直していると述べ、react.dev の PR #7868 へのリンクを添えてコミュニティのフィードバックを募った。完了の告知は2025-07-22（JST）の投稿（第415チャンク）。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"
