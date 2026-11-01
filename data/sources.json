@@ -7911,6 +7911,60 @@
       "grade": 1,
       "note": "本人のX返信を直接確認（第566チャンク、2025年2月20日の検索枠）。画面表示は UTC の2月20日02:37で、snowflake 復元では JST 2025-02-20 11:37。語源を分析する AI ツールへの返信で、現在韓国語を学んでおり役立ちそうだと述べた。",
       "verified_on": "2026-11-02"
+    },
+    {
+      "id": "x-scratch-page-better-reply-feb19-direct",
+      "title": "X投稿（返信）: ゼロから React アプリを作る公式ページの方を良いと提示（2025-02-19）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1891989866440740974",
+      "grade": 1,
+      "note": "本人のX返信を直接確認（第567チャンク、2025年2月19日の検索枠。第566チャンクの裏付け検索でも先に目撃）。画面表示は UTC の2月18日23:15で、snowflake 復元では JST 2025-02-19 08:15。@AdamRackis への返信で、react.dev の「ゼロから React アプリを作る」ページへのリンクを添え、そちらの方が良いと述べた。",
+      "verified_on": "2026-11-02"
+    },
+    {
+      "id": "x-vite-great-reply-feb19-direct",
+      "title": "X投稿（返信）: Vite は素晴らしいと評価（2025-02-19）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1891968952344989920",
+      "grade": 1,
+      "note": "本人のX返信を直接確認（第567チャンク、2025年2月19日の検索枠。第566チャンクの裏付け検索でも先に目撃）。画面表示は UTC の2月18日21:52で、snowflake 復元では JST 2025-02-19 06:52。@AdamRackis への返信で、Vite は「悪くないのではなく素晴らしい、とても気に入っている」と述べた。",
+      "verified_on": "2026-11-02"
+    },
+    {
+      "id": "x-react-router-from-beginning-reply-feb19-direct",
+      "title": "X投稿（返信）: React Router は最初から掲載されていた（2025-02-19）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1891931685916193143",
+      "grade": 1,
+      "note": "本人のX返信を直接確認（第567チャンク、2025年2月19日の検索枠）。画面表示は UTC の2月18日19:23で、snowflake 復元では JST 2025-02-19 04:23。Create React App 廃止をめぐるスレッドで @Danny_H_W への返信。React Router は最初から掲載されていたと述べ、react.dev リポジトリの該当コミット（7cf1f50、PR #7495）へのリンクを添えた。",
+      "verified_on": "2026-11-02"
+    },
+    {
+      "id": "x-react-router-second-listed-reply-feb19-direct",
+      "title": "X投稿（返信）: React Router は「React アプリを作る」ページで2番目に掲載（2025-02-19）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1891926948449783892",
+      "grade": 1,
+      "note": "本人のX返信を直接確認（第567チャンク、2025年2月19日の検索枠）。画面表示は UTC の2月18日19:05で、snowflake 復元では JST 2025-02-19 04:05。@Danny_H_W への返信で、React Router は react.dev の「React アプリを作る」ページで2番目に掲載されていると述べた（同ページへのリンク付き）。",
+      "verified_on": "2026-11-02"
+    },
+    {
+      "id": "x-docs-codesandboxes-reply-feb19-direct",
+      "title": "X投稿（返信）: ドキュメントの対話的な例には CodeSandbox が付いている（2025-02-19）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1891924183329743311",
+      "grade": 1,
+      "note": "本人のX返信を直接確認（第567チャンク、2025年2月19日の検索枠）。画面表示は UTC の2月18日18:54で、snowflake 復元では JST 2025-02-19 03:54。@Danny_H_W への返信で、ドキュメントの対話的な例にはすべて CodeSandbox が付いており、learn ページには5つあると述べた（同ページへのリンク付き）。",
+      "verified_on": "2026-11-02"
+    },
+    {
+      "id": "x-byo-still-possible-reply-feb19-direct",
+      "title": "X投稿（返信）: React では今も BYO ができる（2025-02-19）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1891922443662471230",
+      "grade": 1,
+      "note": "本人のX返信を直接確認（第567チャンク、2025年2月19日の検索枠）。画面表示は UTC の2月18日18:47で、snowflake 復元では JST 2025-02-19 03:47。@_person__b への返信で、React では今も自分で組み立てる（BYO）ことができ、その点は何も変わっていないと述べた。",
+      "verified_on": "2026-11-02"
     }
   ],
   "updated": "2026-11-02"
