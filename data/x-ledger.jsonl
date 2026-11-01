@@ -3320,3 +3320,6 @@
 {"id": "2018470701972533375", "date": "2026-02-03", "kind": "reply", "substantive": false, "source_id": null, "gist": "@nayshins の仕事の更新への祝いの返信", "links": []}
 {"id": "2018407901313012199", "date": "2026-02-03", "kind": "reply", "substantive": true, "source_id": "x-tools-means-to-end-reply-feb3-direct", "gist": "@RhysSullivan への返信。道具をアイデンティティ化して合理的に関われなくなる傾向はテック界に常にある。本物はインパクトに集中し、道具は目的のための手段にすぎない", "links": []}
 {"id": "2018399287982633126", "date": "2026-02-03", "kind": "post", "substantive": true, "source_id": "x-guis-are-so-back-quote-feb3-direct", "gist": "@OpenAIDevs の Codex アプリ発表を引用し「GUIs are so back」と投稿。エージェント管理の GUI の復権への肯定的な表明", "links": []}
+{"id": "2016649343135338634", "date": "2026-01-29", "kind": "reply", "substantive": true, "source_id": "x-quality-at-scale-reply-jan29-direct", "gist": "@devongovett への返信。職人の比喩に部分同意しつつ、適切なガイダンスと足場・文脈エンジニアリングがあればAIツールが品質の量産を助け得る。まだ到達していないが挑み続けるべき", "links": []}
+{"id": "2016694578896843130", "date": "2026-01-29", "kind": "reply", "substantive": true, "source_id": "x-context-eng-models-reply-jan29-direct", "gist": "@bradzacher への返信。モデルは毎年良くなっていることと、文脈エンジニアリングが既存コードベースへの出力を大きく改善することが成り立つという観察。品質とコード作成の自動化の両立への希望", "links": []}
+{"id": "2016695846331621459", "date": "2026-01-29", "kind": "reply", "substantive": false, "source_id": null, "gist": "@rickyfm への返信。.map がトップレベルドメインだと知ったという小ネタ", "links": []}

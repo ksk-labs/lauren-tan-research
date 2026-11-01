@@ -197,6 +197,17 @@
 - 主張の状態: 新規
 - メモ: 作成日時は 2026-02-27T06:34:07Z（JST でも同日）。本人の AI 環境構築（メモリと自己改善のループ）の一次資料。
 
+### 2026-01-29: 文脈エンジニアリングで品質を量産できる可能性と、モデルの年次改善への観察
+
+- 要約: @devongovett の職人の比喩（見えない部分にも良い材料を使う）への返信で、部分的に強く同意しつつ、Apple がハードウェアを量産していることにも触れ、適切なガイダンスと足場・文脈エンジニアリングがあれば AI ツールが規模のある品質の生産を助け得ると述べた（まだ到達していないが挑み続けるべきだという留保つき）。同スレッドでの @bradzacher の反論（コードは量産品ではなく設計図だ）への返信では、比喩の不完全さを認めた上で、最近成り立つと観察した2点を挙げた: モデルは毎年良くなっていること、文脈エンジニアリングは確立したコードベースに対するモデルの出力を大きく改善すること。品質とコード作成の自動化の両立を望み、コミュニティをその方向へ導く努力をすべきだという立場。
+- 原文: "there's a big part of me that emphatically agrees, but also another that knows that Apple mass produces its hardware products. i think AI tools, with the right guidance and scaffolding/context engineering, could help us produce quality at scale. we're not there yet, but we should keep trying!"
+- 原文: "hey Brad! yeah it's definitely not an airtight analogy, but as of recently I have seen two things hold true: 1. models are getting better every year, 2. context eng can significantly improve the model's output for established codebases."（後段は要約に含めた）
+- 情報源: x-quality-at-scale-reply-jan29-direct、x-context-eng-models-reply-jan29-direct
+- 出所の確かさ: 本人の X 投稿を直接確認（一次情報）。
+- 内容の裏付け: 本人申告のみ（見解と本人の観察の表明）。
+- 主張の状態: 新出（文脈エンジニアリングの効果と、品質と自動化の両立という方向性）。
+- メモ: 返信は 2026-01-29 08:07 JST（ID 2016649343135338634）と同日 11:07 JST（ID 2016694578896843130）。いずれもリンク・メディアなし。彼女の方法論の中核（文脈の設計が律速であり検証が要る）につながる初期の表明。
+
 ### 2026-02-03: 道具は目的のための手段／「GUIs are so back」
 
 - 要約: @RhysSullivan の投稿（道具の是非を断言する言説への注意喚起）への返信で、道具を自分のアイデンティティにして合理的に関われなくなる傾向はテック界に常にあるもので、AI でも変わらないと述べた。本物はインパクトに集中し、道具は目的のための手段にすぎない、という立場を示した。同日、@OpenAIDevs の Codex アプリ発表（複数のエージェントを管理するコマンドセンター）を引用し、「GUIs are so back」と投稿した。
