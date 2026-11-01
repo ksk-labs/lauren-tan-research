@@ -7587,6 +7587,42 @@
       "grade": 1,
       "note": "本人の X 返信を検索経由で直接確認。directive の元の名前が React Compiler の開発コードネーム「Forget」に由来するという開発史の表明。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-learn-once-reply-oct26-direct",
+      "title": "X投稿・返信（2025-10、直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1982442315630174676",
+      "grade": 1,
+      "note": "本人の X 返信を検索経由で直接確認。「learn once and write/run anywhere」は自分の言葉であり、要点は技能の持ち運び可能性だという説明。同日の長文投稿の主張と対応する。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-always-bet-on-react-post-oct26-direct",
+      "title": "X投稿・返信（2025-10、直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1982279570012127484",
+      "grade": 1,
+      "note": "本人の長文の X 投稿を検索経由で直接確認。React は一度学べばどこでも動かせる唯一の言語だという主張、安定性と後方互換への賭け、LLM の生産性の層、コンパイラとリンターの教育効果、「always bet on react」の結び。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-abstractions-reply-oct26-direct",
+      "title": "X投稿・返信（2025-10、直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1982267683476312359",
+      "grade": 1,
+      "note": "本人の X 返信を検索経由で直接確認。バンドラー利用と下層の学習は両立すること、抽象化の存在理由と、新しい学習者の層を生む効果についての見解。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-use-forget-deprecated-reply-oct26-direct",
+      "title": "X投稿・返信（2025-10、直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1982224712080978398",
+      "grade": 1,
+      "note": "本人の X 返信を検索経由で直接確認。「use {no} forget」は非推奨化された旧い directive だという表明。第317チャンクのコードネーム「Forget」の話と対応する。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"
