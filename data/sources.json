@@ -8064,6 +8064,15 @@
       "grade": 1,
       "note": "本人のX返信を直接確認（第569チャンク、2025年2月17日の検索枠）。画面表示は UTC の2月16日23:55で、snowflake 復元では JST 2025-02-17 08:55。@biilmann への自己返信。ドキュメントのトーンのニュアンスはまだうまくできておらず、悪い印象を与えていると述べた。",
       "verified_on": "2026-11-02"
+    },
+    {
+      "id": "x-en-js-leads-react-reply-jan18-direct",
+      "title": "X投稿（返信）: @en_JS は React を率い React Compiler の中心人物の一人（2025-01-18）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1880351541401440374",
+      "grade": 1,
+      "note": "本人のX返信を直接確認（第599チャンク、2025年1月18日の検索枠。初出は第598チャンクの裏付け検索）。画面表示は UTC の1月17日20:28で、snowflake 復元では JST 2025-01-18 05:28。@lexfridman らへの返信で、@en_JS（Joe Savona）に話を聞くよう勧め、彼は React を率い React Compiler の中心人物の一人だと述べた。本文中のリンクはなし。",
+      "verified_on": "2026-11-02"
     }
   ],
   "updated": "2026-11-02"

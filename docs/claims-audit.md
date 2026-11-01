@@ -1315,3 +1315,10 @@
 - 分類: 本人の自己申告のみ（フレームワークの位置づけについての本人の見解であり、独立した裏付けはない）。
 - 判定理由: 追記166の立場を、保守と再利用の観点で具体化した検証可能な主張を含むため substantive=true とした。時系列には載せない。
 - 情報源: `x-own-solution-maintain-reply-feb17-direct`、`x-reused-solution-framework-reply-feb17-direct`、`x-internal-framework-hard-reply-feb17-direct`
+
+## 2026-11-02 追記170（第599チャンク、2025年1月18日の検索枠・@en_JS の紹介）
+
+- 主張: Joe Savona（@en_JS）は React を率い、React Compiler の中心人物の一人である（@lexfridman らへの返信、2025-01-18。画面表示は UTC の1月17日20:28、snowflake 復元では JST 2025-01-18 05:28）。
+- 分類: 独立した裏付けあり（Joe Savona が React Compiler チームの中心人物であることは React 公式の発信等でも公表されている公知の役割であり、本人の紹介とも矛盾しない）。
+- 判定理由: 第三者の役割についての検証可能な事実主張を含むため substantive=true とした。時系列には載せない。
+- 情報源: `x-en-js-leads-react-reply-jan18-direct`
