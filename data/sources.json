@@ -7650,6 +7650,15 @@
       "grade": 1,
       "note": "本人のX投稿を直接確認（第342チャンク、2025年10月2日の検索枠）。リンク先は GitHub の facebook/react の PR #25229（experimental_useEvent、作成者は poteto）で、遷移先を直接開いて確認した。引用元は React 公式アカウントの useEffectEvent の発表投稿。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-compiler-latest-update-reply-sep30-direct",
+      "title": "X投稿（@oEspanholl への返信）: React Compiler の最新情報へのリンクと、カンファレンスで続報を共有するという表明（2025-09-30）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1972773460188582280",
+      "grade": 1,
+      "note": "本人のX投稿を直接確認（第344チャンク、2025年9月30日の検索枠）。リンク先は React 公式ブログの React Compiler v1.0 の記事（react.dev、2025-10-07）で、短縮リンクの遷移先を直接開いて確認した。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"
