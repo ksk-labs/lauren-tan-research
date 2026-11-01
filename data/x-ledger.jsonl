@@ -3328,3 +3328,4 @@
 {"id": "2014798443924140393", "date": "2026-01-24", "kind": "reply", "substantive": true, "source_id": "x-factory-must-grow-jan24-direct", "gist": "自己返信。なるべき姿は工場を成長させる側だという標語（同日の記事の中核）。工場の全景の画像付き", "links": []}
 {"id": "2014823103239749881", "date": "2026-01-24", "kind": "post", "substantive": true, "source_id": "x-coding-is-dead-article-jan24-direct", "gist": "X長文記事「Coding is Dead, Long Live Engineering」。十分に賢いエージェントを前提に手書きコードの時代は終わり、律速は人間側の文脈エンジニアリングにある。Factorio の比喩。工学は高次の問題を扱う仕事になる", "links": ["https://x.com/rough__sea/status/2013280952370573666"]}
 {"id": "2014823188132462710", "date": "2026-01-24", "kind": "reply", "substantive": false, "source_id": null, "gist": "自己返信。書くきっかけになったとして同日の自分の記事投稿を引用したポインタ", "links": []}
+{"id": "2014378059672248791", "date": "2026-01-23", "kind": "post", "substantive": false, "source_id": null, "gist": "絵文字のみの投稿。Claude Code v2.1.15 のリリース画面（React Compiler による UI 描画の改善等を含む）のスクリーンショット付き", "links": []}
