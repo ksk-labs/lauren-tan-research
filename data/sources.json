@@ -7803,6 +7803,15 @@
       "grade": 1,
       "note": "本人のX投稿を直接確認（第504チャンク、2025年4月23日の検索枠）。画面表示は UTC の4月22日20:46で、snowflake 復元では JST 2025-04-23 05:46。@jantimon への返信で、Next.js では babel プラグインのインストールは依然として必要だがビルドは SWC で実行され、Next チームがドキュメントを更新中だと案内し、更新 PR へのリンクを添えた。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-rspack-not-yet-reply-apr22-direct",
+      "title": "X投稿: Rspack 対応はまだで、実現したい（2025-04-22）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1914434622345130267",
+      "grade": 1,
+      "note": "本人のX投稿を直接確認（第505チャンク、2025年4月22日の検索枠。第504チャンクの裏付け検索でも先に目撃）。画面表示は UTC の4月21日21:42で、snowflake 復元では JST 2025-04-22 06:42。@vuqarahmadov、@sebastienlorber、@rspack_dev らへの返信で、Rspack／Rsbuild と SWC で React Compiler を使えるかという文脈に対し、まだ実現していないが実現したいと述べた。リンクなし。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"
