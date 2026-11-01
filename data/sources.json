@@ -7623,6 +7623,15 @@
       "grade": 1,
       "note": "本人の X 返信を検索経由で直接確認。「use {no} forget」は非推奨化された旧い directive だという表明。第317チャンクのコードネーム「Forget」の話と対応する。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-talk-data-model-experiment-reply-oct16-direct",
+      "title": "X投稿（@_developit への返信）: 講演は特定のデータモデルに異なる更新アルゴリズムを組み合わせた実験だったという趣旨の説明（2025-10-16）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1978799851254030815",
+      "grade": 1,
+      "note": "本人のX投稿を直接確認（第328チャンク、2025-10-16の検索枠）。@_developit への返信。React Conf 2025 Day 1 の配信動画（YouTube）へのリンクつき。リンク先URLはカードの遷移先を直接開いて確認した。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"
