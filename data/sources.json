@@ -7668,6 +7668,51 @@
       "grade": 1,
       "note": "本人のX投稿を直接確認（第356チャンク、2025年9月18日の検索枠。第355チャンクの裏付け検索で先に目撃）。エージェントの思考過程を読み、頻繁に割り込んで軌道修正とフィードバックを行う監督型が最もうまくいき、「発射して忘れて最後にレビューする」方式はめったに機能しないと述べた。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-compiler-rc-reply-jul30-direct",
+      "title": "X投稿（@pritisinghhhh への返信）: React Compiler は experimental ではなく Release Candidate で、Meta の多くのアプリで本番利用されているという表明（2025-07-30）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1950281298679124444",
+      "grade": 1,
+      "note": "本人のX投稿を直接確認（第406チャンク、2025年7月30日の検索枠。第405チャンクの裏付け検索で先に目撃）。画面表示は UTC の7月29日19:44で、snowflake 復元では JST 2025-07-30 04:44。投稿内のリンクは React 公式ブログ（表示は react.dev/blog/2025/04/2… で、RC の案内記事を指す）で、短縮リンクの遷移先は現在 React Compiler v1.0 の記事（react.dev/blog/2025/10/07/react-compiler-1）へ解決されることを直接開いて確認した。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-promptscripting-reply-jul29-direct",
+      "title": "X投稿（自身の引用投稿への自己返信）: プロンプトを曖昧さのない指示として記述する「PromptScripting」の提示（2025-07-29）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1949894511263453609",
+      "grade": 1,
+      "note": "本人のX投稿を直接確認（第408チャンク、2025年7月28日の検索枠）。画面表示は UTC の7月28日18:07で、snowflake 復元では JST 2025-07-29 03:07。Theo（@theo）の「JSON prompting」投稿を引用した自身の投稿（ID 1949894508918845698）への自己返信で、プロンプトを英語や雰囲気ではなく、関数呼び出しのような曖昧さのない指示として記述する書き方を PromptScripting と名付けた。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-docs-vs-talk-reply-jul25-direct",
+      "title": "X投稿（@swyxio への返信）: 歴史とニュアンスはドキュメントよりカンファレンス講演やブログ記事の媒体が向いているという見解（2025-07-25）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1948405880241766513",
+      "grade": 1,
+      "note": "本人のX投稿を直接確認（第411チャンク、2025年7月25日の検索枠。第410チャンクの裏付け検索で先に目撃）。画面表示は UTC の7月24日15:32で、snowflake 復元では JST 2025-07-25 00:32。@swyxio からの3つの質問への返信で、歴史とニュアンスのすべてを捉えるのはドキュメントよりもカンファレンス講演やブログ記事のような別の媒体が向いており、ここで十分に答えるのも難しいと述べた。質問側の文面は未取得。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-nextjs-swc-plugin-reply-jul23-direct",
+      "title": "X投稿（@ItamarGronich への返信）: Next.js では SWC プラグインで React Compiler を実行できるという説明（2025-07-23）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1947681090262688046",
+      "grade": 1,
+      "note": "本人のX投稿を直接確認（第413チャンク、2025年7月23日の検索枠）。画面表示は UTC の7月22日15:32で、snowflake 復元では JST 2025-07-23 00:32。Next.js には Compiler を実行する SWC プラグインがあり、内部的には依然として Babel プラグインだが、ビルド全体が Babel へ deopt することはないと述べた。カードの遷移先は react.dev の React Compiler Introduction（対応ビルドツールの節）。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-compiler-rc-soon-reply-jul22-direct",
+      "title": "X投稿（@peteremad944 への返信）: React Compiler は現在 Release Candidate で、1.0 のリリースに向けて作業中という表明（2025-07-22）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1947468031933706636",
+      "grade": 1,
+      "note": "本人のX投稿を直接確認（第414チャンク、2025年7月22日の検索枠。第413チャンクの裏付け検索で先に目撃）。snowflake 復元では JST 2025-07-22 10:25。Compiler は現在 Release Candidate で、今ダウンロードできるものは安定版に可能な限り近く、1.0.0 のリリースを間もなく出せるよう作業していると述べた。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"
