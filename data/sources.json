@@ -7767,6 +7767,15 @@
       "grade": 1,
       "note": "本人のX投稿を直接確認（第498チャンク、2025年4月29日の検索枠。第497チャンクの裏付け検索でも先に目撃）。画面表示は UTC の4月29日14:12で、snowflake 復元では JST 2025-04-29 23:12。Aiden Bai（@aidenybai）の「React チームが公式 MCP サーバーを作っているのか」という投稿を引用し、react-mcp-server は金曜日に退屈しのぎで作った個人的な実験であり深読みしないよう求めた。自己返信で提案は歓迎すると付け加えた。本人の本文にリンクなし（引用先は台帳行の links に記録）。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-react18-compiler-runtime-reply-apr26-direct",
+      "title": "X投稿: React 18 では react-compiler-runtime が必要（2025-04-26）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1915903155130290502",
+      "grade": 1,
+      "note": "本人のX投稿を直接確認（第501チャンク、2025年4月26日の検索枠。第500チャンクの裏付け検索でも先に目撃）。画面表示は UTC の4月25日22:58で、snowflake 復元では JST 2025-04-26 07:58。@ElmoshirX、@Baconbrix、@expo への返信で、React 18 を対象にする場合は react-compiler-runtime の npm install も必要だと案内した。リンクなし。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"

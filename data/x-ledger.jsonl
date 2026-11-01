@@ -3455,3 +3455,5 @@
 {"id": "1917222836457951382", "date": "2025-04-29", "kind": "reply", "substantive": false, "source_id": null, "gist": "@sebastienlorber と @PatrikarSanket への返信。感謝を述べつつ、オープンソースだから仕方がないという受け止めを示した社交的な応答。", "links": []}
 {"id": "1917223011217809856", "date": "2025-04-29", "kind": "reply", "substantive": false, "source_id": null, "gist": "@sebastienlorber と @PatrikarSanket への返信。話題のものを自分の気まぐれなサイドプロジェクトだと述べた社交的な応答（対象の特定は文脈が不足し未確認）。", "links": []}
 {"id": "1917223144605069316", "date": "2025-04-29", "kind": "reply", "substantive": false, "source_id": null, "gist": "上記の引用投稿（React MCP Server の実験）への自己返信。提案は歓迎すると付け加えた短い補足。", "links": []}
+{"id": "1915903155130290502", "date": "2025-04-26", "kind": "reply", "substantive": true, "source_id": "x-react18-compiler-runtime-reply-apr26-direct", "gist": "@ElmoshirX、@Baconbrix、@expo への返信。React 18 を対象にする場合は react-compiler-runtime の npm install も必要だと案内した。", "links": []}
+{"id": "1915934056698581027", "date": "2025-04-26", "kind": "post", "substantive": false, "source_id": null, "gist": "React Compiler の最終形は、脳の中のチップでコンパイラを使って考えられるようになることだという冗談の投稿。誇張表現の冗談として台帳のみに記録する。", "links": []}
