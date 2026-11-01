@@ -3517,3 +3517,10 @@
 {"id": "1892752797960945712", "date": "2025-02-21", "kind": "reply", "substantive": false, "source_id": null, "gist": "@5imian への返信。原因が突き止められてよかった、明日再現アプリを作れるはずだと述べ、誕生日を祝った（社交・経過の表明のみ）。", "links": []}
 {"id": "1892753889088184439", "date": "2025-02-21", "kind": "reply", "substantive": false, "source_id": null, "gist": "自分の直前の返信への訂正の自己返信（「repro app*」の2語のみ）。", "links": []}
 {"id": "1892755592516710427", "date": "2025-02-21", "kind": "reply", "substantive": true, "source_id": "x-expo-metro-cyclic-dependency-reply-feb21-direct", "gist": "@dw60010009・@5imian への返信。確認は明日になるが、見ていた範囲では、コンパイラ有効時の循環依存の問題は Expo／Metro 側にあるように見えると診断し、明日さらに調べ、@5imian が Issue を開いて追跡すると述べた。", "links": []}
+{"id": "1892277469052293381", "date": "2025-02-20", "kind": "reply", "substantive": false, "source_id": null, "gist": "@nayshins への返信。何かを買う代わりにビットコインを買えばよいという冗談のみ。", "links": []}
+{"id": "1892282053221056662", "date": "2025-02-20", "kind": "post", "substantive": false, "source_id": null, "gist": "依存関係をベンダリングしてライブラリを自分のものにする、という一言の通常投稿（言葉遊びの色合いが強く、台帳のみ）。", "links": []}
+{"id": "1892394551354032395", "date": "2025-02-20", "kind": "reply", "substantive": false, "source_id": null, "gist": "@AdamRackis・@rfxkairu への返信。「違う、まだあなたをブロックしていない」という冗談のみ。", "links": []}
+{"id": "1892398729023381895", "date": "2025-02-20", "kind": "reply", "substantive": true, "source_id": "x-not-my-identity-reply-feb20-direct", "gist": "@AdamRackis・@rfxkairu への返信。React の仕事は楽しんでいるが、自分のアイデンティティにしないよう強く努めており、強い言葉で自分たちの仕事を批判するようなフィードバックを受け止める助けになっていると述べた。", "links": []}
+{"id": "1892398913467896237", "date": "2025-02-20", "kind": "reply", "substantive": false, "source_id": null, "gist": "@AdamRackis・@rfxkairu への返信。コミュニティが React の上に作るものを見るのはいつも刺激的だという感想のみ。", "links": []}
+{"id": "1892399490256019467", "date": "2025-02-20", "kind": "reply", "substantive": false, "source_id": null, "gist": "@charliesbot・@AdamRackis への返信。「競争は良いことだ」という一言の一般的な見解のみ（台帳のみ）。", "links": []}
+{"id": "1892403143423504849", "date": "2025-02-20", "kind": "reply", "substantive": true, "source_id": "x-learning-korean-reply-feb20-direct", "gist": "@hyusapx への返信。語源を分析する AI ツールについて、現在韓国語を学んでおり、とても役立ちそうだと述べた。", "links": []}
