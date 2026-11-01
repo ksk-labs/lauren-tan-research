@@ -7371,6 +7371,24 @@
       "grade": 1,
       "note": "本人の X 引用投稿を検索経由で直接確認（全文を確認したが、記録には要約と短い引用のみを残す）。@rakyll（Jaana Dogan）の「低品質なソフトウェア工学が新しい常態になり、数十年の努力が消えたように感じる」という投稿への引用。シニアエンジニアの責務としてのガードレール構築と次世代への教育、AI がコードの大半を書く時代でも出荷の判断は人間が行うこと、品質への味覚、料理の比喩（下限も上限も上がる）。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-compiler-memo-correctness-reply-oct30-direct",
+      "title": "X返信（@mjackson へ、2025-10-30、直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1983700200456908893",
+      "grade": 1,
+      "note": "本人の X 返信を検索経由で直接確認。React Compiler 導入時の既存の useMemo/useCallback の扱い：通常は除去できるが、メモ化に正しさを依存する稀なケース（useEffect の過剰発火防止）では、メモをコンパイラへのヒントとして残すことを公式ドキュメントで推奨しているという説明。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-compiler-unwinds-hooks-reply-oct30-direct",
+      "title": "X返信（@mjackson へ、2025-10-30、直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1983699075829744022",
+      "grade": 1,
+      "note": "本人の X 返信を検索経由で直接確認。「React Compiler が hooks を巻き戻し、場合によっては完全に除去する」という表現が「すべての hooks」の意に誤解されかねないことへの明確化で、コンパイラの実際の働きを読者に説明する意図を述べた。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"
