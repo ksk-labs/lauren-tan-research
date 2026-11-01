@@ -7812,6 +7812,15 @@
       "grade": 1,
       "note": "本人のX投稿を直接確認（第505チャンク、2025年4月22日の検索枠。第504チャンクの裏付け検索でも先に目撃）。画面表示は UTC の4月21日21:42で、snowflake 復元では JST 2025-04-22 06:42。@vuqarahmadov、@sebastienlorber、@rspack_dev らへの返信で、Rspack／Rsbuild と SWC で React Compiler を使えるかという文脈に対し、まだ実現していないが実現したいと述べた。リンクなし。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-chatgpt-deep-research-good-apr16-direct",
+      "title": "X投稿: ChatGPT Deep Research は実際に良い（2025-04-16）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1912206045277220870",
+      "grade": 1,
+      "note": "本人のX投稿を直接確認（第511チャンク、2025年4月16日の検索枠）。画面表示は UTC の4月15日18:07で、snowflake 復元では JST 2025-04-16 03:07。ChatGPT Deep Research は実際に良いという短い評価の通常投稿。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"
