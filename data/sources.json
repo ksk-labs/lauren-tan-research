@@ -7443,6 +7443,60 @@
       "grade": 1,
       "note": "本人の X 返信を検索経由で直接確認。コンパイラ 1.0.0 以降、既存の手書きメモ化を保持するようになった（無限ループのケースを避けるため）という版に紐づく挙動の主張。カードは react.dev の Debugging and Troubleshooting（遷移先 URL は t.co のまま未確定）。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-cra-deprecated-reply-oct29-direct",
+      "title": "X投稿・返信（2025-10、直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1983298374683050260",
+      "grade": 1,
+      "note": "本人の X 返信を検索経由で直接確認。@CoherentLabs 宛てにドキュメント更新を勧め、create-react-app は非推奨化されていると指摘した。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-react-game-ui-post-oct29-direct",
+      "title": "X投稿・返信（2025-10、直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1983297806577095103",
+      "grade": 1,
+      "note": "本人の X 投稿を検索経由で直接確認。React で Unreal Engine と Unity の UI を構築できることの紹介（Coherent Labs の React Support）。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-js-evolve-reply-oct29-direct",
+      "title": "X投稿・返信（2025-10、直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1983293978008322410",
+      "grade": 1,
+      "note": "本人の X 返信を検索経由で直接確認。TS・コンパイラ・バンドラの普及に伴い JS 自体が進化すべきで、属性や関数デコレータ等の一級の言語サポートが必要だという見解。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-codex-wrote-it-reply-oct29-direct",
+      "title": "X投稿・返信（2025-10、直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1983230113308102858",
+      "grade": 1,
+      "note": "本人の X 返信を検索経由で直接確認。OSS 文脈で、コードは Codex が書いたもので自分は一行も書いていないと述べた自己申告。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-supplement-sleep-reply-oct28-direct",
+      "title": "X投稿・返信（2025-10、直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1982985705287753980",
+      "grade": 1,
+      "note": "本人の X 返信を検索経由で直接確認。サプリメント（文脈上クレアチン）と睡眠不足に関する研究と個人的な体感についての、留保つきの見解。",
+      "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-magnesium-study-reply-oct28-direct",
+      "title": "X投稿・返信（2025-10、直接確認）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1982970061276229859",
+      "grade": 1,
+      "note": "本人の X 返信を検索経由で直接確認。食品中のマグネシウム低下に関する研究（PMC 論文）の引用紹介。カードの遷移先 URL は t.co のまま未確定。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"

@@ -177,6 +177,26 @@
 - 主張の状態: 新規
 - メモ: 日付は開催地の現地日付（Day 1 = 2025-10-07）。
 
+### 2025-10-28: 睡眠とサプリメントをめぐる応答
+
+- 要約: 睡眠の最適化に関するやり取りの中で、サプリメントについて応答した。あるサプリメント（文脈上クレアチン）について、最も研究されているサプリメントであり、特に睡眠不足時に助けになるという研究があること、自分は確信はないが活力が増す感じはあると、留保つきで述べた。関連する PubMed の論文2件へのリンクも示した。グリシンについては Reddit で見つけたので試すと述べた。マグネシウムについては、果物と野菜の含有量が過去50年で低下し食品加工で約80%が失われるという研究を紹介した。良い睡眠は他のすべてに重要で「min-max する価値がある」とも述べている。
+- 原文引用: "getting good sleep is so important for everything else, definitely something worth min-maxing"
+- 情報源: x-supplement-sleep-reply-oct28-direct、x-magnesium-study-reply-oct28-direct
+- 出所の確かさ: 高（本人の X 返信を直接確認）
+- 内容の裏付け: 本人申告のみ（サプリメントの効果は本人の留保つき見解と研究紹介であり、独立した検証はしていない）
+- 主張の状態: 新規
+- メモ: 後の brainmaxxing（認知最適化）への関心につながる、生活面の最適化への関心の初期の表れ。投稿ID は台帳（2025-10-28 の行）を参照。
+
+### 2025-10-29: JS の進化、Codex への全面委任、React によるゲーム UI
+
+- 要約: @sebastienlorber への返信で、TS（triple slash directives）、コンパイラ、バンドラが当たり前になるにつれ JS 自体が進化すべき兆候であり、属性や関数デコレータなどの一級の言語サポートが必要だと述べた。OSS の文脈では「Codex が書いた。自分は一行も書いていない」と、AI への全面委任を自己申告した。また @CoherentLabs 宛てに create-react-app の非推奨化を指摘してドキュメント更新を勧め、React で Unreal Engine と Unity の UI を構築できることを紹介した。
+- 原文引用: "lol codex did, i didn't write a single line"
+- 情報源: x-js-evolve-reply-oct29-direct、x-codex-wrote-it-reply-oct29-direct、x-cra-deprecated-reply-oct29-direct、x-react-game-ui-post-oct29-direct
+- 出所の確かさ: 高（本人の X 投稿・返信を直接確認）
+- 内容の裏付け: 本人申告のみ（Codex への全面委任は自己申告。create-react-app の非推奨化自体は React 公式の発表で別途確認可能な事実）
+- 主張の状態: 新規
+- メモ: 投稿ID は台帳（2025-10-29 の行）を参照。X の検索枠は UTC 基準のため、これらの投稿は10月28日の検索枠で見つかった。帰属は snowflake 復元の JST 日付で判定した。
+
 ### 2025-10-30: React Compiler のメモ化と hooks の扱いをめぐる返信
 
 - 要約: @mjackson とのやり取りで React Compiler の挙動を説明した。既存の useMemo/useCallback は通常は除去できるが、メモ化に正しさ（correctness）を依存している稀なケース（useEffect がメモ化された値に依存して過剰発火を防いでいる場合）があり、その場合はメモをコンパイラへのヒントとして残すよう公式ドキュメントで推奨していると述べた。また「React Compiler が hooks を巻き戻し、場合によっては完全に除去する」という表現が「すべての hooks」と誤解されかねないとし、コンパイラの実際の働きを明確化した。同日、別の返信で自身が書いた React 公式ドキュメント（incompatible-library リント）へのリンクも示している。
