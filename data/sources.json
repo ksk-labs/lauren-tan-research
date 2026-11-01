@@ -7641,6 +7641,15 @@
       "grade": 1,
       "note": "本人のX投稿を直接確認（第333チャンク、2025年10月11日の検索枠）。リンク先は React 公式ブログの React Compiler v1.0 の記事（react.dev、2025-10-07）で、カードの遷移先を直接開いて確認した。",
       "verified_on": "2026-11-01"
+    },
+    {
+      "id": "x-first-react-pr-shipped-quote-oct2-direct",
+      "title": "X引用投稿（React 公式の useEffectEvent 発表を引用）: 自分の React への最初の PR が約3年を経て出荷されたという表明（2025-10-02）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/1973556838764519642",
+      "grade": 1,
+      "note": "本人のX投稿を直接確認（第342チャンク、2025年10月2日の検索枠）。リンク先は GitHub の facebook/react の PR #25229（experimental_useEvent、作成者は poteto）で、遷移先を直接開いて確認した。引用元は React 公式アカウントの useEffectEvent の発表投稿。",
+      "verified_on": "2026-11-01"
     }
   ],
   "updated": "2026-11-01"
