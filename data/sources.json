@@ -6280,7 +6280,7 @@
       "type": "x-post",
       "url": "https://x.com/poteto/status/2064772618373521706",
       "grade": 1,
-      "note": "2026-06-11 03:12 JST の本人投稿をブラウザで直接確認した。「pstack + fable goes hard」と、自分のスキル集 pstack とモデル Fable の組み合わせを肯定する一文。意見の表明であり、検証可能な主張は含まれない。Fable の実体は未確認のまま（docs/tool-stack.md の未確認事項を参照）。",
+      "note": "2026-06-11 03:12 JST の本人投稿をブラウザで直接確認した。「pstack + fable goes hard」と、自分のスキル集 pstack とモデル Fable の組み合わせを肯定する一文。意見の表明であり、検証可能な主張は含まれない。Fable の実体は Anthropic の Claude Fable で確定（2026-11-03、anthropic-claude-fable、anthropic-claude-fable-5-1-announcement）。",
       "verified_on": "2026-10-31"
     },
     {
@@ -8135,6 +8135,24 @@
       "url": "https://x.com/poteto/status/2117328786555564192",
       "grade": 1,
       "note": "本人の X 引用投稿を前方キャッチアップ（ブラウザ実行 2026-11-03 05:43〜06:00 JST、ランタイム実測、X の制限表示なし）で直接確認。自身の 2026-11-02 の Day 28 ゲーム公開投稿を引用し、公開後のプレイ回数、言語追加・バランス調整・視覚効果の強化、新しい装備系の仕組みのアイデア、作り方の共有予定を述べた。リンク先 https://tibo.dog/ も開いて確認し、ブラウザと X 投稿内で遊べる無料のピクセル・サバイバーズ風ゲームで、サイト説明では 27 言語対応とあることを確認した。裏付けは本人申告のみ（プレイ回数・更新内容は本人の表明）。",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "id": "anthropic-claude-fable",
+      "title": "Claude Fable（Anthropic 公式モデルページ）",
+      "type": "公式ページ",
+      "url": "https://www.anthropic.com/claude/fable",
+      "grade": 1,
+      "note": "2026-11-03 に確認。Anthropic のモデル Fable の公式ページ。最新は Claude Fable 5.1 で、API のモデル文字列は claude-fable-5-1。Fable が Anthropic の Claude のモデル名であることを示す一次情報。",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "id": "anthropic-claude-fable-5-1-announcement",
+      "title": "Introducing Claude Fable 5.1 and Claude Mythos 5.1（Anthropic 公式発表、2026-09-01）",
+      "type": "公式発表",
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
+      "grade": 1,
+      "note": "2026-11-03 に確認。2026-09-01 の Anthropic 公式発表。Claude Fable 5.1 と Claude Mythos 5.1 の導入を発表し、両者は基のモデルは同一で安全策の水準が異なり、Fable 5.1 は一般提供、Mythos 5.1 は trusted access プログラム経由である旨が述べられている。彼女の記録にある「Fable 5.1」の表記が Claude Fable 5.1 と一致することの根拠。",
       "verified_on": "2026-11-03"
     }
   ],

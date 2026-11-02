@@ -242,7 +242,7 @@
 ## 2026-10-31 追記20（X 調査・第15チャンク：2026年8月25日分）
 
 - 2026年8月25日分（ブラウザ実行はランタイム実測 2026-10-31 13:56〜14:20 JST）の実質的な投稿37件から、検証可能な主張を監査した。
-- 計画・統括には Fable、コード記述には Grok を使う傾向（x-fable-planning-grok-coding-direct）: 本人申告のみ。2026-09-12 の使い分けの記録（Composer＝自明・単純、Grok＝それ以外全般、Fable＝最難タスク）と整合する先行例として扱う。Fable の実体は未特定のまま。
+- 計画・統括には Fable、コード記述には Grok を使う傾向（x-fable-planning-grok-coding-direct）: 本人申告のみ。2026-09-12 の使い分けの記録（Composer＝自明・単純、Grok＝それ以外全般、Fable＝最難タスク）と整合する先行例として扱う。Fable の実体は未特定のまま（当時）。2026-11-03 に Anthropic 公式（anthropic-claude-fable、anthropic-claude-fable-5-1-announcement）で Anthropic の Claude Fable と確定した。
 - Cursor と Grok Bot は 100% StyleX（x-stylex-100-percent-direct）、StyleX には Rust コンパイラが必要（x-stylex-rust-compiler-direct）: 本人申告のみ。内部実装の事実であり、外部からの検証は不能。
 - OpenClaw との比較での Grok Bot の利点（x-openclaw-mac-mini-direct）: 本人の見解表明。OpenClaw の実在自体は当方が一次情報で確認済みだが、優位性の主張は検証不能の分類に置く。
 - routines は高くつくことがある（x-routines-expensive-direct、x-routines-conversation-ids-direct）: 使用量についての本人申告のみ。具体的な金額や消費量の提示はない。
@@ -588,7 +588,7 @@
 
 1. **StyleX への UI 移行 PR の提示（#125416、450 commits、Files changed 2077）**（2026-06-11、x-stylex-ui-pr-jun11-direct）。分類は **本人申告のみ**。数値は本人が投稿した PR 画面のスクリーンショットの表示に基づき、対象は非公開とみられるため外部検証はできない。6月24日の UI ライブラリ移行の表明（移行先は未特定）とは同一視しないが、移行先が StyleX である可能性を示す材料として記録する。
 2. **pstack の検証トークンは手戻りコストの前倒しだという見方**（2026-06-11、x-pstack-token-cost-jun11-direct）。分類は **本人申告のみ**（方法論の表明）。「律速は検証」という従来の方法論と同型で、状態は再確認。
-3. 「pstack + fable goes hard」（x-pstack-fable-jun11-direct）は意見の表明であり、検証可能な主張は含まれないため分類対象外。Fable の実体は未確認のまま。
+3. 「pstack + fable goes hard」（x-pstack-fable-jun11-direct）は意見の表明であり、検証可能な主張は含まれないため分類対象外。Fable の実体は未確認のまま（当時）。2026-11-03 に Anthropic 公式（anthropic-claude-fable、anthropic-claude-fable-5-1-announcement）で Anthropic の Claude Fable と確定した。
 
 ## 2026-10-31 追記69（第91チャンク・6月10日分）
 

@@ -4,7 +4,7 @@
 <!-- 生成ブロック開始: scripts/generate_toolstack_header.py が正本データから生成する。手で編集しないこと -->
 - 最終更新日: 2026-11-03（このブロックの宣言値は正本データからの生成値であり、手書きの宣言ではない）
 - 網羅範囲: X 遡行調査は「X 調査 第2弾（2025年分を新しい日付から遡る）」が status = complete で、X 台帳には 2025-01-03〜2026-11-03 の投稿 3,597件（実質的な投稿 891件。年別: 2025年 224件、2026年 3,373件）が統合済みである。前方キャッチアップは status = active で、2026-11-03 05:42 以降の新規投稿を継続的に統合している。この宣言は台帳と状態ファイルの状態を示すものであり、本文の叙述への反映は総覧の更新作業の対象である。
-- 件数（正本データの実測）: 情報源台帳 全904件（grade 1 = 896件、grade 3 = 8件）、X 台帳 全3,597件（実質的な投稿 891件）。
+- 件数（正本データの実測）: 情報源台帳 全906件（grade 1 = 898件、grade 3 = 8件）、X 台帳 全3,597件（実質的な投稿 891件）。
 <!-- 生成ブロック終了 -->
 - 網羅範囲（X 以外）: 本人のブログ no.lol（2014〜2020年）、GitHub の公開リポジトリ、講演・ポッドキャスト出演、Galaxy 公式リプレイ、ユーザー提供の写し群（2026-06-25 のエッセイ、ガイド Part 1／Part 2、2026-10-07 の投稿等）が統合済みである。
 - 根拠の示し方: 各行の「根拠」には、時系列（docs/timeline.md）の日付見出しと情報源 id（data/sources.json）を対応づけた。主張の裏付け状態（本人申告のみ等）の詳細は主張監査（docs/claims-audit.md）が正であり、ここでは複写しない。
@@ -63,7 +63,7 @@
 | Grok（総称） | モデル | それ以外全般の作業と、コード記述の作業馬（workhorse）。coordinator に監督される subagent 側のモデルとして多く使う。パネルごとに異なるモデルを使う方が一般に良い、コストを気にするなら推論レベルを下げられる、という案内もある | 理由の表明は未確認（作業全般を担うという使い分けの表明のみ） | 2026-09-12「モデル選択と eval の実践」（x-evals-qa-user-copy）／2026-08-25「モデル使い分けの具体例」（x-fable-planning-grok-coding-direct、x-panel-models-reasoning-direct）／2026-09-11「Fable をメイン coordinator とし Grok subagents を workhorse に」（x-fable-coordinator-workhorse-direct） |
 | Grok 4.5（fast mode） | モデル | 速く安く良質なモデルの例として言及され、verification swarms を可能にする経済性の根拠に挙げられた。fast mode はモデルセレクターから切り替えられるが使用量の消費が増えるという製品情報にも触れている | 品質を犠牲にしないコストと速度が大規模並列のエージェント群を可能にする、と本人が理由を述べている | 2026-07-30「verification swarms の経済学」（x-verification-swarms-economics-direct、x-fast-mode-toggle-direct） |
 | Grok 4.6（非 fast 版を含む） | モデル | 手頃でトークン効率の良いモデルとして推奨。既定のモデルは高くつくので Grok 4.6 のような効率の良いモデルを選ばせるという運用案内がある。検証 swarm で fuzz するエージェントのモデルとしても言及される。Sandcastle の fuzz swarm では Grok 4.7 xhigh が使われたと記録されている（版の使い分けの理由は未確認） | 価格あたりの知能の大きな前進だという本人の評価と、トークン効率の良さが、推す理由として表明されている | 2026-08-13「Grok 4.6 の登場」（x-grok-46-is-here-direct）／2026-08-14「Grok 4.6 エージェントの検証 swarm」（x-worktrees-dead-cloud-agents-direct）／2026-08-24「モデル効率の使い分け」（x-setup-pstack-token-efficient-direct）／2026-10-07「Sandcastle」（x-sandcastle-direct、Grok 4.7 xhigh の記録） |
-| Fable | モデル | 最も難しいタスク向け。計画と統括（planning/orchestrating）、project coordinator、メイン coordinator を担う。「計画は Fable、実行は Grok」が簡潔な方針として示された。高価なモデルという位置づけで、予算の相談では外す候補にも挙げられる。実体は未確認事項を参照 | 理由の表明は未確認（役割の使い分けの表明のみ） | 2026-08-08「計画は Fable、実行は Grok」（x-fable-plan-grok-exec-direct）／2026-08-25「モデル使い分けの具体例」（x-fable-planning-grok-coding-direct）／2026-09-12「モデル選択と eval の実践」（x-evals-qa-user-copy）および「Fable を project coordinator に」（x-fable-coordinator-grok-subagents-direct）／2026-08-16「Fable は高価なモデル」（x-setup-pstack-budget-aug16-direct） |
+| Fable | モデル | 最も難しいタスク向け。計画と統括（planning/orchestrating）、project coordinator、メイン coordinator を担う。「計画は Fable、実行は Grok」が簡潔な方針として示された。高価なモデルという位置づけで、予算の相談では外す候補にも挙げられる。実体は Anthropic の Claude Fable（最新は Claude Fable 5.1）で確定 | 理由の表明は未確認（役割の使い分けの表明のみ） | 2026-08-08「計画は Fable、実行は Grok」（x-fable-plan-grok-exec-direct）／2026-08-25「モデル使い分けの具体例」（x-fable-planning-grok-coding-direct）／2026-09-12「モデル選択と eval の実践」（x-evals-qa-user-copy）および「Fable を project coordinator に」（x-fable-coordinator-grok-subagents-direct）／2026-08-16「Fable は高価なモデル」（x-setup-pstack-budget-aug16-direct）／Fable の実体の確定（2026-11-03、Anthropic 公式: anthropic-claude-fable、anthropic-claude-fable-5-1-announcement） |
 | GPT | モデル | エッセイの返信欄で、正確さが要る作業は GPT、という趣旨のモデル選択に触れた記録がある。ただしスクリーンショットでは文が途切れており、全容は未確認である | 理由の表明は未確認（途切れた記録の範囲では「正確さが要る作業」という対応づけのみ） | 2026-06-25 エッセイ「Loops You Can Trust」のメモ（x-loops-essay-user-copy） |
 | Opus | モデル | 同じくエッセイの返信欄で、曖昧なものの推論は Opus、という趣旨に触れた記録がある。文が途切れており全容は未確認である | 理由の表明は未確認（途切れた記録の範囲では「曖昧なものの推論」という対応づけのみ） | 2026-06-25 エッセイ「Loops You Can Trust」のメモ（x-loops-essay-user-copy） |
 | Auto | モデル | /setup-pstack の運用案内で、コードを書く作業馬に選ぶ効率的なモデルの例として、Grok の非 fast 版と並べて挙げられた | 理由の表明は未確認（効率的なモデルという位置づけの表明のみ） | 2026-08-24「モデル効率の使い分け」（x-setup-pstack-coordinator-models-direct） |
@@ -127,7 +127,7 @@
 
 本節は、記録に対応づけられなかった、または実体が特定できていない事項である。一覧表には入れず、ここに分離した。
 
-1. Fable の実体: 最難タスク用・計画と統括用・coordinator 用とされるモデル「Fable」が、どの提供元のどのモデルを指すかは、使い分けを述べた本文（2026-09-12 等）では特定できない。主張監査には「Fable 5.1」という表記を含む分担例（2026-09-07 分、Grok 4.6 xhigh が実装、Fable 5.1 が計画を支援）も記録されているが、実体の特定には至っていない。また 2026-09-09 には、pstack 0.15.0 の文体ノイズ除去が依拠した Anthropic の Fable プロンプトガイドを彼女が共有した記録がある（x-fable-guide-share-direct）が、これも Fable の実体の特定とは別問題として扱う。
+1. Fable の実体: **解消済み（2026-11-03）**。モデル「Fable」は Anthropic の Claude のモデル名であり、彼女の記録にある「Fable 5.1」という表記（2026-09-07 分の分担例等）は Claude Fable 5.1（モデル文字列 claude-fable-5-1）と一致する。根拠は Anthropic 公式のモデルページ（anthropic-claude-fable）と 2026-09-01 の公式発表（anthropic-claude-fable-5-1-announcement）であり、彼女が 2026-09-09 に共有したガイドが Claude Platform Docs「Prompting Claude Fable 5.1」であったこと（x-fable-guide-share-direct）とも整合する。精密さの留保として、彼女が各時点で実際に使っていた版の細部（当時の提供形態やルーティングの実態）は引き続き分からない。
 2. GPT と Opus の使い分けの全容: 2026-06-25 のエッセイの返信欄でモデル選択に触れた部分はスクリーンショットで文が途切れており、「正確さが要る作業は GPT」「曖昧なものの推論は Opus」「Composer は…」以降の対応づけの全体は未確認である。
 3. OpenClaw の位置づけ: Grok Bot の利点を問われた返信で、Mac mini で OpenClaw を動かしている場合にマシンを空けられることが Grok Bot の利点として挙げられた（2026-08-25、x-openclaw-mac-mini-direct）。彼女自身が OpenClaw を常用しているのか、利用者一般の乗り換え文脈で述べたのかは、この記録だけでは断定できないため一覧表には入れていない。
 4. Kimi K3 の利用実態: Cursor 搭載の発表への引用と位置づけの表明はあるが（2026-07-28、x-one-harness-direct）、彼女自身が Kimi K3 をどの作業に使ったかは未確認である。
