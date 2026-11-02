@@ -1390,7 +1390,7 @@
 
 ### 2026-07-10: /arena——fable、sol、grok 4.5 を横断する並行実行
 
-- 要約: 今週登場した多数の新しいモデルが Cursor で使えることを取り上げ、余裕があれば pstack の /arena で fable、sol、grok 4.5 を横断して「最も難しいタスク」に取り組めると紹介した。スレッドでは pstack のマーケットプレイス掲載とプラグイン本体へのリンクを付け、@dagostpro への返信で /arena を「いつも使っている」と述べた。モデル名として新たに「sol」が現れた（実体は未確認）。
+- 要約: 今週登場した多数の新しいモデルが Cursor で使えることを取り上げ、余裕があれば pstack の /arena で fable、sol、grok 4.5 を横断して「最も難しいタスク」に取り組めると紹介した。スレッドでは pstack のマーケットプレイス掲載とプラグイン本体へのリンクを付け、@dagostpro への返信で /arena を「いつも使っている」と述べた。モデル名として新たに「sol」が現れた（実体は OpenAI の GPT の Sol 階層で確定。2026-11-03、OpenAI 公式: openai-gpt-6-1-sol-model、openai-gpt-6-sol-luna-announcement。彼女が使っていた版は未確定）。
 - 原文引用: "you can get an /arena (from pstack) across fable, sol, and grok 4.5 to work on your hardest hardest tasks"
 - 情報源: x-arena-models-direct
 - 出所の確かさ: 高（本人の投稿とスレッドを個別ページで直接確認）

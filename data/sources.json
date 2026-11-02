@@ -8199,6 +8199,24 @@
       "type": "第三者解説（再現ガイド）",
       "url": "https://www.aibuilderclub.com/blog/how-to-build-your-own-grok-bot",
       "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 1,
+      "id": "openai-gpt-6-1-sol-model",
+      "note": "2026-11-03 に確認。OpenAI 公式の開発者ドキュメントのモデルページで、GPT-6.1 Sol（モデル文字列 gpt-6.1-sol、2026-09-29 発表）を掲載する。公式ドキュメントには GPT-5.6 Sol（gpt-5.6-sol）と GPT-6 Sol（gpt-6-sol）のモデルページもあり、Sol は Astra に次ぐ上位階層の名称として使われている。モデル名「sol」が OpenAI の GPT の階層名であることを示す一次情報。",
+      "title": "GPT-6.1 Sol（OpenAI 公式モデルページ）",
+      "type": "公式ページ",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 1,
+      "id": "openai-gpt-6-sol-luna-announcement",
+      "note": "2026-11-03 に確認。OpenAI の公式発表で、GPT-6 Sol と Luna の導入を発表したもの。彼女の記録にある「sol」が OpenAI の GPT の Sol 階層を指すことの根拠。",
+      "title": "Introducing GPT-6 Sol and Luna（OpenAI 公式発表）",
+      "type": "公式発表",
+      "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
+      "verified_on": "2026-11-03"
     }
   ],
   "updated": "2026-11-03"
