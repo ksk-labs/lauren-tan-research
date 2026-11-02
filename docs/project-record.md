@@ -31,6 +31,8 @@
 
 ## 構成
 
+<!-- structure-top: .editorconfig, .env.example, .github, .gitignore, .pyre_configuration, .pysa-models, .python-version, AGENTS.md, CHANGELOG.md, README.md, data, docs, pyproject.toml, requirements.txt, scripts -->
+
 - `data/sources.json`: 情報源一覧（単一の正）。id、種別、URL、格付け（1〜3）、確認日、メモを持つ
 - `docs/timeline.md`: 時系列記録。記録形式の定義は同ファイル内にある
 - `docs/open-questions.md`: 未解決の問いの台帳
@@ -39,6 +41,16 @@
 - `data/x-ledger.jsonl`: X 調査で確認した投稿の台帳（status ID、日時、種別、実質フラグ、情報源 id）
 - `docs/x-coverage.md`: X 調査の網羅状態（月単位の確認状況と未到達範囲）
 - `README.md`: 目的と構成、信頼性の格付けの定義（格付け定義の正は README）
+- `data/`: データの置き場（個別ファイルは上記の各項目）
+- `docs/`: ドキュメントの置き場（個別ファイルは上記の各項目）
+- `.github/`: Dependabot 設定と CI ワークフロー（checks、release）
+- `scripts/`: 検証・生成スクリプト（check_x_ledger.py、generate_toolstack_header.py、check-suppressions.sh）とフック類（hooks/、install-hooks.sh、setup-env.sh）
+- `.pyre_configuration`: Pysa（データフロー解析、評価関数 ci-pysa）の設定
+- `.pysa-models/`: Pysa のリポジトリ内 taint モデル
+- `.python-version`、`pyproject.toml`、`requirements.txt`: Python 契約ファイル（scripts/ の Python スクリプトの実行環境を定義する）
+- `AGENTS.md`: このリポジトリで作業するエージェントへの常駐命令
+- `CHANGELOG.md`: 変更履歴
+- `.editorconfig`、`.env.example`、`.gitignore`: 雛形由来の基本設定ファイル
 
 配置ルール:
 
