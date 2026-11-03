@@ -8487,6 +8487,150 @@
       "type": "第三者解説（実践記）",
       "url": "https://www.bitsandletters.com/ideas/how-i-think-about-ai-agents",
       "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "x-monokern-dr-eggbot-marketplace",
+      "note": "第三者（monokern）の投稿。bot テンプレートのマーケットプレイスを紹介し、並ぶ10件のうち bot 1 は dr eggbot で、他の Grok Bot を設計・作成する役割だと紹介している。Grok Bot のテンプレートが第三者間で流通している形の手がかり。2026-11-03 の X 第三者調査で確認。一次情報ではないため主張の単独根拠にしない。",
+      "title": "monokern の X 投稿（bot テンプレートのマーケットプレイス紹介、2026-10-16）",
+      "type": "第三者投稿（X）",
+      "url": "https://x.com/monokern/status/2111074067461611540",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "x-mvanhorn-dune-binnie",
+      "note": "第三者（mvanhorn）が自著記事を要約した投稿。Dune で600件超の PR をかけて再構築したこと、Binnie（バグ修正の Slack bot）が着想源だったことを伝える。Binnie のくだりはこの投稿だけが伝えるもので、本人の記録には対応する記述が確認できていない。2026-11-03 の X 第三者調査で確認。一次情報ではないため主張の単独根拠にしない。",
+      "title": "mvanhorn の X 投稿（自著記事の要約、2026-10-18）",
+      "type": "第三者投稿（X）",
+      "url": "https://x.com/mvanhorn/status/2111481583668797694",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "x-yasuhito-morimo-note",
+      "note": "第三者（yasuhito_morimo）の日本語投稿。note 記事を紹介し、月約2,500件の PR と複数 bot の役割分担を伝える。月2,500件は本人の申告の上限側の数字で、第三者の再話に引用されている形。2026-11-03 の X 第三者調査で確認。一次情報ではないため主張の単独根拠にしない。",
+      "title": "yasuhito_morimo の X 投稿（note 記事の紹介、2026-10-23）",
+      "type": "第三者投稿（X）",
+      "url": "https://x.com/yasuhito_morimo/status/2113554124960891202",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "x-tsukiema-team-structure",
+      "note": "第三者（tsukiema_）の投稿。50体超のチーム運用、/loops、/graphs、Chief→PM→Workers の構造を紹介する。引用と要約が混在し、どこまでが彼女の発言の引用か範囲が不明。人数の数字は他の第三者資料とも食い違う。2026-11-03 の X 第三者調査で確認。一次情報ではないため主張の単独根拠にしない。",
+      "title": "tsukiema_ の X 投稿（50体超のチーム運用紹介、2026-10-25）",
+      "type": "第三者投稿（X）",
+      "url": "https://x.com/tsukiema_/status/2114360674432303569",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "x-financialparty-video-impression",
+      "note": "第三者（financialparty）の日本語投稿。彼女の動画を見た感想であり、内部仕様の詳細は含まない。第三者側の受容の記録として登録する。2026-11-03 の X 第三者調査で確認。一次情報ではないため主張の単独根拠にしない。",
+      "title": "financialparty の X 投稿（動画視聴の感想、2026-10-27）",
+      "type": "第三者投稿（X）",
+      "url": "https://x.com/financialparty/status/2115083481319633298",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "x-davincicnivad-talk-notes",
+      "note": "第三者（davincicnivad）による38分講演のノート。Slack・Datadog・Sentry・PlanetScale を聞くルーティンが紹介されている。本文の数字（2,000 PRs）は、引用元とされる数字（2,500）と食い違い、再話の過程で数値がずれる実例になっている。2026-11-03 の X 第三者調査で確認。一次情報ではないため主張の単独根拠にしない。",
+      "title": "davincicnivad の X 投稿（38分講演のノート、2026-10-28）",
+      "type": "第三者投稿（X）",
+      "url": "https://x.com/davincicnivad/status/2115364804332507573",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "x-nodiscoinhere-15-assistants",
+      "note": "第三者（NoDiscoInHere）の中国語投稿。幕僚長1・マネージャー3・実行11の計15の AI 助手という編成で解説している。統括→管理→実行の3層という型は他の資料とも重なるが、人数は資料ごとに揺れる。2026-11-03 の X 第三者調査で確認。一次情報ではないため主張の単独根拠にしない。",
+      "title": "NoDiscoInHere の X 投稿（15の AI 助手の解説、2026-10-28）",
+      "type": "第三者投稿（X）",
+      "url": "https://x.com/NoDiscoInHere/status/2115421187044225159",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "x-0xg4tsby-setup-flow",
+      "note": "第三者（0xg4tsby）の投稿。セットアップの流れを Job→Rules→Skills→Verification→6 Bots→200+ Agents と要約している。段階の並びは他の資料と重なるが、末尾の数字（200超）は投稿者の要約によるもの。2026-11-03 の X 第三者調査で確認。一次情報ではないため主張の単独根拠にしない。",
+      "title": "0xg4tsby の X 投稿（セットアップの流れの要約、2026-10-29）",
+      "type": "第三者投稿（X）",
+      "url": "https://x.com/0xg4tsby/status/2115791677105291629",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "x-de1lymoon-pstack",
+      "note": "第三者（de1lymoon）の投稿。pstack を7スキル・23プレイブックと紹介している。この数え方は第三者によるもので、実測した収録数（スキル58件・プレイブック23種）とは一致しない。第三者側の受容と数え方の記録。2026-11-03 の X 第三者調査で確認。一次情報ではないため主張の単独根拠にしない。",
+      "title": "de1lymoon の X 投稿（pstack 紹介、2026-10-30）",
+      "type": "第三者投稿（X）",
+      "url": "https://x.com/de1lymoon/status/2115855375777800330",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "x-dom-scholz-bot-character",
+      "note": "第三者（dom_scholz）の投稿。bot のキャラクター作成への機能要望であり、内部仕様の情報は含まない。利用者側の要望の記録として登録する。2026-11-03 の X 第三者調査で確認。一次情報ではないため主張の単独根拠にしない。",
+      "title": "dom_scholz の X 投稿（bot キャラクター作成への機能要望、2026-10-31）",
+      "type": "第三者投稿（X）",
+      "url": "https://x.com/dom_scholz/status/2116230560641126573",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "x-chriszeuch-dr-eggbot-healthcheck",
+      "note": "第三者（chriszeuch）の利用報告。dr eggbot で自分の全 bot を見直させ、ヘルスチェックのルーティンを設定したという実践。Dr Eggbot が一般の利用者に複製して使われている実例の1件。2026-11-03 の X 第三者調査で確認。一次情報ではないため主張の単独根拠にしない。",
+      "title": "chriszeuch の X 投稿（dr eggbot の利用報告、2026-11-01）",
+      "type": "第三者投稿（X）",
+      "url": "https://x.com/chriszeuch/status/2116618633916956940",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "x-kacperrutk-dr-eggbot-grill-me",
+      "note": "第三者（KacperRutk）の投稿。dr eggbot と grill-me スキルを組み合わせた実践手順を紹介している。Dr Eggbot が一般の利用者に複製して使われている実例の1件。2026-11-03 の X 第三者調査で確認。一次情報ではないため主張の単独根拠にしない。",
+      "title": "KacperRutk の X 投稿（dr eggbot と grill-me スキルの実践手順、2026-11-01）",
+      "type": "第三者投稿（X）",
+      "url": "https://x.com/KacperRutk/status/2116696735988761085",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "x-distortgeekin-onboarding",
+      "note": "第三者（distortgeekin）の投稿。オンボーディング手順の要約で、引用と再構成が混在する。「30体より良い3体」という文言を含む。まず少数の bot を固めるという考え方と響き合うが、彼女自身の文言かどうかは不明。2026-11-03 の X 第三者調査で確認。一次情報ではないため主張の単独根拠にしない。",
+      "title": "distortgeekin の X 投稿（オンボーディング手順の要約、2026-11-01）",
+      "type": "第三者投稿（X）",
+      "url": "https://x.com/distortgeekin/status/2116885715292192867",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "x-ethanwalkerman-dune-explainer",
+      "note": "第三者（ethanwalkerman）の投稿。確認できた第三者解説の中で最も詳細で、Dune は Electron における Next.js のようなものという位置づけ、ルーティンは1時間に1回より頻繁にしない、修正の逆ピラミッド等の具体論まで踏み込む。ただし逐語引用ではなく、投稿者の解釈による解説である。2026-11-03 の X 第三者調査で確認。一次情報ではないため主張の単独根拠にしない。",
+      "title": "ethanwalkerman の X 投稿（Dune 等の最も詳細な第三者解説、2026-11-02）",
+      "type": "第三者投稿（X）",
+      "url": "https://x.com/ethanwalkerman/status/2116963621200957621",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "x-cybertruckatx-job-hunt-bots",
+      "note": "第三者（CybertruckATX）の体験記。求職活動の全体を Grok Bots のチームで回し、Master Bot が専門 bot 群へ仕事を振り分ける形だったと伝える。一般の利用者側の運用実例。2026-11-03 の X 第三者調査で確認。一次情報ではないため主張の単独根拠にしない。",
+      "title": "CybertruckATX の X 投稿（求職を Grok Bots チームで回した体験記、2026-11-03）",
+      "type": "第三者投稿（X）",
+      "url": "https://x.com/CybertruckATX/status/2117436124243308986",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "x-revvedupveteran-token-limit",
+      "note": "第三者（RevvedUpVeteran）の批判的な利用報告。トークン使用量の上限が通知なく引き下げられたと主張し、週の使用量が24%から80%超へ跳ねたとする。数値は投稿者の主張であり、裏付けはない。運用側の制約変更が利用者から見えないという論点の記録。2026-11-03 の X 第三者調査で確認。一次情報ではないため主張の単独根拠にしない。",
+      "title": "RevvedUpVeteran の X 投稿（批判的な利用報告、2026-11-03）",
+      "type": "第三者投稿（X）",
+      "url": "https://x.com/RevvedUpVeteran/status/2117456882444947603",
+      "verified_on": "2026-11-03"
     }
   ],
   "updated": "2026-11-03"
