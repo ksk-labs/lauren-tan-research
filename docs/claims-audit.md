@@ -1371,3 +1371,10 @@
 - 分類：本人の自己申告のみ（検証方法の有効性、pstack の変更、エージェントの振る舞いはいずれも本人の表明であり、独立した裏付けはない）。
 - 判定理由：本人の検証方法論と pstack の方針についての検証可能な主張を含むため substantive=true とした。時系列に載せる。
 - 情報源：x-adversarial-review-waste-tokens-nov03-direct、x-spec-code-drift-not-enforced-nov03-direct、x-empirical-formal-verification-review-nov03-direct、x-overcooking-pr-abstract-review-nov03-direct
+
+## 2026-11-03 追記178（前方キャッチアップ、2026-11-03 の CIを使わない方法論の返信）
+
+- 主張：CIは使わず、マージ前にエージェントにチェックを実行させた（2026-11-03 12:06 JST の返信）。
+- 分類：本人の自己申告のみ（検証方法の有効性は本人の表明であり、独立した裏付けはない）。
+- 判定理由：本人の検証方法論についての検証可能な主張を含むため substantive=true とした。午前11時台の敵対的レビューに関する見解（追記177）の具体化として時系列に載せる。
+- 情報源：x-no-ci-agents-run-checks-nov03-direct

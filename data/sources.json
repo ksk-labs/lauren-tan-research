@@ -8631,6 +8631,15 @@
       "type": "第三者投稿（X）",
       "url": "https://x.com/RevvedUpVeteran/status/2117456882444947603",
       "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 1,
+      "id": "x-no-ci-agents-run-checks-nov03-direct",
+      "note": "本人の X 返信を前方キャッチアップ（ブラウザ実行 2026-11-03 14:42〜14:46 JST、ランタイム実測、X の制限表示なし）で個別に開いて直接確認。CIを使わずマージ前にエージェントにチェックを実行させる方法を述べた。裏付けは本人申告のみ。",
+      "title": "X返信: CIを使わずエージェントにマージ前チェックを実行させる方法（2026-11-03）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2117453342477852824",
+      "verified_on": "2026-11-03"
     }
   ],
   "updated": "2026-11-03"
