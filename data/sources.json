@@ -8262,6 +8262,231 @@
       "type": "x-post",
       "url": "https://x.com/poteto/status/2117445316043825393",
       "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "ababnews-grokbot-seminar",
+      "note": "第三者ニュースサイト（ABAB News）による彼女の Grok Bot セミナー（約1時間）の報道。編成（chief 1・manager 3・executor 10超）、routines のコスト、Dune の agent-friendly 化、5か月3,000 PR 超等の数値を伝える。中国語圏メディア経由の再話であり数値の転記ずれがありうる。一次情報ではないため、主張の単独根拠にしない。2026-11-03 に実在を確認（網羅調査・第三者経路）。",
+      "title": "SpaceXAI Engineer Lauren Tan: Scheduling Bots Are More Expensive Than Writing Code（ABAB News）",
+      "type": "第三者報道（ニュース）",
+      "url": "https://www.ababnews.com/en/news/30c0eb5a-9516-43b3-abd4-79b785cc890a",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "ababnews-30-agents-pstack",
+      "note": "第三者ニュースサイト（ABAB News）による、彼女が pstack で30超のエージェントを回すという報道（2026-10-07）。バイラルに流通した経歴・年収系の文言（『250 applications、2年無就業、$700K』等）は本人の履歴・発言に現れないと筆者自身が切り分けており、第三者言説の誇張の実例として記録する。一次情報ではないため、主張の単独根拠にしない。2026-11-03 に実在を確認（網羅調査・第三者経路）。",
+      "title": "SpaceXAI Engineer Lauren Tan Reveals Running Over 30 Programming Agents with pstack（ABAB News）",
+      "type": "第三者報道（ニュース）",
+      "url": "https://www.ababnews.com/en/news/6134d478-e331-4e23-9353-265b249014d0",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "bitfan-grokbot-pr-flow",
+      "note": "第三者ニュースサイト（bit.fan）による報道。PR の開始から検証・マージまでの全工程を GrokBot が担うという彼女の発言、20超のエージェント並行、control glass、feature map、初期の自動バグ対応エージェント Benny への言及を伝える。一次情報ではないため、主張の単独根拠にしない。2026-11-03 に実在を確認（網羅調査・第三者経路）。",
+      "title": "Lauren Tan says GrokBot now handles end-to-end PR flow as monthly output tops 1,000（bit.fan）",
+      "type": "第三者報道（ニュース）",
+      "url": "https://www.bit.fan/en/news/list/lauren-tan-grokbot-spacexai-ai-pr-workflow-4a995d9c-en-keyName-32726450",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "youtubesummary-2000prs-talk",
+      "note": "第三者の動画要約サイトによる彼女の講演『How I Shipped 2000 PRs Last Month』の要約ページ。Dune（useEffect 禁止、コメント禁止、main/renderer の境界を依存グラフで強制）、コードベース自体を記憶とする考え方等への手がかり。要約は第三者の圧縮であり、発言の正確な文面は書き起こし側を優先する。一次情報ではないため、主張の単独根拠にしない。2026-11-03 に実在を確認（網羅調査・第三者経路）。",
+      "title": "How I Shipped 2000 PRs Last Month — Trusting AI Agents 講演要約（youtubesummary.com）",
+      "type": "第三者要約（動画）",
+      "url": "https://youtubesummary.com/summary/NjoZoUm85x0",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "youtubesummary-workshop",
+      "note": "第三者の動画要約サイトによる彼女の xAI Grok Bot ワークショップ動画の要約ページ。Dune／Grok Bot のコードベース制約（useEffect 禁止、コメント禁止、Electron の main/renderer 分離と依存グラフ検査）への手がかり。一次情報ではないため、主張の単独根拠にしない。2026-11-03 に実在を確認（網羅調査・第三者経路）。",
+      "title": "Lauren Tan workshop XAi Grokbot 要約（youtubesummary.com）",
+      "type": "第三者要約（動画）",
+      "url": "https://youtubesummary.com/summary/ONeM6YDmvqA",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "sozai-lauren-tan-transcript",
+      "note": "第三者の書き起こしサイト（SozAI）による彼女の講演動画 Part 1 の全文書き起こし（機械書き起こし）と要約。Dune の説明（『Next.js for Electron apps』）、CI の厳しさ、feature map の内容等、発言レベルの手がかりになる。書き起こしは話者の性別取り違え等の誤りを含むため、固有名詞と数値は他資料と照合して使う。一次情報ではないため、主張の単独根拠にしない。2026-11-03 に実在を確認（網羅調査・第三者経路）。",
+      "title": "SpaceX AI Engineer Lauren Tan: Part 1 — Transcript & Summary（SozAI）",
+      "type": "第三者書き起こし（講演）",
+      "url": "https://sozai.app/transcript/spacex-ai-engineer-lauren-tan-part-1/",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "happyrock-grokbot-deep-dive",
+      "note": "第三者ブログ（HappyRock）による深掘り記事。36Kr 記事（2026-08-31）と Maven ワークショップを素材に、trust curve、control glass と feature map、Benny の再現フロー、Dune の3層ガードレール、pstack の構成を図解する。記事中盤の Go 言語スケジューラ等のコードは筆者による再構成（彼女のコードではない）。一次情報ではないため、主張の単独根拠にしない。2026-11-03 に実在を確認（網羅調査・第三者経路）。",
+      "title": "SpaceX AI Engineer's Grok Bot in Practice: 20+ Agents in Parallel, 1000+ PRs Per Month（HappyRock）",
+      "type": "第三者解説（ブログ）",
+      "url": "https://happyrock.cloud/blog/2026-09-02_b_en/",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "xiaohu-agent-team-24x7",
+      "note": "第三者サイト（XiaoHu.AI）による彼女のワークショップの書き起こし風まとめ。数値（PR 件数等）は本人の発言由来であり独立監査はできない旨を筆者自身が注記している。エージェントチームの編成と運用の型への手がかり。一次情報ではないため、主張の単独根拠にしない。2026-11-03 に実在を確認（網羅調査・第三者経路）。",
+      "title": "How a 24/7 agent team takes shape: SpaceXAI engineer Lauren Tan builds engineering judgment into the system（XiaoHu.AI）",
+      "type": "第三者解説（書き起こし風まとめ）",
+      "url": "https://xiaohu.ai/en/article/cursor-agent-team-24x7/",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "mwolf-poteto-analysis",
+      "note": "第三者（mwolf.dev）による Matt Pocock との対談（trust ladder、2,500 PR／月）の書き起こし付き分析。個人エージェントが Slack・X・Linear を監視して Cursor Projects の coordinator へ仕事を渡す構造、full autopilot の verifier による PR の fuzz、サンプリング型レビュー等への手がかり。タイムスタンプ付きで発言箇所を引ける。一次情報ではないため、主張の単独根拠にしない。2026-11-03 に実在を確認（網羅調査・第三者経路）。",
+      "title": "Lauren Tan (poteto) on the trust ladder, verification and shipping 2,500 PRs a month: analysis（mwolf.dev）",
+      "type": "第三者分析（対談）",
+      "url": "https://mwolf.dev/library/live-poteto-creator-of-pstack-on-shipping-1-000-s-of-pr-s-a-month-at-spacex/analysis",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "realalpha-behind-the-craft-transcript",
+      "note": "第三者の書き起こしサイト（RealAlpha）によるポッドキャスト『Behind the Craft』（Peng Zheng と Lauren Tan が Grok Bot の14の bot を紹介する回）の機械書き起こし（Whisper）。bot が固有名・記憶・道具を持ちグループチャットで協働すること、Dr Eggbot が書き起こしを読んで skills・bots・routines の変更を提案する routine、eng-lead bot Matcha、chief of staff、個人アシスタント Tsuki 等への手がかり。書き起こし誤りがありうる。一次情報ではないため、主張の単独根拠にしない。2026-11-03 に実在を確認（網羅調査・第三者経路）。",
+      "title": "We Built Grok Bot. Here Are Our 14 Best Bots — Transcript（RealAlpha）",
+      "type": "第三者書き起こし（ポッドキャスト）",
+      "url": "https://realalpha.app/v/xZ5TEaleUdg/?t=762",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "leslieli-go-deep-first",
+      "note": "第三者（Leslie Li）による彼女の X 記事『How I Use Cursor』の精読ノート。エージェントを『健忘で教え続ける必要のある新入社員』とみなす考え方、Benny を work-in-progress の工場と捉える読み等、複数の第三者研究（factory918、pstack-for-cc）が一次的な読みとして引用する。一次情報ではないため、主張の単独根拠にしない。2026-11-03 に実在を確認（網羅調査・第三者経路）。",
+      "title": "Go Deep First: Notes on Lauren Tan's pstack（Leslie Li）",
+      "type": "第三者ノート（精読）",
+      "url": "https://leslieli.dev/notes/go-deep-first-pstack/",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "hn-lauren-tan-thread",
+      "note": "Hacker News のスレッド（item 50059160）。彼女がポッドキャスト等で Grok Bot 構築について『驚くほど多くを共有した』という第三者の受け止めと、検証のトークン予算への言及。コミュニティ側の受容の手がかりであり、仕様の根拠にはしない。一次情報ではないため、主張の単独根拠にしない。2026-11-03 に実在を確認（網羅調査・第三者経路）。",
+      "title": "Lauren Tan from SpaceXAI/Cursor/Grok has been on a few podcasts recently（Hacker News スレッド）",
+      "type": "第三者フォーラム",
+      "url": "https://news.ycombinator.com/item?id=50059160",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "jenquist-ai-digest-viral-claims",
+      "note": "第三者の AI Digest（2026-10-11）による、X 上で流通した宣伝文言（『21+ GrokBot agents、85% のエンジニアが10+ のチームを運用、Chief of Staff が統括』、無料コースの宣伝）への懐疑的な注記。検証されておらず aspiration として扱うべきだという第三者側の切り分けの実例。一次情報ではないため、主張の単独根拠にしない。2026-11-03 に実在を確認（網羅調査・第三者経路）。",
+      "title": "AI Digest 2026-10-11（jenquist.com、バイラル文言への注記）",
+      "type": "第三者ニュースレター",
+      "url": "https://ai.jenquist.com/posts/2026-10-11.html",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "attrip-engineering-poteto-talk",
+      "note": "第三者（attrip.jp）の日本語論説。宣伝文言（21超のエージェント、85% 採用、Chief of Staff）は対象の56分52秒の動画の英語自動字幕には現れないことを筆者自身が切り分けたうえで、検証スキル・失敗の観察・CI 制約を論じる。日本語圏の第三者解説の所在の手がかり。一次情報ではないため、主張の単独根拠にしない。2026-11-03 に実在を確認（網羅調査・第三者経路）。",
+      "title": "This is what engineering means to me. Learning from poteto's talk about trustworthy AI work（attrip.jp）",
+      "type": "第三者解説（論説）",
+      "url": "https://attrip.jp/en/226318/",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "ailetter-pstack-explainer",
+      "note": "第三者ニュースサイト（AI News Daily／ailetter）による pstack 解説。autopilot の所有エージェントと別系統 verifier の承認、再ベースした head での CI 通過を条件とする運用、PR 数の未検証性への注記等への手がかり。一次情報ではないため、主張の単独根拠にしない。2026-11-03 に実在を確認（網羅調査・第三者経路）。",
+      "title": "Wake up to thousands of merged PRs: what 'pstack' is and why X won't stop talking about it（ailetter.ai.kr）",
+      "type": "第三者解説（ニュース）",
+      "url": "https://ailetter.ai.kr/en/e/2026-10-26/pstack",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "youtube-grok-bot-claude-code-video",
+      "note": "第三者クリエイターの YouTube 動画。Grok Bot をコーディングエージェントの管理者として使う構成、彼女の日次ループと trust stack の紹介、投稿者自身の再現セットアップを含む。動画プラットフォーム上の第三者解説生態系の手がかり。一次情報ではないため、主張の単独根拠にしない。2026-11-03 に実在を確認（網羅調査・第三者経路）。",
+      "title": "Grok Bot + Claude Code, Why is Everyone Switching to This?（YouTube、第三者クリエイター）",
+      "type": "第三者解説（動画）",
+      "url": "https://www.youtube.com/watch?v=to4Me479A2s",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "continuumcode-grok-bot-coding",
+      "note": "第三者（Continuum Code）による Grok Bot 製品の分析。xAI 公式ドキュメントに基づき、bot が永続するクラウド VM（ブラウザ・ファイルシステム・ターミナル付き）で動くこと、アカウントあたり共有1台でタスクごとの分離・差分・PR 面が無いという製品仕様の切り分けをする。製品一般の分析であり彼女個人の運用ではない。一次情報ではないため、主張の単独根拠にしない。2026-11-03 に実在を確認（網羅調査・第三者経路）。",
+      "title": "Grok Bot for coding: what it can and cannot do（Continuum Code）",
+      "type": "第三者分析（製品）",
+      "url": "https://continuumcode.ai/guides/grok-bot-for-coding/",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "unicodef1wn-lauren-poteto-rules",
+      "note": "第三者が彼女の講演に触発されて作った携帯用エンジニアリングスキル。Grok Bot へ private skill として導入する手順を掲載しており、第三者が彼女の手法を Grok Bot 上で再現・利用している形の手がかり。彼女自身のスキルではない。一次情報ではないため、主張の単独根拠にしない。2026-11-03 に実在を確認（網羅調査・第三者経路）。",
+      "title": "lauren-poteto-rules（unicodef1wn、第三者スキル）",
+      "type": "第三者リポジトリ",
+      "url": "https://github.com/unicodef1wn/lauren-poteto-rules/blob/HEAD/README.md",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "anil-matcha-open-grok-bot",
+      "note": "第三者による同名の類似実装（ローカル優先の bot ペルソナ・チャット基盤。xAI とは無関係と明記）。Grok Bot の内部再現ではなく、名前と概念に触発された別実装である。その区別も含め、再現・類似実装の生態系の手がかりとして記録する。一次情報ではないため、主張の単独根拠にしない。2026-11-03 に実在を確認（網羅調査・第三者経路）。",
+      "title": "open-grok-bot（Anil-matcha、第三者の類似実装）",
+      "type": "第三者リポジトリ",
+      "url": "https://github.com/anil-matcha/open-grok-bot/blob/HEAD/README.md",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "machina-exm-cofounder-grok-bot-porting",
+      "note": "第三者プロジェクト（co-founder）の Grok Bot 向け移植ドキュメント。2026-08-29 に実機で検証したとして、bot が公開リポジトリを clone しスキル集を自分のディレクトリへバイト単位でコピーする挙動、私的リポジトリでは失敗せずにもっともらしい結果を返す注意点等を記録する。製品挙動の第三者実測の手がかり。一次情報ではないため、主張の単独根拠にしない。2026-11-03 に実在を確認（網羅調査・第三者経路）。",
+      "title": "co-founder/docs/porting/grok-bot.md（machina-exm、第三者の移植検証）",
+      "type": "第三者リポジトリ",
+      "url": "https://github.com/machina-exm/co-founder/blob/HEAD/docs/porting/grok-bot.md",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "getstream-build-your-own-grok-bot",
+      "note": "第三者（Stream）による Grok Bot 風アプリの自作チュートリアル（iOS、Core AI＋Stream Chat）。computer use や bot ごとのクラウドコンピュータは含まない概念実証であり、内部仕様の再現ではない。再現の試みの生態系の手がかり。一次情報ではないため、主張の単独根拠にしない。2026-11-03 に実在を確認（網羅調査・第三者経路）。",
+      "title": "Build Your Own Grok Bot With Core AI Models and Stream Chat（Stream）",
+      "type": "第三者解説（再現チュートリアル）",
+      "url": "https://getstream.io/blog/build-grok-bot/",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "zenoctra-factory918-pstack-notes",
+      "note": "第三者研究プロジェクト（factory918／Zenoctra）による pstack の精読ノート（上流プラグインと社区移植3件を実読し、主張ごとに出典を付ける形式）。poteto-mode のモデル既定（fast 系は Grok、判断系は Fable、レビュー panel は複数モデル）や、make-bot-ui が Grok Bot 専用である点等、運用面の手がかり。一次情報ではないため、主張の単独根拠にしない。2026-11-03 に実在を確認（網羅調査・第三者経路）。",
+      "title": "factory918 research notes: pstack (Lauren Tan / @poteto) — System & Skills（Zenoctra）",
+      "type": "第三者リポジトリ（研究ノート）",
+      "url": "https://github.com/zenoctra/factory918/blob/HEAD/research/notes/3-pstack.md",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "evanbatten-pstack-for-cc-sources",
+      "note": "第三者の pstack 移植プロジェクト（pstack-for-cc）による出典一覧と引用集（2026-09-19 編）。彼女のガイドや講演（55分30秒）からの引用とタイムスタンプ表（自動マージ、件数、検証第一、評価の秘匿等）を含み、第三者研究がどの一次素材に依拠しているかの手がかりになる。一次情報ではないため、主張の単独根拠にしない。2026-11-03 に実在を確認（網羅調査・第三者経路）。",
+      "title": "pstack-for-cc/docs/research/sources.md（EvanBatten、第三者の出典集）",
+      "type": "第三者リポジトリ（研究ノート）",
+      "url": "https://github.com/evanbatten/pstack-for-cc/blob/HEAD/docs/research/sources.md",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "kvnloo-kerdoios-dr-eggbot",
+      "note": "第三者キット（kerdoios）による Dr Eggbot の『携帯可能な仕事定義』への落とし込み。Grok のマーケットプレイス bot そのものはコピーされていないと明記されており、第三者が彼女の Dr Eggbot の役割をどう解釈し再現しようとしたかの手がかり。一次情報ではないため、主張の単独根拠にしない。2026-11-03 に実在を確認（網羅調査・第三者経路）。",
+      "title": "kerdoios/skills/dr-eggbot/SKILL.md（kvnloo、第三者の再現）",
+      "type": "第三者リポジトリ",
+      "url": "https://github.com/kvnloo/kerdoios/blob/HEAD/skills/dr-eggbot/SKILL.md",
+      "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 3,
+      "id": "bitsandletters-how-i-think-about-ai-agents",
+      "note": "第三者（Bits&Letters）の Grok Bot 利用者による実践記。彼女のテンプレートから複製した『dr eggbot』を bot 群の人事・監査役として使っている実例、専門 bot への1 bot 1職務の割り当て、coordinator 型 hub の考え方を含む。一般利用者側から見た Grok Bot の使い方の手がかり。一次情報ではないため、主張の単独根拠にしない。2026-11-03 に実在を確認（網羅調査・第三者経路）。",
+      "title": "How I Think About AI Agents（Bits&Letters、第三者利用者の実践記）",
+      "type": "第三者解説（実践記）",
+      "url": "https://www.bitsandletters.com/ideas/how-i-think-about-ai-agents",
+      "verified_on": "2026-11-03"
     }
   ],
   "updated": "2026-11-03"
