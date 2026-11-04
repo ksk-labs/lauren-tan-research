@@ -8694,6 +8694,15 @@
       "type": "主催者公式X",
       "url": "https://x.com/aiDotEngineer",
       "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-statechart-skill-pstack-nov05-direct",
+      "note": "本人の X 返信（2026-11-05 05:10 JST）。pstack の /statechart スキルを勧め、プログラムの抽象モデルを理解することでエージェントが目的と製品の動作を理解しているか確認できるとし、同スキルはユーザーの視点から TLA+ 仕様に基づく図を描くと述べた。内容は本人の表明であり、スキルの有効性についての独立した裏付けはない。",
+      "title": "pstack の /statechart スキルを勧める返信（2026-11-05）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2118073519515025804",
+      "verified_on": "2026-11-05"
     }
   ],
   "updated": "2026-11-05"
