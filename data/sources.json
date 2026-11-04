@@ -8658,6 +8658,42 @@
       "type": "x-post",
       "url": "https://x.com/poteto/status/2118017093677494706",
       "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "aie-code-summit-2026-official",
+      "note": "AI Engineer Code Summit 2026（第2回、コード特化サミット）の主催者公式ページ。2026-11-10〜12、サンフランシスコ（会場 Hilton San Francisco Union Square）開催、参加は申請制（application only）と明記。登壇者一覧の Featured keynotes に Lauren Tan が載り、肩書きの公式表記は「Principal Engineer / SpaceXSI (xAI)」。主催者は AI Engineer（運営 Software 3.0 Inc）で、公式 X は @aiDotEngineer。2026-11-05 にユーザーの依頼を受けて先行確認した。",
+      "title": "AI Engineer Code Summit 2026（公式ページ）",
+      "type": "イベント公式ページ",
+      "url": "https://ai.engineer/code/2026",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "aie-code-summit-2026-schedule",
+      "note": "同サミットの主催者公式スケジュール。Lauren Tan の講演は 2026-11-11 10:10〜10:30（現地時間、UTC-08:00。JST では 2026-11-12 03:10〜03:30）、会場は Continental 4–6（Mainstage）、講演題は「All Code Is Slop (Except Mine)」。公式の講演紹介文は、Grok Bot チームが1日に数百件の PR を land し、誰も全部は読まないのに品質が上がっているとし、slop を gold に変える方法を扱うとしている。登壇者の肩書きは「Principal Engineer, SpaceXSI」と表記。スケジュールの埋め込みデータ（date=2026-11-11、startsAt=2026-11-11T10:10:00-08:00）でも照合した。2026-11-05 確認時点では開催前の予定であり、実施の確認ではない。",
+      "title": "AI Engineer Code Summit 2026 公式スケジュール（Lauren Tan 講演）",
+      "type": "講演（公式スケジュール）",
+      "url": "https://ai.engineer/code/2026/schedule",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "aie-speakers-lauren-tan",
+      "note": "主催者 AI Engineer の公式スピーカーページ。本人を poteto として知られる xAI の software engineer、React Compiler コアチームの一員とし、pstack の作者として紹介する。本人の言葉ではなく主催者側の紹介文であるため、経歴・考え方の記述は本人の発言として扱わず、登壇の裏付けと紹介のされ方の記録としてのみ使う。2026-11-05 確認。",
+      "title": "Lauren Tan: Bio, Work & Ideas | AI Engineer（公式スピーカーページ）",
+      "type": "公式スピーカーページ",
+      "url": "https://ai.engineer/speakers/lauren-tan",
+      "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-ai-dot-engineer",
+      "note": "カンファレンス主催者 AI Engineer（運営 Software 3.0 Inc、共同創設は swyx こと Shawn Wang と Ben Dunphy）の公式 X アカウント。AI Engineer Summit / World's Fair / Code Summit 等の告知と講演公開を行う。本人のアカウントではないため、彼女の発言の根拠には使わず、登壇告知などイベントの事実についての主催者の一次情報としてのみ使う。2026-11-05 に ai.engineer 公式サイト（About、Code Summit 2026 ページ）で運営主体と @aiDotEngineer の対応を確認した。同名義で YouTube チャンネル @aiDotEngineer もあり、講演録画の公開先になる。",
+      "title": "AI Engineer（@aiDotEngineer）X プロフィール（主催者公式）",
+      "type": "主催者公式X",
+      "url": "https://x.com/aiDotEngineer",
+      "verified_on": "2026-11-05"
     }
   ],
   "updated": "2026-11-05"
