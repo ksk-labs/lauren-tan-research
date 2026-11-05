@@ -5,7 +5,7 @@
 - 作成日: 2026-10-29
 - 最終更新: 2026-11-05
 - セキュリティレベル: 標準（判定: 扱うのは公開された情報のみで、ユーザーの個人データも資格情報そのものも保持しない。雛形の判定手順の3問すべてに「いいえ」）
-- 雛形バージョン: v2.3.8
+- 雛形バージョン: v2.5.0
 
 ## 目的
 
@@ -106,6 +106,7 @@
 
 ## 進捗
 
+- 2026-11-06: 雛形 v2.5.0 を取り込んだ（行数チェックの伝播。checks.yml へ行数チェックのステップを追加し、scripts/check_line_counts.py・scripts/test_line_counts.py・scripts/line-count-baseline.json（version 2、実測生成）を追加。宣言の雛形バージョンを v2.3.8→v2.5.0 へ更新。AQ-034）。
 - 2026-11-05: 手順6の確認（AI Engineer Code Summit 2026 登壇予定の登録プッシュ）：単一コミット d972768cf4abf0a060fa1ca1075cf33b38c981f5（対象は情報源・時系列・未解決の問い・ツール総覧・プロジェクト記録の5ファイル）をプッシュし、GitHub 上で checks（run 41906356644、checks・environment・taint の各ジョブ）・release（run 41906356594）のすべて success を確認した。リモートとローカルのバイト一致も確認済み。この確認行自体は次回プッシュに含まれる。
 - 2026-11-05: AI Engineer Code Summit 2026 への登壇予定を、ユーザーの依頼で月次確認を待たず先行登録した。情報源4件を新規登録（aie-code-summit-2026-official、aie-code-summit-2026-schedule、aie-speakers-lauren-tan、x-ai-dot-engineer。いずれも格付け1。x-ai-dot-engineer は主催者 AI Engineer（運営 Software 3.0 Inc）の公式 X で本人のアカウントではない旨と、彼女の発言の根拠には使わない旨を明記）。時系列へ 2026-11-11 の登壇予定（講演題「All Code Is Slop (Except Mine)」、2026-11-11 10:10〜10:30 現地時間（UTC-08:00）、Continental 4–6 Mainstage、会場 Hilton San Francisco Union Square）を新規登録し、2026-11-05 のスライド紹介の項目へ公式スケジュールの裏付けを追記した。未解決の問いへ oq-020（開催後の実施確認と録画の所在。開始点は開催日経過後、月次確認で一次確認）を追加。ツール総覧の冒頭ブロックは情報源件数の変化（962件→966件）に合わせて再生成した。この登録のプッシュの手順6確認行は次回プッシュに含まれる。
 - 2026-11-04: Python 契約を 3.12.16 へ更新した（`.python-version` を 3.12.3 から変更）。理由: ubuntu-latest が Ubuntu 26.04 へ移行し、actions/python-versions のマニフェストに 3.12.3 の Ubuntu 26.04 向けビルドが無いため、checks の environment ジョブ（python-version-file で .python-version を参照）が「Python のセットアップ」で失敗する状態だった。muse-workspace で先行実施した修正（コミット e0a77267。3.12 系で 26.04 向けビルドがある最新パッチが 3.12.16）の伝播で、開始日 2026-11-09 の週次監査バッチから前倒しして実施した。リポジトリ内を grep し、3.12.3 の機能的な固定は .python-version のみであることを確認した（taint ジョブの浮動指定 "3.12" は対象外、過去の経緯の文面は書き換えない）。検証結果は muse-workspace のプロジェクト記録の伝播記録へ集約する。
