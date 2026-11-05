@@ -132,7 +132,6 @@ def main():
     return 0
 
 
-
 def test_line_counts():
     """pytest から 17 ケース＋欠損ベースラインの計 18 ケースを実行する。
 
