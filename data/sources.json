@@ -8712,7 +8712,34 @@
       "type": "x-post",
       "url": "https://x.com/poteto/status/2118113783289987469",
       "verified_on": "2026-11-05"
+    },
+    {
+      "grade": 1,
+      "id": "x-formal-methods-tibo-nov06-direct",
+      "note": "本人の X 単独投稿（2026-11-06 03:52 JST）。形式手法への強い期待と留保、仕様への一致だけを保証すること、tibo.dog のストーリーモードをステートチャートでモデル化し TLA+ で検証して11件のバグを捕まえたこと、Cursor の statechart スキルと spec-first ワークフローの推奨。リンク先の tibo.dog と cursor/plugins の statechart スキルを開いて確認した。添付画像のバグ一覧は読めた範囲のみで、図中の細かい文字は未読。内容は本人の表明であり、バグ件数等の独立した裏付けはない。",
+      "title": "形式手法と TLA+ による tibo ゲームの検証の紹介（2026-11-06）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2118416074601545968",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-formal-verification-skills-tibo-nov06-direct",
+      "note": "本人の X 返信（2026-11-06 04:05 JST）。自分のゲームではサブシステムごとに専用の形式的検証スキルがあり、エージェントがそれをよく最新に保っていると述べた。添付画像は tibo.dog の skills フォルダのスクリーンショットで verify-* のスキル約28件が並ぶことが読めたが、各項目の説明文は一部しか読めず全文は未読。内容は本人の表明であり、スキルの運用実態についての独立した裏付けはない。",
+      "title": "ゲームのサブシステムごとの形式的検証スキル（2026-11-06）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2118419507685544058",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-empirical-formal-verification-skills-nov06-direct",
+      "note": "本人の X 返信（2026-11-06 04:29 JST）。経験的検証スキル（/create-verification-skill、アプリの動かし方をエージェントに教えるもの）と形式的検証スキル（/create-formal-verification-skill、形式言語でコードの性質を証明・検証するもの）は別物で、両者は相性が良いと述べた。内容は本人の表明であり、スキルの区別と相性についての独立した裏付けはない。",
+      "title": "経験的検証スキルと形式的検証スキルの区別（2026-11-06）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2118425409276801121",
+      "verified_on": "2026-11-06"
     }
   ],
-  "updated": "2026-11-05"
+  "updated": "2026-11-06"
 }
