@@ -10,21 +10,21 @@
   },
   "over_cap": {
     "docs/claims-audit.md": {
-      "lines": 1408,
+      "lines": 1464,
       "reason": "主張の監査記録として調査の進行に沿って1ファイルへ追記し続ける設計のため、分割すると監査の一貫した記録単位が崩れる",
-      "source": "lauren-tan-research docs/claims-audit.md（2026-11-06、AQ-034 の伝播時に実測・登録）",
+      "source": "lauren-tan-research docs/claims-audit.md（2026-11-06、AQ-034 の伝播時に実測・登録） AQ-060 で 2026-11-06 に再実測し 1464 行へ更新。",
       "recorded_on": "2026-11-06"
     },
     "docs/project-record.md": {
-      "lines": 919,
+      "lines": 929,
       "reason": "プロジェクトの正本記録として1ファイルに集約する設計のため、分割すると再開時に読む単一の記録単位が崩れる",
-      "source": "lauren-tan-research docs/project-record.md（2026-11-06、AQ-034 の伝播時に実測・登録）",
+      "source": "lauren-tan-research docs/project-record.md（2026-11-06、AQ-034 の伝播時に実測・登録） AQ-060 で 2026-11-06 に再実測し 929 行へ更新。",
       "recorded_on": "2026-11-06"
     },
     "docs/timeline.md": {
-      "lines": 2994,
+      "lines": 3074,
       "reason": "時系列の調査台帳として日付順に1ファイルへ追記し続ける設計のため、分割すると時系列の一貫した記録単位が崩れる",
-      "source": "lauren-tan-research docs/timeline.md（2026-11-06、AQ-034 の伝播時に実測・登録）",
+      "source": "lauren-tan-research docs/timeline.md（2026-11-06、AQ-034 の伝播時に実測・登録） AQ-060 で 2026-11-06 に再実測し 3074 行へ更新。",
       "recorded_on": "2026-11-06"
     }
   },
