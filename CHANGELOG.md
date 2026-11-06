@@ -10,6 +10,18 @@
 
 各版のセクションは release ワークフローが自動生成する（最新のタグ以降のコミット題名をそのまま並べたもの）。Unreleased セクションは置かず、main への push はすべて分類のうえで版として発行される。生成済みのセクションは手で編集しない。
 
+## [0.24.0] - 2026-11-06
+
+- fix: 網羅表の月別件数を台帳へ是正し照合スクリプトを新設
+- ci: checks を self-hosted (muse-vm) へ切替
+- ci: actionlint に self-hosted ラベル muse-vm を宣言する設定を追加
+- docs: @poteto の新規投稿11件を統合（2026-11-06 11:42 JST の前方キャッチアップ）
+- feat: 2026-11-06 の @poteto 新規投稿5件を統合
+- Merge pull request #6 from ksk-muse-bot/fix/line-count-propagation
+- test: test_line_counts.py の連続空行を2行に整える
+- test: test_line_counts.py に pytest 用の入口を追加（AQ-034 修正往復2回目）
+- feat: 行数チェックを伝播（雛形 v2.5.0）
+
 ## [0.23.29] - 2026-11-05
 
 - docs: lauren-tan-record L910 へ開始日 2026-10-30 を転記して完了化
