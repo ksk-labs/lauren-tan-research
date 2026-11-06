@@ -8784,7 +8784,16 @@
       "type": "第三者リポジトリ（研究ノート）",
       "url": "https://github.com/zenoctra/factory918/blob/HEAD/research/notes/3-pstack.md",
       "verified_on": "2026-11-03"
+    },
+    {
+      "grade": 1,
+      "id": "x-skills-saved-prompts-nov07-direct",
+      "note": "本人の X 返信（2026-11-07 01:45 JST）。@GeoffreyHuntley の skills／pstack に関する投稿への返信で、スキルは保存されたプロンプトにすぎないという見方と、次のモデルがスキルで指定する必要があるものを吸収し続け、スキルは次第に簡潔になりワークフローの好みだけを述べるものになるという予想を述べた。内容は本人の表明であり、独立した裏付けはない。投稿内にリンクはない。",
+      "title": "スキルは保存されたプロンプトにすぎず、次第に簡潔になりワークフローの好みだけを述べるものになるという見解（2026-11-07）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2118746525811753061",
+      "verified_on": "2026-11-07"
     }
   ],
-  "updated": "2026-11-06"
+  "updated": "2026-11-07"
 }
