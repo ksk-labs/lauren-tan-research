@@ -8739,6 +8739,42 @@
       "type": "x-post",
       "url": "https://x.com/poteto/status/2118425409276801121",
       "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-evals-improve-setup-nov06-direct",
+      "note": "本人の X 返信（2026-11-06 10:49 JST）。evals がセットアップを改善していく進め方だという見解に同意した。内容は本人の表明であり、独立した裏付けはない。",
+      "title": "evals がセットアップ改善の進め方だという見解への同意（2026-11-06）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2118521042142736726",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-agent-control-verification-tradeoff-nov06-direct",
+      "note": "本人の X 返信（2026-11-06 10:50 JST）。control を経験的／形式的検証スキル・ツールを持つエージェントにした場合のコスト対品質のトレードオフを問うた。方法論の提案を含む問いであり、結論の表明ではない。内容は本人の表明であり、独立した裏付けはない。",
+      "title": "検証スキルを持つエージェントを control にした場合のコスト対品質のトレードオフの問い（2026-11-06）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2118521374105051360",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-tibo-update1-nov06-direct",
+      "note": "本人の X 返信（自己スレッドへの返信、2026-11-06 11:23 JST）。tibo ゲームの Update 1 が近日公開されると発表した。動画（2分59秒）付きで、サムネイルで読めた範囲を記録し、動画の音声・字幕は未確認。内容は本人の表明であり、アップデートの公開と内容についての独立した裏付けはない。",
+      "title": "tibo ゲームの Update 1 の予告（2026-11-06）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2118529558945403204",
+      "verified_on": "2026-11-06"
+    },
+    {
+      "grade": 1,
+      "id": "x-verification-skills-create-first-nov06-direct",
+      "note": "本人の X 返信（2026-11-06 11:30 JST）。検証スキル（/create-formal-verification-skill と /create-verification-skill）を先に作り、次に control にそれを使わせるよう勧めた。リンク先の2件のスキル定義ページはいずれも公開ページとして開いて存在と内容を確認した。内容は本人の表明であり、勧めの効果についての独立した裏付けはない。",
+      "title": "検証スキルを先に作り control に使わせる勧め（2026-11-06）",
+      "type": "x-post",
+      "url": "https://x.com/poteto/status/2118531365914521622",
+      "verified_on": "2026-11-06"
     }
   ],
   "updated": "2026-11-06"
