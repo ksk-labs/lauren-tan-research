@@ -8856,7 +8856,25 @@
    "type": "x-post",
    "url": "https://x.com/poteto/status/2119313623155888626",
    "verified_on": "2026-11-08"
+  },
+  {
+   "grade": 1,
+   "id": "x-formal-verification-statechart-nov09-direct",
+   "note": "本人の X 単独投稿を前方キャッチアップ（ブラウザ実行 2026-11-09 05:43〜05:47 JST、ランタイム実測、X の制限表示なし）で直接確認。pstack の /create-formal-verification-skill と /statechart の使い方の提案。状態機械を形式検証言語でモデル化し、/statechart で重要なユーザーフローを可視化する。リンク先 cursor/plugins の pstack（既存情報源 github-cursor-plugins-pstack）は開いて確認済み。引用元は Steve Ruiz（2026-11-01）の投稿。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X投稿: pstack の形式検証スキルと /statechart で状態機械をモデル化・可視化する提案（2026-11-09）",
+   "type": "x-post",
+   "url": "https://x.com/poteto/status/2119521036660314339",
+   "verified_on": "2026-11-09"
+  },
+  {
+   "grade": 1,
+   "id": "x-formal-vs-regular-skill-nov09-direct",
+   "note": "本人の X 返信を前方キャッチアップ（ブラウザ実行 2026-11-09 05:43〜05:47 JST、ランタイム実測、X の制限表示なし）で直接確認。formal-verification スキルと通常スキル（/poteto-mode）の違いの説明。formal な方は形式検証言語でシステムをモデル化して検証し、通常の方はエージェントにアプリの実行とデバッグの方法を教える。両方を組み合わせるとうまく働く。投稿内にリンクはない。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X返信: formal-verification スキルと通常スキルの違いの説明（2026-11-09）",
+   "type": "x-post",
+   "url": "https://x.com/poteto/status/2119523322757325117",
+   "verified_on": "2026-11-09"
   }
  ],
- "updated": "2026-11-08"
+ "updated": "2026-11-09"
 }

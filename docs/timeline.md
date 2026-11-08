@@ -3102,6 +3102,26 @@
 - 主張の状態: 新規
 - メモ: 前方キャッチアップ（ブラウザ実行はランタイム実測 2026-11-08 17:43〜17:46 JST、X の制限表示なし）で取得。検索・フォロー中・通知の内訳は上記の動画投稿の項目と同じ。
 
+### 2026-11-09: pstack の形式検証スキルと /statechart で状態機械をモデル化・可視化するよう提案する
+
+- 要約: X の単独投稿で、次に試すこととして「/create-formal-verification-skill を使って状態機械をモデル化すること（サブシステムごとに1スキル）と、/statechart を使って最も重要なユーザーフローを可視化すること」を提案した。両スキルは pstack にあると述べた。Steve Ruiz の「アプリ内の暗黙の状態機械をすべて見つける」というプロンプトを引用している。
+- 原文引用: "try this next “use /create-formal-verification-skill to model these state machines, one skill per subsystem. and use /statechart to visualize my most important user flows” both skills are in pstack"
+- 情報源: x-formal-verification-statechart-nov09-direct
+- 出所の確かさ: 高（本人の X 投稿を 2026-11-09 に直接確認）
+- 内容の裏付け: あり（リンク先 cursor/plugins の pstack を開いて確認し、両スキルが同リポジトリにあることを確認。ただし提案の有効性自体は本人の表明であり、独立した裏付けはない）
+- 主張の状態: 新規
+- メモ: 前方キャッチアップ（ブラウザ実行はランタイム実測 2026-11-09 05:43〜05:47 JST、X の制限表示なし）で取得。検索：新規詳細6件・純粋なリポスト2件、フォロー中：新規1件（本投稿と同一、検索と重複）、通知：対象期間内の新規通知1件（本投稿に対応）。フォロー維持と投稿通知オンを確認。同日の返信5件のうち 05:11 の formal-verification スキル説明は方法論のため実質的とし、残り4件は短い返信のため台帳のみ。
+
+### 2026-11-09: formal-verification スキルと通常スキルの違いを返信で説明する
+
+- 要約: @TheRealAdilP への返信で、formal-verification スキルと通常スキルの違いを説明した。formal な方は形式検証言語でシステムをモデル化して検証し、通常の方はエージェントにアプリの実行とデバッグの方法を教える。両方を組み合わせるとうまく働くと述べた。
+- 原文引用: "the formal one uses formal verification languages to model your systems and check it. the regular one teaches your agent how to run and debug your app. both work great together!"
+- 情報源: x-formal-vs-regular-skill-nov09-direct
+- 出所の確かさ: 高（本人の X 投稿を 2026-11-09 に直接確認）
+- 内容の裏付け: なし（本人の表明であり、独立した裏付けはない。投稿内にリンクはない）
+- 主張の状態: 新規
+- メモ: 前方キャッチアップ（ブラウザ実行はランタイム実測 2026-11-09 05:43〜05:47 JST、X の制限表示なし）で取得。同日の 05:02 の pstack 提案投稿と同じ形式検証スキルの話題での返信。
+
 ### 日付不明: pstack の公開状態（cursor/plugins、2026-10-29 確認）
 
 - 要約: エージェント向けスキル集 pstack は、本人の個人アカウントではなく Cursor 公式プラグインリポジトリ cursor/plugins の pstack ディレクトリで公開されている（MIT ライセンス）。入口は /poteto-mode で、プレイブック 23 種、スキル群、原則（principles）24 件、サブエージェント 2 種（poteto-agent、Comment Sicko）、自動化パック「benny」を含む。本人は README で、AI が粗いコード（slop）を量産するという見方に同意し、「速く行きたければ、まず深く行け」とする立場、コード行数の最大化ではなく「少なく、より高品質に書く」ことが目標だと明示した。検証の原則では、成果物そのもので確かめることを求めている。計画専用スキルを意図的に入れていない理由として、計画を信じていないことと「最良の仕様はコードである」ことを挙げている。公開日そのものはリポジトリのページから確認できなかったため日付不明とし、ここに記すのは 2026-10-29 確認時点の README の状態である。
