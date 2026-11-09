@@ -8937,7 +8937,43 @@
    "type": "x-post",
    "url": "https://x.com/poteto/status/2119607908338168214",
    "verified_on": "2026-11-09"
+  },
+  {
+   "grade": 1,
+   "id": "x-pl-renaissance-nov10-direct",
+   "note": "本人の X 単独投稿を前方キャッチアップ（ブラウザ実行 2026-11-10 02:43〜02:50 JST、ランタイム実測、X の制限表示なし）で直接確認。プログラミング言語とランタイム研究のルネサンスに入りつつあり、ソフトウェアのテストと検証の黄金期でもあるとして、すべてのソフトウェアを書き直す時だと述べた。2026-11-09 の PLのルネサンスに関する返信（x-pl-renaissance-bugfree-nov09-direct）と同じ主題の続きに当たる。投稿内にリンクはない。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X投稿: PL・ランタイム研究のルネサンスとテスト・検証の黄金期、すべてのソフトウェアを書き直す時（2026-11-10）",
+   "type": "x-post",
+   "url": "https://x.com/poteto/status/2119824409087348984",
+   "verified_on": "2026-11-10"
+  },
+  {
+   "grade": 1,
+   "id": "x-software-factory-term-nov10-direct",
+   "note": "本人の X 返信を前方キャッチアップ（ブラウザ実行 2026-11-10 02:43〜02:50 JST、ランタイム実測、X の制限表示なし）で直接確認。@mattpocockuk への返信で、「Software Factory」という用語について、ソフトウェアエンジニアリングの進化だと考えており、自分はその用語を使う必要を感じていないと述べた。用語が便利な略称になりうることには異論はなく、実際より派手に聞こえる面があるとして、今週の AIE での講演で分かりやすく解説したいと述べた。2026-11-06 の「ソフトウェアファクトリー」への見解（x-software-factory-hot-take-nov06-direct）と 2026-11-07 の一連の返信と同じ主題の続きに当たる。投稿内にリンクはない。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X返信: 「Software Factory」という用語への見解と AIE での解説予告（2026-11-10）",
+   "type": "x-post",
+   "url": "https://x.com/poteto/status/2119828459728121925",
+   "verified_on": "2026-11-10"
+  },
+  {
+   "grade": 1,
+   "id": "x-aie-talk-nov10-direct",
+   "note": "本人の X 引用投稿を前方キャッチアップ（ブラウザ実行 2026-11-10 02:43〜02:50 JST、ランタイム実測、X の制限表示なし）で直接確認。@aiDotEngineer の投稿を引用し、2026-11-11（水）現地時間 10:10 に AI Engineer Code Summit 2026 で講演すると告知した。Grok Bot チームが先月 11,000件の PR を品質を損なわずに出した方法について話すと述べた。リンク先の公式スケジュールを開いて確認し、講演は 2026-11-11 10:10〜10:30（現地時間）、会場 Continental 4–6（Mainstage）、講演題「All Code Is Slop (Except Mine)」であることを確認した。講演の日時・会場・題目は公式スケジュール（aie-code-summit-2026-schedule）でも確認できる。11,000件という数字は本人の表明であり、独立した裏付けはない。投稿画像の文字（講演の日時・会場・肩書き）も読めた。",
+   "title": "X引用投稿: AI Engineer Code Summit 2026 での講演告知（Grok Bot チームの先月 11,000件の PR について話す、2026-11-10）",
+   "type": "x-post",
+   "url": "https://x.com/poteto/status/2119841446308221152",
+   "verified_on": "2026-11-10"
+  },
+  {
+   "grade": 1,
+   "id": "x-grokbot-weekly-reset-nov10-direct",
+   "note": "本人の X 引用投稿を前方キャッチアップ（ブラウザ実行 2026-11-10 05:43〜05:48 JST、ランタイム実測、X の制限表示なし）で直接確認。@bot の「We've reset weekly limits for all Grok Bot users. Enjoy!」という投稿を引用し、「reset rolling out!」とだけ書いた。Grok Bot の週次制限リセットが展開中であることの告知。投稿内に外部リンクはない。内容は本人の表明であり、独立した裏付けはない。ブラウザ報告は要旨のみで原文の逐語引用は未取得。",
+   "title": "X引用投稿: Grok Bot の週次制限リセットが展開中（2026-11-10）",
+   "type": "x-post",
+   "url": "https://x.com/poteto/status/2119875790485741964",
+   "verified_on": "2026-11-10"
   }
  ],
- "updated": "2026-11-09"
+ "updated": "2026-11-10"
 }

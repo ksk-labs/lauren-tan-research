@@ -3186,6 +3186,46 @@
 - 主張の状態: 新規
 - メモ: 前方キャッチアップ（ブラウザ実行はランタイム実測 2026-11-09 11:43〜11:49 JST、X の制限表示なし）で取得。同日の 05:02 の pstack 形式検証スキル提案投稿への返信スレッド内でのやり取り。ブラウザ報告は要旨のみで原文の逐語引用は未取得のため、原文引用の行は無い。
 
+### 2026-11-10: PL・ランタイム研究のルネサンスとテスト・検証の黄金期、すべてのソフトウェアを書き直す時だと述べる
+
+- 要約: X の単独投稿で、プログラミング言語とランタイム研究のルネサンスに入りつつあり、ソフトウェアのテストと検証の黄金期でもあるとして、すべてのソフトウェアを書き直す時だと述べた。
+- 原文引用: "we are entering a renaissance in programming language and runtime research, and a golden age of software testing and verification / it’s time to rewrite all software"
+- 情報源: x-pl-renaissance-nov10-direct
+- 出所の確かさ: 高（本人の X 投稿を 2026-11-10 に直接確認）
+- 内容の裏付け: なし（本人の表明であり、独立した裏付けはない。投稿内にリンクはない）
+- 主張の状態: 新規
+- メモ: 前方キャッチアップ（ブラウザ実行はランタイム実測 2026-11-10 02:43〜02:50 JST、X の制限表示なし）で取得。検索：新規詳細8件・純粋なリポスト0件、フォロー中：新規3件（本投稿を含む。残り2件は検索と重複する返信）、通知：対象期間内の新規投稿通知1件（02:16 の引用投稿に対応）。フォロー維持と投稿通知オンを確認。同日の新規8件のうち本件を含む3件を実質的とし、残り5件は短い返信のため台帳のみ。前日の 2026-11-09 の PLのルネサンスに関する返信と同じ主題の続きに当たる。
+
+### 2026-11-10: 「Software Factory」という用語への見解を返信で述べ、AIE での解説を予告する
+
+- 要約: @mattpocockuk への返信で、「Software Factory」という用語について、ソフトウェアエンジニアリングの進化だと考えており、自分はその用語を使う必要を感じていないと述べた。用語が便利な略称になりうることには異論はなく、実際より派手に聞こえる面があるとして、今週の AIE での講演で分かりやすく解説したいと述べた。
+- 原文引用: "i think of it more as the evolution of software engineering, so personally i haven’t felt the need to use this term. i don’t disagree that the term can be a useful shorthand. but yeah i do think people make it sound more fancy than it actually is / hoping to demystify at my AIE talk this week!"
+- 情報源: x-software-factory-term-nov10-direct
+- 出所の確かさ: 高（本人の X 投稿を 2026-11-10 に直接確認）
+- 内容の裏付け: なし（本人の表明であり、独立した裏付けはない。投稿内にリンクはない）
+- 主張の状態: 新規
+- メモ: 前方キャッチアップ（ブラウザ実行はランタイム実測 2026-11-10 02:43〜02:50 JST、X の制限表示なし）で取得。@mattpocockuk との「Software Factory」という用語をめぐるやり取り。2026-11-06 の同用語への見解と 2026-11-07 の一連の返信と同じ主題の続きに当たる。
+
+### 2026-11-10: AI Engineer Code Summit 2026 での講演を告知し、Grok Bot チームの先月 11,000件の PR について話すと述べる
+
+- 要約: @aiDotEngineer の投稿を引用し、2026-11-11（水）現地時間 10:10 に AI Engineer Code Summit 2026 で講演すると告知した。Grok Bot チームが先月 11,000件の PR を品質を損なわずに出した方法について話すと述べた。講演題は「All Code Is Slop (Except Mine)」。
+- 原文引用: "excited to be speaking at @aiDotEngineer this wednesday at 10:10am PT! / i will be talking about how the grok @bot team shipped 11,000 PRs last month without compromising on code quality / hope to see you there: https://ai.engineer/code/2026/schedule?day=2026-11-11&session=1373446"
+- 情報源: x-aie-talk-nov10-direct
+- 出所の確かさ: 高（本人の X 投稿を 2026-11-10 に直接確認）
+- 内容の裏付け: あり（リンク先の公式スケジュールで講演の日時・会場・題目を確認。ただし 11,000件の PR という数字自体は本人の表明であり、独立した裏付けはない）
+- 主張の状態: 再確認された（講演の予定は 2026-11-05 に aie-code-summit-2026-schedule として既に記録済みで、本投稿が裏付けになった。11,000件の数字は 2026-11-07 の 11k 件の主張の再確認に当たる）
+- メモ: 前方キャッチアップ（ブラウザ実行はランタイム実測 2026-11-10 02:43〜02:50 JST、X の制限表示なし）で取得。2026-11-05 に登録済みの AI Engineer Code Summit 2026 登壇予定の裏付けになり、講演の日時・会場・題目を公式スケジュールで確認した。
+
+### 2026-11-10: Grok Bot の週次制限リセットが展開中だと引用投稿で告知する
+
+- 要約: @bot の「We've reset weekly limits for all Grok Bot users. Enjoy!」という投稿を引用し、「reset rolling out!」とだけ書いた。Grok Bot の週次制限リセットが展開中であることの告知。
+- 原文引用: "reset rolling out!"
+- 情報源: x-grokbot-weekly-reset-nov10-direct
+- 出所の確かさ: 高（本人の X 投稿を 2026-11-10 に直接確認）
+- 内容の裏付け: なし（本人の表明であり、独立した裏付けはない。投稿内にリンクはない）
+- 主張の状態: 新規
+- メモ: 前方キャッチアップ（ブラウザ実行はランタイム実測 2026-11-10 05:43〜05:48 JST、X の制限表示なし）で取得。検索：新規詳細3件、フォロー中：新規1件（本投稿。残り2件の返信は先頭部分に表示されず）、通知：対象期間内の新規投稿通知1件（本投稿に対応）。フォロー維持を確認。同日の新規3件のうち本件のみを実質的とし、残り2件は短い返信のため台帳のみ。引用元の @bot の文言はブラウザ報告の要旨による。
+
 ### 日付不明: pstack の公開状態（cursor/plugins、2026-10-29 確認）
 
 - 要約: エージェント向けスキル集 pstack は、本人の個人アカウントではなく Cursor 公式プラグインリポジトリ cursor/plugins の pstack ディレクトリで公開されている（MIT ライセンス）。入口は /poteto-mode で、プレイブック 23 種、スキル群、原則（principles）24 件、サブエージェント 2 種（poteto-agent、Comment Sicko）、自動化パック「benny」を含む。本人は README で、AI が粗いコード（slop）を量産するという見方に同意し、「速く行きたければ、まず深く行け」とする立場、コード行数の最大化ではなく「少なく、より高品質に書く」ことが目標だと明示した。検証の原則では、成果物そのもので確かめることを求めている。計画専用スキルを意図的に入れていない理由として、計画を信じていないことと「最良の仕様はコードである」ことを挙げている。公開日そのものはリポジトリのページから確認できなかったため日付不明とし、ここに記すのは 2026-10-29 確認時点の README の状態である。
