@@ -1606,3 +1606,10 @@
 - 分類：本人の自己申告のみ（スキルの設計についての本人の表明であり、独立した裏付けはない。投稿内にリンクはない）。
 - 判定理由：方法論についての検証可能な主張を含むため substantive=true とした。時系列に載せる。
 - 情報源：x-skills-disable-model-invocation-nov10-direct
+
+## 2026-11-11 追記212（前方キャッチアップ、2026-11-11 の Gemini 4 Carbon の評価・推奨）
+
+- 主張：Gemini 4 Carbon はかなり良いモデルなので試してみるべきだ（2026-11-11 04:08 JST の引用投稿）。引用元の @cursor_ai は、Gemini 4 Carbon は Cursor で利用可能で、high effort では CursorBench で 60.4% と最上位だと述べている。
+- 分類：本人の自己申告のみ（モデルへの評価・推奨についての本人の表明であり、独立した裏付けはない。引用元の 60.4% という数字は @cursor_ai の表明）。
+- 判定理由：モデルへの評価・推奨という検証可能な主張を含むため substantive=true とした。時系列に載せる。
+- 情報源：x-gemini-4-carbon-nov11-direct
