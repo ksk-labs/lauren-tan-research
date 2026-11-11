@@ -3246,6 +3246,16 @@
 - 主張の状態: 新規
 - メモ: 前方キャッチアップ（ブラウザ実行はランタイム実測 2026-11-11 05:43〜05:52 JST、X の制限表示なし）で取得。検索：新規詳細8件、フォロー中：新規0件（本投稿はフォロー中タイムラインの先頭部分に表示された）、通知：対象期間内の新規投稿通知1件（グループ通知「laurenさんとMatt Pocockさんの新しいポスト通知」）。フォロー維持と投稿通知オンを確認。同日の新規8件のうち本件のみを実質的とし、残り7件は短い返信・一語の投稿のため台帳のみ。
 
+### 2026-11-11: Cursor の Projects マルチプレイヤー化を伝え、Grok Bot に頼めばプロジェクトの作成・管理ができると引用投稿で紹介する
+
+- 要約: @cursor_ai の「Your agents can now coordinate with your teammates' agents. Projects has been rebuilt for multiplayer: every teammate and their agents can now work together in one unified workspace.」という投稿を引用し、「multiplayer is here」と書き、補足として Grok Bot に頼めばプロジェクトの作成・管理ができると紹介した。引用投稿に付随する21秒の動画には「Projects is now multiplayer」「One shared workspace for everyone's agents」という画面内テキストが表示されることを確認した。
+- 原文引用: "multiplayer is here / ps did you know grok bot can make and manage projects for you? just ask it to!"
+- 情報源: x-cursor-projects-multiplayer-nov11-direct
+- 出所の確かさ: 高（本人の X 投稿を 2026-11-11 に直接確認）
+- 内容の裏付け: なし（本人の表明であり、独立した裏付けはない。投稿内に外部リンクはない。引用元のマルチプレイヤー化の発表は @cursor_ai の表明）
+- 主張の状態: 新規
+- メモ: 前方キャッチアップ（ブラウザ実行はランタイム実測 2026-11-11 11:43〜11:47 JST、X の制限表示なし）で取得。検索：新規詳細3件、フォロー中：新規1件（本投稿。残り2件の返信は先頭部分に表示されず）、通知：対象期間内の新規投稿通知1件（グループ通知「laurenさんとMatt Pocockさんの新しいポスト通知」、遷移先タイムラインの先頭は本投稿）。フォロー維持と投稿通知オンを確認。同日の新規3件のうち本件のみを実質的とし、残り2件は短い返信のため台帳のみ。
+
 ### 日付不明: pstack の公開状態（cursor/plugins、2026-10-29 確認）
 
 - 要約: エージェント向けスキル集 pstack は、本人の個人アカウントではなく Cursor 公式プラグインリポジトリ cursor/plugins の pstack ディレクトリで公開されている（MIT ライセンス）。入口は /poteto-mode で、プレイブック 23 種、スキル群、原則（principles）24 件、サブエージェント 2 種（poteto-agent、Comment Sicko）、自動化パック「benny」を含む。本人は README で、AI が粗いコード（slop）を量産するという見方に同意し、「速く行きたければ、まず深く行け」とする立場、コード行数の最大化ではなく「少なく、より高品質に書く」ことが目標だと明示した。検証の原則では、成果物そのもので確かめることを求めている。計画専用スキルを意図的に入れていない理由として、計画を信じていないことと「最良の仕様はコードである」ことを挙げている。公開日そのものはリポジトリのページから確認できなかったため日付不明とし、ここに記すのは 2026-10-29 確認時点の README の状態である。
