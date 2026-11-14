@@ -32,7 +32,6 @@ dist/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
-.pyre/
 
 # ---- Node ----
 node_modules/

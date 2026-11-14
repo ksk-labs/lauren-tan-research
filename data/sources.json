@@ -9009,7 +9009,43 @@
    "type": "x-post",
    "url": "https://x.com/poteto/status/2120375285724123578",
    "verified_on": "2026-11-11"
+  },
+  {
+   "grade": 1,
+   "id": "x-grokbot-connectors-nov13-direct",
+   "note": "本人の X 引用投稿を前方キャッチアップ（ブラウザ実行 2026-11-13 05:43〜05:49 JST、ハーネス実測、X の制限表示なし）で直接確認。Grok Bot（@bot）の「Grok Bot on Mac can now use Messages, Mail, Notes, Reminders, Calendar, Location, and Contacts.」という投稿を引用し、grok bot を最大限活用する最良の方法の一つは多数のコネクタを使うことであり、bot が持つ文脈とツールが多いほど仕事や生活に役立つと述べた。家族からのメッセージを見て大切なイベントのためにカレンダーを更新させたり、小規模事業の見込み客からのメッセージを見て予約管理を手伝わせたりする具体例を挙げた。引用元の画像は「Connect Apps」の画面で、Messages、Location、Calendar、Reminders、Contacts、Mail、Notes の各アプリに「Allow」と表示されていることを確認。投稿内に外部リンクはない。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X引用投稿: grok bot を最大限活用するには多数のコネクタを使うこと（2026-11-13）",
+   "type": "x-post",
+   "url": "https://x.com/poteto/status/2120967515224609057",
+   "verified_on": "2026-11-13"
+  },
+  {
+   "grade": 1,
+   "id": "x-helicopter-projects-nov13-direct",
+   "note": "本人の X 返信を前方キャッチアップ（ブラウザ実行 2026-11-13 14:44〜14:46 JST、ハーネス実測、X の制限表示なし）で直接確認。@tejashaveridev の、Cursor のプロジェクトで複数のスレッド／タスクをどう追跡しているか、1〜2件ずつ進めるのか、また Grok Bot が安定するにつれて PR は減るのか増えるのか、という問いへの返信で、約30件のプロジェクトの間をヘリコプターのように行き来しており、通常は自分の bot と「/bro」や「/ketchup」を多用して管理していると述べた。投稿内に外部リンクはなく、添付メディアもない。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X返信: 約30件のプロジェクトの間をヘリコプターのように行き来し、bot と /bro・/ketchup で管理する（2026-11-13）",
+   "type": "x-post",
+   "url": "https://x.com/poteto/status/2121115992353091815",
+   "verified_on": "2026-11-13"
+  },
+  {
+   "grade": 1,
+   "id": "x-bot-meetings-nov14-direct",
+   "note": "本人の X 引用投稿を前方キャッチアップ（ブラウザ実行 2026-11-14 15:21〜15:26 JST、ハーネス実測、X の制限表示なし）で直接確認。Grok Bot（@bot）の「Grok Bot can now join meetings. Ask it questions, assign it work, or have it keep track of what your team decides.」という投稿を引用し、bot を会議に連れて行くことで bot 自身が文脈を集めて賢くなり、Starlink のないフライトに搭乗する際も bot が代わりに出席してメモを取り、始められるようにできると述べた。引用元の動画は約29秒で、「Personal Assistant」に「Can you join my call now and take notes?」と尋ねる画面などが映ることをブラウザ報告で確認。投稿内に外部リンクはない。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X引用投稿: bot を会議に連れて行くと文脈を集めて賢くなる（2026-11-14）",
+   "type": "x-post",
+   "url": "https://x.com/poteto/status/2121323671587606654",
+   "verified_on": "2026-11-14"
+  },
+  {
+   "grade": 1,
+   "id": "x-boldness-brains-nov14-direct",
+   "note": "本人の X 引用投稿を前方キャッチアップ（ブラウザ実行 2026-11-14 15:21〜15:26 JST、ハーネス実測、X の制限表示なし）で直接確認。@lzminsky の「The boldness-to-brains ratio / Why brains alone don't make you rich.」という図を引用し、今年学んだ教訓として、やるべきかどうかを問うのではなくまずやって、デモや手に取れるものを持って戻ってくることで、アイデアを最後までやり遂げ、考えすぎて立ち止まらなくなったと述べた。引用元の図は横軸 Brains・縦軸 Boldness で富の創出ポテンシャルを色分けし、「Criminal energy」「Reckless chaos」「Founder / empire builder」「The wealth-building sweet spot」「Helpless, meek, and lost」「Bitter professor / permanent student」の6領域を示す。画像の細部の小さい文字は一部読み取りに不確かな部分がある。投稿内に外部リンクはない。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X引用投稿: やるべきか問うのではなくまずやる、今年学んだ教訓（2026-11-14）",
+   "type": "x-post",
+   "url": "https://x.com/poteto/status/2121417335055831368",
+   "verified_on": "2026-11-14"
   }
  ],
- "updated": "2026-11-11"
+ "updated": "2026-11-14"
 }

@@ -3266,6 +3266,46 @@
 - 主張の状態: 新規
 - メモ: 前方キャッチアップ（ブラウザ実行はランタイム実測 2026-11-11 14:43〜14:47 JST、X の制限表示なし）で取得。検索：新規詳細1件、フォロー中：新規0件（本投稿はフォローしていない @robinebers への返信のため、フォロー中タイムラインの先頭部分には表示されなかった）、通知：対象期間内の新規投稿通知0件（13:37 の返信に対する通知は表示されず）。フォロー維持と投稿通知オンを確認。同日の新規1件のみを実質的とした。
 
+### 2026-11-13: grok bot を最大限活用するには多数のコネクタを使うことだと引用投稿で述べる
+
+- 要約: Grok Bot（@bot）の「Grok Bot on Mac can now use Messages, Mail, Notes, Reminders, Calendar, Location, and Contacts.」という投稿を引用し、grok bot を最大限活用する最良の方法の一つは多数のコネクタを使うことであり、bot が持つ文脈とツールが多いほど仕事や生活に役立つと述べた。家族からのメッセージを見て大切なイベントのためにカレンダーを更新させたり、小規模事業の見込み客からのメッセージを見て予約管理を手伝わせたりする具体例を挙げた。引用元の画像は「Connect Apps」の画面で、Messages、Location、Calendar、Reminders、Contacts、Mail、Notes の各アプリに「Allow」と表示されていることを確認した。
+- 原文引用: "one of the best ways to get the most out of grok bot is with our many connectors"
+- 情報源: x-grokbot-connectors-nov13-direct
+- 出所の確かさ: 高（本人の X 投稿を 2026-11-13 に直接確認）
+- 内容の裏付け: なし（本人の表明であり、独立した裏付けはない。投稿内に外部リンクはない。引用元のコネクタ対応の発表は @bot の表明）
+- 主張の状態: 新規
+- メモ: 前方キャッチアップ（ブラウザ実行はハーネス実測 2026-11-13 05:43〜05:49 JST、X の制限表示なし）で取得。検索：新規詳細6件・純粋なリポスト1件（@bot の同投稿のリポスト）、フォロー中：新規3件（本投稿を含む。残り3件の返信は先頭部分に表示されず）、通知：対象期間内の新規投稿通知1件（グループ通知「laurenさんとMatt Pocockさんの新しいポスト通知」、本投稿に対応）。フォロー維持と投稿通知オンを確認。同日の新規6件のうち本件のみを実質的とし、残り5件は短い返信・挨拶のため台帳のみ。exec 障害（cgroup エラー）のため検証スクリプト・ツール総覧の再生成・プッシュは未実施で、次回プッシュ前に行う。
+
+### 2026-11-13: 約30件のプロジェクトの間をヘリコプターのように行き来し、bot と /bro・/ketchup で管理すると述べる
+
+- 要約: @tejashaveridev の、Cursor のプロジェクトで複数のスレッド／タスクをどう追跡しているか、1〜2件ずつ進めるのか、また Grok Bot が安定するにつれて PR は減るのか増えるのか、という問いへの返信で、約30件のプロジェクトの間をヘリコプターのように行き来しており、通常は自分の bot と「/bro」や「/ketchup」を多用して管理していると述べた。
+- 原文引用: "I basically just helicopter between projects (have around 30), usually through my bots and a lot of /bro and /ketchup"
+- 情報源: x-helicopter-projects-nov13-direct
+- 出所の確かさ: 高（本人の X 投稿を 2026-11-13 に直接確認）
+- 内容の裏付け: なし（本人の表明であり、独立した裏付けはない。投稿内に外部リンクはなく、添付メディアもない）
+- 主張の状態: 新規
+- メモ: 前方キャッチアップ（ブラウザ実行はハーネス実測 2026-11-13 14:44〜14:46 JST、X の制限表示なし）で取得。検索：新規詳細1件・純粋なリポスト1件（@jeffreytucker の投稿のリポスト、対象期間外のため除外）、フォロー中：新規0件（14:40 の返信は先頭部分に表示されず）、通知：対象期間内の新規投稿通知0件（表示の最上位はグループ通知「laurenさんとMatt Pocockさんの新しいポスト通知・4時間前」で対象期間外、遷移先はプロフィール）。フォロー維持と投稿通知オンを確認。exec 障害（cgroup エラー）のため検証スクリプト・ツール総覧の再生成・プッシュは未実施で、次回プッシュ前に行う。
+
+### 2026-11-14: bot を会議に連れて行くと文脈を集めて賢くなると引用投稿で述べる
+
+- 要約: Grok Bot（@bot）の「Grok Bot can now join meetings. Ask it questions, assign it work, or have it keep track of what your team decides.」という投稿を引用し、bot を会議に連れて行くことで bot 自身が文脈を集めて賢くなり、Starlink のないフライトに搭乗する際も bot が代わりに出席してメモを取り、始められるようにできると述べた。
+- 原文引用: "bring your bot to meetings! it's a great way to let them gather their own context, making your bots smarter. or if you're about to board your flight without Starlink, your bot can still attend on your behalf and take notes to get started, just ask your bot!"
+- 情報源: x-bot-meetings-nov14-direct
+- 出所の確かさ: 高（本人の X 投稿を 2026-11-14 に直接確認）
+- 内容の裏付け: なし（本人の表明であり、独立した裏付けはない。投稿内に外部リンクはない。引用元の会議参加の発表は @bot の表明）
+- 主張の状態: 新規
+- メモ: 前方キャッチアップ（ブラウザ実行はハーネス実測 2026-11-14 15:21〜15:26 JST、X の制限表示なし）で取得。検索：新規詳細5件・純粋なリポスト3件、フォロー中：新規4件（本投稿を含む。13:51 の返信は先頭部分に表示されず）、通知：対象期間内の新規投稿通知1件（グループ通知「laurenさんとMatt Pocockさんの新しいポスト通知」、12:07 の引用投稿に対応）。フォロー維持と投稿通知オンを確認。同日の新規5件のうち本件を含む2件を実質的とし、残り3件は短い引用・返信のため台帳のみ。exec 障害（cgroup エラー）のため検証スクリプト・ツール総覧の再生成・プッシュは未実施で、次回プッシュ前に行う。
+
+### 2026-11-14: やるべきか問うのではなくまずやる、今年学んだ教訓だと引用投稿で述べる
+
+- 要約: @lzminsky の「The boldness-to-brains ratio / Why brains alone don't make you rich.」という図を引用し、今年学んだ教訓として、やるべきかどうかを問うのではなく、まずやってデモや手に取れるものを持って戻ってくることで、アイデアを最後までやり遂げ、考えすぎて立ち止まらなくなったと述べた。図は横軸 Brains・縦軸 Boldness で富の創出ポテンシャルを色分けし、勇気と知性のバランスが富の創出の要だと示す。
+- 原文引用: "i learnt this lesson this year. it's helped me follow through on my ideas and not get stuck overthinking it / don't ask if you should do the thing. do it, then come back with a demo or something tangible / you can just do things"
+- 情報源: x-boldness-brains-nov14-direct
+- 出所の確かさ: 高（本人の X 投稿を 2026-11-14 に直接確認）
+- 内容の裏付け: なし（本人の表明であり、独立した裏付けはない。投稿内に外部リンクはない。引用元の図の細部の小さい文字は一部読み取りに不確かな部分がある）
+- 主張の状態: 新規
+- メモ: 前方キャッチアップ（ブラウザ実行はハーネス実測 2026-11-14 15:21〜15:26 JST、X の制限表示なし）で取得。exec 障害（cgroup エラー）のため検証スクリプト・ツール総覧の再生成・プッシュは未実施で、次回プッシュ前に行う。
+
 ### 日付不明: pstack の公開状態（cursor/plugins、2026-10-29 確認）
 
 - 要約: エージェント向けスキル集 pstack は、本人の個人アカウントではなく Cursor 公式プラグインリポジトリ cursor/plugins の pstack ディレクトリで公開されている（MIT ライセンス）。入口は /poteto-mode で、プレイブック 23 種、スキル群、原則（principles）24 件、サブエージェント 2 種（poteto-agent、Comment Sicko）、自動化パック「benny」を含む。本人は README で、AI が粗いコード（slop）を量産するという見方に同意し、「速く行きたければ、まず深く行け」とする立場、コード行数の最大化ではなく「少なく、より高品質に書く」ことが目標だと明示した。検証の原則では、成果物そのもので確かめることを求めている。計画専用スキルを意図的に入れていない理由として、計画を信じていないことと「最良の仕様はコードである」ことを挙げている。公開日そのものはリポジトリのページから確認できなかったため日付不明とし、ここに記すのは 2026-10-29 確認時点の README の状態である。
