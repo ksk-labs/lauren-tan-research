@@ -9045,7 +9045,25 @@
    "type": "x-post",
    "url": "https://x.com/poteto/status/2121417335055831368",
    "verified_on": "2026-11-14"
+  },
+  {
+   "grade": 1,
+   "id": "x-quick-fixes-harmful-nov15-direct",
+   "note": "本人の X 投稿を前方キャッチアップ（ブラウザ実行 2026-11-15 15:21〜15:30 JST、ハーネス実測、X の制限表示なし）で直接確認。エージェントに最小・最速の変更を求めると場当たり的なパターンが次のエージェントにコピーされて広がり、エージェントがより悪いコードを書くようになる、と主張した。以前は時間がないため手で場当たり的な修正を書いていたが、エージェントはその前提を変えるため、多少侵襲的でも根本原因の修正をさせるべき場合があると述べた。投稿内に外部リンクはない。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X投稿: quick fixes は有害で、根本原因の修正をさせるべき場合がある（2026-11-15）",
+   "type": "x-post",
+   "url": "https://x.com/poteto/status/2121646643124809848",
+   "verified_on": "2026-11-15"
+  },
+  {
+   "grade": 1,
+   "id": "x-aie-talk-all-code-is-slop-nov15-direct",
+   "note": "本人の X 投稿を前方キャッチアップ（ブラウザ実行 2026-11-15 15:21〜15:30 JST、ハーネス実測、X の制限表示なし）で直接確認。AI Engineer での講演「All Code Is Slop (Except Mine)」の公開を発表し、Grok Bot チームが品質を損なわずに速く出荷する仕組みを解説する講演だと述べた。リンク先は YouTube の講演動画（https://youtu.be/O_zcc6Xl12g）で、公開ページを開いて確認した。タイトルは「All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI」（チャンネル AI Engineer、確認時14万回視聴、2026/11/15公開）。内容は SpaceXSI の Grok Bot チームが月1.1万件の PR を差し戻し率約0.5%で回す仕組みを、ソフトウェアアーキテクチャ、lint ルール、自動テスト、実行時検証、TLA+ と Lean による形式的検証から解説する講演。サムネイル画像内の文字「Review Proof, Not Code」も読めた。プロフィールで固定（ピン留め）表示されている。内容は本人の表明であり、独立した裏付けはない（PR 件数・差し戻し率は講演内の本人の自己申告）。",
+   "title": "X投稿: AIE 講演「All Code Is Slop (Except Mine)」の公開（2026-11-15）",
+   "type": "x-post",
+   "url": "https://x.com/poteto/status/2121673563489140863",
+   "verified_on": "2026-11-15"
   }
  ],
- "updated": "2026-11-14"
+ "updated": "2026-11-15"
 }
