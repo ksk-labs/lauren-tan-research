@@ -328,11 +328,11 @@
   {
    "grade": 1,
    "id": "github-poteto",
-   "note": "GitHub API で実在確認（login: poteto、表示名 lauren、bio: Software Engineer @xai-org & @react compiler core team、所在地 socal、公開リポジトリ 85 件、アカウント作成 2012-01-30）。blog 欄は空。活動の裏付け（主張に対する独立した確認）の取得先としても使う。",
+   "note": "GitHub API で実在確認（login: poteto、表示名 lauren、bio: ▼・ᴥ・▼ Software Engineer @xai-org & @react compiler core team、所在地 socal、公開リポジトリ 85 件、アカウント作成 2012-01-30）。blog 欄は空。2026-10-29 の記録では bio の先頭に顔文字が無かったため、2026-10-29～2026-11-15 の間に bio が変わった可能性がある（プロフィールの updated_at は 2026-10-31T23:31:52Z。変更の有無・時期は未確定）。活動の裏付け（主張に対する独立した確認）の取得先としても使う。",
    "title": "poteto（lauren）GitHub プロフィール",
    "type": "本人のGitHub",
    "url": "https://github.com/poteto",
-   "verified_on": "2026-10-29"
+   "verified_on": "2026-11-15"
   },
   {
    "grade": 1,
@@ -5665,11 +5665,11 @@
   {
    "grade": 1,
    "id": "x-poteto",
-   "note": "本人の一次発信の中心。自己紹介に経歴（grok bot @SpaceXAI、react compiler core team、prev cursor, meta, netflix）、所在地 OC、利用開始 2014-09、投稿数 7,848 件（確認時点）。未ログインではプロフィール概要と直近数件の冒頭しか読めない（2026-10-29 実測）ため、遡り調査にはログインが要る。",
+   "note": "本人の一次発信の中心。自己紹介（2026-11-15 確認）：「grok @bot at @SpaceXSI. react compiler core team, prev cursor, meta, netflix」、所在地 OC、利用開始 2014-09、投稿数 8,144 件、フォロー 911 件・フォロワー 28.9 万。2026-10-29 の記録では自己紹介を「grok bot @SpaceXAI、react compiler core team、prev cursor, meta, netflix」と記していたが、SpaceXAI／SpaceXSI の表記の違いが転記の誤りか変更かは未確定。固定投稿は 2026-11-15 に AIE 講演投稿へ差し替わった（旧固定は 2026-09-22 の講演動画）。未ログインではプロフィール概要と直近数件の冒頭しか読めない（2026-10-29 実測）ため、遡り調査にはログインが要る。",
    "title": "Lauren Tan（@poteto）X プロフィール",
    "type": "本人のX",
    "url": "https://x.com/poteto",
-   "verified_on": "2026-10-29"
+   "verified_on": "2026-11-15"
   },
   {
    "grade": 1,
@@ -9062,6 +9062,15 @@
    "title": "X投稿: AIE 講演「All Code Is Slop (Except Mine)」の公開（2026-11-15）",
    "type": "x-post",
    "url": "https://x.com/poteto/status/2121673563489140863",
+   "verified_on": "2026-11-15"
+  },
+  {
+   "grade": 1,
+   "id": "yt-aie-all-code-is-slop",
+   "note": "AI Engineer Code Summit 2026 の講演「All Code Is Slop (Except Mine)」の公式配信（チャンネル AI Engineer、2026/11/15公開、確認時14万回視聴）。説明文によれば、SpaceXSI の Grok Bot チームが月1.1万件の PR を差し戻し率約0.5%で回す仕組みを、ソフトウェアアーキテクチャ、lint ルール、自動テスト、実行時検証、TLA+ と Lean による形式的検証から解説する。タイムスタンプ 0:00〜15:11。数字は講演内の本人の自己申告。全編視聴は未実施（2026-11-15 の月次確認で登録し、全編解析を次のアクションへ登録）。",
+   "title": "AIE 講演「All Code Is Slop (Except Mine)」公式配信（2026-11-15）",
+   "type": "講演録画（公式配信）",
+   "url": "https://youtu.be/O_zcc6Xl12g",
    "verified_on": "2026-11-15"
   }
  ],
