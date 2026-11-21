@@ -9162,7 +9162,34 @@
    "type": "本人のX返信（直接確認）",
    "url": "https://x.com/poteto/status/2123208699309347294",
    "verified_on": "2026-11-19"
+  },
+  {
+   "grade": 1,
+   "id": "x-pstack-v01546-nov21-direct",
+   "note": "本人の X 単独投稿を前方キャッチアップ（ブラウザ実行 2026-11-21 15:20〜15:27 JST、ハーネス実測、X の制限表示なし）で直接確認。pstack v0.15.46 の小規模更新として、スキルの大幅な短縮、Gemini 4 Neon のパネルレビューアーへの追加、Grok Bot／Cursor ユーザー向けの自動更新を挙げ、モデルルーティングを変更したい場合は /setup-pstack を再実行するよう案内した。リンク先の Grok Bot 用 pstack プラグインの紹介ページ（x.ai/bot/plugin/9717366、タイトル「pstack for Grok Bot」）を開いて確認した。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X単独投稿: pstack v0.15.46 の更新告知（2026-11-21）",
+   "type": "本人のX単独投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2123824683862855898",
+   "verified_on": "2026-11-21"
+  },
+  {
+   "grade": 1,
+   "id": "x-pstack-no-comments-nov21-direct",
+   "note": "本人の X 引用投稿を前方キャッチアップ（ブラウザ実行 2026-11-21 15:20〜15:27 JST、ハーネス実測、X の制限表示なし）で直接確認。@mattpocockuk のコードコメント整理プロンプト「Prompt of the day」を引用し、pstack の /no-comments を試すか、エージェントに lint ルール化させるよう提案した。リンク先の SKILL.md（cursor/plugins、pstack/skills/no-comments/SKILL.md）を開いて確認した。Comment Sicko サブエージェントが不要なコードコメントの精査・削除を行い、制約コメントにはエンコーディングを提案する手順であることを確認した。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X引用投稿: pstack の /no-comments を試す提案（2026-11-21）",
+   "type": "本人のX引用投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2123898792487576021",
+   "verified_on": "2026-11-21"
+  },
+  {
+   "grade": 1,
+   "id": "x-react-miami-mc-nov21-direct",
+   "note": "本人の X 引用投稿を前方キャッチアップ（ブラウザ実行 2026-11-21 15:20〜15:27 JST、ハーネス実測、X の制限表示なし）で直接確認。@ReactMiamiConf の発表投稿を引用し、「see you in vice city」と述べた。引用元の @ReactMiamiConf の投稿（2026-11-21 11:44 JST）で、React Miami 2027 の MC が @poteto と @threepointone に決まったと発表されたことを確認した。引用画像には「Meet your MCs」「LAUREN TAN」「MEMBER OF TECHNICAL STAFF / ANTHROPIC」などの文字が読めた。内容は会議側の発表の引用であり、MC を務めるという本人の表明に当たる。",
+   "title": "X引用投稿: React Miami 2027 の MC を務める発表（2026-11-21）",
+   "type": "本人のX引用投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2123972719272452221",
+   "verified_on": "2026-11-21"
   }
  ],
- "updated": "2026-11-19"
+ "updated": "2026-11-21"
 }
