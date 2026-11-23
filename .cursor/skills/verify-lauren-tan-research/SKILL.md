@@ -59,7 +59,7 @@ sh scripts/setup-env.sh
 .cursor/skills/verify-lauren-tan-research/helpers/verify_ltr.py capture --artifact-dir "$A" --id toolstack-fresh -- .venv/bin/python scripts/refresh_toolstack_header.py --check
 ```
 
-期待する実測値（この checkout の `e9554c7` で確認済み）:
+期待する実測値（2026-11-23 に `76fcc47` で再確認済み）:
 
 - `check_x_ledger.py`: `台帳 3825 件（実質的 953 件）` / `OK: 検証を通った` / exit 0
 - `check_x_coverage.py`: `照合した月: 23 件（台帳の月 22 件）` / `OK: 網羅表の月別件数は台帳と一致している` / exit 0
