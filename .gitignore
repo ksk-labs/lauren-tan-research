@@ -44,6 +44,9 @@ coverage/
 tmp/
 *.log
 
+# ---- 検証スキルの証跡（実行時に生成、commit しない） ----
+.cursor/skills/*/artifacts/
+
 # ---- その他の言語 ----
 # Rust
 target/
