@@ -43,6 +43,7 @@ coverage/
 .cache/
 tmp/
 *.log
+.scratch/
 
 # ---- 検証スキルの証跡（実行時に生成、commit しない） ----
 .cursor/skills/*/artifacts/
