@@ -1,0 +1,62 @@
+# マージ関門（merge-gate）
+#
+# fork からの PR について、PR 本文の様式・変更範囲の一致・checks の success・
+# 独立レビューの合格記録を決定的に検証し、すべて揃った場合にだけマージする。
+# マージの実行者はこの workflow（上流リポジトリの GitHub Actions）だけであり、
+# Engineering Lead を含む bot は、資格情報の構造上マージできない。
+#
+# pull_request_target を使うのは、fork からの PR に対しても書き込み権限のある
+# トークンでマージするため。PR のコードは決してチェックアウトしない（この
+# workflow は base（main）のツリーだけをチェックアウトし、判定は API 経由の
+# メタデータで行う）。したがって fork 側のコードが関門を動かすことはない。
+# workflow 定義自体は main 側にあり、PR からは改変できない。
+#
+# ランナーは VM の self-hosted ランナー（muse-vm）。Mac のランナーは未登録のため、
+# 将来 Mac 側のランナーを追加する場合は runs-on のラベルを増やす。
+
+name: merge-gate
+
+concurrency:
+  group: merge-gate-${{ github.event.pull_request.number || github.event.issue.number }}
+  cancel-in-progress: false
+
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened, ready_for_review]
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  gate:
+    runs-on: [self-hosted, muse-vm]
+    steps:
+      - name: PR 番号の決定
+        id: pr
+        run: |
+          if [ "${{ github.event_name }}" = "issue_comment" ]; then
+            if [ "${{ github.event.issue.pull_request }}" = "" ]; then
+              echo "PR へのコメントではないため関門の対象外。"
+              echo "number=" >> "$GITHUB_OUTPUT"
+            else
+              echo "number=${{ github.event.issue.number }}" >> "$GITHUB_OUTPUT"
+            fi
+          else
+            echo "number=${{ github.event.pull_request.number }}" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: base（main）のチェックアウト
+        if: steps.pr.outputs.number != ''
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: 関門の実行
+        if: steps.pr.outputs.number != ''
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          PR_NUMBER: ${{ steps.pr.outputs.number }}
+          TRIGGER: ${{ github.event_name }}
+        run: python3 scripts/merge_gate.py
