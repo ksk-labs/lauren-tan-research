@@ -9198,7 +9198,70 @@
    "type": "本人のX引用投稿（直接確認）",
    "url": "https://x.com/poteto/status/2124525336994177412",
    "verified_on": "2026-11-23"
+  },
+  {
+   "grade": 1,
+   "id": "x-reframe-skill-pstack-nov24-direct",
+   "note": "本人の X 単独投稿を前方キャッチアップ（ブラウザ実行 2026-11-24 15:21〜15:26 JST、ハーネス実測、X の制限表示なし）で直接確認。「you can only prompt what you can imagine」と述べ、pstack の新スキル /reframe を紹介した。伝えたいことは分かっているのにうまく言語化できないときに使うもので、/sharpen との併用が効果的だとした。リンク先の Grok Bot 用 pstack プラグインの紹介ページ（x.ai/bot/plugin/9717366、タイトル「pstack for Grok Bot」）を開いて確認した。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X単独投稿: pstack の新スキル /reframe の紹介（2026-11-24）",
+   "type": "本人のX単独投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2125029185379008573",
+   "verified_on": "2026-11-24"
+  },
+  {
+   "grade": 1,
+   "id": "x-grok-bot-add-to-chat-cursor-nov25-direct",
+   "note": "本人の X 返信を前方キャッチアップ（ブラウザ実行 2026-11-25 15:21〜15:24 JST、ハーネス実測、X の制限表示なし）で直接確認。@loccoai への返信で、Grok Bot の「Add to chat」機能（返信の一部を選択してチャットに追加できる機能）を気に入ってくれてうれしいとし、Cursor からコピーした機能だと説明した。投稿内に外部リンク・画像はない。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X返信: Grok Bot の「Add to chat」機能は Cursor からコピーしたもの（2026-11-25）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2125317052089188511",
+   "verified_on": "2026-11-25"
+  },
+  {
+   "grade": 1,
+   "id": "x-gemini-neon-daily-driving-nov25-direct",
+   "note": "本人の X 単独投稿を前方キャッチアップ（ブラウザ実行 2026-11-25 15:21〜15:24 JST、ハーネス実測、X の制限表示なし）で直接確認。「never thought i'd say this but i am now daily driving gemini neon in cursor / it's a good model」と述べ、Cursor で Gemini Neon を日常的に使っており、良いモデルだとした。投稿内に外部リンク・画像はない。内容は本人の表明であり、独立した裏付けはない。なお 2026-11-21 の pstack v0.15.46 の更新告知では「Gemini 4 Neon のパネルレビューアーへの追加」と述べていた。",
+   "title": "X投稿: Cursor で Gemini Neon を日常的に使っている（2026-11-25）",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2125340394938593344",
+   "verified_on": "2026-11-25"
+  },
+  {
+   "grade": 1,
+   "id": "x-gemini-neon-orchestrator-executor-nov25-direct",
+   "note": "本人の X 返信を前方キャッチアップ（ブラウザ実行 2026-11-25 15:21〜15:24 JST、ハーネス実測、X の制限表示なし）で直接確認。@davidgomes への返信で、Neon をオーケストレーターかエグゼキューターかという問いに対し、現時点では両方に Neon を使い、Opus をレビュアーにしていると答えた。投稿内に外部リンク・画像はない。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X返信: Neon をオーケストレーターとエグゼキューターの両方に使い、Opus をレビュアーにしている（2026-11-25）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2125344778892292255",
+   "verified_on": "2026-11-25"
+  },
+  {
+   "grade": 1,
+   "id": "x-cursor-grok-bot-both-nov26-direct",
+   "note": "本人の X 引用投稿を前方キャッチアップ（ブラウザ実行 2026-11-26 15:21〜15:32 JST、ハーネス実測、X の制限表示なし）で直接確認。@kr0der の投稿（Grok Bot は AI ボットの分野で大きく先行しており、Cursor を捨てて Grok Bot に集中しているように見えるという趣旨）を引用し、「we do love working on grok bot, but cursor isn't going anywhere! lots of improvements are coming to both, our teams are cooking」と述べ、Cursor をやめるのではなく Grok Bot と Cursor の両方に改善が来るとした。投稿内に外部リンクはない。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X引用投稿: Grok Bot と Cursor の両方に改善が来るという表明（2026-11-26）",
+   "type": "本人のX引用投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2125647237690843206",
+   "verified_on": "2026-11-26"
+  },
+  {
+   "grade": 1,
+   "id": "x-grok-bot-mail-fix-nov26-direct",
+   "note": "本人の X 返信を前方キャッチアップ（ブラウザ実行 2026-11-26 15:21〜15:32 JST、ハーネス実測、X の制限表示なし）で直接確認。@anthony_barker・@xai への返信で、Grok Bot 宛てメールの受信障害について「this has been fixed!」と述べ、修正されたと発表した。返信先の Anthony Barker の投稿（表示が途中で途切れており末尾は未読）は、mail.grokbot.com 宛ての受信メールが届かない障害（MX レコードがなく、grokbot.com が NameBright にパークされネームサーバーが期限切れ）を指摘するものだった。投稿内に外部リンクはない。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X返信: Grok Bot 宛てメールの受信障害が修正されたという発表（2026-11-26）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2125651854877225455",
+   "verified_on": "2026-11-26"
+  },
+  {
+   "grade": 1,
+   "id": "x-lethain-100-prs-bottlenecks-nov26-direct",
+   "note": "本人の X 引用投稿を前方キャッチアップ（ブラウザ実行 2026-11-26 15:21〜15:32 JST、ハーネス実測、X の制限表示なし）で直接確認。Will Larson（@Lethain）の週100件超の PR 投稿（2026-11-23 04:46 JST）を引用し、「this is a great read! it really comes down to periodically resurfacing and thinking about the bottlenecks or limiting step in your coding workflow where human review is still required, and then putting in the work to let the agent (or code) drive it」と述べ、コーディングのワークフローで人間のレビューがなお必要なボトルネックを定期的に見直し、エージェントやコードに任せられるようにすることが要点だとした。リンク先の記事「Shipping 100+ PRs to production in a week」（Irrational Exuberance、2026年11月22日）を開いて確認した。記事は週100件超の PR を本番へ出すために CI/CD・文書・Linear・クラウドハーネス・MCP・承認・検証・オーケストレーション等のボトルネックを順に解消した記録で、検証パターンとして本人の pstack も紹介されている。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X引用投稿: 週100件超の PR とボトルネック解消の方法論への引用（2026-11-26）",
+   "type": "本人のX引用投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2125657724126138682",
+   "verified_on": "2026-11-26"
   }
  ],
- "updated": "2026-11-23"
+ "updated": "2026-11-26"
 }
