@@ -19,6 +19,14 @@
 判定せず、Engineering Lead の振り分けと eggbot の監査に委ねる（現行の
 gh_api.py ガードと同じ範囲）。
 
+API 呼び出しは、一過性の通信障害（接続リセット、タイムアウト、HTTP 5xx）に
+対して再試行する（最大4回、間隔は5秒から倍々に広げる。1回の制限時間は30秒）。
+2026-11-27 の実測で、タイムアウト指定が無いために TLS ハンドシェイクの停滞が
+約10分続き、接続リセットで関門が判定前に落ちたことが発端。4xx は決定的な
+失敗として再試行しない。書き込み系（マージ、コメント）の再試行は、応答が
+失われた場合に二重適用の可能性があるが、マージは「既にマージ済み」が 4xx で
+返り fail-closed に倒れ、コメントの重複は実害がないため、一律の再試行とする。
+
 設計の正本は orca-grok-reproduction/docs/design-record.md。
 PR 本文の様式の正本は muse-workspace README「変更の出荷とレビューの関門」。
 """
@@ -27,6 +35,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.request
 
@@ -42,6 +51,10 @@ BRANCHES = (
 SECTION_HEADINGS = ("目的", "変更範囲", "完了条件")
 
 
+API_ATTEMPTS = 4
+API_TIMEOUT_SECONDS = 30
+
+
 def api(method, path, token, body=None):
     req = urllib.request.Request(
         "https://api.github.com" + path,
@@ -54,11 +67,23 @@ def api(method, path, token, body=None):
             "User-Agent": "merge-gate",
         },
     )
-    try:
-        with urllib.request.urlopen(req) as resp:
-            return json.loads(resp.read() or b"{}")
-    except urllib.error.HTTPError as e:
-        raise RuntimeError(f"{method} {path} -> HTTP {e.code}: {e.read()[:500]!r}")
+    last_error = None
+    for attempt in range(API_ATTEMPTS):
+        try:
+            with urllib.request.urlopen(req, timeout=API_TIMEOUT_SECONDS) as resp:
+                return json.loads(resp.read() or b"{}")
+        except urllib.error.HTTPError as e:
+            detail = f"{method} {path} -> HTTP {e.code}: {e.read()[:500]!r}"
+            if e.code < 500:
+                raise RuntimeError(detail)
+            last_error = RuntimeError(detail)
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+            last_error = e
+        if attempt + 1 < API_ATTEMPTS:
+            time.sleep(5 * (2**attempt))
+    raise RuntimeError(
+        f"{method} {path} -> {API_ATTEMPTS} 回の試行すべてが一過性の障害で失敗: {last_error}"
+    )
 
 
 def api_paged(path, token):
