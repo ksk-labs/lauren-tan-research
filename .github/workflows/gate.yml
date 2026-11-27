@@ -29,6 +29,8 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  checks: read
+  issues: write
 
 jobs:
   gate:
