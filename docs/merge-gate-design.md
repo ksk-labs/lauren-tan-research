@@ -11,6 +11,10 @@ orca-grok-reproduction/docs/design-record.md。
 ## 構成
 
 - `.github/workflows/gate.yml`: 起動条件と権限。判定の本体は `scripts/merge_gate.py`。
+- 権限: `contents: write`（マージ）、`pull-requests: write`（マージと PR の
+  操作）、`checks: read`（判定の3点目でヘッドの check runs を読む。無いと
+  API が 403 になり関門は判定前に落ちる）、`issues: write`（未通過の理由と
+  マージ報告のコメント投稿。PR へのコメントは issues の経路を使うため）。
 - `scripts/merge_gate.py`: 判定とマージを行うスクリプト。API 経由のメタデータのみで判定する。
 
 ## 判定の4点
