@@ -3846,3 +3846,6 @@
 {"id": "2126387506036040180", "date": "2026-11-28", "kind": "reply", "substantive": true, "source_id": "x-agentic-codeowners-human-approval-nov28-direct", "gist": "@jasonfileszcq への返信。AIE トークでの「ほとんどの PR は人間のレビューを要しない」という発言を補足し、コアパッケージやインフラには agentic codeowners が設定されており、そうした箇所は引き続きマージ前に人間の承認が必要だと述べた。", "links": []}
 {"id": "2126392354332659958", "date": "2026-11-28", "kind": "reply", "substantive": false, "source_id": null, "gist": "@messedupfoods への返信。9秒動画に「me too」と一言で同調した。", "links": []}
 {"id": "2126470231921140097", "date": "2026-11-28", "kind": "reply", "substantive": false, "source_id": null, "gist": "@dillon_mulroy への返信。Cloudflare での最終日を迎えた投稿に「congrats!」と祝辞を述べた。", "links": []}
+{"id": "2126730970221236375", "date": "2026-11-29", "kind": "post", "substantive": false, "source_id": null, "gist": "地震への短い反応。「woah earthquake」と述べた。", "links": []}
+{"id": "2126754224843473374", "date": "2026-11-29", "kind": "post", "substantive": true, "source_id": "x-delusional-prompts-nov29-direct", "gist": "プロンプトは少し妄想的に、という方法論の提示。100倍速くする、コードベースの半分を壊さずに削除する、修正したバグをすべてプロパティテストにする、暗黙の不変条件をすべて見つけて形式的に証明するか反例を見つける、といった例を挙げた。", "links": []}
+{"id": "2126766061781717219", "date": "2026-11-29", "kind": "reply", "substantive": false, "source_id": null, "gist": "@trashh_dev への返信。「truege」と相手の投稿に同意した。", "links": []}
