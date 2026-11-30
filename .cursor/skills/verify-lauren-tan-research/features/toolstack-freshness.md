@@ -21,7 +21,7 @@
 
 Preconditions:
 
-- `verify_ltr.py doctor` が READY。生成ブロックの宣言値 `(1021, 3825, 953)` が実測と一致している。
+- `verify_ltr.py doctor` が READY。生成ブロックの宣言値 `(1032, 3850, 964)` が実測と一致している。
 - `docs/tool-stack.md` が clean で、ユーザーの未コミット変更が無い。
 - `verify_ltr.py seed` が作った `.scratch/x-sweep-state.json` と `.scratch/x-catchup-state.json` が存在する。
 

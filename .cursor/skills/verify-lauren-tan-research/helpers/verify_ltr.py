@@ -35,6 +35,21 @@ REQUIRED = (
 )
 
 
+def declared_watermark() -> str:
+    """-check 対象の生成ブロックが宣言する前方キャッチアップの起点を借りる。
+
+    状態ファイルはリポジトリに含まれないため、足場の watermark を固定すると
+    正本データの更新後に doctor が必ず失敗する。生成ブロックの「〜 以降」を
+    読み、足場をその時点の宣言へ合わせる。
+    """
+    text = (ROOT / "docs/tool-stack.md").read_text(encoding="utf-8")
+    block = current_block(text) or ""
+    m = re.search(r"(\d{4}-\d{2}-\d{2} \d{2}:\d{2}) 以降", block)
+    if not m:
+        return "2026-11-21T15:20:00+09:00"
+    return m.group(1).replace(" ", "T") + ":00+09:00"
+
+
 def seed() -> int:
     if not (ROOT / ".python-version").is_file():
         print("seed: .python-version が無い（正しいリポジトリか確認）", file=sys.stderr)
@@ -44,6 +59,7 @@ def seed() -> int:
         print("seed: 既存の状態ファイルを上書きしません: " + ", ".join(existing), file=sys.stderr)
         return 2
     SCRATCH.mkdir(exist_ok=True)
+    watermark = declared_watermark()
     sweep = {
         "goal": "X 調査 第2弾（2025年分を新しい日付から遡る）",
         "status": "complete",
@@ -51,8 +67,8 @@ def seed() -> int:
     }
     catchup = {
         "status": "active",
-        "watermark_from": "2026-11-21T15:20:00+09:00",
-        "updated_at": "2026-11-21T15:20:00+09:00",
+        "watermark_from": watermark,
+        "updated_at": watermark,
     }
     for name, data in (("x-sweep-state.json", sweep), ("x-catchup-state.json", catchup)):
         (SCRATCH / name).write_text(

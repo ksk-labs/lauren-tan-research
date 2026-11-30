@@ -21,11 +21,11 @@
 
 Preconditions:
 
-- `verify_ltr.py doctor` が READY（件数 `(1021, 3825, 953)`）。
+- `verify_ltr.py doctor` が READY（件数 `(1032, 3850, 964)`）。
 - `data/x-ledger.jsonl` と `data/sources.json` が clean で、変更されていない。
 - FAIL ケース用の仮ファイルは `.scratch/bad-ledger.jsonl` に作る。
 
-- **既定経路。** 引数なしで走らせる。`.cursor/skills/verify-lauren-tan-research/helpers/verify_ltr.py capture --artifact-dir "$A" --id ledger-default -- .venv/bin/python scripts/check_x_ledger.py`。`台帳 3825 件（実質的 953 件）`、`実質的でない投稿のリンク未確認: 586 件`、`OK: 検証を通った`、exit `0`。
+- **既定経路。** 引数なしで走らせる。`.cursor/skills/verify-lauren-tan-research/helpers/verify_ltr.py capture --artifact-dir "$A" --id ledger-default -- .venv/bin/python scripts/check_x_ledger.py`。`台帳 3850 件（実質的 964 件）`、`実質的でない投稿のリンク未確認: 586 件`、`OK: 検証を通った`、exit `0`。
 - **明示パス。** 既定と同じ2ファイルをパスで渡す。`.cursor/skills/verify-lauren-tan-research/helpers/verify_ltr.py capture --artifact-dir "$A" --id ledger-explicit-paths -- .venv/bin/python scripts/check_x_ledger.py data/x-ledger.jsonl data/sources.json`。出力と exit は既定経路と同じ。既定経路と結果が違うなら、パス解釈を疑う。
 - **他チャンネル形式（PASS）。** `id` を URL に、`source_id` を実在する情報源 id にした2行を用意する。`.venv/bin/python - <<'PY'` で `data/sources.json` の先頭 id を読み、先頭2行の `id` を `https://no.lol/post/<元id>` に置き換えて `.scratch/bad-ledger.jsonl` へ書く。その後 `.cursor/skills/verify-lauren-tan-research/helpers/verify_ltr.py capture --artifact-dir "$A" --id ledger-id-any -- .venv/bin/python scripts/check_x_ledger.py .scratch/bad-ledger.jsonl data/sources.json --id-any`。`台帳 2 件（実質的 1 件）`、`OK: 検証を通った`、exit `0`。
 - **他チャンネル形式（id 形式の FAIL）。** 同じファイルから `--id-any` を外す。`.cursor/skills/verify-lauren-tan-research/helpers/verify_ltr.py capture --artifact-dir "$A" --id ledger-id-numeric-fail -- .venv/bin/python scripts/check_x_ledger.py .scratch/bad-ledger.jsonl data/sources.json`。`FAIL 2 件:` と、URL 化した2行それぞれの `id が数字の文字列でない` が出て exit `1`。（source_id を実在 id にしていれば、この FAIL は id 形式のみで2件になる。2026-11-23 の実走で確認。）`--id-any` が実際に何を許しているかは、この差分で証明する。

@@ -29,7 +29,7 @@ sh scripts/setup-env.sh
 
 `setup-env.sh` は `.python-version` を見て `.venv` を作る。依存は標準ライブラリのみなので pip install は走らない。`seed` は `.scratch/x-sweep-state.json` と `.scratch/x-catchup-state.json` を検証用の足場として作る（この2ファイルはリポジトリに含まれていないが、生成スクリプトの入力に必要）。既存の状態ファイルは上書きしない。
 
-**健全（Ready）の判定**: `doctor` が `READY: root=... 件数=(1021, 3825, 953) 状態ファイル=2件 生成ブロック=一致` を出力し、終了コード 0 になること。プロセスが立ち上がっただけでは Ready ではない。台帳・情報源・状態ファイル・生成ブロックの4つが揃って初めて Ready である。
+**健全（Ready）の判定**: `doctor` が `READY: root=... 件数=(1032, 3850, 964) 状態ファイル=2件 生成ブロック=一致` を出力し、終了コード 0 になること。プロセスが立ち上がっただけでは Ready ではない。台帳・情報源・状態ファイル・生成ブロックの4つが揃って初めて Ready である。
 
 **Teardown**: Cleanup 節を必ず実行する。プロセスは常住しないため kill 対象はない。
 
@@ -59,11 +59,11 @@ sh scripts/setup-env.sh
 .cursor/skills/verify-lauren-tan-research/helpers/verify_ltr.py capture --artifact-dir "$A" --id toolstack-fresh -- .venv/bin/python scripts/refresh_toolstack_header.py --check
 ```
 
-期待する実測値（2026-11-23 に `76fcc47` で再確認済み）:
+期待する実測値（2026-12-01 に `d02a08e` で再確認済み）:
 
-- `check_x_ledger.py`: `台帳 3825 件（実質的 953 件）` / `OK: 検証を通った` / exit 0
+- `check_x_ledger.py`: `台帳 3850 件（実質的 964 件）` / `OK: 検証を通った` / exit 0
 - `check_x_coverage.py`: `照合した月: 23 件（台帳の月 22 件）` / `OK: 網羅表の月別件数は台帳と一致している` / exit 0
-- `check_line_counts.py`: 自身が 302 行で目安 300 行超の警告が出るが `行数チェック: 合格` / exit 0
+- `check_line_counts.py`: 2 ファイル（`scripts/check-suppressions.sh` 355 行、`scripts/check_line_counts.py` 302 行）が目安 300 行超の警告になるが `行数チェック: 合格（警告 2 件）` / exit 0
 - `test_line_counts.py`: `行数チェックのテスト: 18/18 通過` / exit 0
 - `check-suppressions.sh HEAD~1..HEAD`: 出力なし / exit 0
 - `refresh_toolstack_header.py --check`: `FRESH: 冒頭ブロックは生成値と一致している（再生成は不要）` / exit 0

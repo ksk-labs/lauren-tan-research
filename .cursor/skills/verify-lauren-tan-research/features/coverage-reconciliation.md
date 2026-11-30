@@ -21,7 +21,7 @@
 
 Preconditions:
 
-- `verify_ltr.py doctor` が READY（件数 `(1021, 3825, 953)`）。
+- `verify_ltr.py doctor` が READY（件数 `(1032, 3850, 964)`）。
 - `docs/x-coverage.md` と `data/x-ledger.jsonl` が clean である。
 - 仮ファイルは `.scratch/bad-x-coverage.md` に作る。
 
