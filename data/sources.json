@@ -9405,7 +9405,61 @@
    "type": "本人のX引用投稿（直接確認）",
    "url": "https://x.com/poteto/status/2127878696308822509",
    "verified_on": "2026-12-02"
+  },
+  {
+   "grade": 1,
+   "id": "x-agents-good-code-by-default-dec03-direct",
+   "note": "本人の X 返信を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-03 15:20〜15:42 JST、X の制限表示なし）で直接確認。@ClassicGamerTWR への返信で、エージェントがデフォルトで良いコードを書くコードベースを設計することは可能だ（困難ではあるが）と述べた。投稿内に外部リンクはない。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X返信: エージェントが良いコードを書くコードベースの設計は可能（2026-12-03）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2128170764520260001",
+   "verified_on": "2026-12-03"
+  },
+  {
+   "grade": 1,
+   "id": "x-grok-bot-small-business-connectors-dec03-direct",
+   "note": "本人の X 引用投稿を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-03 15:20〜15:42 JST、X の制限表示なし）で直接確認。@bot の投稿を引用し、Grok Bot を使えば事業全体を運営できると述べた。引用元の @bot の投稿は、Grok Bot のコネクタにより小規模事業の経理・店舗運営・販売・マーケティングを端から端まで担える旨で、リンク先の Grok の記事（2026-12-02「Introducing Grok Bot connectors for small businesses」）で12のコネクタ（QuickBooks・Gusto・GoHighLevel・HubSpot・Zoho・WhatsApp Business・Jobber・Shopify・Google Search Console・Google Analytics・Google Ads・TikTok Business）を確認した。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X引用投稿: Grok Bot のコネクタで小規模事業全体を運営できる（2026-12-03）",
+   "type": "本人のX引用投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2128208354845581697",
+   "verified_on": "2026-12-03"
+  },
+  {
+   "grade": 1,
+   "id": "x-learn-new-words-dec03-direct",
+   "note": "本人の X 投稿を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-03 15:20〜15:42 JST、X の制限表示なし）で直接確認。「learn new words. you can only ask for what you can imagine」として12の専門用語（coyote time、hitstop、impact frame、perceived latency、optimistic UI、graceful degradation、progressive disclosure、information scent、liveness、deadlock freedom、linearizability、vacuously true）を列挙した。投稿内に外部リンクはない。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X投稿: 新しい言葉を学ぶこと——想像できることしか求められない（2026-12-03）",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2128224903812006072",
+   "verified_on": "2026-12-03"
+  },
+  {
+   "grade": 1,
+   "id": "x-pstack-reframe-learn-words-dec03-direct",
+   "note": "本人の X 返信を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-03 15:20〜15:42 JST、X の制限表示なし）で直接確認。自身の「learn new words」投稿への自己返信で、pstack の /reframe を使ってこれらの言葉を学び使うよう勧めた。リンク先の SKILL.md（cursor/plugins）で /reframe の内容を確認した（作っているものに対する専門用語を隣接分野から借りて身につけるためのスキルで、8〜12語を意味・例・リンク付きで重要度順に示し、新しい語を使って説明を書き直す）。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X返信: pstack の /reframe で新しい言葉を学び使う（2026-12-03）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2128227297828421937",
+   "verified_on": "2026-12-03"
+  },
+  {
+   "grade": 1,
+   "id": "x-grok-build-openai-models-dec03-direct",
+   "note": "本人の X 引用投稿を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-03 15:20〜15:42 JST、X の制限表示なし）で直接確認。@build の投稿を引用し「thanks @thsottiaux」と述べた。引用元の @build の投稿は、OpenAI モデルが Grok Build で利用可能になり、GPT 6 ファミリー全体（Astra、Sol 6.2）を含む旨で、動画（0:11〜0:13）付き。引用先投稿の status URL は一覧表示の省略形のみで未取得。動画は再生しておらず、動画内の音声・詳細は未確認。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X引用投稿: Grok Build で OpenAI モデルが利用可能に（2026-12-03）",
+   "type": "本人のX引用投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2128278191341203879",
+   "verified_on": "2026-12-03"
+  },
+  {
+   "grade": 1,
+   "id": "x-github-wrapped-2026-dec03-direct",
+   "note": "本人の X 投稿を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-03 15:20〜15:42 JST、X の制限表示なし）で直接確認。「my github wrapped 2026」として GitHub Wrapped の画像を投稿し、リンク先の git-wrapped.com のプロフィールページで確認した。2026年は29,192コミット（1日平均86.6件）、256日連続ストリーク（2026-03-23〜12-03）、最多月は10月の6,718コミット、スター349,126、言語は Go 54%・TypeScript 29%・Python 7%・HTML 6%・JavaScript 4%、上位0.5%・Power Level「God Mode」。画像に表示されていた数値はコミット29,174・スター349Kで、ページを開いた時点でコミット数が29,192に増えていた（画像撮影時と閲覧時でカウントが異なる）。内容は本人の表明と同サービスの集計であり、独立した裏付けはない。",
+   "title": "X投稿: GitHub Wrapped 2026（2026-12-03）",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2128322135949205636",
+   "verified_on": "2026-12-03"
   }
  ],
- "updated": "2026-12-02"
+ "updated": "2026-12-03"
 }
