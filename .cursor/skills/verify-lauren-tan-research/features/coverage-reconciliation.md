@@ -21,15 +21,15 @@
 
 Preconditions:
 
-- `verify_ltr.py doctor` が READY（件数 `(1032, 3850, 964)`）。
+- `verify_ltr.py doctor` が READY（件数 `(1051, 3909, 983)`）。
 - `docs/x-coverage.md` と `data/x-ledger.jsonl` が clean である。
 - 仮ファイルは `.scratch/bad-x-coverage.md` に作る。
 
-- **既定経路。** 引数なしで走らせる。`.cursor/skills/verify-lauren-tan-research/helpers/verify_ltr.py capture --artifact-dir "$A" --id coverage-default -- .venv/bin/python scripts/check_x_coverage.py`。`照合した月: 23 件（台帳の月 22 件）`、`OK: 網羅表の月別件数は台帳と一致している`、exit `0`。
+- **既定経路。** 引数なしで走らせる。`.cursor/skills/verify-lauren-tan-research/helpers/verify_ltr.py capture --artifact-dir "$A" --id coverage-default -- .venv/bin/python scripts/check_x_coverage.py`。`照合した月: 24 件（台帳の月 23 件）`、`OK: 網羅表の月別件数は台帳と一致している`、exit `0`。
 - **明示パス。** 同じ2ファイルを渡す。`.cursor/skills/verify-lauren-tan-research/helpers/verify_ltr.py capture --artifact-dir "$A" --id coverage-explicit-paths -- .venv/bin/python scripts/check_x_coverage.py data/x-ledger.jsonl docs/x-coverage.md`。出力と exit は既定経路と同じ。
 - **件数ずれの FAIL 注入。** `docs/x-coverage.md` を読み、`| 2026-01 |` で始まる行の **3番目のフィールド**（`|` 分割の `parts[3]`、現在 `10（全日）`）を `999` に置き換えて `.scratch/bad-x-coverage.md` へ書く。`.cursor/skills/verify-lauren-tan-research/helpers/verify_ltr.py capture --artifact-dir "$A" --id coverage-count-drift -- .venv/bin/python scripts/check_x_coverage.py data/x-ledger.jsonl .scratch/bad-x-coverage.md`。`FAIL 1 件:` と `- 2026-01: 総数が一致しない（網羅表 999 件 / 台帳 10 件）`、exit `1`。
 - **実質的列の FAIL 注入。** 同じ行の `parts[4]`（現在 `5`）を `9999` に置き換えた別ファイルで走らせる。`- 2026-01: 実質的な投稿の数が一致しない（網羅表 9999 件 / 台帳 5 件）` が出て exit `1`。総数と実質列が別々に検査されていることを証明する。
-- **余分な月行の確認。** 既定経路の出力は `照合した月: 23 件（台帳の月 22 件）` なのに PASS する。これは既知の挙動で、月表の余分な行は 0 件月として扱われる。この数値の差をもって FAIL と報告しない。逆に、台帳にある月が月表から消えた場合は `- 2026-01: 台帳に 10 件あるが月表に行が無い` が出て exit `1` になる（この経路も `$A` に証跡を残してよい）。
+- **余分な月行の確認。** 既定経路の出力は `照合した月: 24 件（台帳の月 23 件）` なのに PASS する。これは既知の挙動で、月表の余分な行は 0 件月として扱われる。この数値の差をもって FAIL と報告しない。逆に、台帳にある月が月表から消えた場合は `- 2026-01: 台帳に 10 件あるが月表に行が無い` が出て exit `1` になる（この経路も `$A` に証跡を残してよい）。
 - **証跡。** `$A/coverage-*.stdout` に `照合した月` の行と FAIL 一覧を残す。FAIL 注入では「どの月が・どちらの列で・いくつ対いくつだったか」が読み取れること。
 
 ## Gotchas

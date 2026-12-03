@@ -6,8 +6,8 @@
 
 - 対象は `/Users/yoshi_dai/repos/lauren-tan-research` の専用 checkout。共有中の作業コピーでは起動しない。
 - `sh scripts/setup-env.sh` を先に一度実行し、`.venv/bin/python` を用意する（依存は標準ライブラリのみ）。
-- `.cursor/skills/verify-lauren-tan-research/helpers/verify_ltr.py seed` が `.scratch/x-sweep-state.json` と `.scratch/x-catchup-state.json` を作る。これらはリポジトリに含まれないが `generate_toolstack_header.py` の入力に必要な、検証用の足場である。既存の状態ファイルは上書きしない。
-- `verify_ltr.py doctor` が `READY: ... 件数=(1032, 3850, 964) ...` を返すこと。件数が違う checkout では、このマップの期待値を書き換えずに理由を報告する。
+- `.cursor/skills/verify-lauren-tan-research/helpers/verify_ltr.py seed` が `.scratch/x-sweep-state.json` と `.scratch/x-catchup-state.json` を用意する。`generate_toolstack_header.py` の入力に必要な検証用の足場で、既にあるファイルは上書きせず無いものだけを埋める。`x-catchup-state.json` は 2026-12-03 以降 main で tracked のため、クリーンな clone でも存在する。
+- `verify_ltr.py doctor` が `READY: ... 件数=(1051, 3909, 983) ...` を返すこと。件数が違う checkout では、このマップの期待値を書き換えずに理由を報告する。
 - X / GitHub / Google Drive へのアクセス、対象者（@poteto）への書き込み、リモートへの push はこのマップの範囲外。すべてローカルの読み取りとローカルの一時ファイルで完結する。
 - `docs/tool-stack.md` は tracked ファイル。`toolstack-freshness` の再生成経路はこれを書き換えるため、Cleanup で必ず戻す。
 
