@@ -9481,11 +9481,11 @@
   {
    "grade": 1,
    "id": "swyx-deep-dive-grok-bot-1-0",
-   "note": "本人の X 引用投稿を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-04 15:21〜15:30 JST、X の制限表示なし）で直接確認。@swyx の「Deep Dive on Grok Bot 1.0」（動画1:02:40）を引用し「this was a ton of fun!」と述べた。引用先の動画は、彼女の bot に同僚の bot と Slack で話させ、変更を把握して PR で持ち帰らせる内容。動画そのものの配信先 URL は未確認で、引用先の X 投稿のみ確認。全編解析は project-record.md の次のアクションへ登録済み（映像・音声の両確認が必要）。",
+   "note": "本人の X 引用投稿（2026-12-04 14:40 JST）を前方キャッチアップで直接確認し、@swyx の「Deep Dive on Grok Bot 1.0」を引用して「this was a ton of fun!」と述べた件。2026-12-06 に配信先を特定した：Latent Space のエピソードページ（https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/、2026-12-03 20:16 -08:00 公開＝JST 2026-12-04 13:16、AI Engineer Code Summit 収録）と、注釈付き YouTube 動画「Why AI Agents Are Turning Into Bots — Lauren Tan & Matt Palmer」（https://youtu.be/wyM8cSv85hk、実測 62分37秒）。同日に全編解析を実施：YouTube 字幕 ASR（en-orig）全編、映像フレーム（2分間隔33枚＋要点10枚）による話者と画面内容の確認。画面では beta から 1.0 への年表、changelog クリップ、スキル opt-in のスライド、pstack 評価プレイブック、Tradbot のマーケットプレイス表示、Grok Bot のリモートデスクトップを確認した。本人の主張の要旨は docs/timeline.md の 2026-12-04 項目と docs/claims-audit.md 追記269 に記録。章題の revert rate の数値、「Dune」の指すもの、司会が挙げた利用者数等の数値は動画内では裏付けが取れず、docs/open-questions.md の oq-021 で追う。",
    "title": "Deep Dive on Grok Bot 1.0（swyx 氏、本人出演の動画）",
    "type": "対談・インタビュー（動画）",
-   "url": "https://x.com/swyx/status/2128724609763877013",
-   "verified_on": "2026-12-04"
+   "url": "https://youtu.be/wyM8cSv85hk",
+   "verified_on": "2026-12-06"
   },
   {
    "grade": 1,
@@ -9506,5 +9506,5 @@
    "verified_on": "2026-12-05"
   }
  ],
- "updated": "2026-12-05"
+ "updated": "2026-12-06"
 }
