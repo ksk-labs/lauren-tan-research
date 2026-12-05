@@ -1252,17 +1252,17 @@
  ],
  "watermark_from": "2026-12-05T15:20:00+09:00",
  "last_integration": {
-  "commit": "c3daa3810afff7444701dc399d31a89f9c893548",
-  "at": "2026-11-26T19:52:00+09:00",
-  "posts": 13,
-  "substantive": 7,
+  "commit": "4866fc61fce5729226cb38fed6fe2f58b7d5b0d6",
+  "at": "2026-12-05T18:53:11+09:00",
+  "posts": 26,
+  "substantive": 5,
   "checks": {
-   "run_id": 45770123550,
+   "run_id": 47505956515,
    "status": "completed",
    "conclusion": "success"
   },
   "release": "当該コミットに対する release ワークフローの実行なし（リポジトリに release ワークフローは存在しないため対象外）",
-  "drain": "ドレイン（runner-start.sh、18:08〜18:36 JST 実行）中に両 run が完了。run 45769959633 は 18:28:09 JST、run 45770123550 は 18:35:07 JST に completed。結論はメインが 2026-11-26 19:52 JST に API で再照合し、両方 success を確認した。",
-  "note": "2026-11-24分3件・11-25分4件・11-26 15:20分6件の計13件（実質7件）を統合。台帳 3,828→3,841件（実質954→961件）、情報源 1,022→1,029件。8ファイルを変更し、全 blob SHA がローカルとバイト一致することを API で照合済み。2コミット構成：行数ベースライン更新 1caedba08471af3a3db8b0aeba8eb559452d8e78（checks run 45769959633、success）と統合 c3daa3810afff7444701dc399d31a89f9c893548（checks run 45770123550、success）。プッシュは並行セッションが実施し、メインが検証した。at はプッシュ時刻ではなく checks の確認時刻。"
+  "drain": "PR #18 の checks run 47504082036（attempt 2）と merge-gate run 47504082372 が success、マージ後 main の checks run 47505956515 が success。いずれも API で照合済み。",
+  "note": "2026-12-04統合分16件と2026-12-05統合分10件の計26件（実質5件）を PR #18（head d876e53baee8d5a8d7121f07088ddb16c5eb7043、独立レビュー合格記録コメント 7434383118）でマージ。台帳3,935件（実質988件）、情報源1,056件。data/videos-ledger.jsonl が記録着地許可リストに無いため直接着地はガードに拒否され、PR経由で着地した。対象9ファイルと docs/tool-stack.md はリモート main とローカルでバイト一致（docs/project-record.md はプッシュ後にローカルへツール総覧日次確認の記録2行が追加され、次回プッシュ分として未着地）。at は checks 確認時刻。"
  }
 }
