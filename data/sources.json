@@ -9459,7 +9459,52 @@
    "type": "本人のX投稿（直接確認）",
    "url": "https://x.com/poteto/status/2128322135949205636",
    "verified_on": "2026-12-03"
+  },
+  {
+   "grade": 1,
+   "id": "x-unstructured-text-liability-dec04-direct",
+   "note": "本人の X 投稿を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-04 15:21〜15:30 JST、X の制限表示なし）で直接確認。コードベースの非構造化テキストのほぼすべては負債であり、規律正しく評価（evals）を行うべきで、モデル性能を損なう場合があること、コードで自明にする方がよいと述べた。投稿内に外部リンクはない。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X投稿: コードベースの非構造化テキストは負債であり、evals を行うべき（2026-12-04）",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2128593148456898836",
+   "verified_on": "2026-12-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-unstructured-text-prompt-dec04-direct",
+   "note": "本人の X 返信を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-04 15:21〜15:30 JST、X の制限表示なし）で直接確認。自身の非構造化テキスト投稿への自己返信で、リポジトリ内のエージェント向け非構造化テキスト（AGENTS.md、skills、cursor rules、設計・仕様の markdown）を実行可能コード・型・lint・テストで置き換え、残すテキストが本当に効くかをブラインド ablation 評価で実証するプロンプトを提示した。投稿内に外部リンクはない。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X返信: 非構造化テキストをコード・型・lint・テストで置き換えるプロンプト（2026-12-04）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2128595523787431957",
+   "verified_on": "2026-12-04"
+  },
+  {
+   "grade": 1,
+   "id": "swyx-deep-dive-grok-bot-1-0",
+   "note": "本人の X 引用投稿を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-04 15:21〜15:30 JST、X の制限表示なし）で直接確認。@swyx の「Deep Dive on Grok Bot 1.0」（動画1:02:40）を引用し「this was a ton of fun!」と述べた。引用先の動画は、彼女の bot に同僚の bot と Slack で話させ、変更を把握して PR で持ち帰らせる内容。動画そのものの配信先 URL は未確認で、引用先の X 投稿のみ確認。全編解析は project-record.md の次のアクションへ登録済み（映像・音声の両確認が必要）。",
+   "title": "Deep Dive on Grok Bot 1.0（swyx 氏、本人出演の動画）",
+   "type": "対談・インタビュー（動画）",
+   "url": "https://x.com/swyx/status/2128724609763877013",
+   "verified_on": "2026-12-04"
+  },
+  {
+   "grade": 1,
+   "id": "x-grok-bot-phone-calls-dec05-direct",
+   "note": "本人の X 引用投稿を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-05 15:20〜15:24 JST、X の制限表示なし）で直接確認。@bot の Grok Bot の品質改善アップデート（自分の電話番号から発信できるようになったこと）の発表を引用し「keep the feedback coming!」と述べた。引用元投稿（https://x.com/bot/status/2128928386970255681）には動画（0:20）付きで、画面内文字「Incoming call (415) 555-0142」を確認した。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X引用投稿: Grok Bot が自分の電話番号から発信可能に（2026-12-05）",
+   "type": "本人のX引用投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2128929963403247774",
+   "verified_on": "2026-12-05"
+  },
+  {
+   "grade": 1,
+   "id": "x-grok-bot-apple-health-dec05-direct",
+   "note": "本人の X 引用投稿を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-05 15:20〜15:24 JST、X の制限表示なし）で直接確認。@bot の iOS 版 Grok Bot が Apple Health と連携できるようになったという発表（ワークアウトの記録、他アプリからのデータ同期、健康についての質問が可能）を引用し「track your health with grok @bot!」と述べた。引用元投稿は https://x.com/bot/status/2128962106926243931。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X引用投稿: iOS 版 Grok Bot が Apple Health と連携（2026-12-05）",
+   "type": "本人のX引用投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2128970564102709632",
+   "verified_on": "2026-12-05"
   }
  ],
- "updated": "2026-12-03"
+ "updated": "2026-12-05"
 }
