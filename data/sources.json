@@ -9504,6 +9504,51 @@
    "type": "本人のX引用投稿（直接確認）",
    "url": "https://x.com/poteto/status/2128970564102709632",
    "verified_on": "2026-12-05"
+  },
+  {
+   "grade": 1,
+   "id": "x-samwise-bot-launch-dec06-direct",
+   "note": "本人の X 投稿を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-06 15:20〜15:30 JST、X の制限表示なし）で直接確認。新しい @bot「samwise」を発表し、コードベースをより決定論的・検証可能・トークン効率的にする定期的なルーチンを提供し、内部で pstack を使うと説明した。リンク先は bot ページ（https://x.ai/bot/XVhPCRTLUKviN4Lr4-AlP）で、タイトル「samwise by Lauren」、PR や指定したコードベースの「雑草」に気づき、抜いた雑草をすべてルール化して再発を防ぐ「コードベースの庭師」という説明を確認した。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X投稿: 新しい @bot「samwise」の発表（2026-12-06）",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2129302748898484386",
+   "verified_on": "2026-12-06"
+  },
+  {
+   "grade": 1,
+   "id": "x-centralized-factories-planned-economies-dec06-direct",
+   "note": "本人の X 引用投稿を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-06 15:20〜15:30 JST、X の制限表示なし）で直接確認。自身の 2026-11-15 の AIE 講演公開の投稿を引用し「centralized software factories are planned economies / bet on individual excellence instead」と述べた。引用先の講演動画「All Code Is Slop (Except Mine)」は既に情報源 yt-aie-all-code-is-slop として登録済みで、全編解析は project-record.md の次のアクションに登録済み（未実施）。今回のブラウザ報告では同動画が「29秒」とされたが、既存の台帳行の link_note では同一 URL が講演動画（タイムスタンプ 0:00〜15:11 あり）と確認されており食い違うため、動画の長さは未確定として扱う。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X引用投稿: 集中型ソフトウェア工場は計画経済（2026-12-06）",
+   "type": "本人のX引用投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2129382835240710394",
+   "verified_on": "2026-12-06"
+  },
+  {
+   "grade": 1,
+   "id": "x-coordinate-by-communicating-dec06-direct",
+   "note": "本人の X 返信を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-06 15:20〜15:30 JST、X の制限表示なし）で直接確認。各開発者が bot を設定する時代にどう調整するかという問いに「the same way we did in the past, by communicating」と回答した。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X返信: 各開発者が bot を設定する時代の調整はコミュニケーションで（2026-12-06）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2129386573150171546",
+   "verified_on": "2026-12-06"
+  },
+  {
+   "grade": 1,
+   "id": "x-models-no-centralized-factories-dec06-direct",
+   "note": "本人の X 返信を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-06 15:20〜15:30 JST、X の制限表示なし）で直接確認。集中型工場に個人の優秀さが貢献するという相手の投稿に対し「the models will not need centralized factories」と反論した。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X返信: モデルは集中型工場を必要としない（2026-12-06）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2129394289289355290",
+   "verified_on": "2026-12-06"
+  },
+  {
+   "grade": 1,
+   "id": "x-deterministic-code-bot-templates-dec06-direct",
+   "note": "本人の X 返信を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-06 15:20〜15:30 JST、X の制限表示なし）で直接確認。この件について自分も投稿を書いたとし、@bot テンプレートを使えばワークフローを毎回同じ結果になる決定論的なコードにできると案内した。引用先は自身の 2026-11-19 の記事「Automate Anything with Grok Bot」の投稿（台帳登録済み、情報源 x-automate-anything-grok-bot-nov19-direct）。リンク先の要点はブラウザ報告で確認（自動化は目標と手順から始まる考え方で、Grok Bot に目標を与えて手順を教え、フィードバックで改善させ、Dr Eggbot の導入を勧める内容）。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X返信: @bot テンプレートでワークフローを決定論的なコードに（2026-12-06）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2129446769574736124",
+   "verified_on": "2026-12-06"
   }
  ],
  "updated": "2026-12-06"
