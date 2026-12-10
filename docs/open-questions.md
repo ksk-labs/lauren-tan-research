@@ -125,6 +125,12 @@
 - 開始点: 次回月次確認（2026-12-15）までに、公式発表・製品ページ等の一次情報で照合する。一次情報が無ければ未解消のまま残し、数値を事実として採用しない。
 - 状態: 未解消（2026-12-06、全編解析の留保として登録）
 
+### oq-022: 2026-12-10 8時台に一時表示された返信7件の存否
+
+- 問い: 2026-12-10 15:21 時点の前方キャッチアップの最初の検索走査で、約7時間前（12月10日 8時台）の返信7件が表示されたが、ID を取得する前に姿を消し、その後の検索再走査・プロフィール返信タブ・to: 検索（to:sama、to:karpathy、to:alx はいずれも 0件、to:BenLesh は「yep」1件のみ）では再確認できなかった。削除されたのか、X の検索表示の一時的な不具合か。表示されていた内容（全文は一部途中で切れており、ID・正確な時刻は未取得）：@sama へ「you should try that one more time」、@karpathy へ「what do you think about the current …」（途中まで）、@karpathy へ「this is SO good lol 😂🤣」、@alx へ「noooo, i was wrong, a lot of them are …」（途中まで）、@alx へ「maybe you're the one who's right …」（途中まで）、@alx へ「yesss i was a believer in this …」（途中まで）、@BenLesh へ「i'm gonna try it on the plane back and report back」。
+- 手がかり: to:matvelloso 検索では既知の返信が正しく返ってきたため、to: 検索の機能自体は有効だった。to:BenLesh 検索では「yep」1件のみが返ってきたため、消えた @BenLesh への返信（「i'm gonna try it on the plane back and report back」）は同検索では確認できなかった。
+- 状態: 未解消（2026-12-10、前方キャッチアップで登録。ID・正確な時刻は未取得のため台帳へは統合していない）
+
 ## 解決済み
 
 ### oq-017: Sandcastle 投稿と Correction hierarchy 投稿の原文

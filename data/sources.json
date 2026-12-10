@@ -10053,7 +10053,106 @@
    "type": "本人のX返信（直接確認）",
    "url": "https://x.com/poteto/status/2130419173142712498",
    "verified_on": "2026-12-09"
+  },
+  {
+   "grade": 1,
+   "id": "x-non-coders-taste-delusional-goals-dec10-direct",
+   "note": "本人の X 投稿を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-10 15:21〜15:43 JST、X の制限表示なし）で直接確認。コードを書いたことがないがセンスを磨いた人々が最も面白いソフトウェアやゲームを作り、妄想的な目標が功を奏すると述べた。添付動画は @tri のクリップ（xQc が Claude Fable ULTRA mode で Roblox 用シティマップを作る様子、1:57）。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X投稿: コードを書いたことがない人々が最も面白いものを作る（2026-12-10）",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2130720250438230217",
+   "verified_on": "2026-12-10"
+  },
+  {
+   "grade": 1,
+   "id": "x-language-name-potetolang-dec10-direct",
+   "note": "本人の X 返信を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-10 15:21〜15:43 JST、X の制限表示なし）で直接確認。@alxfazio への返信で、新しいプログラミング言語の名前として「potetolang」と一語で示した。12月9日の命名投票（potetolang／vodka／soju／other）の続報。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X返信: 新しいプログラミング言語の名前は potetolang（2026-12-10）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2130775010784825811",
+   "verified_on": "2026-12-10"
+  },
+  {
+   "grade": 1,
+   "id": "x-software-engineer-framing-language-harness-dec10-direct",
+   "note": "本人の X 投稿を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-10 15:21〜15:43 JST、X の制限表示なし）で直接確認。ソフトウェアエンジニアの仕事の変化を捉え直す新しい枠組みを検討中で、新しいプログラミング言語を作る理由でもあり、選ぶ言語はエージェントハーネスの一形態だと述べた。添付画像の文字は確認済み（上から「language designer」「library maintainer」「framework author」「product engineer / consumer with taste」の積み重ねで、「software engineers need to move up here to have more leverage/impact」「anyone can build, so these are merging」とある）。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X投稿: ソフトウェアエンジニアの仕事の変化の新しい枠組みと言語はエージェントハーネス（2026-12-10）",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2130810986537885779",
+   "verified_on": "2026-12-10"
+  },
+  {
+   "grade": 1,
+   "id": "x-roblox-platform-framing-dec10-direct",
+   "note": "本人の X 返信を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-10 15:21〜15:43 JST、X の制限表示なし）で直接確認。AI 時代に躍進する企業は Roblox のようなプラットフォームで、フレームワーク・ライブラリ・言語を構築し、AI で力を得たユーザーがそれで構築する、という考えに発想を得たと述べた上で、社内フレームワーク・ライブラリ・言語を構築すれば AI 時代のレバレッジが最大になり、言語はエージェントが書けて人間が読まずに理解できるよう設計すべきだと論じた。原文はブラウザでの再確認（2026-12-10 15:49〜15:50 JST、ハーネス実測）で全文を取得した。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X返信: Roblox 型プラットフォームと社内フレームワーク・言語のレバレッジ（2026-12-10）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2130814202428194898",
+   "verified_on": "2026-12-10"
+  },
+  {
+   "grade": 1,
+   "id": "x-lean-maintainers-value-dec10-direct",
+   "note": "本人の X 返信を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-10 15:21〜15:43 JST、X の制限表示なし）で直接確認。@poteto・@matvelloso への自己返信で、コードを書けない数学者にもたらした Lean メンテナの価値を指摘した。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X返信: Lean メンテナが数学者にもたらした価値（2026-12-10）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2130816063491186772",
+   "verified_on": "2026-12-10"
+  },
+  {
+   "grade": 1,
+   "id": "x-dsls-go-extinct-english-dec10-direct",
+   "note": "本人の X 返信を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-10 15:21〜15:43 JST、X の制限表示なし）で直接確認。@matvelloso への返信で、DSL は英語という究極の DSL があるため絶滅し、汎用言語とフレームワーク（例：@trueadm の Octane）にはエージェントが書く前提の革新余地が大きいと予測した。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X返信: DSL は絶滅し英語が究極の DSL（2026-12-10）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2130818087310311526",
+   "verified_on": "2026-12-10"
+  },
+  {
+   "grade": 1,
+   "id": "x-model-intelligence-generalizes-ood-dec10-direct",
+   "note": "本人の X 返信を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-10 15:21〜15:43 JST、X の制限表示なし）で直接確認。@kudarivinay・@matvelloso への返信で、モデル知能は分布外にも汎化し、自身の言語はフロンティアモデルが問題なく書け、評価スイートで証明できると主張した。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X返信: モデル知能は分布外に汎化し自身の言語はフロンティアモデルが書ける（2026-12-10）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2130819641778012596",
+   "verified_on": "2026-12-10"
+  },
+  {
+   "grade": 1,
+   "id": "x-computer-science-not-dead-dec10-direct",
+   "note": "本人の X 返信を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-10 15:21〜15:43 JST、X の制限表示なし）で直接確認。@poteto への自己返信で、コンピュータサイエンスは結局死んでいなかったと述べた。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X返信: コンピュータサイエンスは死んでいなかった（2026-12-10）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2130820658011517434",
+   "verified_on": "2026-12-10"
+  },
+  {
+   "grade": 1,
+   "id": "x-take-courses-pl-compilers-dec10-direct",
+   "note": "本人の X 返信を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-10 15:21〜15:43 JST、X の制限表示なし）で直接確認。@duyng_dev への返信で、プログラミング言語とコンパイラの講義を受けるよう助言した。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X返信: プログラミング言語とコンパイラの講義を受けるよう助言（2026-12-10）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2130835870576202005",
+   "verified_on": "2026-12-10"
+  },
+  {
+   "grade": 1,
+   "id": "mattyp-software-factory-bro-dec10",
+   "note": "本人の X 投稿（2026-12-10 12:07 JST）を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-10 15:21〜15:43 JST、X の制限表示なし）で直接確認し、「the debate continues! come hang with us」と議論の続きへの参加を呼びかけた件。添付動画は @mattyp「JUST ONE MORE SOFTWARE FACTORY BRO with Lauren & Matt」（1:40:52）。動画は X 添付のため単独の配信先 URL は未確認（投稿自体の URL のみ）。全編解析は project-record.md の次のアクションへ登録済み（未実施）。",
+   "title": "「JUST ONE MORE SOFTWARE FACTORY BRO with Lauren & Matt」（@mattyp との対談動画）",
+   "type": "対談・インタビュー（動画）",
+   "url": "https://x.com/poteto/status/2130862011382947984",
+   "verified_on": "2026-12-10"
+  },
+  {
+   "grade": 1,
+   "id": "x-delete-unstructured-text-repo-dec10-direct",
+   "note": "本人の X 返信を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-10 15:21〜15:43 JST、X の制限表示なし）で直接確認。@hunvreus への返信で、リポジトリ内の非構造化テキストをできるだけ削除せよ、と賛同した。引用先は自身の 2026-12-04 の投稿（非構造化テキストを監査し実行可能なコード・型・lint・テストに置き換えるプロンプト、x-unstructured-text-prompt-dec04-direct）。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X返信: リポジトリ内の非構造化テキストをできるだけ削除せよ（2026-12-10）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2130894980352983076",
+   "verified_on": "2026-12-10"
   }
  ],
- "updated": "2026-12-09"
+ "updated": "2026-12-10"
 }
