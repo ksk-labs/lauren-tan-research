@@ -9067,11 +9067,11 @@
   {
    "grade": 1,
    "id": "yt-aie-all-code-is-slop",
-   "note": "AI Engineer Code Summit 2026 の講演「All Code Is Slop (Except Mine)」の公式配信（チャンネル AI Engineer、2026/11/15公開、確認時14万回視聴）。説明文によれば、SpaceXSI の Grok Bot チームが月1.1万件の PR を差し戻し率約0.5%で回す仕組みを、ソフトウェアアーキテクチャ、lint ルール、自動テスト、実行時検証、TLA+ と Lean による形式的検証から解説する。タイムスタンプ 0:00〜15:11。数字は講演内の本人の自己申告。全編視聴は未実施（2026-11-15 の月次確認で登録し、全編解析を次のアクションへ登録）。",
+   "note": "AI Engineer Code Summit 2026 の講演「All Code Is Slop (Except Mine)」の公式配信（チャンネル AI Engineer、YouTube 公開日 2026-11-14（UTC）。2026-11-15 の月次確認で登録し、確認時14万回視聴）。講演は 2026-11-11 10:10〜10:30（現地時間、サンフランシスコ）に実施された。2026-12-11 に全編解析を実施した：実測17分31秒、YouTube 字幕 ASR（en-orig）全編（00:01〜17:16、欠落区間なし）、映像フレーム24枚による話者と画面内容の確認。話者は、画面の肩書き表示（Lauren Tan / Principal Engineer, SPACEX）、冒頭の自己紹介（poteto、Grok Bot @ SpaceXSI）、閉会スライド（poteto (aka lauren tan)）で本人と特定した。本人の主張の要旨は docs/timeline.md の 2026-11-15 項目（全編解析）と docs/claims-audit.md 追記343 に記録した。画面のチャートで精密値を確認した：チームの月別マージ PR 数（6月809件→10月10,926件、合計23,370件）、差し戻し率（10月0.47%）、コメント数（7月31日65,824件→現在1,227件）、10月の寄与者227人。数値はいずれも講演内の本人の自己申告であり、独立した裏付けはない。Cindy Sridharan 氏の「日次トークンの70%を検証に使う」という発言は講演内での本人の伝聞であり、原典は docs/open-questions.md の oq-023 で追う。",
    "title": "AIE 講演「All Code Is Slop (Except Mine)」公式配信（2026-11-15）",
    "type": "講演録画（公式配信）",
    "url": "https://youtu.be/O_zcc6Xl12g",
-   "verified_on": "2026-11-15"
+   "verified_on": "2026-12-11"
   },
   {
    "grade": 1,
@@ -10154,5 +10154,5 @@
    "verified_on": "2026-12-10"
   }
  ],
- "updated": "2026-12-10"
+ "updated": "2026-12-11"
 }
