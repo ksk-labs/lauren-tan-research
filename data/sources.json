@@ -10152,6 +10152,69 @@
    "type": "本人のX返信（直接確認）",
    "url": "https://x.com/poteto/status/2130894980352983076",
    "verified_on": "2026-12-10"
+  },
+  {
+   "grade": 1,
+   "id": "x-lower-stack-leverage-lean-dec11-direct",
+   "note": "本人の X 返信を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-11 15:20〜15:29 JST、X の制限表示なし）で直接確認。@johncrickett への返信で、ソフトウェアエンジニアが専門外の領域へ進むよりスタックの下の層へ移って他者を支援する方がレバレッジが高く、医師のような領域の専門家が成功しやすいこと、Lean の作成者・維持者が数学者を支援した影響を挙げた。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X返信: スタックの下の層へ移る方がレバレッジが高い（2026-12-11）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2131092185181462807",
+   "verified_on": "2026-12-11"
+  },
+  {
+   "grade": 1,
+   "id": "x-distributed-systems-lower-stack-dec11-direct",
+   "note": "本人の X 返信を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-11 15:20〜15:29 JST、X の制限表示なし）で直接確認。@johncrickett への返信で、自分の主張は分散システムと矛盾せず、図が示すのはエンジニアがスタックの下の層へ移ることを好むかもしれないという点だと反論した。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X返信: 分散システムと矛盾しない下の層への移動（2026-12-11）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2131093315357663600",
+   "verified_on": "2026-12-11"
+  },
+  {
+   "grade": 1,
+   "id": "x-roblox-unreal-consumer-product-engineer-dec11-direct",
+   "note": "本人の X 引用投稿を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-11 15:20〜15:29 JST、X の制限表示なし）で直接確認。@johncrickett への返信で、自身の 2026-12-10 の @matvelloso 宛て返信を引用し、Roblox と Unreal Engine を例に、味覚のある消費者がプラットフォームによって急速にプロダクトエンジニアになっているという予測を述べた。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X返信: Roblox と Unreal Engine に見る味覚のある消費者のプロダクトエンジニア化（2026-12-11）",
+   "type": "本人のX引用投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2131105826056409097",
+   "verified_on": "2026-12-11"
+  },
+  {
+   "grade": 1,
+   "id": "x-grok-bot-apple-watch-dec11-direct",
+   "note": "本人の X 引用投稿を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-11 15:20〜15:29 JST、X の制限表示なし）で直接確認。「try @bot on your Apple Watch!」と、Grok Bot が Apple Watch で使えるようになったことを紹介した。引用先は @bot の投稿「Grok Bot is now on Apple Watch.」（0:16 の動画付き、外部 URL なし）。引用先の status ID は未確認。対応の事実自体は @bot の発表によるもの。",
+   "title": "X引用投稿: Grok Bot が Apple Watch で使えるように（2026-12-11）",
+   "type": "x-post",
+   "url": "https://x.com/poteto/status/2131151112724250905",
+   "verified_on": "2026-12-11"
+  },
+  {
+   "grade": 1,
+   "id": "x-lean-language-math-progress-dec11-direct",
+   "note": "本人の X 返信を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-11 15:20〜15:29 JST、X の制限表示なし）で直接確認。@The_Leitmotiv への返信で、Lean のような言語がなければ数学はここまで進歩しただろうか、と問いかけた。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X返信: Lean のような言語がなければ数学は進歩したか（2026-12-11）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2131168945348767916",
+   "verified_on": "2026-12-11"
+  },
+  {
+   "grade": 1,
+   "id": "x-greenfield-brownfield-agents-dec11-direct",
+   "note": "本人の X 返信を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-11 15:20〜15:29 JST、X の制限表示なし）で直接確認。@waterenjoyer42 への返信で、エージェントはグリーンフィールドの方がデモ以上のコードでは難しく、ブラウンフィールドの方が既存のパターン・lint・テストがあるため容易だという主張、Grok Bot／Grok Build は小さくなく自分もクライアントとバックエンド両方を手がけること、Meta の React チームでの6年間の経験が根拠であることを述べた。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X返信: エージェントはグリーンフィールドの方が難しくブラウンフィールドの方が容易（2026-12-11）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2131171538686931271",
+   "verified_on": "2026-12-11"
+  },
+  {
+   "grade": 1,
+   "id": "x-uber-vibe-platform-dec11-direct",
+   "note": "本人の X 引用投稿を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-11 15:20〜15:29 JST、X の制限表示なし）で直接確認。@devongovett への返信で、Grok Bot／Grok Build を動かす仮想化ライブラリとクライアントフレームワークを自ら作成・維持していること、エンジニアが製品作りからプラットフォーム運営へ下の層へ移る例として Uber の社内 Vibe コーディングプラットフォームを挙げた。引用先の Uber 記事「From Prompt to Solution: The Platform Behind 30,000 AI-Built Apps at Uber」（https://www.uber.com/us/en/blog/ai-vibe-coding/）は開いて確認済み。Vibe は社内向け AI アプリ構築プラットフォームで、30,000 超のアプリ・25,000 人のユーザーを支え、アクセス制御・データ所有権・検証に対応し任意の互換エージェントと連携する。主張自体は本人の表明であり、独立した裏付けはない。",
+   "title": "X返信: Uber の社内 Vibe コーディングプラットフォームと下の層への移動（2026-12-11）",
+   "type": "本人のX引用投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2131239705173799002",
+   "verified_on": "2026-12-11"
   }
  ],
  "updated": "2026-12-11"
