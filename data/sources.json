@@ -139,11 +139,11 @@
   {
    "grade": 1,
    "id": "behind-the-craft-grok-bot",
-   "note": "Peter Yang の番組 Behind the Craft。公式ページで確認（2026-09-27 公開、45分）。Peng Zheng と共同出演し、SpaceXAI の Grok Bot のリードエンジニア／デザイナーとして、各自のボット（彼女の eng lead bot「Matcha」等）を紹介している。YouTube 版の動画 ID は xZ5TEaleUdg（公式ページの埋め込みで確認）。公式ページの記事は番組側の要約であり、本人の発言の逐語引用は未確認。",
+   "note": "Peter Yang の番組 Behind the Craft。公式ページで確認（2026-09-27 公開、45分）。Peng Zheng と共同出演し、SpaceXAI の Grok Bot のリードエンジニア／デザイナーとして、各自のボット（彼女の eng lead bot「matcha」等）を紹介している。YouTube 版の動画 ID は xZ5TEaleUdg（公式ページの埋め込みで確認）。公式ページの記事は番組側の要約である。2026-12-12 に YouTube 原典（yt-behind-the-craft-grok-bot）の全編解析を実施し、本人の発言は原典で確認した。記事側の要約文との照合は未実施（oq-025）。",
    "title": "Behind the Craft: We Built Grok Bot. Here Are Our 14 Best Bots | Peng Zheng & Lauren Tan",
    "type": "インタビュー（ポッドキャスト・動画）",
    "url": "https://creatoreconomy.so/p/grok-bot-team-14-best-bots-peng-zheng-lauren-tan",
-   "verified_on": "2026-10-29"
+   "verified_on": "2026-12-12"
   },
   {
    "grade": 3,
@@ -10232,6 +10232,15 @@
    "title": "YouTube「Software factories, the future of engineering, and mindset with Lauren Tan」（Matt Palmer 投稿、対談ミラー）",
    "type": "対談・インタビュー（動画）",
    "url": "https://www.youtube.com/watch?v=7_kbBlaCQ9k",
+   "verified_on": "2026-12-12"
+  },
+  {
+   "grade": 1,
+   "id": "yt-behind-the-craft-grok-bot",
+   "note": "Peter Yang の Behind the Craft「We Built Grok Bot. Here Are Our 14 Best Bots | Peng Zheng & Lauren Tan」の YouTube 原典。投稿者 Peter Yang、2026-09-27 公開、実測45分04秒（2,704秒）。説明文に公式記事（behind-the-craft-grok-bot）へのリンクと章立て9件があり、記事と同一回の配信であることを確認した。2026-12-12 の全編解析では、自動字幕（en-orig）全編と映像フレームで話者（Lauren Tan、Peng Zheng、Peter Yang）と画面内容を確認した（手書き字幕は無く、自前 ASR 全編は未完。oq-025）。収録日は未確認。読み取りのみで、投稿・返信・いいね等の操作は一切していない。",
+   "title": "YouTube「We Built Grok Bot. Here Are Our 14 Best Bots | Peng Zheng & Lauren Tan」（Peter Yang 投稿、Behind the Craft 原典）",
+   "type": "対談・インタビュー（動画）",
+   "url": "https://www.youtube.com/watch?v=xZ5TEaleUdg",
    "verified_on": "2026-12-12"
   }
  ],
