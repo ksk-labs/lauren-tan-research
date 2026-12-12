@@ -256,11 +256,11 @@
   {
    "grade": 1,
    "id": "fehh-089",
-   "note": "Priyankaa Vijayakumar と共同ゲストで、Netflix のスタジオエンジニアリングを語った回。番組の dev.to 公式プロフィールのエピソード一覧（2019-10-27）でも存在を確認した。ショーノートのゲスト表記は @_sugarpirate。",
+   "note": "Priyankaa Vijayakumar と共同ゲストで、Netflix のスタジオエンジニアリングを語った回。当初は番組の dev.to 公式プロフィールのエピソード一覧（2019-10-27）とショーノート転載で存在とゲスト記載（Lauren Tan - @_sugarpirate）を確認した。2026-12-12 の全編解析で公式サイトのエピソードデータと話者ラベル付き書き起こしを取得し、配信フィードから音声（実測34分37秒）を取得して、自前 ASR 全編と公式書き起こしの照合で話者（Lauren Tan、Priyankaa Vijayakumar、Ryan Burgess、Jem Young）と発言を確認した。公式書き起こしの話者ラベルには誤りが4件あり、内容と文脈で帰属を訂正した。公式エピソードページの URL は解析素材から特定できなかったため、公式ページの情報源は未登録である。音声のみで映像確認は無く、固有名詞の未確認分は oq-028。公開日はフィードの記録では 2019-10-27（GMT）。",
    "title": "Front End Happy Hour Episode 089: Hollywood Martinis - Netflix Studio Engineering",
    "type": "インタビュー（ポッドキャスト）",
    "url": "https://podcast24.fr/episodes/front-end-happy-hour/episode-089-hollywood-martinis-netflix-studio-engineering-uAPyvKMNH",
-   "verified_on": "2026-10-29"
+   "verified_on": "2026-12-12"
   },
   {
    "grade": 1,
