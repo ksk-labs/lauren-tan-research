@@ -427,11 +427,11 @@
   {
    "grade": 1,
    "id": "juniortosenior-29",
-   "note": "番組公式ページで確認（2021-02-01 公開、39分）。当時の所属は Facebook の React Data Team。コードを超えて考えること、経験とコアスキルの関係、採用プロセスが主題。公式ページに本人の発言の引用集（Quotable Quotes）がある。2026-10-29 に公式ページを精読した。",
+   "note": "番組公式ページで確認（2021-02-01 公開、実測39分10秒）。当時の所属は Facebook の React Data Team。コードを超えて考えること、経験とコアスキルの関係、採用プロセスが主題。公式ページに本人の発言の引用集（Quotable Quotes）がある。2026-12-12 の全編解析で配信フィードから音声を取得し、話者2名（Lauren Tan と司会 David Guttman）と発言を確認した。公式書き起こしは無く、照合は自前 ASR 2モデル（faster-whisper tiny.en と base）の一致範囲である。音声のみであり映像による話者・画面確認は無い。固有名詞の未確認分は oq-030。",
    "title": "Junior to Senior with David Guttman: Lauren Tan - React Data Team Engineer at Facebook",
    "type": "インタビュー（ポッドキャスト）",
    "url": "https://juniortosenior.io/29",
-   "verified_on": "2026-10-29"
+   "verified_on": "2026-12-12"
   },
   {
    "grade": 3,
