@@ -238,11 +238,11 @@
   {
    "grade": 1,
    "id": "fehh-066",
-   "note": "Kunal Bohra と共同ゲストで、JavaScript の静的型システムを論じた回。番組公式サイトのエピソードページは直接取得できず、番組フィードのショーノートを転載する集約ページでゲスト記載（Lauren Tan - @sugarpirate_）を確認した。本人のスピーカー紹介 Gist の出演一覧でも裏付けられる。公開日はフィードの記録では 2018-09-17（米国表記で 2018-09-16 とされる場合がある）。",
+   "note": "Kunal Bohra と共同ゲストで、JavaScript の静的型システムを論じた回。当初は番組公式サイトのエピソードページを直接取得できず、番組フィードのショーノートを転載する集約ページでゲスト記載（Lauren Tan - @sugarpirate_）を確認した。2026-12-12 の全編解析で公式エピソードページ（fehh-066-official）を直接取得し、配信フィードから音声（実測50分34秒）を取得して、自前 ASR 全編と公式書き起こしの照合で話者（Lauren Tan、Kunal Bohra、Ryan Burgess、Ryan Anklam、Jem Young）と発言を確認した。音声のみで映像確認は無く、固有名詞の未確認分は oq-026。公開日はフィードの記録では 2018-09-17（米国表記で 2018-09-16 とされる場合がある）。",
    "title": "Front End Happy Hour Episode 066: Type systems - a static drink list",
    "type": "インタビュー（ポッドキャスト）",
    "url": "https://podcast24.co.uk/episodes/front-end-happy-hour/episode-066-type-systems-a-static-drink-list-wyGoor_8T",
-   "verified_on": "2026-10-29"
+   "verified_on": "2026-12-12"
   },
   {
    "grade": 1,
@@ -10241,6 +10241,15 @@
    "title": "YouTube「We Built Grok Bot. Here Are Our 14 Best Bots | Peng Zheng & Lauren Tan」（Peter Yang 投稿、Behind the Craft 原典）",
    "type": "対談・インタビュー（動画）",
    "url": "https://www.youtube.com/watch?v=xZ5TEaleUdg",
+   "verified_on": "2026-12-12"
+  },
+  {
+   "grade": 1,
+   "id": "fehh-066-official",
+   "note": "Front End Happy Hour Episode 066「Type systems - a static drink list」の公式エピソードページ。話者ラベル付き書き起こしが掲載されているが、時刻が無く誤認識を含むため、本文の正としては使わず話者帰属と内容照合に用いた。2026-12-12 の全編解析では、配信フィード（anchor.fm）から音声を取得し（実測50分34秒、発話は 00:20〜50:33）、自前 ASR 全編（faster-whisper tiny.en）と公式書き起こしの両方で確認できた範囲を主張として記録した（主張監査 追記370〜377）。YouTube 版は検索で見つからず音声のみの解析であり、映像による話者・画面確認は未実施（oq-026）。読み取りのみで、投稿・返信・いいね等の操作は一切していない。",
+   "title": "Front End Happy Hour Episode 066 公式エピソードページ（Type systems - a static drink list）",
+   "type": "公式エピソードページ（ポッドキャスト）",
+   "url": "https://www.frontendhappyhour.com/episodes/type-systems-a-static-drink-list",
    "verified_on": "2026-12-12"
   }
  ],
