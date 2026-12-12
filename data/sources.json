@@ -10138,7 +10138,7 @@
   {
    "grade": 1,
    "id": "mattyp-software-factory-bro-dec10",
-   "note": "本人の X 投稿（2026-12-10 12:07 JST）を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-10 15:21〜15:43 JST、X の制限表示なし）で直接確認し、「the debate continues! come hang with us」と議論の続きへの参加を呼びかけた件。添付動画は @mattyp「JUST ONE MORE SOFTWARE FACTORY BRO with Lauren & Matt」（1:40:52）。動画は X 添付のため単独の配信先 URL は未確認（投稿自体の URL のみ）。全編解析は project-record.md の次のアクションへ登録済み（未実施）。",
+   "note": "本人の X 投稿（2026-12-10 12:07 JST）を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-10 15:21〜15:43 JST、X の制限表示なし）で直接確認し、「the debate continues! come hang with us」と議論の続きへの参加を呼びかけた件。添付動画は @mattyp「JUST ONE MORE SOFTWARE FACTORY BRO with Lauren & Matt」（1:40:52）。配信実体は x-broadcast-mattyp-software-factory-bro-dec10、YouTube ミラーは yt-mattyp-software-factory-bro として登録済み。2026-12-12 に全編解析を実施し、主張は時系列の 2026-12-10 項目（全編解析）と主張監査 追記351〜361 へ記録した。留保：自前 ASR 全編は未完で書き起こしは YouTube 自動字幕を正とし、固有名詞表記の未確認分は oq-024 で追う。",
    "title": "「JUST ONE MORE SOFTWARE FACTORY BRO with Lauren & Matt」（@mattyp との対談動画）",
    "type": "対談・インタビュー（動画）",
    "url": "https://x.com/poteto/status/2130862011382947984",
@@ -10215,7 +10215,25 @@
    "type": "本人のX引用投稿（直接確認）",
    "url": "https://x.com/poteto/status/2131239705173799002",
    "verified_on": "2026-12-11"
+  },
+  {
+   "grade": 1,
+   "id": "x-broadcast-mattyp-software-factory-bro-dec10",
+   "note": "@mattyp（Matt Palmer）との対談「JUST ONE MORE SOFTWARE FACTORY BRO with Lauren & Matt」の X ライブ配信実体。2026-12-12 の全編解析で yt-dlp（twitter:broadcast extractor）により一次取得し、タイトル一致、was_live、開始 2026-12-10T03:06:04Z（12:06 JST）、実測1:40:52（6051.605秒、1280x720）を確認した。冒頭約6:50は「Starting soon」待機画面、末尾約81秒は終了画面。読み取りのみで、投稿・返信・いいね等の操作は一切していない。紹介投稿は mattyp-software-factory-bro-dec10。",
+   "title": "X ライブ配信「JUST ONE MORE SOFTWARE FACTORY BRO with Lauren & Matt」（配信実体）",
+   "type": "対談・インタビュー（動画）",
+   "url": "https://x.com/i/broadcasts/2JQpXzoKkleqbm",
+   "verified_on": "2026-12-12"
+  },
+  {
+   "grade": 1,
+   "id": "yt-mattyp-software-factory-bro",
+   "note": "@mattyp（Matt Palmer）との対談の YouTube ミラー（編集版）。投稿者 Matt Palmer（@mattpalmer）、2026-12-11 公開、実測1:32:41（5,561秒）。説明文に「Matt Palmer (@mattyp) and Lauren Tan (@poteto) go live on X to debate software factories...」と明記され、章立て16件あり。X 原本（x-broadcast-mattyp-software-factory-bro-dec10）との差491秒は冒頭待機約410秒と末尾終了画面約81秒で説明でき、中間の編集欠落はないと判定した。2026-12-12 の全編解析では自動字幕全編を書き起こしの正とした（自前 ASR 全編は未完、oq-024）。記録中の動画時刻は原則この YouTube 版時刻であり、X 原本時刻は約+6:50。",
+   "title": "YouTube「Software factories, the future of engineering, and mindset with Lauren Tan」（Matt Palmer 投稿、対談ミラー）",
+   "type": "対談・インタビュー（動画）",
+   "url": "https://www.youtube.com/watch?v=7_kbBlaCQ9k",
+   "verified_on": "2026-12-12"
   }
  ],
- "updated": "2026-12-11"
+ "updated": "2026-12-12"
 }

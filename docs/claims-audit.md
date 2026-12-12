@@ -2579,3 +2579,79 @@
 - 判定理由：自身の担当範囲とエンジニアの役割の変化に関する本人の主張を含むため substantive=true とした。時系列に載せる。
 - 情報源：x-uber-vibe-platform-dec11-direct
 
+## 2026-12-12 追記351（@mattyp 対談の全編解析、software factory を weasel word と呼んだ発言の緩和）
+
+- 主張：@mattyp（Matt Palmer）との対談「JUST ONE MORE SOFTWARE FACTORY BRO with Lauren & Matt」（X ライブ配信、配信開始 2026-12-10 12:06 JST、原本実測1:40:52。以下の動画時刻は YouTube ミラー版時刻で、X 原本時刻は約+6:50）で本人が、software factory を weasel word と呼んだのは言い過ぎだったと緩和した（00:32〜01:20）。語が曖昧で広すぎ、神秘性や「買わなければならないもの」という印象を生むことが問題であり、工場概念が魅力的なのは自動化への欲求からだが銀の弾丸ではなく、人間が taste を持つ以上エージェントに丸投げしても良いものはできない（19:11〜20:56）。
+- 分類：本人の自己申告（対談での発言を映像・音声の両方で確認済み。本人の見解の表明であり、独立した裏付けはない）
+- 判定理由：2026-12-12 に全編解析を実施し、X 原本の取得と YouTube ミラーの自動字幕全編、映像フレーム82枚で話者（画面表示「Lauren Tan @poteto」「Matt Palmer @mattyp」で特定）と画面内容を確認した。画面共有された本人の投稿文（20:05頃）では実際に「a term that has been so semantically diffused to become a meaningless weasel word」と書いていることを画面で確認しており、発言での緩和と投稿文の表現は食い違う。留保：自前 ASR 全編は未完で書き起こしは YouTube 自動字幕を正とした（oq-024）。
+- 情報源：mattyp-software-factory-bro-dec10、x-broadcast-mattyp-software-factory-bro-dec10、yt-mattyp-software-factory-bro
+
+## 2026-12-12 追記352（@mattyp 対談の全編解析、レバレッジの framework/library/language 層への移行と gardening）
+
+- 主張：product engineer の仕事は民主化され、taste のある消費者と product engineer は融合する。レバレッジは framework/library/language 層へ移り、エンジニアの仕事はエージェントが良いコードを書く環境作り（gardening）になる。Grok Bot チームの codebase には framework（自動字幕表記「Dune」、正確な名称は未確認）があり、engineering taste を符号化して designer/PM でも本番品質の機能を出せる（03:21〜08:42）。来年にはコードを書いたことのない人々の面白いソフトウェアが増えるだろうという予測も述べた。
+- 分類：本人の自己申告（対談での発言を映像・音声の両方で確認済み。予測と自チームの運用主張を含み、独立した裏付けはない）
+- 判定理由：画面共有された本人の投稿（02:56頃〜）の図でも、language designer / library maintainer / framework author への移動（「software engineers need to move up here to have more leverage/impact」）と product engineer / consumer with taste の融合（「anyone can build, so these are merging」）を確認した。framework 名「Dune」の正確な名称は自動字幕由来で未確認のため oq-024 で追う。
+- 情報源：mattyp-software-factory-bro-dec10、x-broadcast-mattyp-software-factory-bro-dec10、yt-mattyp-software-factory-bro
+
+## 2026-12-12 追記353（@mattyp 対談の全編解析、taste と語彙が差別化要因であること）
+
+- 主張：taste があればスタックを上下に移動でき、言語を自作することも可能である。エージェントは教師にもなり、taste と語彙（vocabulary）が差別化要因で、プロンプトできる範囲は想像と語彙に制限される（09:35〜14:45）。taste は間違いをしないことではなく、たくさん間違いをすることであり、学びたいものは千回作れと述べた（16:32〜17:42）。
+- 分類：本人の自己申告（対談での発言を映像・音声の両方で確認済み。本人の見解の表明であり、独立した裏付けはない）
+- 判定理由：「数学が苦手なのではなく前提知識が欠けている」という趣旨の投稿への言及は、出典不明で本人も正確に思い出せていない伝聞のため事実として採用していない。taste の定義はチャットの Chris の発言への訂正の形で述べられたもので、Chris の発言自体は伝聞である。
+- 情報源：mattyp-software-factory-bro-dec10、x-broadcast-mattyp-software-factory-bro-dec10、yt-mattyp-software-factory-bro
+
+## 2026-12-12 追記354（@mattyp 対談の全編解析、low trust ループの自動化の弊害と poteto pyramid）
+
+- 主張：low trust ループ（エージェントが slop を書き人間が検証する）を自動化すると、質の悪い PR が大量に生まれ人間のレビューがボトルネックになる。自分は工場概念に反対なのではなく用語に反対である（21:41〜23:33）。poteto pyramid で決定的チェック（codebase 設計、静的解析、検証）へ押し上げて high trust ループにしてから自動化する。品質が先、スループットは後である（23:47〜26:56）。
+- 分類：本人の自己申告（対談での発言を映像・音声の両方で確認済み。本人の方法論の主張であり、独立した裏付けはない）
+- 判定理由：tldraw 図「don't automate a bad loop」（21:26頃〜、low trust と high trust の循環、「improve your loop before automating!」）と poteto pyramid 図（39:25頃〜、codebase、static analysis、verification、prose、human review の層と下層ほど高コストである旨の矢印）を画面で確認した。
+- 情報源：mattyp-software-factory-bro-dec10、x-broadcast-mattyp-software-factory-bro-dec10、yt-mattyp-software-factory-bro
+
+## 2026-12-12 追記355（@mattyp 対談の全編解析、工場は automation であり Grok Bot のトリガーで作れること）
+
+- 主張：工場とは結局 automation（trigger/routine）であり、Grok Bot / Grok Build のトリガー（メール、Slack、cron）で工場は作れる。工場が欲しければ Grok Bot を入れてトリガーを設定すればよく、工場製品を買う必要はない。ただし inner loop の品質が低いうちに自動化を進めすぎるな、one-shot でマージまで行く状態が自動化開始の信号である（27:05〜32:04）。工場の要点として、工場は自動化されたトリガーでありループを開始する、良いループがなければ自動化前にループを直す、と再述した（47:37〜48:31）。
+- 分類：本人の自己申告（対談での発言を映像・音声の両方で確認済み。本人の方法論の主張であり、独立した裏付けはない）
+- 判定理由：工場製品を売る人を貶める意図はないが買う必要はない、前提となる手法の議論を増やしたい、という留保も同じ区間で確認した。
+- 情報源：mattyp-software-factory-bro-dec10、x-broadcast-mattyp-software-factory-bro-dec10、yt-mattyp-software-factory-bro
+
+## 2026-12-12 追記356（@mattyp 対談の全編解析、リリース前の VM ファズテスト運用）
+
+- 主張：工場の前提要素として型、静的解析、モデルベース/スナップショット/ミューテーションテスト等を挙げ、クライアントリリース前にボットがエージェント群を統括し、本番ビルドを VM 上で起動してクリック操作等のファズテストを行い、通過した場合のみ展開する運用を自チームの実践として述べた。決定的チェックが手作業レビューを置き換える（32:27〜34:52）。エージェントのファジングは網羅できず property-based testing が補い、UI 向けには Antithesis の Bombadil がランダムクリック・入力で網羅的に探す（35:48〜38:37）。
+- 分類：本人の自己申告（対談での発言を映像・音声の両方で確認済み。自チームの運用主張であり、独立した裏付けはない）
+- 判定理由：手法リスト（32:05、36:05。Codebase shape、Static analysis、Testing、Formal methods、Runtime の各項目）を画面で確認した。Bombadil の開発への Oscar の関与は本人の紹介であり、事実として採用していない。
+- 情報源：mattyp-software-factory-bro-dec10、x-broadcast-mattyp-software-factory-bro-dec10、yt-mattyp-software-factory-bro
+
+## 2026-12-12 追記357（@mattyp 対談の全編解析、poteto pyramid v2 の散文層のコスト）
+
+- 主張：poteto pyramid v2 として、skills/eval/rules を工場だと思う人が多いが散文層は高くつく。機械的に強制できるものを codebase/静的解析へ移せばトークン不要で CI が確認し、節約だけでなく強制力も上がり、自分のレビューも不要になる（39:21〜41:50、46:16〜46:55）。スクリプト/テンプレート/ジェネレータで生成できるものはエージェントに書かせるな、一般の知識労働にも適用可能である（42:31〜43:25）。eval も人間レビューも高くつき、自分たちは無制限トークンがあり特権的だと認めた（43:25〜45:46）。
+- 分類：本人の自己申告（対談での発言を映像・音声の両方で確認済み。本人の方法論の主張であり、独立した裏付けはない）
+- 判定理由：スキル1,000個で説明文の連結が会話開始時にコンテキストの約10%を使うこともある、という数値は仮定の例であり実測値として採用していない。「token princess」と呼ばれたという言及は伝聞である。所属の表記は自動字幕由来（「SpaceX SI」）で未確認分を含む（oq-024）。
+- 情報源：mattyp-software-factory-bro-dec10、x-broadcast-mattyp-software-factory-bro-dec10、yt-mattyp-software-factory-bro
+
+## 2026-12-12 追記358（@mattyp 対談の全編解析、observability のフィードバックループ）
+
+- 主張：observability はモニターとアラートであり、Sentry/Datadog 等で監視し、Grok Bot に異常を検知させエージェントを起動して調査・再現・修正させ、オンコールが PR をレビューする。事業一般にも適用できる（49:38〜53:57）。
+- 分類：本人の自己申告（対談での発言を映像・音声の両方で確認済み。本人の方法論の主張であり、独立した裏付けはない）
+- 判定理由：自分の記事への言及では題名が「Automate Anything with Grafana」と聞き取れたが、画面表示（50:05）は「Automate Anything with Grok Bot」（9 min read）であり、題名の食い違いは未確認のため oq-024 で追う。
+- 情報源：mattyp-software-factory-bro-dec10、x-broadcast-mattyp-software-factory-bro-dec10、yt-mattyp-software-factory-bro
+
+## 2026-12-12 追記359（@mattyp 対談の全編解析、buy-hard の罠と PMF 前は factory を mute すること）
+
+- 主張：buy-hard の罠として、初心者が高額な道具を揃えるように工場に夢中になるのは初心者の罠であり、出荷していないのに工場を欲しがるな（1:06:05〜1:09:00）。ワークフローや設定に囚われて成果物を忘れるな、工場は製品ではなく副産物であり内発的動機が先である（1:09:00〜1:13:03）。スタートアップなら工場の前に製品を作れ。工場と製品は有機的に共進化するが、製品作り中は工場を考えるな、factory という語を mute しろ。フィードバックが無いことが最悪であり、PMF と牽引が出て速度がボトルネックになってから自動化を考える（1:14:39〜1:20:50）。
+- 分類：本人の自己申告（対談での発言を映像・音声の両方で確認済み。本人の見解の表明であり、独立した裏付けはない）
+- 判定理由：道具の価格（5,000ドルのテニスラケット等）は仮定の例であり実測値ではない。buy-hards は Chris の造語とされる伝聞、「最初のローンチが恥ずかしくなければ遅すぎる」「do things that don't scale」は Paul Graham の言と推測して紹介された伝聞であり、いずれも事実として採用していない。Ira Glass の「The Gap」の引用（58:39〜1:01:20）も伝聞・引用として扱い、主張に含めていない。
+- 情報源：mattyp-software-factory-bro-dec10、x-broadcast-mattyp-software-factory-bro-dec10、yt-mattyp-software-factory-bro
+
+## 2026-12-12 追記360（@mattyp 対談の全編解析、ローカルエージェントゼロで全面クラウド）
+
+- 主張：Grok Bot はクラウドで常時稼働する。自分は Cursor 入社後数か月はローカル派だったが、ここ数か月でクラウド派に転向し、現在ローカルエージェントはゼロである（1:25:00〜1:27:51）。
+- 分類：本人の自己申告（対談での発言を映像・音声の両方で確認済み。本人の運用の表明であり、独立した裏付けはない）
+- 判定理由：Matt Palmer の「可能な限り全てクラウドで実行する」という発言（1:25:00〜1:25:57）と対をなす本人の表明として記録する。
+- 情報源：mattyp-software-factory-bro-dec10、x-broadcast-mattyp-software-factory-bro-dec10、yt-mattyp-software-factory-bro
+
+## 2026-12-12 追記361（@mattyp 対談の全編解析、プログラミング言語はエージェントのハーネスであること）
+
+- 主張：プログラミング言語はエージェントのハーネスであり、言語の選択はエージェントへの制約の形を決める（Rust がメモリ安全を強制する例）。人間の言語も思考を形作るという持論も述べた（1:27:59〜1:30:26）。
+- 分類：本人の自己申告（対談での発言を映像・音声の両方で確認済み。本人の見解の表明であり、独立した裏付けはない）
+- 判定理由：画面共有された本人の投稿文（02:56頃〜）でも「it's also why i'm creating a new programming language: the language you choose is a form of agent harness」と書いていることを画面で確認した。音楽生成用のカスタム言語は仮定の例、バイリンガルの例は伝聞であり、事実として採用していない。
+- 情報源：mattyp-software-factory-bro-dec10、x-broadcast-mattyp-software-factory-bro-dec10、yt-mattyp-software-factory-bro
