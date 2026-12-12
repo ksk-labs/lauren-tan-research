@@ -247,11 +247,11 @@
   {
    "grade": 1,
    "id": "fehh-070",
-   "note": "シニアエンジニアとは何かを論じた回。第066回と同じく番組フィードのショーノート転載（集約ページ）でゲスト記載（Lauren Tan - @sugarpirate_）を確認した。公開日 2018-11-25 は第三者のエピソード一覧の表記に基づく。",
+   "note": "シニアエンジニアとは何かを論じた回。当初は第066回と同じく番組フィードのショーノート転載（集約ページ）でゲスト記載（Lauren Tan - @sugarpirate_）を確認した。2026-12-12 の全編解析で公式エピソードページ（fehh-070-official）を直接取得し、配信フィードから音声（実測38分11秒）を取得して、自前 ASR 全編と公式書き起こしの照合で話者（Lauren Tan、Ryan Burgess、Jem Young、Ryan Anklam）と発言を確認した。音声のみで映像確認は無く、固有名詞の未確認分は oq-027。公開日はフィードの記録では 2018-11-26（GMT。第三者のエピソード一覧の 2018-11-25 表記とは米国時間換算で整合する）。",
    "title": "Front End Happy Hour Episode 070: Senior Engineer - Master Brewer",
    "type": "インタビュー（ポッドキャスト）",
    "url": "https://podcast24.fr/episodes/front-end-happy-hour/episode-070-senior-engineer-master-brewer-Mk1VxtxQJP",
-   "verified_on": "2026-10-29"
+   "verified_on": "2026-12-12"
   },
   {
    "grade": 1,
@@ -10250,6 +10250,42 @@
    "title": "Front End Happy Hour Episode 066 公式エピソードページ（Type systems - a static drink list）",
    "type": "公式エピソードページ（ポッドキャスト）",
    "url": "https://www.frontendhappyhour.com/episodes/type-systems-a-static-drink-list",
+   "verified_on": "2026-12-12"
+  },
+  {
+   "grade": 1,
+   "id": "fehh-070-official",
+   "note": "Front End Happy Hour Episode 070「Senior Engineer - Master Brewer」の公式エピソードページ。話者ラベル付き書き起こしが掲載されているが、時刻が無く誤認識と話者ラベルの誤りを含むため、本文の正としては使わず話者帰属と内容照合に用いた。2026-12-12 の全編解析では、配信フィード（anchor.fm）から音声を取得し（実測38分11秒、発話は 00:18〜38:09）、自前 ASR 全編（faster-whisper tiny.en）と公式書き起こしの両方で確認できた範囲を主張として記録した（主張監査 追記378〜384）。YouTube 版は検索で見つからず音声のみの解析であり、映像による話者・画面確認は未実施（oq-027）。読み取りのみで、投稿・返信・いいね等の操作は一切していない。",
+   "title": "Front End Happy Hour Episode 070 公式エピソードページ（Senior Engineer - Master Brewer）",
+   "type": "公式エピソードページ（ポッドキャスト）",
+   "url": "https://www.frontendhappyhour.com/episodes/senior-engineer-master-brewer",
+   "verified_on": "2026-12-12"
+  },
+  {
+   "grade": 1,
+   "id": "x-software-factories-as-code-dec11-direct",
+   "note": "本人の X 投稿を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-12 15:20〜15:33 JST、X の制限表示なし）で直接確認。2026-12-11 15:56 JST「introducing software factories as code」と題し高密度なQRコード状パターンの画像を添付。自己返信（16:02、2131283341597106297）でより明瞭なQRコード画像も添付したが、いずれもQRの読み取り内容は判読できず未確認。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X投稿: software factories as code の紹介（QRコード画像付き、2026-12-11）",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2131281895103385616",
+   "verified_on": "2026-12-12"
+  },
+  {
+   "grade": 1,
+   "id": "x-grok-bot-point-and-bot-dec12-direct",
+   "note": "本人の X 引用投稿を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-12 15:20〜15:33 JST、X の制限表示なし）で直接確認。2026-12-12 02:50 JST「Point and bot」と題し、画面上の Slack スレッド・表・カレンダーの日付を選択してアプリを切り替えずに Grok Bot へ尋ねられる機能を紹介する @bot の投稿を引用した。引用先の status ID は未確認。機能の事実自体は @bot の発表によるもの。",
+   "title": "X引用投稿: Grok Bot の「Point and bot」紹介（2026-12-12）",
+   "type": "x-post",
+   "url": "https://x.com/poteto/status/2131446661243396567",
+   "verified_on": "2026-12-12"
+  },
+  {
+   "grade": 1,
+   "id": "x-bio-super-overlord-dec12-direct",
+   "note": "本人の X 投稿を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-12 15:20〜15:33 JST、X の制限表示なし）で直接確認。2026-12-12 10:52 JST「just updated my bio」と題し、KICK の xQc クリップ動画（約11秒、本人のプロフィールを見て「super overlord」等と反応する内容）を添付。確認時の現プロフィール文は「Grok @Bot Super Overlord at @SpaceXSI」。役職名の正式性は未確認であり、プロフィール文の表示として記録する。",
+   "title": "X投稿: プロフィール文を「Grok @Bot Super Overlord at @SpaceXSI」へ更新（2026-12-12）",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2131567788917473286",
    "verified_on": "2026-12-12"
   }
  ],
