@@ -391,11 +391,11 @@
   {
    "grade": 1,
    "id": "hanselminutes-516",
-   "note": "番組公式ページで出演を確認（Show #516、2016-02-26 公開）。当時 DockYard の Senior Developer として、Ember と講演「Ambitious UX for Ambitious Apps」について Scott Hanselman と対談した。公式ページに書き起こしがあるが未精読。本人のスピーカー紹介 Gist の出演一覧にも載っている。",
+   "note": "番組公式ページで出演を確認（Show #516、2016-02-26 公開）。当時 DockYard の Senior Developer として、Ember と講演「Ambitious UX for Ambitious Apps」について Scott Hanselman と対談した。2026-12-12 の全編解析で、公式配信フィードから音声（実測33分04秒）を取得し、話者2名（Lauren Tan、Scott Hanselman）と発言を確認した。公式ページには書き起こし（PodScribe.ai）の存在表示があるが静的経路では取得できなかったため未取得であり、照合は自前 ASR 2モデル（faster-whisper tiny.en と base）の一致範囲で行った。音声のみで映像確認は無い。未確認分は oq-029。本人のスピーカー紹介 Gist の出演一覧にも載っている。",
    "title": "Hanselminutes #516: Ambitious UX and Ambitious Apps with Ember and Lauren Tan",
    "type": "インタビュー（ポッドキャスト）",
-   "url": "http://www.hanselminutes.com/516/ambitious-ux-and-ambitious-apps-with-ember-and-lauren-tan",
-   "verified_on": "2026-10-29"
+   "url": "https://www.hanselminutes.com/516/ambitious-ux-and-ambitious-apps-with-ember-and-lauren-tan",
+   "verified_on": "2026-12-12"
   },
   {
    "grade": 3,
