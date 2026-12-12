@@ -508,11 +508,11 @@
   {
    "grade": 1,
    "id": "reactconf-2024-day1",
-   "note": "2024-05-15–16 に Henderson, Nevada で開催された React Conf 2024 の Day 1 全編配信。説明文のチャプターで本人の単独講演「Forget About Memo」（3:20:20）と React team Q&A（7:38:38）を確認した。Day 1 キーノートの State of React（29:48 開始）も本人が担当したことが、React 公式ブログの Recap（react.dev）で確認できる。",
+   "note": "2024-05-15–16 に Henderson, Nevada で開催された React Conf 2024 の Day 1 全編配信（YouTube 公開 2024-05-16、実測8:32:04）。2026-12-12 に本人の出演3区間（Keynote 内 State of React 約0:34:02–0:41:04、単独講演「Forget About Memo」3:20:20–3:53:25、React team Q&A 7:38:38–8:30:22）を全編解析し、映像・音声の両方で話者と発言を確認した。公式書き起こしは無く、主張は YouTube 自動字幕（en-orig）と自前 ASR 2モデル（faster-whisper tiny.en と base）の一致範囲に限る。Q&A で映像によりマイク保持を確認できた本人の回答は2件のみで、短い相づち・割り込みは未確認（oq-031）。",
    "title": "React Conf 2024 Day 1 公式配信（State of React キーノート／Forget About Memo）",
    "type": "講演録画（公式配信）",
    "url": "https://www.youtube.com/watch?v=T8TZQ6k4SLE",
-   "verified_on": "2026-10-29"
+   "verified_on": "2026-12-12"
   },
   {
    "grade": 1,
