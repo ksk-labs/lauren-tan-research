@@ -589,11 +589,11 @@
   {
    "grade": 1,
    "id": "typp-70",
-   "note": "ADAPT Careers のポッドキャスト。運営元 ADAPT の公式サイトのゲスト一覧で本人の出演を確認した。2021-07-11 公開（エピソード一覧サイトの表記）。番組説明では、Facebook の React Data Team 在籍、Monash 大学で Bachelor of Commerce を取得、メルボルンで UX デザイナーを経て渡米、と紹介されている。",
+   "note": "ADAPT Careers のポッドキャスト。運営元 ADAPT の公式サイトのゲスト一覧で本人の出演を確認した。2021-07-11 公開（配信フィードの pubDate）。番組説明では、Facebook の React Data Team 在籍、Monash 大学で Bachelor of Commerce を取得、メルボルンで UX デザイナーを経て渡米、と紹介されている。2026-12-12 の全編解析で配信フィードから音声（実測34分51秒）を取得し、話者3名（Lauren Tan と共同司会 Luke Marriott、Nicholas Sargeant）と発言を確認した。公式書き起こしは無く、照合は自前 ASR 2モデル（faster-whisper tiny.en と base）の一致範囲である。音声のみであり映像による話者・画面確認は無い。固有名詞の未確認分は oq-033。",
    "title": "The Young Professionals Podcast #70: Lauren Tan | Software Engineer @ Facebook",
    "type": "インタビュー（ポッドキャスト）",
    "url": "https://castbox.fm/episode/70%3A-Lauren-Tan-|-Software-Engineer-%40-Facebook-id3366875-id403617492",
-   "verified_on": "2026-10-29"
+   "verified_on": "2026-12-12"
   },
   {
    "grade": 3,
