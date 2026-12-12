@@ -544,11 +544,11 @@
   {
    "grade": 1,
    "id": "single-threaded-lauren-tan",
-   "note": "Jenn Creighton のポッドキャスト。2021-03-24 公開、41分。IC からエンジニアリングマネージャーへの転身と復帰が主題。番組は Anchor で配信されており、フィードを転載する Listen Notes でエピソードの存在と説明文を確認した（番組公式ページの直接取得は未了）。書き起こしは未公開（掲載ページに Transcript: Coming soon! の表記）。",
+   "note": "Jenn Creighton のポッドキャスト single-threaded（Season 1 Episode 5）。2021-03-24 公開。IC からエンジニアリングマネージャーへの転身と IC への復帰が主題。2026-12-12 の全編解析で、公式番組ページから特定した配信フィード（anchor.fm）から音声（実測41分04秒）を取得し、話者2名（Lauren Tan、司会 Jenn Creighton）と発言を確認した。公式書き起こしは未公開（説明文に Transcript: Coming soon! の表記）であり、照合は自前 ASR 2モデル（faster-whisper tiny.en と base）の一致範囲で行った。音声のみで映像確認は無い。未確認分は oq-032。",
    "title": "single-threaded: Lauren Tan on Manager vs. Individual Contributor",
    "type": "インタビュー（ポッドキャスト）",
    "url": "https://www.listennotes.com/ja/podcasts/single-threaded-a/lauren-tan-on-manager-vs-vxhNqVg_kY-/",
-   "verified_on": "2026-10-29"
+   "verified_on": "2026-12-12"
   },
   {
    "grade": 3,
