@@ -10323,7 +10323,79 @@
    "type": "本人のX投稿（直接確認）",
    "url": "https://x.com/poteto/status/2131840674303738211",
    "verified_on": "2026-12-13"
+  },
+  {
+   "grade": 1,
+   "id": "x-build-only-you-can-build-dec14-direct",
+   "note": "本人の X 投稿を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-14 16:32〜16:43 JST、X の制限表示なし）で直接確認。2026-12-14 07:22 JST の投稿。「build things that only you can build」と述べた。",
+   "title": "X投稿: build things that only you can build（2026-12-14）",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2132239697800048735",
+   "verified_on": "2026-12-14"
+  },
+  {
+   "grade": 1,
+   "id": "x-no-spec-fluid-iterative-dec14-direct",
+   "note": "本人の X 投稿を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-14 16:32〜16:43 JST、X の制限表示なし）で直接確認。2026-12-14 07:39 JST、@trq212 への返信。仕様を持たず流動的・反復的に進める方が好きで、具体的なものに批判的フィードバックを与えられる最初の瞬間へ到達することを目指すと述べた。",
+   "title": "X投稿: 仕様を持たず流動的・反復的に進める（2026-12-14）",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2132243920314872156",
+   "verified_on": "2026-12-14"
+  },
+  {
+   "grade": 1,
+   "id": "x-know-more-words-dec14-direct",
+   "note": "本人の X 投稿を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-14 16:32〜16:43 JST、X の制限表示なし）で直接確認。2026-12-14 10:01 JST、自己スレッド返信（10:00 の「learn more words」投稿への補足）。言葉・概念・メンタルモデルを多く知るほど自分のビジョンをより明確に記述できると述べた。",
+   "title": "X投稿: 言葉・概念・メンタルモデルを多く知るほどビジョンを明確に記述できる（2026-12-14）",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2132279889122476512",
+   "verified_on": "2026-12-14"
+  },
+  {
+   "grade": 1,
+   "id": "x-reframe-sharpen-pstack-dec14-direct",
+   "note": "本人の X 投稿を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-14 16:32〜16:43 JST、X の制限表示なし）で直接確認。2026-12-14 10:04 JST、@meladdoil13 への返信。プロンプト改善には pstack の /reframe と /sharpen がよいと勧め、cursor/plugins の pstack/skills（開いて確認済み）へのリンクを付けた。",
+   "title": "X投稿: プロンプト改善には pstack の /reframe と /sharpen（2026-12-14）",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2132280461514924209",
+   "verified_on": "2026-12-14"
+  },
+  {
+   "grade": 1,
+   "id": "x-agents-teach-prerequisites-dec14-direct",
+   "note": "本人の X 投稿を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-14 16:32〜16:43 JST、X の制限表示なし）で直接確認。2026-12-14 10:19 JST、@baketnk_en への返信。エージェントを使えば、自分の脳の学び方に合わせて、まだ持っていない前提知識から始めて何でも教われると述べ、前提知識に関する記事（開いて確認済み）へのリンクを付けた。",
+   "title": "X投稿: エージェントは前提知識から何でも教えられる（2026-12-14）",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2132284194713960710",
+   "verified_on": "2026-12-14"
+  },
+  {
+   "grade": 1,
+   "id": "x-making-a-game-live-dec14-direct",
+   "note": "本人の X 投稿を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-14 16:32〜16:43 JST、X の制限表示なし）で直接確認。2026-12-14 13:02 JST の投稿。「let's make a game from scratch」と述べ、X ライブ放送「MAKING A GAME LIVE」（2026-12-15 午前8:00開始表示、放送カードで確認）へのリンクを付けた。自己返信で本人の Twitch・Kick チャンネルへのリンクも付けた。",
+   "title": "X投稿: MAKING A GAME LIVE の告知（2026-12-14）",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2132325221256532115",
+   "verified_on": "2026-12-14"
+  },
+  {
+   "grade": 1,
+   "id": "x-knowing-more-words-clarify-dec14-direct",
+   "note": "本人の X 投稿を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-14 16:32〜16:43 JST、X の制限表示なし）で直接確認。2026-12-14 16:07 JST、@yifever への返信。見下す意図はなかったとし、「言葉を多く知る」ことの要点はビジョンをより明確に伝える助けになることだと述べた（例：diegetic ui）。",
+   "title": "X投稿: 「言葉を多く知る」の要点はビジョンを明確に伝えること（2026-12-14）",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2132371862160347289",
+   "verified_on": "2026-12-14"
+  },
+  {
+   "grade": 1,
+   "id": "x-curse-of-knowledge-prompt-dec14-direct",
+   "note": "本人の X 投稿を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-14 16:32〜16:43 JST、X の制限表示なし）で直接確認。2026-12-14 16:15 JST、@dnapway への返信。エンジニアにも知識の呪いがあり、具体的にプロンプトしすぎてモデルの働きを止めてしまうことがあると述べた。",
+   "title": "X投稿: 知識の呪いでプロンプトが具体的すぎてモデルを止める（2026-12-14）",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2132373899623178489",
+   "verified_on": "2026-12-14"
   }
  ],
- "updated": "2026-12-13"
+ "updated": "2026-12-14"
 }
