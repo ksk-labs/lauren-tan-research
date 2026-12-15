@@ -10395,7 +10395,25 @@
    "type": "本人のX投稿（直接確認）",
    "url": "https://x.com/poteto/status/2132373899623178489",
    "verified_on": "2026-12-14"
+  },
+  {
+   "grade": 1,
+   "id": "x-making-a-game-live-dec15-direct",
+   "note": "本人の X 投稿を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-15 15:20〜15:25 JST、X の制限表示なし）で直接確認。2026-12-15 08:09 JST の投稿。「let's make a real GOTY」と述べ、X ライブ放送「MAKING A GAME LIVE」（https://x.com/i/broadcasts/2YRJmylAQLqRZa）と本人の Twitch・Kick チャンネルへのリンクを付けた。リンク先を開いて確認済み（放送は長さ4時間30分34秒、2026-12-15 15:23 JST 確認時点で「3時間前に終了」表示、約29.1万回表示。Twitch・Kick はいずれも本人のチャンネルで確認時点はオフライン表示）。前日告知の放送カードとは放送 ID が異なる。配信内容の全編解析は未実施（プロジェクト記録の次のアクションへ登録済み）。",
+   "title": "X投稿: MAKING A GAME LIVE 当日の投稿（2026-12-15）",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2132614003549778325",
+   "verified_on": "2026-12-15"
+  },
+  {
+   "grade": 1,
+   "id": "x-build-apps-with-bot-dec15-direct",
+   "note": "本人の X 引用投稿を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-15 15:20〜15:25 JST、X の制限表示なし）で直接確認。2026-12-15 12:53 JST、「build apps with bot!」と述べ、Grok Bot でホスティング・データベース・ユーザーサインインを内蔵したアプリを構築・デプロイできるようになったという @bot の発表（2026-12-15 06:02 JST、23秒の動画付き、https://x.com/bot/status/2132582066567123369）を引用した。本人本文に外部リンクはない。機能の事実自体は @bot の発表によるもの。",
+   "title": "X引用投稿: build apps with bot（2026-12-15）",
+   "type": "本人のX引用投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2132685573051843012",
+   "verified_on": "2026-12-15"
   }
  ],
- "updated": "2026-12-14"
+ "updated": "2026-12-15"
 }
