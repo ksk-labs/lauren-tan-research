@@ -10413,7 +10413,88 @@
    "type": "本人のX引用投稿（直接確認）",
    "url": "https://x.com/poteto/status/2132685573051843012",
    "verified_on": "2026-12-15"
+  },
+  {
+   "grade": 1,
+   "id": "yt-grok-bot-qa-mattyp",
+   "note": "Matt Palmer（@mattyp）と本人の X ライブ対談「Grok Bot Q&A with Lauren Tan」の YouTube 掲載（チャンネル Matt Palmer、2026-11-21 公開、長さ1:26:33）。説明文によれば X ライブは 2026-11-13（Friday the 13th）。2026-12-15 の月次確認で実在を確認した（ブラウザ実行はハーネス実測 19:20〜19:27 JST）。会議参加、bot テンプレートと共有、メール・電話、家族用 bot、使用量制限と routine コスト、スキルと長期メモリ、Grok Bot と Cursor Cloud Agents の使い分け等が章立てに含まれる。全編解析は未実施で、プロジェクト記録の次のアクションへ登録済み。主張の根拠に使うのは全編解析後とする。",
+   "title": "Grok Bot Q&A with Lauren Tan（Matt Palmer、YouTube）",
+   "type": "本人出演の対談動画（YouTube掲載）",
+   "url": "https://www.youtube.com/watch?v=doLKqG8TefU",
+   "verified_on": "2026-12-15"
+  },
+  {
+   "grade": 1,
+   "id": "x-efficient-bots-dec16-direct",
+   "note": "本人の X 引用投稿を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-16 15:21〜15:29 JST、X の制限表示なし）で直接確認。2026-12-16 06:17 JST、「enjoy more efficient bots!」と述べ、bot の効率化／最適化に関する @bot の投稿（2026-12-16 06:06 JST、画像付き。https://x.com/bot/status/2132945446033133958）を引用した。引用元画像の細部文字は判読不可。効率化の事実自体は @bot の発表によるもの。",
+   "title": "X引用投稿: enjoy more efficient bots（2026-12-16）",
+   "type": "本人のX引用投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2132948132262727718",
+   "verified_on": "2026-12-16"
+  },
+  {
+   "grade": 1,
+   "id": "x-embrace-the-slop-dec16-direct",
+   "note": "本人の X 投稿を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-16 15:21〜15:29 JST、X の制限表示なし）で直接確認。2026-12-16 09:10 JST、「embrace the slop」と題し、speedpainting でランダムな筆致から形を見つけて磨く比喩で、slop を大量に生成すれば良いアイデアが見つかり、人間がそれを意味あるものへ磨く必要があると述べた。リンク先の動画「Design Cinema – EP 54 - Chaos to Control」（28:11、https://www.youtube.com/watch?v=QDPcSuLe73g）を開いて確認済み。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X投稿: embrace the slop（2026-12-16）",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2132991639727849748",
+   "verified_on": "2026-12-16"
+  },
+  {
+   "grade": 1,
+   "id": "x-react-programming-language-dec16-direct",
+   "note": "本人の X 返信を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-16 15:21〜15:29 JST、X の制限表示なし）で直接確認。2026-12-16 09:40 JST、@infinterenders への返信で、React は UI ライブラリの姿をしたプログラミング言語だと以前から言っていたと述べた。リンクなし。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X返信: React は UI ライブラリの姿をしたプログラミング言語（2026-12-16）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2132999256802046229",
+   "verified_on": "2026-12-16"
+  },
+  {
+   "grade": 1,
+   "id": "x-good-games-take-time-dec16-direct",
+   "note": "本人の X 返信を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-16 15:21〜15:29 JST、X の制限表示なし）で直接確認。2026-12-16 11:11 JST、@jomatech への返信で、自分のゲームにはまだ約2時間しか費やしておらず、良いゲームには時間・配慮・磨きが要ると配信でも述べたとし、「let us cook」と述べた。リンクなし。約2時間は本人の申告である。",
+   "title": "X返信: 良いゲームには時間・配慮・磨きが要る（2026-12-16）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2133022245236978067",
+   "verified_on": "2026-12-16"
+  },
+  {
+   "grade": 1,
+   "id": "x-tibo-update-dec16-direct",
+   "note": "本人の X 返信を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-16 15:21〜15:29 JST、X の制限表示なし）で直接確認。2026-12-16 11:36 JST、@thenanyu／@jomatech への返信で、tibo に最近新しい更新を加えたと述べ、https://tibo.dog/ へのリンクを付けた。リンク先を開いて確認済み（「tibo.dog: free pixel survivors-like browser game by @poteto」）。更新内容の詳細は未確認。",
+   "title": "X返信: tibo に新しい更新を加えた（2026-12-16）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2133028397316227126",
+   "verified_on": "2026-12-16"
+  },
+  {
+   "grade": 1,
+   "id": "x-gatekept-accessible-creators-dec16-direct",
+   "note": "本人の X 自己返信を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-16 15:21〜15:29 JST、X の制限表示なし）で直接確認。2026-12-16 15:13 JST、2026-10-10 の自己スレッドへの返信で、専門家に閉ざされ参入が難しかったものが新しい創作者層に開かれ新しいメタが生まれるという自身の文を引用し、xQc が rageprompting でメタを再定義していると述べた。リンクなし。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X自己返信: 閉ざされていたものが新しい創作者層に開かれる（2026-12-16）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2133083144165499115",
+   "verified_on": "2026-12-16"
+  },
+  {
+   "grade": 1,
+   "id": "x-pr-count-proxy-metric-dec17-direct",
+   "note": "本人の X 引用投稿を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-17 15:20〜15:32 JST、X の制限表示なし）で直接確認。2026-12-17 12:07 JST、@jmwind（Jean-Michel Lemieux）の Shopify グラフ投稿（2026-12-16 10:12 JST、ID 2133007274528379291。PR 速度の上昇と 10k PR あたりインシデント率の低下を示すグラフ。軸の細かい数値は画像から正確に読み取れなかった）を引用し、PR 数・コミット数は目的ではなくエンジニアリングリーダーが外れ値と対話を始めるための情報的な代理指標であり、品質と自信を保って大量に出せる能力が野心的なプロジェクトを可能にする、と述べた。外部リンクなし。内容は本人の見解の表明であり、独立した裏付けはない。",
+   "title": "X引用投稿: PR 数は対話を始めるための代理指標（2026-12-17）",
+   "type": "本人のX投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2133398629218210138",
+   "verified_on": "2026-12-17"
+  },
+  {
+   "grade": 1,
+   "id": "x-code-underneath-product-surfaces-dec17-direct",
+   "note": "本人の X 返信を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-17 15:20〜15:32 JST、X の制限表示なし）で直接確認。2026-12-17 14:31 JST、@paulljump への返信で、製品表面の下には維持すべきコードとシステムが大量にあると述べた。リンクなし。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X返信: 製品表面の下には維持すべきコードとシステムが大量にある（2026-12-17）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2133434913101860950",
+   "verified_on": "2026-12-17"
   }
  ],
- "updated": "2026-12-15"
+ "updated": "2026-12-17"
 }
