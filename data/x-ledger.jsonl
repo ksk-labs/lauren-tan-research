@@ -4195,3 +4195,10 @@
 {"id": "2133398629218210138", "date": "2026-12-17", "kind": "quote", "substantive": true, "source_id": "x-pr-count-proxy-metric-dec17-direct", "gist": "@jmwind の Shopify グラフ投稿を引用し、PR 数・コミット数を数えることを揶揄する人は要点を外していると述べた。大量の PR を出すこと自体が目的ではなく、エンジニアリングリーダーが外れ値の人と対話を始めるための情報的な代理指標として有用であり、品質を保って大量に出せる能力自体が、アプリ全体を新言語へ単独で書き換えるような野心的なプロジェクトを可能にする、と述べた。", "links": []}
 {"id": "2133419243115024501", "date": "2026-12-17", "kind": "reply", "substantive": false, "source_id": null, "gist": "@_farahmed への返信（PR 数の引用投稿への返信へ）。「yup」と述べた。", "links": []}
 {"id": "2133434913101860950", "date": "2026-12-17", "kind": "reply", "substantive": true, "source_id": "x-code-underneath-product-surfaces-dec17-direct", "gist": "@paulljump への返信。製品表面の下には、維持すべきコードとシステムが大量にあると述べた。", "links": []}
+{"id": "2133629981427376146", "date": "2026-12-18", "kind": "reply", "substantive": false, "source_id": null, "gist": "@gakonst への返信。「great analogy」と述べた。", "links": []}
+{"id": "2133633906553602101", "date": "2026-12-18", "kind": "reply", "substantive": false, "source_id": null, "gist": "@rickyfm への返信。💯 の絵文字のみ。", "links": []}
+{"id": "2133637824083898672", "date": "2026-12-18", "kind": "reply", "substantive": true, "source_id": "x-good-se-agents-quality-at-scale-dec18-direct", "gist": "@rauchg への返信。良いソフトウェアエンジニアリングとエージェントの組み合わせが夢であり、ついに品質と規模の両方を手にできる（have our cake and eat it too）と述べた。", "links": []}
+{"id": "2133651519618895892", "date": "2026-12-18", "kind": "reply", "substantive": true, "source_id": "x-rewrites-refactors-good-dec18-direct", "gist": "@rickyfm への返信。書き直し（rewrites）とリファクタリングは実際には良いものだと述べた。", "links": []}
+{"id": "2133772718067925321", "date": "2026-12-18", "kind": "post", "substantive": true, "source_id": "x-rewrite-that-code-dec18-direct", "gist": "単独投稿。そのコードは書き直すべきだと述べた。", "links": []}
+{"id": "2133780898785202323", "date": "2026-12-18", "kind": "reply", "substantive": false, "source_id": null, "gist": "@Baconbrix への返信（書き直しの投稿への返信へ）。あなた自身のことだ、と述べた。", "links": []}
+{"id": "2133791571313381854", "date": "2026-12-18", "kind": "reply", "substantive": false, "source_id": null, "gist": "@hd_nvim への返信。/fries と相性が良いと述べた。", "links": []}
