@@ -10521,7 +10521,25 @@
    "type": "本人のX投稿（直接確認）",
    "url": "https://x.com/poteto/status/2133772718067925321",
    "verified_on": "2026-12-18"
+  },
+  {
+   "grade": 1,
+   "id": "x-grok-bot-talk-anywhere-carplay-dec19-direct",
+   "note": "本人の X 引用投稿を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-19 15:21〜15:27 JST、X の制限表示なし）で直接確認。2026-12-19 02:29 JST、@bot（Grok Bot）の Apple CarPlay 対応告知（16秒動画付き）を引用し、Windows・Mac・Linux・iOS・Android・Apple Watch・Tesla・CarPlay の車内など、どこからでもボットと話せると述べた。外部リンクなし（引用元ポストへの内部参照のみ）。内容は本人の表明であり、独立した裏付けはない。",
+   "title": "X引用投稿: Grok Bot はどこからでも話せる（CarPlay 対応、2026-12-19）",
+   "type": "本人のX引用投稿（直接確認）",
+   "url": "https://x.com/poteto/status/2133977929516569068",
+   "verified_on": "2026-12-19"
+  },
+  {
+   "grade": 1,
+   "id": "x-new-languages-explosion-rattle-dec19-direct",
+   "note": "本人の X 返信を前方キャッチアップ（ブラウザ実行はハーネス実測 2026-12-19 15:21〜15:27 JST、X の制限表示なし）で直接確認し、個別に開いて全文を確認した。2026-12-19 07:35 JST、@matvelloso への返信（文脈は Deedy @deedydas の Anthropic 新言語 Rattle 紹介の引用）で、近くさらに楽しみな共有があると示唆しつつ、新しい言語と研究の爆発的拡大の余地が大きく、より安全に確信を持ってソフトウェアを構築するのに良いことだと述べ、Rattle をとても格好良いと評価した。リンクなし。内容は本人の見解の表明であり、独立した裏付けはない。",
+   "title": "X返信: 新しい言語と研究の爆発的拡大の余地（Rattle 評価、2026-12-19）",
+   "type": "本人のX返信（直接確認）",
+   "url": "https://x.com/poteto/status/2134054998640414777",
+   "verified_on": "2026-12-19"
   }
  ],
- "updated": "2026-12-18"
+ "updated": "2026-12-19"
 }
