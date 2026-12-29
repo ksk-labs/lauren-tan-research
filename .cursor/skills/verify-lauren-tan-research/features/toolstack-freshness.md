@@ -21,9 +21,9 @@
 
 Preconditions:
 
-- `verify_ltr.py doctor` が READY。生成ブロックの宣言値 `(1021, 3825, 953)` が実測と一致している。
+- `verify_ltr.py doctor` が READY。生成ブロックの宣言値 `(1051, 3909, 983)` が実測と一致している。
 - `docs/tool-stack.md` が clean で、ユーザーの未コミット変更が無い。
-- `verify_ltr.py seed` が作った `.scratch/x-sweep-state.json` と `.scratch/x-catchup-state.json` が存在する。
+- `verify_ltr.py seed` が用意した `.scratch/x-sweep-state.json` と `.scratch/x-catchup-state.json` が存在する（`x-catchup-state.json` は main で tracked）。
 
 - **生成値との照合。** `.cursor/skills/verify-lauren-tan-research/helpers/verify_ltr.py capture --artifact-dir "$A" --id header-check -- .venv/bin/python scripts/generate_toolstack_header.py --check`。`OK: 冒頭ブロックは生成値と一致`、exit `0`。
 - **FRESH のドライラン。** `.cursor/skills/verify-lauren-tan-research/helpers/verify_ltr.py capture --artifact-dir "$A" --id refresh-check-fresh -- .venv/bin/python scripts/refresh_toolstack_header.py --check`。`FRESH: 冒頭ブロックは生成値と一致している（再生成は不要）`、exit `0`。続けて `git status --short` と `git diff -- docs/tool-stack.md` を取り、差分が空であることを `$A/toolstack.fresh.gitdiff.txt` に残す。`--check` が何をスキップしたかは、この無変更の観測で証明する。
@@ -35,8 +35,9 @@ Preconditions:
 
 ## Gotchas
 
-- `.scratch/x-sweep-state.json` と `.scratch/x-catchup-state.json` はリポジトリに含まれない。クリーンな clone には無く、`seed` が値を復元する。その値は生成ブロックから逆算した検証用の足場であり、実行中のオリジナル状態ファイルではない。この差は報告に明記する。
-- `seed` は既存の状態ファイルを上書きしない（exit `2`）。別ランの足場が残っていても、消してから再 seed してはならない。まず Cleanup を実行する。
+- `.scratch/x-sweep-state.json` はリポジトリに含まれず、クリーンな clone には無い。`seed` が生成ブロックから逆算した検証用の値で埋める（実行中のオリジナル状態ファイルではない）。`.scratch/x-catchup-state.json` は 2026-12-03 以降 tracked なので、clone 済みの値がそのまま入る。この差は報告に明記する。
+- tracked の `x-catchup-state.json` の `watermark_from` が生成ブロックの宣言（「〜 以降」）より古いと、`--check` は NG になる。これはスキルではなく正本データの不整合（キャッチアップ実行が状態ファイルを commit し忘れた等）なので、**再生成で宣言を古い方へ下げず**、どちらが正しいかを data 側の記録で確かめてから報告する。
+- `seed` は既存の状態ファイルを上書きせず、無いものだけを作る（exit `0`）。別ランの足場や tracked の `x-catchup-state.json` が残っていても消さない。Cleanup で消すのは `seed` が新規作成した `x-sweep-state.json` だけ。
 - `refresh_toolstack_header.py` は `docs/tool-stack.md` という **tracked** ファイルを書く。`--check` を付けずに走らせたら、Cleanup で `git checkout -- docs/tool-stack.md` するのを忘れない。
 - FRESH は「生成スクリプトの出力と現在のブロックが一致する」という意味であって、正本データが正しいという意味ではない。データ自体の妥当性は `ledger-schema-gate` と `coverage-reconciliation` が担う。
 - 差分がブロック外へ出た場合、スクリプトは `ABNORMAL` と出して exit `2` になる。このとき `docs/tool-stack.md` をプッシュに含めてはならない。このスキルはそもそも push しない。

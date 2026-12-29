@@ -27,9 +27,9 @@ sh scripts/setup-env.sh
 .cursor/skills/verify-lauren-tan-research/helpers/verify_ltr.py capture --artifact-dir "$A" --id doctor -- .cursor/skills/verify-lauren-tan-research/helpers/verify_ltr.py doctor
 ```
 
-`setup-env.sh` は `.python-version` を見て `.venv` を作る。依存は標準ライブラリのみなので pip install は走らない。`seed` は `.scratch/x-sweep-state.json` と `.scratch/x-catchup-state.json` を検証用の足場として作る（この2ファイルはリポジトリに含まれていないが、生成スクリプトの入力に必要）。既存の状態ファイルは上書きしない。
+`setup-env.sh` は `.python-version` を見て `.venv` を作る。依存は標準ライブラリのみなので pip install は走らない。`seed` は `.scratch/x-sweep-state.json` と `.scratch/x-catchup-state.json` を検証用の足場として作り、**既にある状態ファイルは上書きせず、無いものだけを埋める**。`x-catchup-state.json` は 2026-12-03 以降 main で tracked なので、クリーンな clone でも最初から存在する。どちらも `generate_toolstack_header.py` の入力に必要。
 
-**健全（Ready）の判定**: `doctor` が `READY: root=... 件数=(1021, 3825, 953) 状態ファイル=2件 生成ブロック=一致` を出力し、終了コード 0 になること。プロセスが立ち上がっただけでは Ready ではない。台帳・情報源・状態ファイル・生成ブロックの4つが揃って初めて Ready である。
+**健全（Ready）の判定**: `doctor` が `READY: root=... 件数=(1051, 3909, 983) 状態ファイル=2件 生成ブロック=一致` を出力し、終了コード 0 になること。プロセスが立ち上がっただけでは Ready ではない。台帳・情報源・状態ファイル・生成ブロックの4つが揃って初めて Ready である。
 
 **Teardown**: Cleanup 節を必ず実行する。プロセスは常住しないため kill 対象はない。
 
@@ -59,11 +59,11 @@ sh scripts/setup-env.sh
 .cursor/skills/verify-lauren-tan-research/helpers/verify_ltr.py capture --artifact-dir "$A" --id toolstack-fresh -- .venv/bin/python scripts/refresh_toolstack_header.py --check
 ```
 
-期待する実測値（2026-11-23 に `76fcc47` で再確認済み）:
+期待する実測値（2026-12-04 に `ec6e465` で再確認済み。件数は日次で増えるため、`check_x_ledger.py` の出力が下と違うときは数値だけを実測へ更新し、他の行は変えない）:
 
-- `check_x_ledger.py`: `台帳 3825 件（実質的 953 件）` / `OK: 検証を通った` / exit 0
-- `check_x_coverage.py`: `照合した月: 23 件（台帳の月 22 件）` / `OK: 網羅表の月別件数は台帳と一致している` / exit 0
-- `check_line_counts.py`: 自身が 302 行で目安 300 行超の警告が出るが `行数チェック: 合格` / exit 0
+- `check_x_ledger.py`: `台帳 3909 件（実質的 983 件）` / `OK: 検証を通った` / exit 0
+- `check_x_coverage.py`: `照合した月: 24 件（台帳の月 23 件）` / `OK: 網羅表の月別件数は台帳と一致している` / exit 0
+- `check_line_counts.py`: 2 ファイル（`scripts/check-suppressions.sh` 355 行、`scripts/check_line_counts.py` 302 行）が目安 300 行超の警告になるが `行数チェック: 合格（警告 2 件）` / exit 0
 - `test_line_counts.py`: `行数チェックのテスト: 18/18 通過` / exit 0
 - `check-suppressions.sh HEAD~1..HEAD`: 出力なし / exit 0
 - `refresh_toolstack_header.py --check`: `FRESH: 冒頭ブロックは生成値と一致している（再生成は不要）` / exit 0
@@ -97,16 +97,15 @@ sh scripts/setup-env.sh
 ```sh
 cd /Users/yoshi_dai/repos/lauren-tan-research
 git checkout -- docs/tool-stack.md
-rm -f .scratch/x-sweep-state.json .scratch/x-catchup-state.json \
+rm -f .scratch/x-sweep-state.json \
       .scratch/bad-ledger.jsonl .scratch/bad-x-coverage.md
-rmdir .scratch 2>/dev/null || true
 git status --short > "$A/git-status-after-cleanup.txt"
 test -d "$A" && test -n "$(ls -A "$A")" || { echo "Cleanup が証跡を消しました: $A" >&2; exit 1; }
 echo "証跡は残っています: $A"
 ```
 
 - tracked ファイルは `git checkout --` で元に戻す。`git checkout -- .` やブランチ切替はしない（ユーザーの作業を消すため）
-- 消すのは `seed` が作った2つの状態ファイルと、feature の FAIL ケースが作った `.scratch/` の仮ファイルだけ。`$A` の証跡は絶対に消さない
+- 消すのは `seed` が新規作成した `.scratch/x-sweep-state.json` と、feature の FAIL ケースが作った `.scratch/` の仮ファイルだけ。`.scratch/x-catchup-state.json` は tracked なので消さない（消すと差分が出る）。`$A` の証跡は絶対に消さない
 - `.venv/` は `setup-env.sh` が作る gitignore 済みの依存キャッシュで、証跡ではない。このランで作った場合のみ削除してよい
 - Cleanup の後、`$A` に証跡が残っていることを確認する。消えていたらそのランは失敗
 
@@ -120,7 +119,7 @@ echo "証跡は残っています: $A"
 .cursor/skills/verify-lauren-tan-research/helpers/verify_ltr.py capture --artifact-dir "$A" --id <feature-id> -- <command...>
 ```
 
-- `seed`: 上記2つの状態ファイルだけを作る。既存ファイルは上書きしない（終了コード 2）
+- `seed`: 上記2つの状態ファイルのうち、無いものだけを作る。既存ファイルは上書きしない（終了コード 0）
 - `doctor`: 読み取りのみの ready 判定。`READY` / `NOT READY` と理由を stdout に出す
 - `capture`: コマンドを repo root で実行し、cmd / stdout / stderr / exit を `$A` へ保存する。終了コードは実行したコマンドのものを返す
 

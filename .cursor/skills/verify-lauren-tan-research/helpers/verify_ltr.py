@@ -2,7 +2,7 @@
 """lauren-tan-research 検証用の小型ハーネス。
 
 サブコマンド:
-  seed                      .scratch の検証用状態ファイルを作る（既存ファイルは上書きしない）
+  seed                      .scratch の検証用状態ファイルのうち、無いものだけを作る（既存は上書きしない）
   doctor                    読み取り-only の健全性判定（READY / NOT READY）
   capture --artifact-dir D --id ID -- CMD...   コマンド実行と証跡の保存
 
@@ -35,15 +35,27 @@ REQUIRED = (
 )
 
 
+def declared_watermark() -> str:
+    """-check 対象の生成ブロックが宣言する前方キャッチアップの起点を借りる。
+
+    状態ファイルはリポジトリに含まれないため、足場の watermark を固定すると
+    正本データの更新後に doctor が必ず失敗する。生成ブロックの「〜 以降」を
+    読み、足場をその時点の宣言へ合わせる。
+    """
+    text = (ROOT / "docs/tool-stack.md").read_text(encoding="utf-8")
+    block = current_block(text) or ""
+    m = re.search(r"(\d{4}-\d{2}-\d{2} \d{2}:\d{2}) 以降", block)
+    if not m:
+        return "2026-11-21T15:20:00+09:00"
+    return m.group(1).replace(" ", "T") + ":00+09:00"
+
+
 def seed() -> int:
     if not (ROOT / ".python-version").is_file():
         print("seed: .python-version が無い（正しいリポジトリか確認）", file=sys.stderr)
         return 2
-    existing = [n for n in STATE_FILES if (SCRATCH / n).exists()]
-    if existing:
-        print("seed: 既存の状態ファイルを上書きしません: " + ", ".join(existing), file=sys.stderr)
-        return 2
     SCRATCH.mkdir(exist_ok=True)
+    watermark = declared_watermark()
     sweep = {
         "goal": "X 調査 第2弾（2025年分を新しい日付から遡る）",
         "status": "complete",
@@ -51,13 +63,21 @@ def seed() -> int:
     }
     catchup = {
         "status": "active",
-        "watermark_from": "2026-11-21T15:20:00+09:00",
-        "updated_at": "2026-11-21T15:20:00+09:00",
+        "watermark_from": watermark,
+        "updated_at": watermark,
     }
+    created = []
     for name, data in (("x-sweep-state.json", sweep), ("x-catchup-state.json", catchup)):
-        (SCRATCH / name).write_text(
-            json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        path = SCRATCH / name
+        if path.exists():
+            # x-catchup-state.json は 2026-12-03 以降 main で tracked。既存値は上書きしない。
+            print(f"seed: 既存の状態ファイルをそのまま使います: .scratch/{name}")
+            continue
+        path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        created.append(name)
         print(f"seed: 検証用の足場を作成しました: .scratch/{name}")
+    if not created:
+        print("seed: 2件とも既にありました（新規作成なし）")
     return 0
 
 
@@ -77,6 +97,31 @@ def current_block(text: str):
     if start is None or end is None or end < start:
         return None
     return "\n".join(lines[start:end + 1])
+
+
+def watermark_mismatch() -> str | None:
+    """生成ブロックの宣言 watermark と tracked の状態ファイルが食い違うなら、その説明を返す。
+
+    2026-12-03 以降 `.scratch/x-catchup-state.json` は main で tracked。キャッチアップの
+    実行が状態ファイルの更新を commit し忘れると、`--check` は「生成値と異なる」としか
+    言わない。ここでは原因（どちらが古いか）まで特定して返す。
+    """
+    block = current_block((ROOT / "docs/tool-stack.md").read_text(encoding="utf-8")) or ""
+    m = re.search(r"(\d{4}-\d{2}-\d{2} \d{2}:\d{2}) 以降", block)
+    state_path = SCRATCH / "x-catchup-state.json"
+    if not m or not state_path.is_file():
+        return None
+    declared = m.group(1).replace(" ", "T") + ":00+09:00"
+    try:
+        state = json.loads(state_path.read_text(encoding="utf-8")).get("watermark_from")
+    except (OSError, ValueError):
+        return None
+    if not state or state == declared:
+        return None
+    which = "生成ブロックの宣言" if declared > state else "状態ファイル"
+    return (f"生成ブロックの宣言 watermark {declared} と .scratch/x-catchup-state.json の "
+            f"{state} が食い違う（{which}が新しい）。正本データの不整合であり、"
+            f"再生成で宣言を古い方へ下げず、キャッチアップ実行の記録でどちらが正しいか確かめる")
 
 
 def doctor() -> int:
@@ -109,7 +154,11 @@ def doctor() -> int:
         check = subprocess.run([str(python), "scripts/generate_toolstack_header.py", "--check"],
                                cwd=ROOT, capture_output=True, text=True)
         if check.returncode != 0:
-            problems.append("generate_toolstack_header.py --check が失敗: " + check.stdout.strip())
+            mismatch = watermark_mismatch()
+            if mismatch:
+                problems.append(mismatch)
+            else:
+                problems.append("generate_toolstack_header.py --check が失敗: " + check.stdout.strip())
     for p in problems:
         print(f"NOT READY: {p}")
     if problems:
