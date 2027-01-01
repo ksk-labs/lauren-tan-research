@@ -16,6 +16,7 @@
 - `docs/project-record.md` — プロジェクトの正本記録（目的・範囲・決定履歴・次のアクション）
 - `docs/timeline.md` — 時系列記録（発言・出来事を日付順に記録する）
 - `docs/open-questions.md` — 未解決の問い（分からないことを放置せず、問いとして保持する）
+- CI（`.github/workflows/checks.yml` と `.github/workflows/gate.yml`）: GitHub-hosted ランナー（`ubuntu-latest`）上で実行される
 - CI（`.github/workflows/checks.yml`）: 秘密情報スキャンは gitleaks CLI を版と SHA-256 固定で取得して直接実行し、ライセンス判定を持つ Action 経由は使わない。版更新手順は checks.yml のコメントが正
 
 ## 信頼性の格付け（定義の正はこの節）
