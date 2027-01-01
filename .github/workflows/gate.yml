@@ -34,7 +34,7 @@ permissions:
 
 jobs:
   gate:
-    runs-on: [self-hosted, muse-vm]
+    runs-on: ubuntu-latest
     steps:
       - name: PR 番号の決定
         id: pr
