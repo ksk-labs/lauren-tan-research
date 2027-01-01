@@ -11,8 +11,7 @@
 # メタデータで行う）。したがって fork 側のコードが関門を動かすことはない。
 # workflow 定義自体は main 側にあり、PR からは改変できない。
 #
-# ランナーは VM の self-hosted ランナー（muse-vm）。Mac のランナーは未登録のため、
-# 将来 Mac 側のランナーを追加する場合は runs-on のラベルを増やす。
+# ランナーは GitHub-hosted の ubuntu-latest。
 
 name: merge-gate
 
@@ -34,7 +33,7 @@ permissions:
 
 jobs:
   gate:
-    runs-on: [self-hosted, muse-vm]
+    runs-on: ubuntu-latest
     steps:
       - name: PR 番号の決定
         id: pr
