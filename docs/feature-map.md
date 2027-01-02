@@ -5,7 +5,7 @@
 生成が決定的であるため、コードベースが変化したら再生成して差分を確認する（変化駆動）。あわせて日次確認（lauren-tan-toolstack-freshness-daily）が`--check` で鮮度を点検する。
 
 - 対象リポジトリ: lauren-tan-research
-- 収録ファイル数: 63
+- 収録ファイル数: 64
 
 ## 主要機能（README の節見出し）
 
@@ -74,6 +74,7 @@
 | decision-record-template.md | `docs/decision-record-template.md` | 決定記録テンプレート |
 | merge-gate-design.md | `docs/merge-gate-design.md` | マージ関門（merge-gate）の設計 |
 | open-questions.md | `docs/open-questions.md` | 未解決の問い：ローレン・タン調査 |
+| 2027-01-02-toolstack-freshness.md | `docs/pr-gate-evidence/2027-01-02-toolstack-freshness.md` | PR ready ゲート証跡（2027-01-02、ツール総覧ヘッダ日次確認） |
 | project-record-template.md | `docs/project-record-template.md` | プロジェクト記録テンプレート |
 | project-record.md | `docs/project-record.md` | プロジェクト記録：ローレン・タン調査 |
 | readme-template.md | `docs/readme-template.md` | <プロジェクト名> |
@@ -128,6 +129,7 @@
 - 決定記録テンプレート（所在: `docs/decision-record-template.md`）
 - マージ関門（merge-gate）の設計（所在: `docs/merge-gate-design.md`）
 - 未解決の問い：ローレン・タン調査（所在: `docs/open-questions.md`）
+- PR ready ゲート証跡（2027-01-02、ツール総覧ヘッダ日次確認）（所在: `docs/pr-gate-evidence/2027-01-02-toolstack-freshness.md`）
 - プロジェクト記録テンプレート（所在: `docs/project-record-template.md`）
 - プロジェクト記録：ローレン・タン調査（所在: `docs/project-record.md`）
 - <プロジェクト名>（所在: `docs/readme-template.md`）
